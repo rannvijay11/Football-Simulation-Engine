@@ -1,0 +1,561 @@
+date,home,away,home_goals,away_goals
+2024-08-10,Northbridge United,Granite Wanderers,1,0
+2024-08-10,Riverside City,Meadowvale,1,1
+2024-08-10,Kingsport FC,Harbour Town,0,3
+2024-08-10,Ashford Rovers,Westgate Athletic,2,2
+2024-08-17,Meadowvale,Northbridge United,0,3
+2024-08-17,Harbour Town,Granite Wanderers,2,1
+2024-08-17,Westgate Athletic,Riverside City,3,1
+2024-08-17,Ashford Rovers,Kingsport FC,1,1
+2024-08-24,Northbridge United,Harbour Town,4,1
+2024-08-24,Meadowvale,Westgate Athletic,1,0
+2024-08-24,Granite Wanderers,Ashford Rovers,1,0
+2024-08-24,Riverside City,Kingsport FC,4,1
+2024-08-31,Westgate Athletic,Northbridge United,0,0
+2024-08-31,Ashford Rovers,Harbour Town,0,2
+2024-08-31,Kingsport FC,Meadowvale,2,1
+2024-08-31,Riverside City,Granite Wanderers,1,1
+2024-09-07,Northbridge United,Ashford Rovers,5,0
+2024-09-07,Westgate Athletic,Kingsport FC,1,2
+2024-09-07,Harbour Town,Riverside City,1,2
+2024-09-07,Meadowvale,Granite Wanderers,1,2
+2024-09-14,Kingsport FC,Northbridge United,0,1
+2024-09-14,Riverside City,Ashford Rovers,2,1
+2024-09-14,Granite Wanderers,Westgate Athletic,0,1
+2024-09-14,Meadowvale,Harbour Town,3,3
+2024-09-21,Northbridge United,Riverside City,0,1
+2024-09-21,Kingsport FC,Granite Wanderers,0,0
+2024-09-21,Ashford Rovers,Meadowvale,1,0
+2024-09-21,Westgate Athletic,Harbour Town,1,1
+2024-09-28,Granite Wanderers,Northbridge United,1,0
+2024-09-28,Meadowvale,Riverside City,0,3
+2024-09-28,Harbour Town,Kingsport FC,4,1
+2024-09-28,Westgate Athletic,Ashford Rovers,0,1
+2024-10-05,Northbridge United,Meadowvale,1,0
+2024-10-05,Granite Wanderers,Harbour Town,3,2
+2024-10-05,Riverside City,Westgate Athletic,2,5
+2024-10-05,Kingsport FC,Ashford Rovers,3,2
+2024-10-12,Harbour Town,Northbridge United,0,0
+2024-10-12,Westgate Athletic,Meadowvale,1,3
+2024-10-12,Ashford Rovers,Granite Wanderers,4,0
+2024-10-12,Kingsport FC,Riverside City,2,1
+2024-10-19,Northbridge United,Westgate Athletic,1,0
+2024-10-19,Harbour Town,Ashford Rovers,0,2
+2024-10-19,Meadowvale,Kingsport FC,1,2
+2024-10-19,Granite Wanderers,Riverside City,1,4
+2024-10-26,Ashford Rovers,Northbridge United,1,1
+2024-10-26,Kingsport FC,Westgate Athletic,1,1
+2024-10-26,Riverside City,Harbour Town,2,1
+2024-10-26,Granite Wanderers,Meadowvale,3,1
+2024-11-02,Northbridge United,Kingsport FC,1,3
+2024-11-02,Ashford Rovers,Riverside City,1,0
+2024-11-02,Westgate Athletic,Granite Wanderers,2,1
+2024-11-02,Harbour Town,Meadowvale,2,1
+2024-11-09,Riverside City,Northbridge United,1,2
+2024-11-09,Granite Wanderers,Kingsport FC,1,3
+2024-11-09,Meadowvale,Ashford Rovers,0,0
+2024-11-09,Harbour Town,Westgate Athletic,1,0
+2025-08-10,Northbridge United,Granite Wanderers,2,2
+2025-08-10,Riverside City,Meadowvale,4,1
+2025-08-10,Kingsport FC,Harbour Town,3,0
+2025-08-10,Ashford Rovers,Westgate Athletic,1,1
+2025-08-17,Meadowvale,Northbridge United,0,2
+2025-08-17,Harbour Town,Granite Wanderers,1,1
+2025-08-17,Westgate Athletic,Riverside City,0,0
+2025-08-17,Ashford Rovers,Kingsport FC,2,3
+2025-08-24,Northbridge United,Harbour Town,3,0
+2025-08-24,Meadowvale,Westgate Athletic,1,3
+2025-08-24,Granite Wanderers,Ashford Rovers,2,2
+2025-08-24,Riverside City,Kingsport FC,1,0
+2025-08-31,Westgate Athletic,Northbridge United,0,5
+2025-08-31,Ashford Rovers,Harbour Town,1,0
+2025-08-31,Kingsport FC,Meadowvale,3,0
+2025-08-31,Riverside City,Granite Wanderers,1,2
+2025-09-07,Northbridge United,Ashford Rovers,1,0
+2025-09-07,Westgate Athletic,Kingsport FC,0,3
+2025-09-07,Harbour Town,Riverside City,1,0
+2025-09-07,Meadowvale,Granite Wanderers,3,1
+2025-09-14,Kingsport FC,Northbridge United,3,1
+2025-09-14,Riverside City,Ashford Rovers,5,4
+2025-09-14,Granite Wanderers,Westgate Athletic,1,0
+2025-09-14,Meadowvale,Harbour Town,1,0
+2025-09-21,Northbridge United,Riverside City,1,0
+2025-09-21,Kingsport FC,Granite Wanderers,3,0
+2025-09-21,Ashford Rovers,Meadowvale,0,0
+2025-09-21,Westgate Athletic,Harbour Town,5,0
+2025-09-28,Granite Wanderers,Northbridge United,0,2
+2025-09-28,Meadowvale,Riverside City,2,0
+2025-09-28,Harbour Town,Kingsport FC,0,4
+2025-09-28,Westgate Athletic,Ashford Rovers,1,3
+2025-10-05,Northbridge United,Meadowvale,5,1
+2025-10-05,Granite Wanderers,Harbour Town,0,3
+2025-10-05,Riverside City,Westgate Athletic,2,0
+2025-10-05,Kingsport FC,Ashford Rovers,1,0
+2025-10-12,Harbour Town,Northbridge United,1,3
+2025-10-12,Westgate Athletic,Meadowvale,2,1
+2025-10-12,Ashford Rovers,Granite Wanderers,1,2
+2025-10-12,Kingsport FC,Riverside City,1,3
+2025-10-19,Northbridge United,Westgate Athletic,3,0
+2025-10-19,Harbour Town,Ashford Rovers,3,3
+2025-10-19,Meadowvale,Kingsport FC,1,4
+2025-10-19,Granite Wanderers,Riverside City,0,1
+2025-10-26,Ashford Rovers,Northbridge United,0,1
+2025-10-26,Kingsport FC,Westgate Athletic,5,1
+2025-10-26,Riverside City,Harbour Town,2,0
+2025-10-26,Granite Wanderers,Meadowvale,2,1
+2025-11-02,Northbridge United,Kingsport FC,3,1
+2025-11-02,Ashford Rovers,Riverside City,0,1
+2025-11-02,Westgate Athletic,Granite Wanderers,4,2
+2025-11-02,Harbour Town,Meadowvale,3,2
+2025-11-09,Riverside City,Northbridge United,3,2
+2025-11-09,Granite Wanderers,Kingsport FC,1,1
+2025-11-09,Meadowvale,Ashford Rovers,1,1
+2025-11-09,Harbour Town,Westgate Athletic,2,3
+2026-08-10,Northbridge United,Granite Wanderers,2,2
+2026-08-10,Riverside City,Meadowvale,2,1
+2026-08-10,Kingsport FC,Harbour Town,2,2
+2026-08-10,Ashford Rovers,Westgate Athletic,6,2
+2026-08-17,Meadowvale,Northbridge United,1,2
+2026-08-17,Harbour Town,Granite Wanderers,4,0
+2026-08-17,Westgate Athletic,Riverside City,3,1
+2026-08-17,Ashford Rovers,Kingsport FC,3,3
+2026-08-24,Northbridge United,Harbour Town,3,0
+2026-08-24,Meadowvale,Westgate Athletic,2,2
+2026-08-24,Granite Wanderers,Ashford Rovers,1,3
+2026-08-24,Riverside City,Kingsport FC,1,2
+2026-08-31,Westgate Athletic,Northbridge United,3,1
+2026-08-31,Ashford Rovers,Harbour Town,3,1
+2026-08-31,Kingsport FC,Meadowvale,1,0
+2026-08-31,Riverside City,Granite Wanderers,4,2
+2026-09-07,Northbridge United,Ashford Rovers,0,0
+2026-09-07,Westgate Athletic,Kingsport FC,1,2
+2026-09-07,Harbour Town,Riverside City,2,2
+2026-09-07,Meadowvale,Granite Wanderers,1,3
+2026-09-14,Kingsport FC,Northbridge United,0,3
+2026-09-14,Riverside City,Ashford Rovers,2,2
+2026-09-14,Granite Wanderers,Westgate Athletic,1,2
+2026-09-14,Meadowvale,Harbour Town,1,0
+2026-09-21,Northbridge United,Riverside City,1,1
+2026-09-21,Kingsport FC,Granite Wanderers,2,3
+2026-09-21,Ashford Rovers,Meadowvale,4,0
+2026-09-21,Westgate Athletic,Harbour Town,0,2
+2026-09-28,Granite Wanderers,Northbridge United,0,1
+2026-09-28,Meadowvale,Riverside City,3,0
+2026-09-28,Harbour Town,Kingsport FC,4,1
+2026-09-28,Westgate Athletic,Ashford Rovers,1,0
+2026-10-05,Northbridge United,Meadowvale,1,1
+2026-10-05,Granite Wanderers,Harbour Town,2,2
+2026-10-05,Riverside City,Westgate Athletic,1,0
+2026-10-05,Kingsport FC,Ashford Rovers,0,0
+2026-10-12,Harbour Town,Northbridge United,3,2
+2026-10-12,Westgate Athletic,Meadowvale,0,0
+2026-10-12,Ashford Rovers,Granite Wanderers,3,2
+2026-10-12,Kingsport FC,Riverside City,1,3
+2026-10-19,Northbridge United,Westgate Athletic,0,4
+2026-10-19,Harbour Town,Ashford Rovers,1,1
+2026-10-19,Meadowvale,Kingsport FC,2,2
+2026-10-19,Granite Wanderers,Riverside City,1,1
+2026-10-26,Ashford Rovers,Northbridge United,2,1
+2026-10-26,Kingsport FC,Westgate Athletic,1,1
+2026-10-26,Riverside City,Harbour Town,1,2
+2026-10-26,Granite Wanderers,Meadowvale,0,0
+2026-11-02,Northbridge United,Kingsport FC,2,1
+2026-11-02,Ashford Rovers,Riverside City,3,0
+2026-11-02,Westgate Athletic,Granite Wanderers,3,1
+2026-11-02,Harbour Town,Meadowvale,3,2
+2026-11-09,Riverside City,Northbridge United,1,0
+2026-11-09,Granite Wanderers,Kingsport FC,2,3
+2026-11-09,Meadowvale,Ashford Rovers,1,1
+2026-11-09,Harbour Town,Westgate Athletic,2,1
+2027-08-10,Northbridge United,Granite Wanderers,2,1
+2027-08-10,Riverside City,Meadowvale,3,0
+2027-08-10,Kingsport FC,Harbour Town,2,0
+2027-08-10,Ashford Rovers,Westgate Athletic,1,0
+2027-08-17,Meadowvale,Northbridge United,1,1
+2027-08-17,Harbour Town,Granite Wanderers,2,1
+2027-08-17,Westgate Athletic,Riverside City,1,1
+2027-08-17,Ashford Rovers,Kingsport FC,2,2
+2027-08-24,Northbridge United,Harbour Town,3,2
+2027-08-24,Meadowvale,Westgate Athletic,1,0
+2027-08-24,Granite Wanderers,Ashford Rovers,1,0
+2027-08-24,Riverside City,Kingsport FC,4,1
+2027-08-31,Westgate Athletic,Northbridge United,0,1
+2027-08-31,Ashford Rovers,Harbour Town,4,6
+2027-08-31,Kingsport FC,Meadowvale,3,1
+2027-08-31,Riverside City,Granite Wanderers,2,1
+2027-09-07,Northbridge United,Ashford Rovers,2,2
+2027-09-07,Westgate Athletic,Kingsport FC,0,2
+2027-09-07,Harbour Town,Riverside City,2,2
+2027-09-07,Meadowvale,Granite Wanderers,2,2
+2027-09-14,Kingsport FC,Northbridge United,1,2
+2027-09-14,Riverside City,Ashford Rovers,1,1
+2027-09-14,Granite Wanderers,Westgate Athletic,0,4
+2027-09-14,Meadowvale,Harbour Town,1,0
+2027-09-21,Northbridge United,Riverside City,1,1
+2027-09-21,Kingsport FC,Granite Wanderers,1,1
+2027-09-21,Ashford Rovers,Meadowvale,0,1
+2027-09-21,Westgate Athletic,Harbour Town,1,2
+2027-09-28,Granite Wanderers,Northbridge United,0,2
+2027-09-28,Meadowvale,Riverside City,1,2
+2027-09-28,Harbour Town,Kingsport FC,2,2
+2027-09-28,Westgate Athletic,Ashford Rovers,1,3
+2027-10-05,Northbridge United,Meadowvale,2,1
+2027-10-05,Granite Wanderers,Harbour Town,2,3
+2027-10-05,Riverside City,Westgate Athletic,8,1
+2027-10-05,Kingsport FC,Ashford Rovers,2,0
+2027-10-12,Harbour Town,Northbridge United,3,0
+2027-10-12,Westgate Athletic,Meadowvale,3,2
+2027-10-12,Ashford Rovers,Granite Wanderers,2,1
+2027-10-12,Kingsport FC,Riverside City,3,1
+2027-10-19,Northbridge United,Westgate Athletic,1,1
+2027-10-19,Harbour Town,Ashford Rovers,1,1
+2027-10-19,Meadowvale,Kingsport FC,2,2
+2027-10-19,Granite Wanderers,Riverside City,1,1
+2027-10-26,Ashford Rovers,Northbridge United,0,3
+2027-10-26,Kingsport FC,Westgate Athletic,2,2
+2027-10-26,Riverside City,Harbour Town,2,2
+2027-10-26,Granite Wanderers,Meadowvale,2,2
+2027-11-02,Northbridge United,Kingsport FC,1,1
+2027-11-02,Ashford Rovers,Riverside City,0,0
+2027-11-02,Westgate Athletic,Granite Wanderers,2,0
+2027-11-02,Harbour Town,Meadowvale,1,5
+2027-11-09,Riverside City,Northbridge United,2,1
+2027-11-09,Granite Wanderers,Kingsport FC,2,2
+2027-11-09,Meadowvale,Ashford Rovers,0,3
+2027-11-09,Harbour Town,Westgate Athletic,2,2
+2028-08-09,Northbridge United,Granite Wanderers,3,1
+2028-08-09,Riverside City,Meadowvale,1,1
+2028-08-09,Kingsport FC,Harbour Town,1,1
+2028-08-09,Ashford Rovers,Westgate Athletic,2,1
+2028-08-16,Meadowvale,Northbridge United,2,1
+2028-08-16,Harbour Town,Granite Wanderers,3,2
+2028-08-16,Westgate Athletic,Riverside City,0,2
+2028-08-16,Ashford Rovers,Kingsport FC,5,1
+2028-08-23,Northbridge United,Harbour Town,3,0
+2028-08-23,Meadowvale,Westgate Athletic,1,2
+2028-08-23,Granite Wanderers,Ashford Rovers,1,1
+2028-08-23,Riverside City,Kingsport FC,2,2
+2028-08-30,Westgate Athletic,Northbridge United,1,2
+2028-08-30,Ashford Rovers,Harbour Town,1,1
+2028-08-30,Kingsport FC,Meadowvale,3,0
+2028-08-30,Riverside City,Granite Wanderers,1,1
+2028-09-06,Northbridge United,Ashford Rovers,2,1
+2028-09-06,Westgate Athletic,Kingsport FC,3,2
+2028-09-06,Harbour Town,Riverside City,0,1
+2028-09-06,Meadowvale,Granite Wanderers,1,0
+2028-09-13,Kingsport FC,Northbridge United,1,2
+2028-09-13,Riverside City,Ashford Rovers,0,0
+2028-09-13,Granite Wanderers,Westgate Athletic,3,1
+2028-09-13,Meadowvale,Harbour Town,3,2
+2028-09-20,Northbridge United,Riverside City,0,0
+2028-09-20,Kingsport FC,Granite Wanderers,1,0
+2028-09-20,Ashford Rovers,Meadowvale,1,1
+2028-09-20,Westgate Athletic,Harbour Town,0,1
+2028-09-27,Granite Wanderers,Northbridge United,0,1
+2028-09-27,Meadowvale,Riverside City,0,4
+2028-09-27,Harbour Town,Kingsport FC,3,2
+2028-09-27,Westgate Athletic,Ashford Rovers,1,2
+2028-10-04,Northbridge United,Meadowvale,3,0
+2028-10-04,Granite Wanderers,Harbour Town,0,1
+2028-10-04,Riverside City,Westgate Athletic,3,2
+2028-10-04,Kingsport FC,Ashford Rovers,1,2
+2028-10-11,Harbour Town,Northbridge United,1,0
+2028-10-11,Westgate Athletic,Meadowvale,2,0
+2028-10-11,Ashford Rovers,Granite Wanderers,1,1
+2028-10-11,Kingsport FC,Riverside City,0,2
+2028-10-18,Northbridge United,Westgate Athletic,0,2
+2028-10-18,Harbour Town,Ashford Rovers,1,1
+2028-10-18,Meadowvale,Kingsport FC,1,1
+2028-10-18,Granite Wanderers,Riverside City,0,1
+2028-10-25,Ashford Rovers,Northbridge United,0,2
+2028-10-25,Kingsport FC,Westgate Athletic,0,0
+2028-10-25,Riverside City,Harbour Town,1,0
+2028-10-25,Granite Wanderers,Meadowvale,0,1
+2028-11-01,Northbridge United,Kingsport FC,2,0
+2028-11-01,Ashford Rovers,Riverside City,1,2
+2028-11-01,Westgate Athletic,Granite Wanderers,2,0
+2028-11-01,Harbour Town,Meadowvale,2,0
+2028-11-08,Riverside City,Northbridge United,1,0
+2028-11-08,Granite Wanderers,Kingsport FC,0,1
+2028-11-08,Meadowvale,Ashford Rovers,1,4
+2028-11-08,Harbour Town,Westgate Athletic,1,2
+2029-08-09,Northbridge United,Granite Wanderers,2,0
+2029-08-09,Riverside City,Meadowvale,1,2
+2029-08-09,Kingsport FC,Harbour Town,2,0
+2029-08-09,Ashford Rovers,Westgate Athletic,3,0
+2029-08-16,Meadowvale,Northbridge United,1,5
+2029-08-16,Harbour Town,Granite Wanderers,1,3
+2029-08-16,Westgate Athletic,Riverside City,3,3
+2029-08-16,Ashford Rovers,Kingsport FC,1,0
+2029-08-23,Northbridge United,Harbour Town,2,0
+2029-08-23,Meadowvale,Westgate Athletic,1,1
+2029-08-23,Granite Wanderers,Ashford Rovers,0,0
+2029-08-23,Riverside City,Kingsport FC,3,2
+2029-08-30,Westgate Athletic,Northbridge United,1,1
+2029-08-30,Ashford Rovers,Harbour Town,2,1
+2029-08-30,Kingsport FC,Meadowvale,0,0
+2029-08-30,Riverside City,Granite Wanderers,5,1
+2029-09-06,Northbridge United,Ashford Rovers,3,1
+2029-09-06,Westgate Athletic,Kingsport FC,2,6
+2029-09-06,Harbour Town,Riverside City,2,1
+2029-09-06,Meadowvale,Granite Wanderers,1,1
+2029-09-13,Kingsport FC,Northbridge United,2,2
+2029-09-13,Riverside City,Ashford Rovers,2,2
+2029-09-13,Granite Wanderers,Westgate Athletic,3,2
+2029-09-13,Meadowvale,Harbour Town,0,2
+2029-09-20,Northbridge United,Riverside City,1,2
+2029-09-20,Kingsport FC,Granite Wanderers,0,2
+2029-09-20,Ashford Rovers,Meadowvale,1,0
+2029-09-20,Westgate Athletic,Harbour Town,1,3
+2029-09-27,Granite Wanderers,Northbridge United,3,4
+2029-09-27,Meadowvale,Riverside City,0,1
+2029-09-27,Harbour Town,Kingsport FC,0,2
+2029-09-27,Westgate Athletic,Ashford Rovers,0,0
+2029-10-04,Northbridge United,Meadowvale,3,1
+2029-10-04,Granite Wanderers,Harbour Town,0,1
+2029-10-04,Riverside City,Westgate Athletic,2,2
+2029-10-04,Kingsport FC,Ashford Rovers,1,2
+2029-10-11,Harbour Town,Northbridge United,1,0
+2029-10-11,Westgate Athletic,Meadowvale,2,2
+2029-10-11,Ashford Rovers,Granite Wanderers,0,2
+2029-10-11,Kingsport FC,Riverside City,1,1
+2029-10-18,Northbridge United,Westgate Athletic,1,0
+2029-10-18,Harbour Town,Ashford Rovers,2,2
+2029-10-18,Meadowvale,Kingsport FC,0,2
+2029-10-18,Granite Wanderers,Riverside City,0,3
+2029-10-25,Ashford Rovers,Northbridge United,1,1
+2029-10-25,Kingsport FC,Westgate Athletic,3,0
+2029-10-25,Riverside City,Harbour Town,0,0
+2029-10-25,Granite Wanderers,Meadowvale,3,4
+2029-11-01,Northbridge United,Kingsport FC,2,1
+2029-11-01,Ashford Rovers,Riverside City,2,1
+2029-11-01,Westgate Athletic,Granite Wanderers,3,0
+2029-11-01,Harbour Town,Meadowvale,3,3
+2029-11-08,Riverside City,Northbridge United,0,0
+2029-11-08,Granite Wanderers,Kingsport FC,1,2
+2029-11-08,Meadowvale,Ashford Rovers,0,1
+2029-11-08,Harbour Town,Westgate Athletic,0,1
+2030-08-09,Northbridge United,Granite Wanderers,5,0
+2030-08-09,Riverside City,Meadowvale,0,0
+2030-08-09,Kingsport FC,Harbour Town,1,0
+2030-08-09,Ashford Rovers,Westgate Athletic,2,3
+2030-08-16,Meadowvale,Northbridge United,1,1
+2030-08-16,Harbour Town,Granite Wanderers,1,1
+2030-08-16,Westgate Athletic,Riverside City,0,1
+2030-08-16,Ashford Rovers,Kingsport FC,1,1
+2030-08-23,Northbridge United,Harbour Town,0,0
+2030-08-23,Meadowvale,Westgate Athletic,0,0
+2030-08-23,Granite Wanderers,Ashford Rovers,1,2
+2030-08-23,Riverside City,Kingsport FC,2,3
+2030-08-30,Westgate Athletic,Northbridge United,0,0
+2030-08-30,Ashford Rovers,Harbour Town,2,2
+2030-08-30,Kingsport FC,Meadowvale,1,0
+2030-08-30,Riverside City,Granite Wanderers,6,0
+2030-09-06,Northbridge United,Ashford Rovers,2,1
+2030-09-06,Westgate Athletic,Kingsport FC,1,2
+2030-09-06,Harbour Town,Riverside City,0,2
+2030-09-06,Meadowvale,Granite Wanderers,1,1
+2030-09-13,Kingsport FC,Northbridge United,0,0
+2030-09-13,Riverside City,Ashford Rovers,1,2
+2030-09-13,Granite Wanderers,Westgate Athletic,1,2
+2030-09-13,Meadowvale,Harbour Town,3,2
+2030-09-20,Northbridge United,Riverside City,2,2
+2030-09-20,Kingsport FC,Granite Wanderers,0,0
+2030-09-20,Ashford Rovers,Meadowvale,3,0
+2030-09-20,Westgate Athletic,Harbour Town,2,1
+2030-09-27,Granite Wanderers,Northbridge United,2,2
+2030-09-27,Meadowvale,Riverside City,1,3
+2030-09-27,Harbour Town,Kingsport FC,0,4
+2030-09-27,Westgate Athletic,Ashford Rovers,2,1
+2030-10-04,Northbridge United,Meadowvale,3,2
+2030-10-04,Granite Wanderers,Harbour Town,1,3
+2030-10-04,Riverside City,Westgate Athletic,1,0
+2030-10-04,Kingsport FC,Ashford Rovers,2,2
+2030-10-11,Harbour Town,Northbridge United,1,6
+2030-10-11,Westgate Athletic,Meadowvale,2,1
+2030-10-11,Ashford Rovers,Granite Wanderers,2,0
+2030-10-11,Kingsport FC,Riverside City,0,0
+2030-10-18,Northbridge United,Westgate Athletic,4,1
+2030-10-18,Harbour Town,Ashford Rovers,1,3
+2030-10-18,Meadowvale,Kingsport FC,2,5
+2030-10-18,Granite Wanderers,Riverside City,3,2
+2030-10-25,Ashford Rovers,Northbridge United,0,1
+2030-10-25,Kingsport FC,Westgate Athletic,1,1
+2030-10-25,Riverside City,Harbour Town,1,1
+2030-10-25,Granite Wanderers,Meadowvale,0,0
+2030-11-01,Northbridge United,Kingsport FC,2,3
+2030-11-01,Ashford Rovers,Riverside City,1,2
+2030-11-01,Westgate Athletic,Granite Wanderers,3,3
+2030-11-01,Harbour Town,Meadowvale,0,1
+2030-11-08,Riverside City,Northbridge United,1,0
+2030-11-08,Granite Wanderers,Kingsport FC,1,2
+2030-11-08,Meadowvale,Ashford Rovers,3,0
+2030-11-08,Harbour Town,Westgate Athletic,0,1
+2031-08-09,Northbridge United,Granite Wanderers,0,0
+2031-08-09,Riverside City,Meadowvale,3,0
+2031-08-09,Kingsport FC,Harbour Town,3,1
+2031-08-09,Ashford Rovers,Westgate Athletic,0,0
+2031-08-16,Meadowvale,Northbridge United,0,1
+2031-08-16,Harbour Town,Granite Wanderers,1,0
+2031-08-16,Westgate Athletic,Riverside City,1,1
+2031-08-16,Ashford Rovers,Kingsport FC,2,2
+2031-08-23,Northbridge United,Harbour Town,3,0
+2031-08-23,Meadowvale,Westgate Athletic,0,2
+2031-08-23,Granite Wanderers,Ashford Rovers,2,5
+2031-08-23,Riverside City,Kingsport FC,4,0
+2031-08-30,Westgate Athletic,Northbridge United,1,0
+2031-08-30,Ashford Rovers,Harbour Town,1,1
+2031-08-30,Kingsport FC,Meadowvale,2,0
+2031-08-30,Riverside City,Granite Wanderers,5,1
+2031-09-06,Northbridge United,Ashford Rovers,1,0
+2031-09-06,Westgate Athletic,Kingsport FC,1,3
+2031-09-06,Harbour Town,Riverside City,0,2
+2031-09-06,Meadowvale,Granite Wanderers,3,0
+2031-09-13,Kingsport FC,Northbridge United,1,0
+2031-09-13,Riverside City,Ashford Rovers,2,1
+2031-09-13,Granite Wanderers,Westgate Athletic,0,1
+2031-09-13,Meadowvale,Harbour Town,0,1
+2031-09-20,Northbridge United,Riverside City,2,1
+2031-09-20,Kingsport FC,Granite Wanderers,2,0
+2031-09-20,Ashford Rovers,Meadowvale,1,0
+2031-09-20,Westgate Athletic,Harbour Town,2,2
+2031-09-27,Granite Wanderers,Northbridge United,0,3
+2031-09-27,Meadowvale,Riverside City,0,1
+2031-09-27,Harbour Town,Kingsport FC,0,5
+2031-09-27,Westgate Athletic,Ashford Rovers,2,1
+2031-10-04,Northbridge United,Meadowvale,3,0
+2031-10-04,Granite Wanderers,Harbour Town,2,1
+2031-10-04,Riverside City,Westgate Athletic,2,2
+2031-10-04,Kingsport FC,Ashford Rovers,2,1
+2031-10-11,Harbour Town,Northbridge United,2,1
+2031-10-11,Westgate Athletic,Meadowvale,0,0
+2031-10-11,Ashford Rovers,Granite Wanderers,3,1
+2031-10-11,Kingsport FC,Riverside City,3,0
+2031-10-18,Northbridge United,Westgate Athletic,2,1
+2031-10-18,Harbour Town,Ashford Rovers,0,3
+2031-10-18,Meadowvale,Kingsport FC,0,1
+2031-10-18,Granite Wanderers,Riverside City,0,1
+2031-10-25,Ashford Rovers,Northbridge United,1,0
+2031-10-25,Kingsport FC,Westgate Athletic,3,1
+2031-10-25,Riverside City,Harbour Town,1,2
+2031-10-25,Granite Wanderers,Meadowvale,1,1
+2031-11-01,Northbridge United,Kingsport FC,1,1
+2031-11-01,Ashford Rovers,Riverside City,2,2
+2031-11-01,Westgate Athletic,Granite Wanderers,1,1
+2031-11-01,Harbour Town,Meadowvale,1,1
+2031-11-08,Riverside City,Northbridge United,1,1
+2031-11-08,Granite Wanderers,Kingsport FC,3,1
+2031-11-08,Meadowvale,Ashford Rovers,3,1
+2031-11-08,Harbour Town,Westgate Athletic,0,0
+2032-08-08,Northbridge United,Granite Wanderers,3,0
+2032-08-08,Riverside City,Meadowvale,1,1
+2032-08-08,Kingsport FC,Harbour Town,4,0
+2032-08-08,Ashford Rovers,Westgate Athletic,0,0
+2032-08-15,Meadowvale,Northbridge United,2,3
+2032-08-15,Harbour Town,Granite Wanderers,2,1
+2032-08-15,Westgate Athletic,Riverside City,1,2
+2032-08-15,Ashford Rovers,Kingsport FC,3,0
+2032-08-22,Northbridge United,Harbour Town,6,0
+2032-08-22,Meadowvale,Westgate Athletic,0,1
+2032-08-22,Granite Wanderers,Ashford Rovers,1,2
+2032-08-22,Riverside City,Kingsport FC,1,0
+2032-08-29,Westgate Athletic,Northbridge United,2,1
+2032-08-29,Ashford Rovers,Harbour Town,0,0
+2032-08-29,Kingsport FC,Meadowvale,0,0
+2032-08-29,Riverside City,Granite Wanderers,4,1
+2032-09-05,Northbridge United,Ashford Rovers,3,1
+2032-09-05,Westgate Athletic,Kingsport FC,3,0
+2032-09-05,Harbour Town,Riverside City,1,0
+2032-09-05,Meadowvale,Granite Wanderers,1,1
+2032-09-12,Kingsport FC,Northbridge United,0,0
+2032-09-12,Riverside City,Ashford Rovers,1,2
+2032-09-12,Granite Wanderers,Westgate Athletic,1,4
+2032-09-12,Meadowvale,Harbour Town,2,1
+2032-09-19,Northbridge United,Riverside City,3,1
+2032-09-19,Kingsport FC,Granite Wanderers,2,0
+2032-09-19,Ashford Rovers,Meadowvale,1,0
+2032-09-19,Westgate Athletic,Harbour Town,0,0
+2032-09-26,Granite Wanderers,Northbridge United,1,3
+2032-09-26,Meadowvale,Riverside City,2,0
+2032-09-26,Harbour Town,Kingsport FC,2,1
+2032-09-26,Westgate Athletic,Ashford Rovers,2,2
+2032-10-03,Northbridge United,Meadowvale,2,0
+2032-10-03,Granite Wanderers,Harbour Town,1,1
+2032-10-03,Riverside City,Westgate Athletic,2,0
+2032-10-03,Kingsport FC,Ashford Rovers,2,1
+2032-10-10,Harbour Town,Northbridge United,1,1
+2032-10-10,Westgate Athletic,Meadowvale,2,1
+2032-10-10,Ashford Rovers,Granite Wanderers,5,1
+2032-10-10,Kingsport FC,Riverside City,0,2
+2032-10-17,Northbridge United,Westgate Athletic,2,2
+2032-10-17,Harbour Town,Ashford Rovers,1,4
+2032-10-17,Meadowvale,Kingsport FC,1,2
+2032-10-17,Granite Wanderers,Riverside City,1,2
+2032-10-24,Ashford Rovers,Northbridge United,3,2
+2032-10-24,Kingsport FC,Westgate Athletic,4,0
+2032-10-24,Riverside City,Harbour Town,5,0
+2032-10-24,Granite Wanderers,Meadowvale,0,0
+2032-10-31,Northbridge United,Kingsport FC,0,2
+2032-10-31,Ashford Rovers,Riverside City,2,1
+2032-10-31,Westgate Athletic,Granite Wanderers,2,0
+2032-10-31,Harbour Town,Meadowvale,5,0
+2032-11-07,Riverside City,Northbridge United,0,1
+2032-11-07,Granite Wanderers,Kingsport FC,1,2
+2032-11-07,Meadowvale,Ashford Rovers,2,0
+2032-11-07,Harbour Town,Westgate Athletic,2,1
+2033-08-08,Northbridge United,Granite Wanderers,6,0
+2033-08-08,Riverside City,Meadowvale,1,0
+2033-08-08,Kingsport FC,Harbour Town,3,1
+2033-08-08,Ashford Rovers,Westgate Athletic,3,3
+2033-08-15,Meadowvale,Northbridge United,1,3
+2033-08-15,Harbour Town,Granite Wanderers,2,0
+2033-08-15,Westgate Athletic,Riverside City,2,0
+2033-08-15,Ashford Rovers,Kingsport FC,1,0
+2033-08-22,Northbridge United,Harbour Town,3,0
+2033-08-22,Meadowvale,Westgate Athletic,2,2
+2033-08-22,Granite Wanderers,Ashford Rovers,0,2
+2033-08-22,Riverside City,Kingsport FC,1,1
+2033-08-29,Westgate Athletic,Northbridge United,3,3
+2033-08-29,Ashford Rovers,Harbour Town,2,0
+2033-08-29,Kingsport FC,Meadowvale,2,3
+2033-08-29,Riverside City,Granite Wanderers,3,1
+2033-09-05,Northbridge United,Ashford Rovers,2,2
+2033-09-05,Westgate Athletic,Kingsport FC,1,0
+2033-09-05,Harbour Town,Riverside City,2,0
+2033-09-05,Meadowvale,Granite Wanderers,0,0
+2033-09-12,Kingsport FC,Northbridge United,1,3
+2033-09-12,Riverside City,Ashford Rovers,0,2
+2033-09-12,Granite Wanderers,Westgate Athletic,4,2
+2033-09-12,Meadowvale,Harbour Town,2,0
+2033-09-19,Northbridge United,Riverside City,0,1
+2033-09-19,Kingsport FC,Granite Wanderers,2,2
+2033-09-19,Ashford Rovers,Meadowvale,4,2
+2033-09-19,Westgate Athletic,Harbour Town,0,1
+2033-09-26,Granite Wanderers,Northbridge United,0,1
+2033-09-26,Meadowvale,Riverside City,0,1
+2033-09-26,Harbour Town,Kingsport FC,1,1
+2033-09-26,Westgate Athletic,Ashford Rovers,1,2
+2033-10-03,Northbridge United,Meadowvale,2,0
+2033-10-03,Granite Wanderers,Harbour Town,0,1
+2033-10-03,Riverside City,Westgate Athletic,0,0
+2033-10-03,Kingsport FC,Ashford Rovers,2,0
+2033-10-10,Harbour Town,Northbridge United,0,1
+2033-10-10,Westgate Athletic,Meadowvale,2,0
+2033-10-10,Ashford Rovers,Granite Wanderers,6,0
+2033-10-10,Kingsport FC,Riverside City,5,0
+2033-10-17,Northbridge United,Westgate Athletic,3,1
+2033-10-17,Harbour Town,Ashford Rovers,2,2
+2033-10-17,Meadowvale,Kingsport FC,0,1
+2033-10-17,Granite Wanderers,Riverside City,5,2
+2033-10-24,Ashford Rovers,Northbridge United,2,0
+2033-10-24,Kingsport FC,Westgate Athletic,3,3
+2033-10-24,Riverside City,Harbour Town,3,1
+2033-10-24,Granite Wanderers,Meadowvale,2,2
+2033-10-31,Northbridge United,Kingsport FC,1,3
+2033-10-31,Ashford Rovers,Riverside City,1,2
+2033-10-31,Westgate Athletic,Granite Wanderers,2,0
+2033-10-31,Harbour Town,Meadowvale,0,0
+2033-11-07,Riverside City,Northbridge United,1,1
+2033-11-07,Granite Wanderers,Kingsport FC,0,2
+2033-11-07,Meadowvale,Ashford Rovers,3,2
+2033-11-07,Harbour Town,Westgate Athletic,1,1

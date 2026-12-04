@@ -1,0 +1,89 @@
+team,name,position,finishing,creativity,defense
+Northbridge United,Jonas Morgan,GK,0.02,0.2,1.4
+Northbridge United,Theo Petrov,DF,0.501,0.635,0.982
+Northbridge United,Kenji Keller,DF,0.387,0.629,0.844
+Northbridge United,Kai Novak,DF,0.357,0.804,0.984
+Northbridge United,Callum Reed,DF,0.539,0.578,0.97
+Northbridge United,Theo Mensah,MF,0.882,1.182,0.848
+Northbridge United,Sam Fischer,MF,0.834,1.394,0.952
+Northbridge United,Rafael Moreno,MF,1.0,1.276,0.822
+Northbridge United,Ravi Duarte,FW,1.52,1.074,0.555
+Northbridge United,Ethan Fischer,FW,1.563,0.893,0.546
+Northbridge United,Felix Kovac,FW,1.711,1.09,0.411
+Riverside City,Yusuf Reed,GK,0.02,0.2,1.4
+Riverside City,Kai Okafor,DF,0.513,0.756,1.014
+Riverside City,Diego Petrov,DF,0.354,0.828,0.875
+Riverside City,Rafael Walsh,DF,0.474,0.735,0.961
+Riverside City,Mateo Duarte,DF,0.387,0.554,0.841
+Riverside City,Kai Ivanov,MF,0.765,1.312,0.851
+Riverside City,Owen Petrov,MF,0.895,1.07,0.813
+Riverside City,Milan Moreno,MF,0.935,1.051,0.904
+Riverside City,Andre Silva,FW,1.463,1.145,0.506
+Riverside City,Leo Duarte,FW,1.32,0.86,0.512
+Riverside City,Diego Okafor,FW,1.195,0.996,0.598
+Kingsport FC,Yusuf Keller,GK,0.02,0.2,1.4
+Kingsport FC,Marco Bianchi,DF,0.444,0.732,0.981
+Kingsport FC,Nico Duarte,DF,0.509,0.783,1.012
+Kingsport FC,Ravi Silva,DF,0.575,0.581,0.924
+Kingsport FC,Owen Novak,DF,0.525,0.834,0.889
+Kingsport FC,Leo Mensah,MF,0.768,1.067,0.867
+Kingsport FC,Jonas Bianchi,MF,0.718,1.321,0.886
+Kingsport FC,Kai Santos,MF,0.796,1.293,0.823
+Kingsport FC,Andre Morgan,FW,1.179,0.999,0.571
+Kingsport FC,Noah Silva,FW,1.649,0.95,0.473
+Kingsport FC,Felix Ivanov,FW,1.62,0.956,0.543
+Ashford Rovers,Yusuf Tanaka,GK,0.02,0.2,1.4
+Ashford Rovers,Kenji Moreno,DF,0.558,0.734,1.086
+Ashford Rovers,Andre Silva,DF,0.537,0.66,1.079
+Ashford Rovers,Owen Nilsen,DF,0.368,0.796,0.962
+Ashford Rovers,Jonas Hughes,DF,0.316,0.601,1.084
+Ashford Rovers,Milan Duarte,MF,0.775,1.343,0.974
+Ashford Rovers,Kai Adeyemi,MF,0.862,1.105,0.855
+Ashford Rovers,Andre Nilsen,MF,0.705,1.105,0.804
+Ashford Rovers,Mateo Nilsen,FW,1.435,1.081,0.427
+Ashford Rovers,Ethan Larsen,FW,1.569,0.988,0.488
+Ashford Rovers,Ravi Reed,FW,1.322,1.099,0.478
+Westgate Athletic,Nico Tanaka,GK,0.02,0.2,1.4
+Westgate Athletic,Theo Fischer,DF,0.547,0.801,1.082
+Westgate Athletic,Rafael Silva,DF,0.473,0.735,1.277
+Westgate Athletic,Daniel Duarte,DF,0.378,0.822,1.095
+Westgate Athletic,Andre Bianchi,DF,0.442,0.565,1.195
+Westgate Athletic,Rafael Hayes,MF,0.806,1.403,0.881
+Westgate Athletic,Mateo Okafor,MF,1.028,1.427,0.968
+Westgate Athletic,Kai Tanaka,MF,0.777,1.056,0.968
+Westgate Athletic,Nico Hughes,FW,1.254,0.902,0.445
+Westgate Athletic,Mateo Hayes,FW,1.429,0.919,0.423
+Westgate Athletic,Theo Keller,FW,1.369,0.935,0.411
+Harbour Town,Mateo Costa,GK,0.02,0.2,1.4
+Harbour Town,Nico Costa,DF,0.491,0.796,1.217
+Harbour Town,Rafael Hughes,DF,0.535,0.681,1.137
+Harbour Town,Jonas Hughes,DF,0.365,0.665,1.13
+Harbour Town,Leo Santos,DF,0.532,0.744,1.342
+Harbour Town,Callum Silva,MF,0.758,1.401,0.819
+Harbour Town,Kai Reed,MF,0.8,1.311,0.833
+Harbour Town,Nico Tanaka,MF,0.767,1.354,0.824
+Harbour Town,Felix Kovac,FW,1.56,0.953,0.422
+Harbour Town,Daniel Silva,FW,1.572,1.045,0.529
+Harbour Town,Tomas Walsh,FW,1.165,0.959,0.456
+Meadowvale,Tomas Keller,GK,0.02,0.2,1.4
+Meadowvale,Ravi Santos,DF,0.317,0.712,1.139
+Meadowvale,Noah Moreno,DF,0.531,0.685,1.33
+Meadowvale,Kenji Petrov,DF,0.441,0.824,1.348
+Meadowvale,Marco Okafor,DF,0.589,0.835,1.301
+Meadowvale,Ravi Kovac,MF,0.704,1.333,0.972
+Meadowvale,Sam Kovac,MF,0.992,1.158,0.82
+Meadowvale,Sam Okafor,MF,0.85,1.214,0.908
+Meadowvale,Kenji Ivanov,FW,1.313,1.1,0.53
+Meadowvale,Rafael Santos,FW,1.22,1.138,0.413
+Meadowvale,Diego Silva,FW,1.354,0.898,0.507
+Granite Wanderers,Daniel Walsh,GK,0.02,0.2,1.4
+Granite Wanderers,Callum Reed,DF,0.547,0.584,1.214
+Granite Wanderers,Marco Novak,DF,0.551,0.676,1.373
+Granite Wanderers,Andre Tanaka,DF,0.551,0.621,1.282
+Granite Wanderers,Nico Larsen,DF,0.516,0.746,1.313
+Granite Wanderers,Jonas Nilsen,MF,0.918,1.147,0.901
+Granite Wanderers,Theo Costa,MF,1.019,1.317,0.934
+Granite Wanderers,Andre Adeyemi,MF,1.004,1.341,0.806
+Granite Wanderers,Andre Mensah,FW,1.428,0.887,0.469
+Granite Wanderers,Milan Okafor,FW,1.232,0.883,0.468
+Granite Wanderers,Ibrahim Moreno,FW,1.425,1.087,0.5
