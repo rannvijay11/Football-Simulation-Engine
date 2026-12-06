@@ -41,6 +41,7 @@ def _build_parser() -> argparse.ArgumentParser:
     common.add_argument("--players-csv", help="CSV with player squads")
     common.add_argument("--matches-csv", help="CSV with historical results; enables Dixon-Coles fitting")
     common.add_argument("--model", help="JSON model produced by the fit command")
+    common.add_argument("--state", help="JSON season/team state file (loads progressed player form/fitness/injuries)")
     common.add_argument("--seed", type=int, default=None, help="random seed for reproducible runs")
 
     subparsers = parser.add_subparsers(dest="command", required=True)
@@ -51,11 +52,18 @@ def _build_parser() -> argparse.ArgumentParser:
     teams_parser.add_argument("--json", action="store_true")
     teams_parser.set_defaults(func=cmd_teams)
 
+    squad_parser = subparsers.add_parser(
+        "squad", parents=[common], help="show a team's squad/players"
+    )
+    squad_parser.add_argument("team", nargs="?")
+    squad_parser.add_argument("--json", action="store_true")
+    squad_parser.set_defaults(func=cmd_squad)
+
     match_parser = subparsers.add_parser(
         "match", parents=[common], help="forecast and simulate one match"
     )
-    match_parser.add_argument("home")
-    match_parser.add_argument("away")
+    match_parser.add_argument("home", nargs="?")
+    match_parser.add_argument("away", nargs="?")
     match_parser.add_argument("--sims", type=int, default=10000, help="Monte Carlo runs (0 disables)")
     match_parser.add_argument("--json", action="store_true")
     match_parser.set_defaults(func=cmd_match)
@@ -63,8 +71,8 @@ def _build_parser() -> argparse.ArgumentParser:
     play_parser = subparsers.add_parser(
         "play", parents=[common], help="minute-by-minute match simulation"
     )
-    play_parser.add_argument("home")
-    play_parser.add_argument("away")
+    play_parser.add_argument("home", nargs="?")
+    play_parser.add_argument("away", nargs="?")
     play_parser.add_argument("--all-events", action="store_true", help="show shots and corners too")
     play_parser.add_argument("--json", action="store_true")
     play_parser.set_defaults(func=cmd_play)
@@ -78,6 +86,8 @@ def _build_parser() -> argparse.ArgumentParser:
     season_parser.add_argument("--single", action="store_true", help="single round-robin instead of double")
     season_parser.add_argument("--no-table", action="store_true", help="skip the sample season table")
     season_parser.add_argument("--progress", action="store_true", help="show Monte Carlo progress")
+    season_parser.add_argument("--fast", action="store_true", help="use fast scoreline simulation (no player progression)")
+    season_parser.add_argument("--save-state", help="save season result + player progression to JSON")
     season_parser.add_argument("--json", action="store_true")
     season_parser.set_defaults(func=cmd_season)
 
@@ -105,6 +115,14 @@ def _build_parser() -> argparse.ArgumentParser:
     )
     elo_parser.add_argument("--json", action="store_true")
     elo_parser.set_defaults(func=cmd_elo)
+
+    serve_parser = subparsers.add_parser(
+        "serve", help="start local web UI for interactive simulations"
+    )
+    serve_parser.add_argument("--host", default="127.0.0.1")
+    serve_parser.add_argument("--port", type=int, default=8000)
+    serve_parser.add_argument("--open", action="store_true", help="open the UI in a browser (uses xdg-open on Android)")
+    serve_parser.set_defaults(func=cmd_serve)
 
     return parser
 
@@ -149,9 +167,10 @@ def cmd_match(args: argparse.Namespace) -> int:
     teams = _load_teams(args)
     model, _ = _build_model(args, teams)
     simulator = MatchSimulator(model, rng=make_rng(args.seed))
+    home, away = _resolve_two_teams(args, teams, model)
 
-    forecast = simulator.forecast(args.home, args.away)
-    summary = simulator.simulate_many(args.home, args.away, args.sims) if args.sims > 0 else None
+    forecast = simulator.forecast(home, away)
+    summary = simulator.simulate_many(home, away, args.sims) if args.sims > 0 else None
 
     if args.json:
         payload: dict[str, Any] = {"forecast": forecast.as_dict()}
@@ -170,6 +189,7 @@ def cmd_match(args: argparse.Namespace) -> int:
 def cmd_play(args: argparse.Namespace) -> int:
     teams = _load_teams(args)
     model, matches = _build_model(args, teams)
+    home, away = _resolve_two_teams(args, teams, model)
     team_map = {team.name: team for team in teams}
 
     # If the model was fitted on a different club list, create lightweight
@@ -179,7 +199,7 @@ def cmd_play(args: argparse.Namespace) -> int:
         team_map.setdefault(name, Team(name=name))
 
     result = PlayByPlaySimulator(model, team_map, rng=make_rng(args.seed)).simulate(
-        args.home, args.away
+        home, away
     )
     if args.json:
         print(json.dumps(_match_result_dict(result), indent=2))
@@ -193,16 +213,18 @@ def cmd_season(args: argparse.Namespace) -> int:
     teams = _load_teams(args)
     model, _ = _build_model(args, teams)
     names = _season_team_names(args, teams, model)
+    selected = [t for t in teams if t.name in set(names)]
+    if len(selected) != len(names):
+        by_name = {t.name:t for t in teams}
+        selected = [by_name.get(n, Team(name=n)) for n in names]
 
     rng = make_rng(args.seed)
-    simulator = SeasonSimulator(model, names, rng=rng, double=not args.single)
-    sample_result = simulator.simulate(include_results=False)
+    simulator = SeasonSimulator(model, selected, rng=rng, double=not args.single)
+    sample_result = simulator.simulate(include_results=False, use_playbyplay=not args.fast)
 
     projections: list[TeamProjection] = []
     if args.sims > 0:
         progress = _progress_printer if args.progress else None
-        # Small leagues would otherwise fail the default top-N/relegation
-        # configuration; clamp the groups to the number of teams.
         top_n = min(args.top_n, len(names))
         relegation_n = min(args.relegation_n, max(0, len(names) - top_n))
         projections = simulator.monte_carlo(
@@ -212,12 +234,17 @@ def cmd_season(args: argparse.Namespace) -> int:
             progress=progress,
         )
 
+    if args.save_state:
+        _save_season_state(args.save_state, sample_result)
+
     if args.json:
         payload = {
             "sample_season": sample_result.as_dict(),
             "projections": [projection.as_dict() for projection in projections],
             "simulations": args.sims,
         }
+        if args.save_state:
+            payload["saved_state"] = args.save_state
         print(json.dumps(payload, indent=2))
         return 0
 
@@ -226,6 +253,8 @@ def cmd_season(args: argparse.Namespace) -> int:
         print()
         _print_season_table(sample_result)
         print()
+        _print_player_leaders(sample_result)
+        print()
 
     if projections:
         print(f"Projections over {args.sims:,} simulated seasons")
@@ -233,6 +262,9 @@ def cmd_season(args: argparse.Namespace) -> int:
         _print_projections(projections)
     else:
         print("Set --sims to a positive number for title/relegation probabilities.")
+    if args.save_state:
+        print()
+        print(f"Saved season state to {args.save_state}")
     return 0
 
 
@@ -282,6 +314,12 @@ def cmd_cup(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_serve(args: argparse.Namespace) -> int:
+    from .web import serve
+    serve(host=args.host, port=args.port, open_browser=args.open)
+    return 0
+
+
 def cmd_fit(args: argparse.Namespace) -> int:
     matches_path = args.matches_csv or str(DEFAULT_MATCHES)
     matches = load_matches_csv(matches_path)
@@ -327,18 +365,83 @@ def cmd_elo(args: argparse.Namespace) -> int:
     return 0
 
 
-def _load_teams(args: argparse.Namespace) -> list[Team]:
-    if args.teams_csv:
-        return load_teams_csv(args.teams_csv, args.players_csv)
-    teams = build_sample_teams()
-    if args.players_csv:
-        from .data.csv_source import load_players_csv
+def cmd_squad(args: argparse.Namespace) -> int:
+    teams = _load_teams(args)
+    model, _ = _build_model(args, teams)
+    names = _season_team_names(args, teams, model)
+    if args.team:
+        team_name = _resolve_team_name(args.team, names)
+    elif sys.stdin.isatty():
+        print("Select team:")
+        for i, name in enumerate(names, start=1):
+            print(f"  {i:>2}. {name}")
+        team_name = _prompt_team("Team", names)
+    else:
+        team_name = names[0]
+    by_name = {team.name: team for team in teams}
+    team = by_name.get(team_name)
+    if team is None:
+        team = Team(name=team_name)
+    if args.json:
+        print(json.dumps({
+            "team": team.name,
+            "players": [
+                {
+                    "name": p.name,
+                    "position": p.position,
+                    "finishing": p.finishing,
+                    "creativity": p.creativity,
+                    "defense": p.defense,
+                    "pace": p.pace,
+                    "stamina": p.stamina,
+                    "discipline": p.discipline,
+                    "goalkeeping": p.goalkeeping,
+                    "form": p.form,
+                    "fitness": p.fitness,
+                    "injured": p.injured,
+                    "overall": round(p.overall, 2),
+                }
+                for p in team.players
+            ],
+        }, indent=2))
+        return 0
 
-        squads = load_players_csv(args.players_csv)
-        by_name = {team.name: team for team in teams}
-        for name, players in squads.items():
-            if name in by_name:
-                by_name[name].players = players
+    if not team.players:
+        print(f"{team.name}: no player data loaded (using generic players in play-by-play).")
+        return 0
+
+    rows = []
+    for p in sorted(team.players, key=lambda x: ({"GK":0,"DF":1,"MF":2,"FW":3}.get(x.position,9), -x.overall, x.name)):
+        rows.append([p.name, p.position, f"{p.overall:.2f}", f"{p.finishing:.2f}", f"{p.creativity:.2f}", f"{p.defense:.2f}", f"{p.pace:.2f}", f"{p.stamina:.2f}", f"{p.fitness:.2f}", "yes" if p.injured else ""])
+    print(f"{team.name} squad")
+    print()
+    print(_format_table(["Name","Pos","Ovr","Fin","Cre","Def","Pac","Sta","Fit","Inj"], rows, right={2,3,4,5,6,7,8}))
+    return 0
+
+
+def _load_teams(args: argparse.Namespace) -> list[Team]:
+    teams: list[Team]
+    if args.teams_csv:
+        teams_path = Path(args.teams_csv)
+        players_path = args.players_csv
+        if not players_path:
+            candidate = teams_path.with_name("players.csv")
+            if candidate.exists():
+                players_path = str(candidate)
+        teams = load_teams_csv(args.teams_csv, players_path)
+    else:
+        teams = build_sample_teams()
+        if args.players_csv:
+            from .data.csv_source import load_players_csv
+
+            squads = load_players_csv(args.players_csv)
+            by_name = {team.name: team for team in teams}
+            for name, players in squads.items():
+                if name in by_name:
+                    by_name[name].players = players
+
+    if getattr(args, "state", None):
+        teams = _apply_state_file(teams, args.state)
     return teams
 
 
@@ -375,6 +478,84 @@ def _season_team_names(
     if isinstance(model, DixonColesModel):
         return list(model.teams)
     return [team.name for team in teams]
+
+
+def _resolve_two_teams(
+    args: argparse.Namespace,
+    teams: Sequence[Team],
+    model: PoissonModel | DixonColesModel,
+) -> tuple[str, str]:
+    names = _season_team_names(args, teams, model)
+    home = getattr(args, "home", None)
+    away = getattr(args, "away", None)
+    if home and away:
+        return _resolve_team_name(home, names), _resolve_team_name(away, names)
+
+    # Interactive-friendly fallback (also used when args omitted).
+    if not sys.stdin.isatty():
+        # non-interactive: pick a sensible default matchup
+        if len(names) >= 2:
+            return names[0], names[1]
+        raise ValueError("two teams are required")
+
+    print("Select teams (enter number or name).")
+    for i, name in enumerate(names, start=1):
+        print(f"  {i:>2}. {name}")
+    home = _prompt_team("Home team", names)
+    away = _prompt_team("Away team", names, exclude={home})
+    return home, away
+
+
+def _prompt_team(prompt: str, names: Sequence[str], exclude: set[str] | None = None) -> str:
+    exclude = exclude or set()
+    while True:
+        try:
+            raw = input(f"{prompt}: ").strip()
+        except EOFError:
+            raw = ""
+        if not raw:
+            for name in names:
+                if name not in exclude:
+                    print(f"  -> {name}")
+                    return name
+            raise ValueError("no available team choices")
+        try:
+            return _resolve_team_name(raw, names, exclude=exclude)
+        except ValueError as exc:
+            print(f"  {exc}")
+
+
+def _resolve_team_name(name: str, names: Sequence[str], exclude: set[str] | None = None) -> str:
+    exclude = exclude or set()
+    raw = name.strip()
+    if raw.isdigit():
+        idx = int(raw) - 1
+        if 0 <= idx < len(names):
+            candidate = names[idx]
+            if candidate in exclude:
+                raise ValueError(f"{candidate!r} is already selected")
+            return candidate
+    lowered = raw.lower()
+    exact = [n for n in names if n.lower() == lowered and n not in exclude]
+    if len(exact) == 1:
+        return exact[0]
+    partial = [n for n in names if lowered and lowered in n.lower() and n not in exclude]
+    if len(partial) == 1:
+        return partial[0]
+    if len(partial) > 1:
+        options = ", ".join(partial[:5])
+        raise ValueError(f"ambiguous team {name!r}; matches: {options}")
+    # simple suggestion
+    suggestion = _closest_name(raw, [n for n in names if n not in exclude])
+    if suggestion:
+        raise ValueError(f"unknown team {name!r}. Did you mean {suggestion!r}?")
+    raise ValueError(f"unknown team {name!r}")
+
+
+def _closest_name(name: str, names: Sequence[str]) -> str | None:
+    import difflib
+    matches = difflib.get_close_matches(name, list(names), n=1, cutoff=0.45)
+    return matches[0] if matches else None
 
 
 def _print_forecast(forecast: MatchForecast) -> None:
@@ -422,14 +603,39 @@ def _print_play(result: MatchResult, all_events: bool = False) -> None:
         ["Fouls", stats["fouls"][home], stats["fouls"][away]],
         ["Yellow cards", stats["yellow_cards"][home], stats["yellow_cards"][away]],
         ["Red cards", stats["red_cards"][home], stats["red_cards"][away]],
+        ["Subs", stats.get("substitutions", {}).get(home, 0), stats.get("substitutions", {}).get(away, 0)],
+        ["Injuries", stats.get("injuries", {}).get(home, 0), stats.get("injuries", {}).get(away, 0)],
     ]
     print(_format_table(["Stat", home, away], rows, right={1, 2}))
-    print()
 
+    motm = stats.get("man_of_the_match")
+    if motm:
+        print()
+        print(f"Man of the match: {motm['name']} ({motm['team']}, {motm['position']}) rating {motm['rating']:.1f}")
+
+    for team in (home, away):
+        lineup = stats.get("lineups", {}).get(team, [])
+        if lineup:
+            starters = [p for p in lineup if p.get("started")]
+            bench_used = [p for p in lineup if not p.get("started") and p.get("minutes", 0) > 0]
+            print()
+            print(f"{team} lineup")
+            if starters:
+                print("  " + ", ".join(f"{p['name']} ({p['position']})" for p in starters))
+            if bench_used:
+                print("  Bench used: " + ", ".join(f"{p['name']} ({p['position']})" for p in bench_used))
+
+        players = stats.get("players", {}).get(team, [])
+        notable = [p for p in players if p.get("goals") or p.get("assists") or p.get("yellow_cards") or p.get("red_cards") or p.get("injured") or p.get("rating", 0) >= 7.5]
+        if notable:
+            rows = [[p['name'], p['position'], p['minutes'], p['goals'], p['assists'], p['yellow_cards'], p['red_cards'], f"{p['rating']:.1f}"] for p in notable[:8]]
+            print(_format_table(["Player", "Pos", "Min", "G", "A", "YC", "RC", "Rat"], rows, right={2,3,4,5,6,7}))
+
+    print()
     if all_events:
         events = result.events
     else:
-        interesting = {"goal", "red_card", "yellow_card", "half_time", "full_time"}
+        interesting = {"goal", "red_card", "yellow_card", "half_time", "full_time", "injury", "substitution", "stoppage_time"}
         events = [
             event
             for event in result.events
@@ -534,6 +740,110 @@ def _print_fit(model: DixonColesModel, source: str, n_matches: int) -> None:
     )
     print()
     print("Attack x: >1 is above average.  Defense x: <1 concedes fewer goals than average.")
+
+
+def _print_player_leaders(result: SeasonResult) -> None:
+    stats = result.player_stats
+    if not stats:
+        return
+    top_scorers = sorted(stats, key=lambda p: (-p.goals, -p.assists, p.minutes))[:10]
+    top_assists = sorted(stats, key=lambda p: (-p.assists, -p.goals, p.minutes))[:10]
+    top_rated = sorted([p for p in stats if p.avg_rating_count > 0], key=lambda p: (-p.average_rating, -p.minutes))[:10]
+    if top_scorers and top_scorers[0].goals > 0:
+        rows = [[p.name, p.team, p.goals, p.assists, p.minutes] for p in top_scorers if p.goals > 0][:10]
+        print("Top scorers")
+        print(_format_table(["Player", "Team", "G", "A", "Min"], rows, right={2,3,4}))
+        print()
+    if top_assists and top_assists[0].assists > 0:
+        rows = [[p.name, p.team, p.assists, p.goals, p.minutes] for p in top_assists if p.assists > 0][:10]
+        print("Top assists")
+        print(_format_table(["Player", "Team", "A", "G", "Min"], rows, right={2,3,4}))
+        print()
+    if top_rated:
+        rows = [[p.name, p.team, f"{p.average_rating:.2f}", p.appearances, p.minutes, f"{p.form:.2f}", f"{p.fitness:.2f}"] for p in top_rated]
+        print("Top rated (season progression)")
+        print(_format_table(["Player", "Team", "Rat", "Apps", "Min", "Form", "Fit"], rows, right={2,3,4,5,6}))
+
+
+def _save_season_state(path: str | Path, result: SeasonResult) -> None:
+    payload = {
+        "type": "season_state",
+        "teams": [
+            {
+                "name": team.name,
+                "attack": team.attack,
+                "defense": team.defense,
+                "elo": team.elo,
+                "players": [
+                    {
+                        "name": p.name,
+                        "position": p.position,
+                        "finishing": p.finishing,
+                        "creativity": p.creativity,
+                        "defense": p.defense,
+                        "pace": p.pace,
+                        "stamina": p.stamina,
+                        "discipline": p.discipline,
+                        "goalkeeping": p.goalkeeping,
+                        "form": p.form,
+                        "fitness": p.fitness,
+                        "injured": p.injured,
+                        "minutes": p.minutes,
+                    }
+                    for p in team.players
+                ],
+            }
+            for team in result.teams
+        ],
+        "sample_season": result.as_dict(),
+    }
+    Path(path).write_text(json.dumps(payload, indent=2), encoding="utf-8")
+
+
+def _apply_state_file(teams: list[Team], state_path: str) -> list[Team]:
+    payload = json.loads(Path(state_path).read_text(encoding="utf-8"))
+    state_teams = payload.get("teams", [])
+    by_name = {t.get("name"): t for t in state_teams}
+    for team in teams:
+        st = by_name.get(team.name)
+        if not st:
+            continue
+        team.attack = float(st.get("attack", team.attack))
+        team.defense = float(st.get("defense", team.defense))
+        team.elo = float(st.get("elo", team.elo))
+        players_state = {p.get("name"): p for p in st.get("players", [])}
+        if players_state and team.players:
+            for p in team.players:
+                sp = players_state.get(p.name)
+                if not sp:
+                    continue
+                p.form = float(sp.get("form", p.form))
+                p.fitness = float(sp.get("fitness", p.fitness))
+                p.injured = bool(sp.get("injured", p.injured))
+                p.minutes = int(sp.get("minutes", p.minutes))
+        elif st.get("players") and not team.players:
+            # rebuild players from state
+            from .data.models import Player
+            team.players = [
+                Player(
+                    name=sp.get("name"),
+                    position=sp.get("position", "MF"),
+                    finishing=float(sp.get("finishing", 1.0)),
+                    creativity=float(sp.get("creativity", 1.0)),
+                    defense=float(sp.get("defense", 1.0)),
+                    pace=float(sp.get("pace", 1.0)),
+                    stamina=float(sp.get("stamina", 1.0)),
+                    discipline=float(sp.get("discipline", 1.0)),
+                    goalkeeping=float(sp.get("goalkeeping", 1.0)),
+                    form=float(sp.get("form", 1.0)),
+                    fitness=float(sp.get("fitness", 1.0)),
+                    injured=bool(sp.get("injured", False)),
+                    minutes=int(sp.get("minutes", 0)),
+                )
+                for sp in st.get("players", [])
+            ]
+    # Add any teams only present in state? skip to keep CLI predictable.
+    return teams
 
 
 def _match_result_dict(result: MatchResult) -> dict[str, Any]:

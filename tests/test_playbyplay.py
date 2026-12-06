@@ -63,6 +63,17 @@ class PlayByPlayTests(unittest.TestCase):
         self.assertGreaterEqual(result.away_goals, 0)
         self.assertTrue(any(event.kind == "kickoff" for event in result.events))
 
+    def test_player_phase3_stats_present(self):
+        simulator = PlayByPlaySimulator(self.model, self.teams, rng=random.Random(21))
+        result = simulator.simulate(self.names[0], self.names[1])
+        stats = result.stats
+        for key in ("substitutions", "injuries", "lineups", "players"):
+            self.assertIn(key, stats)
+        self.assertIn(self.names[0], stats["lineups"])
+        self.assertIn(self.names[0], stats["players"])
+        # man of the match can be None only in degenerate cases
+        self.assertIsNotNone(stats.get("man_of_the_match"))
+
 
 if __name__ == "__main__":
     unittest.main()

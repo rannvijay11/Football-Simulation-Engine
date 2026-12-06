@@ -1,15 +1,62 @@
 from __future__ import annotations
 
+import copy
 import math
 import random
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from typing import Any, Callable, Sequence
 
-from ..data.models import MatchResult, TableRow
+from ..data.models import MatchResult, Player, TableRow, Team
 from ..fixtures import Fixture, generate_fixtures
 from ..ratings.models import StrengthModel
 from ..utils.rng import make_rng
 from .match import MatchSimulator
+from .playbyplay import PlayByPlaySimulator
+
+
+@dataclass
+class PlayerSeasonStats:
+    name: str
+    team: str
+    position: str
+    appearances: int = 0
+    minutes: int = 0
+    goals: int = 0
+    assists: int = 0
+    yellow_cards: int = 0
+    red_cards: int = 0
+    shots: int = 0
+    shots_on_target: int = 0
+    injuries: int = 0
+    avg_rating_sum: float = 0.0
+    avg_rating_count: int = 0
+    form: float = 1.0
+    fitness: float = 1.0
+    injured_matches_remaining: int = 0
+
+    @property
+    def average_rating(self) -> float:
+        return self.avg_rating_sum / self.avg_rating_count if self.avg_rating_count else 0.0
+
+    def as_dict(self) -> dict[str, Any]:
+        return {
+            "name": self.name,
+            "team": self.team,
+            "position": self.position,
+            "appearances": self.appearances,
+            "minutes": self.minutes,
+            "goals": self.goals,
+            "assists": self.assists,
+            "yellow_cards": self.yellow_cards,
+            "red_cards": self.red_cards,
+            "shots": self.shots,
+            "shots_on_target": self.shots_on_target,
+            "injuries": self.injuries,
+            "average_rating": round(self.average_rating, 2),
+            "form": round(self.form, 3),
+            "fitness": round(self.fitness, 3),
+            "injured_matches_remaining": self.injured_matches_remaining,
+        }
 
 
 @dataclass
@@ -17,6 +64,8 @@ class SeasonResult:
     table: list[TableRow]
     results: list[MatchResult]
     fixtures: list[Fixture]
+    player_stats: list[PlayerSeasonStats] = field(default_factory=list)
+    teams: list[Team] = field(default_factory=list)
 
     @property
     def champion(self) -> str:
@@ -35,6 +84,7 @@ class SeasonResult:
                 }
                 for result in self.results
             ],
+            "player_stats": [p.as_dict() for p in self.player_stats],
         }
 
 
@@ -97,12 +147,18 @@ class LeagueTable:
 
 
 class SeasonSimulator:
-    """Simulate a league season, or thousands of them."""
+    """Simulate a league season, or thousands of them.
+
+    If team objects with player squads are supplied, the season uses the
+    play-by-play engine and applies persistent progression (minutes, form,
+    fitness, injuries) across fixtures. Monte Carlo mode uses the fast
+    scoreline sampler for speed.
+    """
 
     def __init__(
         self,
         model: StrengthModel,
-        teams: Sequence[str],
+        teams: Sequence[str] | Sequence[Team],
         *,
         fixtures: Sequence[Fixture] | None = None,
         rng: random.Random | None = None,
@@ -110,36 +166,133 @@ class SeasonSimulator:
     ) -> None:
         if len(teams) < 2:
             raise ValueError("at least two teams are needed")
-        self.teams = list(teams)
         self.model = model
         self.rng = rng or make_rng()
+        # Accept Team objects (for progression) or plain names.
+        if teams and isinstance(teams[0], Team):
+            self.team_objects = [copy.deepcopy(t) for t in teams]  # type: ignore[arg-type]
+            self.teams = [t.name for t in self.team_objects]
+        else:
+            self.teams = list(teams)  # type: ignore[arg-type]
+            self.team_objects = [Team(name=name) for name in self.teams]
+        self.team_map = {team.name: team for team in self.team_objects}
         self.fixtures = list(fixtures) if fixtures is not None else generate_fixtures(
             self.teams, double=double
         )
         self.match_simulator = MatchSimulator(model, rng=self.rng)
 
-    def simulate(self, include_results: bool = True) -> SeasonResult:
+    def simulate(self, include_results: bool = True, use_playbyplay: bool | None = None) -> SeasonResult:
         table = LeagueTable(self.teams)
         results: list[MatchResult] = []
+        stats_map = self._init_player_stats()
+        has_players = any(team.players for team in self.team_objects)
+        if use_playbyplay is None:
+            use_playbyplay = has_players
 
         for fixture in self.fixtures:
-            home_goals, away_goals = self.match_simulator.sample_score(fixture.home, fixture.away)
-            table.record(fixture.home, fixture.away, home_goals, away_goals)
-            if include_results:
-                results.append(
-                    MatchResult(
-                        home=fixture.home,
-                        away=fixture.away,
-                        home_goals=home_goals,
-                        away_goals=away_goals,
-                    )
-                )
+            self._recover_players_before_matchday(fixture.home, fixture.away)
+            if use_playbyplay:
+                pbp = PlayByPlaySimulator(self.model, self.team_map, rng=self.rng)
+                result = pbp.simulate(fixture.home, fixture.away)
+                if not include_results:
+                    result = MatchResult(home=result.home, away=result.away, home_goals=result.home_goals, away_goals=result.away_goals)
+                self._apply_progression(result, stats_map)
+            else:
+                home_goals, away_goals = self.match_simulator.sample_score(fixture.home, fixture.away)
+                result = MatchResult(home=fixture.home, away=fixture.away, home_goals=home_goals, away_goals=away_goals)
 
-        return SeasonResult(
-            table=table.sorted_rows(),
-            results=results,
-            fixtures=self.fixtures,
-        )
+            table.record(result.home, result.away, result.home_goals, result.away_goals)
+            if include_results:
+                results.append(result)
+
+        player_stats = list(stats_map.values())
+        player_stats.sort(key=lambda p: (-p.goals, -p.assists, -p.minutes, p.team, p.name))
+        return SeasonResult(table=table.sorted_rows(), results=results, fixtures=self.fixtures, player_stats=player_stats, teams=self.team_objects)
+
+    def _init_player_stats(self) -> dict[tuple[str, str], PlayerSeasonStats]:
+        stats: dict[tuple[str, str], PlayerSeasonStats] = {}
+        for team in self.team_objects:
+            for player in team.players:
+                stats[(team.name, player.name)] = PlayerSeasonStats(
+                    name=player.name,
+                    team=team.name,
+                    position=player.position,
+                    form=player.form,
+                    fitness=player.fitness,
+                    injured_matches_remaining=1 if player.injured else 0,
+                )
+        return stats
+
+    def _recover_players_before_matchday(self, *team_names: str) -> None:
+        # Weekly recovery: fitness bounces back a bit; injuries tick down.
+        for name in team_names:
+            team = self.team_map.get(name)
+            if not team:
+                continue
+            for player in team.players:
+                if player.injured:
+                    player.fitness = min(1.0, player.fitness + 0.08)
+                    # injury duration tracked in season stats by object identity isn't global; we use fitness+flag
+                    if player.fitness >= 0.92:
+                        player.injured = False
+                else:
+                    player.fitness = min(1.0, player.fitness + 0.06)
+                # small form regression toward 1.0
+                player.form = max(0.7, min(1.3, player.form + (1.0 - player.form) * 0.1))
+
+    def _apply_progression(self, result: MatchResult, stats_map: dict[tuple[str, str], PlayerSeasonStats]) -> None:
+        for team_name in (result.home, result.away):
+            team = self.team_map.get(team_name)
+            if not team:
+                continue
+            players_stats = result.stats.get("players", {}).get(team_name, []) if result.stats else []
+            by_name = {p.get("name"): p for p in players_stats}
+            conceded = result.away_goals if team_name == result.home else result.home_goals
+            scored = result.home_goals if team_name == result.home else result.away_goals
+            won = scored > conceded
+            drew = scored == conceded
+            for player in team.players:
+                ps = stats_map.setdefault((team_name, player.name), PlayerSeasonStats(player.name, team_name, player.position, form=player.form, fitness=player.fitness))
+                row = by_name.get(player.name)
+                if row:
+                    minutes = int(row.get("minutes", 0) or 0)
+                    ps.appearances += 1 if minutes > 0 else 0
+                    ps.minutes += minutes
+                    ps.goals += int(row.get("goals", 0) or 0)
+                    ps.assists += int(row.get("assists", 0) or 0)
+                    ps.yellow_cards += int(row.get("yellow_cards", 0) or 0)
+                    ps.red_cards += int(row.get("red_cards", 0) or 0)
+                    ps.shots += int(row.get("shots", 0) or 0)
+                    ps.shots_on_target += int(row.get("shots_on_target", 0) or 0)
+                    ps.injuries += 1 if row.get("injured") else 0
+                    rating = float(row.get("rating", 0.0) or 0.0)
+                    if rating:
+                        ps.avg_rating_sum += rating
+                        ps.avg_rating_count += 1
+                    # persistent updates
+                    fatigue_cost = min(0.12, minutes / 900.0)
+                    player.fitness = max(0.68, min(1.0, player.fitness - fatigue_cost + 0.04))
+                    # form responds to rating/result
+                    delta = 0.0
+                    if rating:
+                        delta += (rating - 6.6) * 0.025
+                    if won:
+                        delta += 0.012
+                    elif not drew:
+                        delta -= 0.008
+                    player.form = max(0.75, min(1.3, player.form + delta))
+                    if row.get("injured"):
+                        player.injured = True
+                        player.fitness = min(player.fitness, 0.78)
+                        ps.injured_matches_remaining = max(ps.injured_matches_remaining, 1)
+                else:
+                    # did not play: recover a bit
+                    player.fitness = min(1.0, player.fitness + 0.04)
+                    player.form = max(0.7, min(1.3, player.form + (1.0 - player.form) * 0.05))
+                ps.form = player.form
+                ps.fitness = player.fitness
+                if not player.injured:
+                    ps.injured_matches_remaining = 0
 
     def monte_carlo(
         self,

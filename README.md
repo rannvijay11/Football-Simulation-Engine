@@ -25,8 +25,18 @@ python3 -m football_sim play "Northbridge United" "Riverside City" --seed 42
 # Simulate one season and 1,000 more for title/relegation odds
 python3 -m football_sim season --sims 1000
 
+# Persistent season progression (form/fitness/injuries carry across matches)
+python3 -m football_sim season --sims 0 --single --save-state season_state.json
+python3 -m football_sim season --sims 200 --state season_state.json
+
 # Knockout cup
 python3 -m football_sim cup --sims 1000
+
+# Inspect a squad (player ratings)
+python3 -m football_sim squad "Northbridge United"
+
+# Local web UI (Android-friendly)
+python3 -m football_sim serve --open
 
 # Fit Dixon-Coles ratings from historical results
 python3 -m football_sim fit --matches-csv data/matches.csv
@@ -64,7 +74,7 @@ Add `--json` for machine-readable output.
 
 ### `play`
 
-Runs the minute-by-minute engine. It generates chances, xG values, shots, goals, scorers, assists, cards, corners, possession, and stoppage time.
+Runs the minute-by-minute engine. It generates chances, xG values, shots, goals, scorers, assists, cards, corners, possession, stoppage time, injuries, substitutions, lineups, and man-of-the-match/player ratings (when player data is available).
 
 ```bash
 python3 -m football_sim play HOME AWAY --seed 42
@@ -170,15 +180,16 @@ Riverside City,1.18,0.85,1620
 
 ### `players.csv` (optional)
 
-Used by the play-by-play engine for scorer and assist selection.
+Used by the play-by-play engine for lineups, scorer/assist selection, cards, fatigue, injuries, and substitutions.
 
 ```csv
-team,name,position,finishing,creativity,defense
-Northbridge United,Alex Striker,FW,1.45,1.05,0.45
-Northbridge United,Sam Keeper,GK,0.05,0.20,1.40
+team,name,position,finishing,creativity,defense,pace,stamina,discipline,goalkeeping,form,fitness,injured
+Northbridge United,Alex Striker,FW,1.45,1.05,0.45,1.10,1.00,0.95,0.20,1.05,1.00,false
+Northbridge United,Sam Keeper,GK,0.05,0.20,1.30,0.90,1.00,1.10,1.45,1.00,1.00,false
 ```
 
-Positions: `GK`, `DF`, `MF`, `FW`.
+Required: `team`, `name`. Optional: `position` (`GK`,`DF`,`MF`,`FW`), `finishing`, `creativity`, `defense`, `pace`, `stamina`, `discipline`, `goalkeeping`, `form`, `fitness`, `injured`, `minutes`.
+Player data is optional; missing squads are auto-filled with generic players.
 
 ### `matches.csv`
 

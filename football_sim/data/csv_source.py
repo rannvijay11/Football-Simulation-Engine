@@ -47,24 +47,44 @@ def load_teams_csv(
 
 
 def load_players_csv(path: str | Path) -> dict[str, list[Player]]:
-    """Load players from ``team,name,position,finishing,creativity,defense``."""
+    """Load players from a CSV file.
+
+    Required columns: team, name.
+    Optional: position, finishing, creativity, defense, pace, stamina,
+    discipline, goalkeeping, form, fitness, injured, minutes.
+    Unknown/missing numeric values fall back to sensible defaults.
+    """
     squads: dict[str, list[Player]] = {}
     with Path(path).open(newline="", encoding="utf-8-sig") as handle:
         reader = csv.DictReader(handle)
         if reader.fieldnames is None:
             raise ValueError(f"{path} is empty")
-        for row in reader:
+        for row_number, row in enumerate(reader, start=2):
             team = _value(row, ("team", "club", "team_name"))
             name = _value(row, ("name", "player", "player_name"))
             if not team or not name:
-                raise ValueError(f"missing team or player name in row: {row}")
-            player = Player(
-                name=name.strip(),
-                position=(_value(row, ("position", "pos")) or "MF").strip().upper(),
-                finishing=_float(row, ("finishing", "fin"), default=1.0),
-                creativity=_float(row, ("creativity", "cre"), default=1.0),
-                defense=_float(row, ("defense", "defence", "def"), default=1.0),
-            )
+                raise ValueError(f"{path}:{row_number}: missing team or player name")
+            position = (_value(row, ("position", "pos")) or "MF").strip().upper()
+            if position not in {"GK", "DF", "MF", "FW"}:
+                raise ValueError(f"{path}:{row_number}: invalid position {position!r} for {name}")
+            try:
+                player = Player(
+                    name=name.strip(),
+                    position=position,
+                    finishing=_float(row, ("finishing", "fin", "shot"), default=1.0),
+                    creativity=_float(row, ("creativity", "cre", "creation", "passing"), default=1.0),
+                    defense=_float(row, ("defense", "defence", "def", "tackling"), default=1.0),
+                    pace=_float(row, ("pace", "spd", "speed"), default=1.0),
+                    stamina=_float(row, ("stamina", "sta", "endurance"), default=1.0),
+                    discipline=_float(row, ("discipline", "dis", "composure"), default=1.0),
+                    goalkeeping=_float(row, ("goalkeeping", "gk", "keeping"), default=1.0),
+                    form=_float(row, ("form",), default=1.0),
+                    fitness=_float(row, ("fitness", "fit"), default=1.0),
+                    injured=_bool(row, ("injured", "injury")),
+                    minutes=int(_float(row, ("minutes", "mins"), default=0.0)),
+                )
+            except ValueError as exc:
+                raise ValueError(f"{path}:{row_number}: {exc}") from exc
             squads.setdefault(team.strip(), []).append(player)
     return squads
 

@@ -159,6 +159,12 @@ def _make_squad(team: Team, rng: random.Random) -> list[Player]:
             creativity = rng.uniform(0.85, 1.15)
             defense = rng.uniform(0.40, 0.60)
 
+        pace = rng.uniform(0.85, 1.15)
+        stamina = rng.uniform(0.85, 1.2)
+        discipline = rng.uniform(0.8, 1.2)
+        goalkeeping = rng.uniform(1.1, 1.5) if position == "GK" else rng.uniform(0.2, 0.5)
+        form = round(rng.uniform(0.9, 1.1), 3)
+        fitness = round(rng.uniform(0.9, 1.0), 3)
         players.append(
             Player(
                 name=name,
@@ -166,6 +172,12 @@ def _make_squad(team: Team, rng: random.Random) -> list[Player]:
                 finishing=round(finishing, 3),
                 creativity=round(creativity, 3),
                 defense=round(defense, 3),
+                pace=round(pace, 3),
+                stamina=round(stamina, 3),
+                discipline=round(discipline, 3),
+                goalkeeping=round(goalkeeping, 3),
+                form=form,
+                fitness=fitness,
             )
         )
     return players

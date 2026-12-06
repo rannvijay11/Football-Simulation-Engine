@@ -6,14 +6,15 @@ from typing import Any
 POSITIONS = ("GK", "DF", "MF", "FW")
 
 
-@dataclass(frozen=True)
+@dataclass
 class Player:
     """A squad member.
 
     Ratings are *relative* multipliers, not absolute ability scores.  A
     finishing value of 1.0 is average for the league; 1.4 is a strong
-    finisher.  They only matter in the play-by-play engine, where they
-    decide who takes shots and who scores.
+    finisher.  They primarily drive the play-by-play engine (shot
+    selection, chance creation, defending, goalkeeper saves, cards,
+    fatigue and injuries) while match odds remain team-model driven.
     """
 
     name: str
@@ -21,12 +22,55 @@ class Player:
     finishing: float = 1.0
     creativity: float = 1.0
     defense: float = 1.0
+    pace: float = 1.0
+    stamina: float = 1.0
+    discipline: float = 1.0
+    goalkeeping: float = 1.0
+    form: float = 1.0
+    fitness: float = 1.0
+    injured: bool = False
+    minutes: int = 0
 
     def __post_init__(self) -> None:
         if self.position not in POSITIONS:
             raise ValueError(f"position must be one of {POSITIONS}, got {self.position!r}")
-        if self.finishing <= 0 or self.creativity <= 0 or self.defense <= 0:
-            raise ValueError("player ratings must be positive")
+        numeric = {
+            "finishing": self.finishing,
+            "creativity": self.creativity,
+            "defense": self.defense,
+            "pace": self.pace,
+            "stamina": self.stamina,
+            "discipline": self.discipline,
+            "goalkeeping": self.goalkeeping,
+            "form": self.form,
+            "fitness": self.fitness,
+        }
+        for label, value in numeric.items():
+            if value <= 0:
+                raise ValueError(f"{label} must be positive")
+        if not 0.5 <= self.fitness <= 1.2:
+            # Allow slightly above/below normal but keep values sane.
+            raise ValueError("fitness must be between 0.5 and 1.2")
+        if not 0.5 <= self.form <= 1.5:
+            raise ValueError("form must be between 0.5 and 1.5")
+        if self.minutes < 0:
+            raise ValueError("minutes cannot be negative")
+
+    @property
+    def available(self) -> bool:
+        return not self.injured and self.fitness >= 0.6
+
+    @property
+    def overall(self) -> float:
+        if self.position == "GK":
+            base = 0.55 * self.goalkeeping + 0.20 * self.defense + 0.15 * self.creativity + 0.10 * self.pace
+        elif self.position == "DF":
+            base = 0.45 * self.defense + 0.15 * self.pace + 0.15 * self.creativity + 0.15 * self.finishing + 0.10 * self.stamina
+        elif self.position == "MF":
+            base = 0.30 * self.creativity + 0.20 * self.defense + 0.20 * self.finishing + 0.15 * self.pace + 0.15 * self.stamina
+        else:
+            base = 0.40 * self.finishing + 0.20 * self.pace + 0.20 * self.creativity + 0.10 * self.stamina + 0.10 * self.defense
+        return base * (0.75 + 0.25 * self.form) * (0.75 + 0.25 * min(self.fitness, 1.0))
 
 
 @dataclass
