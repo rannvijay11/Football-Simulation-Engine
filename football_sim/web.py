@@ -1,6 +1,8 @@
 from __future__ import annotations
 
 import json
+import shutil
+import subprocess
 import threading
 import webbrowser
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
@@ -450,12 +452,30 @@ def _match_result_dict(result: Any) -> dict[str, Any]:
     }
 
 
+def open_url(url: str) -> None:
+    """Open a URL in the user's browser (Android-friendly)."""
+    xdg_open = shutil.which("xdg-open")
+    if xdg_open:
+        try:
+            subprocess.Popen(
+                [xdg_open, url],
+                stdout=subprocess.DEVNULL,
+                stderr=subprocess.DEVNULL,
+                start_new_session=True,
+            )
+            return
+        except OSError:
+            pass
+    webbrowser.open(url)
+
+
 def serve(host: str = "127.0.0.1", port: int = 8000, open_browser: bool = False) -> None:
     server = create_server(host, port)
     url = f"http://{host}:{port}/"
     print(f"Football Sim UI running at {url}")
+    print("Press Ctrl+C to stop.")
     if open_browser:
-        threading.Timer(0.3, lambda: webbrowser.open(url)).start()
+        threading.Timer(0.3, lambda: open_url(url)).start()
     try:
         server.serve_forever()
     except KeyboardInterrupt:

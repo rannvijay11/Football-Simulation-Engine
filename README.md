@@ -35,8 +35,9 @@ python3 -m football_sim cup --sims 1000
 # Inspect a squad (player ratings)
 python3 -m football_sim squad "Northbridge United"
 
-# Local web UI (Android-friendly)
-python3 -m football_sim serve --open
+# Local web UI (opens your browser; Android-friendly)
+python3 -m football_sim ui
+# or: bash run_ui.sh
 
 # Fit Dixon-Coles ratings from historical results
 python3 -m football_sim fit --matches-csv data/matches.csv
@@ -53,6 +54,18 @@ On a normal machine the only requirement is Python 3.10 or newer. In this Androi
 ---
 
 ## What each command does
+
+### `ui` / `serve`
+
+Starts a dependency-free local web app with tabs for match forecasts, play-by-play, season projections, and cup simulations.
+
+```bash
+python3 -m football_sim ui
+# equivalent: python3 -m football_sim serve --open
+# Android-safe launcher: bash run_ui.sh
+```
+
+Then open `http://127.0.0.1:8000/` if it does not open automatically. The UI can load demo squads or your CSV/model/state files from the Setup panel. Use `--port 8001` to change the port, and `ui --no-open` if you want to open the browser yourself.
 
 ### `match`
 
@@ -318,7 +331,9 @@ football-sim/
 │       └── tournament.py   # knockout cup
 ├── examples/
 │   └── quickstart.py       # small library example
-├── tests/                  # 35 unittest cases
+├── web.py                   # dependency-free local web UI
+├── run_ui.sh                # Android-friendly UI launcher
+├── tests/                   # 36 unittest cases
 ├── data/                   # demo CSV data
 ├── pyproject.toml
 └── README.md
@@ -344,4 +359,4 @@ The suite covers Poisson maths, scoreline normalization, model fitting, Monte Ca
 4. Compare `match` forecasts against a held-out set of results.
 5. If you have xG data, the next upgrade is fitting on xG rather than goals.
 
-For a web UI, keep this engine as the backend and build a small frontend that calls the CLI with `--json` or imports the package directly.
+The built-in `ui` command is already a web frontend backed by the same engine. If you want a custom app later, keep this engine as the backend and call the Python API or the CLI with `--json`.

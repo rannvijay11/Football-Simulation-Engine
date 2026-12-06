@@ -124,6 +124,14 @@ def _build_parser() -> argparse.ArgumentParser:
     serve_parser.add_argument("--open", action="store_true", help="open the UI in a browser (uses xdg-open on Android)")
     serve_parser.set_defaults(func=cmd_serve)
 
+    ui_parser = subparsers.add_parser(
+        "ui", help="start local web UI and open it in the browser"
+    )
+    ui_parser.add_argument("--host", default="127.0.0.1")
+    ui_parser.add_argument("--port", type=int, default=8000)
+    ui_parser.add_argument("--no-open", action="store_true", help="do not open a browser automatically")
+    ui_parser.set_defaults(func=cmd_ui)
+
     return parser
 
 
@@ -317,6 +325,12 @@ def cmd_cup(args: argparse.Namespace) -> int:
 def cmd_serve(args: argparse.Namespace) -> int:
     from .web import serve
     serve(host=args.host, port=args.port, open_browser=args.open)
+    return 0
+
+
+def cmd_ui(args: argparse.Namespace) -> int:
+    from .web import serve
+    serve(host=args.host, port=args.port, open_browser=not args.no_open)
     return 0
 
 
