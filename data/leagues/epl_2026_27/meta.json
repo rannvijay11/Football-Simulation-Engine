@@ -1,19 +1,20 @@
 {
-  "name": "Premier League (2026-27, real results + squads)",
+  "name": "Premier League (2026-27)",
   "country": "England",
   "level": 1,
   "kind": "league",
   "season": "2026-27",
-  "source": "football-data.co.uk (matches/results) + Fantasy Premier League bootstrap-static (squads) + FootballSquads (squads)",
+  "source": "Transfermarkt (squads/rosters, season 2026/27) + football-data.co.uk (matches where available)",
   "source_urls": [
     "https://www.football-data.co.uk/mmz4281/2627/E0.csv",
     "https://fantasy.premierleague.com/api/bootstrap-static/"
   ],
-  "source_note": "Real 2026-27 EPL teams, played results/fixtures, and real squad names from FPL. Player attribute ratings are derived from FPL season stats (approximate simulation seeds, not official ratings). Squad rosters imported from FootballSquads 2026/27 pages.",
+  "source_note": "Real 2026-27 EPL teams, played results/fixtures, and real squad names from FPL. Player attribute ratings are derived from FPL season stats (approximate simulation seeds, not official ratings). Squad rosters imported from FootballSquads 2026/27 pages. | Rosters refreshed from Transfermarkt squad pages (season 2026/27, as of 2026-12-08).",
   "matches_total": 140,
   "matches_played": 140,
   "teams": 20,
-  "players": 1222,
+  "players": 469,
   "id": "epl_2026_27",
-  "source_url": "https://www.football-data.co.uk/mmz4281/2627/E0.csv"
+  "source_url": "https://www.transfermarkt.co.in/x/startseite/wettbewerb/GB1/saison_id/2026",
+  "as_of": "2026-12-08"
 }

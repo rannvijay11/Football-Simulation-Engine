@@ -1,606 +1,416 @@
-team,name,position,finishing,creativity,defense,pace,stamina,discipline,goalkeeping,form,fitness,injured,minutes
-Den Haag,Kilian Nikiema,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Den Haag,Othniël Raterink,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Den Haag,Pascal Mulder,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Den Haag,Matteo Waem,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Den Haag,Jonas Jensen-Abbew,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Den Haag,Daryl van Mieghem,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Den Haag,Jan Žambůrek,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Den Haag,Jesse Bal,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Den Haag,Illiajh de Ruijter,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Den Haag,Evan Rottier,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Den Haag,Sem Eekhout,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Den Haag,Mylian Jiménez,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Den Haag,Milan Hokke,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Den Haag,Finn de Bruin,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Den Haag,Jalen Hawkins,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Den Haag,Sekou Sylla,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Den Haag,Luke Reischl,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Den Haag,Caleb Kramer,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Den Haag,Cameron Peupion,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Den Haag,Lasse Wilhelm,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Den Haag,Niclas Thiede,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Den Haag,Álex Pozo,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Den Haag,Juho Kilo,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Den Haag,Nigel Thomas,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Den Haag,Alexander Veselov,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Den Haag,Dani van Loenen,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Den Haag,Matěj Šín,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Den Haag,Sanyika Bergtop,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Den Haag,Yannick Eduardo,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Den Haag,Donát Bárány,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Ajax,Marc-André ter Stegen,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Ajax,Lucas Rosa,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Ajax,Anton Gaaei,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Ajax,Sofyan Amrabat,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Ajax,Owen Wijndal,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Ajax,Thilo Kehrer,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Ajax,Simon Adingra,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Ajax,Julian Brandt,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Ajax,Kasper Dolberg,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Ajax,Oscar Gloukh,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Ajax,Viktor Tsyhankov,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Ajax,Caio Henrique,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Ajax,Youri Baas,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Ajax,Daley Blind,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Ajax,Davy Klaassen,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Ajax,Oliver Edvardsen,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Ajax,Jofre Torrents,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Ajax,Joeri Heerkens,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Ajax,Steven Berghuis,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Ajax,Jorthy Mokio,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Ajax,Maarten Paes,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Ajax,Yves Bissouma,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Ajax,Aaron Bouwman,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Ajax,Dies Janse,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Ajax,Marcos Leonardo,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Ajax,Jano Monserrate,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Ajax,Fouad Zahouani,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Ajax,Rayane Bounida,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Ajax,Mark Verkuijl,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Ajax,Abdoulaye Camara,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Ajax,Marvyn Muzungu,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Ajax,Charlie Setford,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Ajax,Mylo van der Lans,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Ajax,Tijn Peters,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Ajax,Jinairo Johnson,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Ajax,Emre Ünüvar,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Ajax,Damián van der Vaart,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Ajax,Avery Appiah,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Ajax,Aymean El Hani,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Ajax,Luca Messori,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Ajax,Pharell Nash,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Ajax,Mohamed Abdalla,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Ajax,Abdellah Ouazane,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Ajax,Tolu Arokodare,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Ajax,Mika Godts,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Ajax,Ko Itakura,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Ajax,Ahmetcan Kaplan,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Ajax,Don-Angelo Konadu,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Ajax,Josip Šutalo,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Ajax,Tristan Gooijer,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Ajax,Youri Regeer,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Ajax,Maher Carrizo,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Ajax,Paul Reverson,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-AZ Alkmaar,Rome-Jayden Owusu-Oduro,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-AZ Alkmaar,Seiya Maikuma,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-AZ Alkmaar,Wouter Goes,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-AZ Alkmaar,Lewis Schouten,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-AZ Alkmaar,Mateo Chávez,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-AZ Alkmaar,Peer Koopmeiners,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-AZ Alkmaar,Weslley Patati,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-AZ Alkmaar,Jordy Clasie,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-AZ Alkmaar,Mexx Meerdink,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-AZ Alkmaar,Kees Smit,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-AZ Alkmaar,Ro-Zangelo Daal,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-AZ Alkmaar,Hobie Verhulst,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-AZ Alkmaar,Calvin Stengs,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-AZ Alkmaar,Stije Resink,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-AZ Alkmaar,Valdemar Byskov,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-AZ Alkmaar,Bendegúz Kovács,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-AZ Alkmaar,Jizz Hornkamp,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-AZ Alkmaar,Andrea Natali,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-AZ Alkmaar,Dave Kwakman,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-AZ Alkmaar,Elijah Dijkstra,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-AZ Alkmaar,Ayoub Oufkir,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-AZ Alkmaar,Wassim Bouziane,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-AZ Alkmaar,Jari De Busser,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-AZ Alkmaar,Wesley Hoedt,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-AZ Alkmaar,Denso Kasius,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-AZ Alkmaar,Rion Ichihara,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-AZ Alkmaar,Mees de Wit,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-AZ Alkmaar,Jeroen Zoet,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-AZ Alkmaar,Julian Oerip,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-AZ Alkmaar,Ismail Ka,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-AZ Alkmaar,Hessel de Wit,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-AZ Alkmaar,Troy Parrott,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-AZ Alkmaar,Isak Jensen,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-AZ Alkmaar,Billy van Duijl,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-AZ Alkmaar,Sem van Duijn,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-AZ Alkmaar,Matěj Šín,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-AZ Alkmaar,Sam de Grand,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Cambuur,Thijs Jansen,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Cambuur,Devid Eugene Bouah,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Cambuur,Jorn Berkhout,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Cambuur,Ismaël Baouf,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Cambuur,Wout Asselman,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Cambuur,Jamal Amofa,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Cambuur,Sami Bouhoudane,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Cambuur,Nicky Souren,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Cambuur,Skye Vink,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Cambuur,Rafik El Arguioui,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Cambuur,Ilyes Hamache,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Cambuur,Nicolas Binder,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Cambuur,Billy van Duijl,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Cambuur,Fabian Kvam,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Cambuur,Rik Mulders,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Cambuur,Ethan Apkakou,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Cambuur,Wiebe van der Heide,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Cambuur,Danyello Look,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Cambuur,Daan Visser,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Cambuur,Jasper Meijster,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Cambuur,Luca Plogmann,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Cambuur,Lucas Jetten,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Cambuur,Matthijs Kalisvaart,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Cambuur,Wiebe Kooistra,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Cambuur,Morgan Costarelli,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Cambuur,Iwan Henstra,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Cambuur,Jason Çeka,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Cambuur,Mathieu Maertens,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Cambuur,Buddy Vogelzang,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Cambuur,Wessel van der Goot,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Cambuur,Damian Westerhof,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Cambuur,Ryan van de Pavert,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Excelsior,Stijn van Gassel,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Excelsior,Eric da Silva Moreira,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Excelsior,Rick Meissen,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Excelsior,Casper Widell,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Excelsior,Daniel van Vianen,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Excelsior,Aymen Sliti,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Excelsior,Irakli Yegoian,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Excelsior,Mario Dominguez,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Excelsior,Noah Naujoks,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Excelsior,Alireza Jahanbakhsh,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Excelsior,Kasey Bos,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Excelsior,Jan Plug,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Excelsior,Simon Janssen,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Excelsior,Celton Biai,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Excelsior,Valentin Sulzbacher,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Excelsior,David Garden,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Excelsior,Lennard Hartjes,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Excelsior,Ilano Silva,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Excelsior,Osman Turay,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Excelsior,Yacqub Finey,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Excelsior,Giuliano Cairo,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Excelsior,Marlon van de Wetering,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Excelsior,Nesto Groen,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Excelsior,Ágúst Orri Þorsteinsson,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Excelsior,Tijmen Holla,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Excelsior,Noa El Hamdaoui,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Excelsior,Gyan de Regt,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Excelsior,Stan Henderikx,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Excelsior,Nolan Martens,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Feyenoord,Tjark Ernst,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Feyenoord,Bart Nieuwkoop,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Feyenoord,Thomas Beelen,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Feyenoord,Tsuyoshi Watanabe,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Feyenoord,Gijs Smal,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Feyenoord,Jerry St. Juste,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Feyenoord,Jakub Moder,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Feyenoord,Gjivai Zechiël,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Feyenoord,Luciano Valente,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Feyenoord,Gonçalo Borges,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Feyenoord,Sem Steijn,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Feyenoord,Jordan Bos,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Feyenoord,Javi López,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Feyenoord,Reiss Nelson,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Feyenoord,Nacho Ferri,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Feyenoord,Mats Deijl,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Feyenoord,Tobias van den Elshout,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Feyenoord,Anis Hadj Moussa,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Feyenoord,Thijs Kraaijeveld,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Feyenoord,Givairo Read,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Feyenoord,Gaoussou Diarra,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Feyenoord,Oussama Targhalline,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Feyenoord,Tijme Wessels,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Feyenoord,Florian Kastenmeier,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Feyenoord,Charles Vanhoutte,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Feyenoord,Mika Màrmol,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Feyenoord,Jivayno Zinhagel,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Feyenoord,Mannou Berger,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Feyenoord,Liam Bossin,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Feyenoord,Shaqueel van Persie,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Feyenoord,Jerayno Schaken,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Feyenoord,Anel Ahmedhodžić,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Feyenoord,Neraysho Kasanwirjo,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Feyenoord,Ayase Ueda,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Feyenoord,Casper Tengstedt,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Feyenoord,Luka Ivanušec,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Feyenoord,Jordan Lotomba,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-For Sittard,Luuk Koopmans,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-For Sittard,Siebe Wylin,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-For Sittard,Rodrigo Guth,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-For Sittard,Iván Márquez,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-For Sittard,Yassin Oukili,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-For Sittard,Syb van Ottele,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-For Sittard,Kristoffer Peterson,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-For Sittard,Jasper Dahlhaus,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-For Sittard,Anthony Descotte,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-For Sittard,Ole Romeny,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-For Sittard,Ivo Pinto,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-For Sittard,Sven Simons,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-For Sittard,Nick de Groot,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-For Sittard,Edouard Michut,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-For Sittard,Shiloh 't Zand,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-For Sittard,Philip Brittijn,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-For Sittard,Daley Sinkgraven,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-For Sittard,Lequincio Zeefuik,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-For Sittard,Justin Hubner,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-For Sittard,Mattijs Branderhorst,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-For Sittard,Kaylen Reitmaier,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-For Sittard,Kevin van Burgsteden,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-For Sittard,Alhaji Bah,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-For Sittard,Moussa Gbemou,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-For Sittard,Gani Büyükhan,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-For Sittard,David Stockbrink,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-For Sittard,Mohamed Ihattaren,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Go Ahead Eagles,Kjetil Haug,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Go Ahead Eagles,Alfons Sampsted,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Go Ahead Eagles,Gerrit Nauber,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Go Ahead Eagles,Joris Kramer,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Go Ahead Eagles,Dean James,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Go Ahead Eagles,Tino Jukić,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Go Ahead Eagles,Evert Linthorst,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Go Ahead Eagles,Stefán Ingi Sigurðarson,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Go Ahead Eagles,Søren Tengstedt,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Go Ahead Eagles,Oskar Sivertsen,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Go Ahead Eagles,Robbin Weijenberg,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Go Ahead Eagles,Victor Edvardsen,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Go Ahead Eagles,Mathis Suray,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Go Ahead Eagles,Richonell Margaret,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Go Ahead Eagles,Eus Waayers,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Go Ahead Eagles,Melle Meulensteen,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Go Ahead Eagles,Nick Marsman,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Go Ahead Eagles,Thibo Baeten,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Go Ahead Eagles,Jasper Cillessen,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Go Ahead Eagles,Giovanni van Zwam,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Go Ahead Eagles,Julius Dirksen,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Go Ahead Eagles,Tomas Galvez,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Go Ahead Eagles,Pim Saathof,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Go Ahead Eagles,Erik Flataker,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Go Ahead Eagles,Thomas Hulleman,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Go Ahead Eagles,Dani Tijman,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Go Ahead Eagles,Ofosu Boakye,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Go Ahead Eagles,Nando Verdoni,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Go Ahead Eagles,Yassir Salah Rahmouni,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Go Ahead Eagles,Terence Lantveld,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Go Ahead Eagles,Calvin Twigt,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Groningen,Etienne Vaessen,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Groningen,Wouter Prins,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Groningen,Thijmen Blokzijl,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Groningen,Márk Csinger,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Groningen,Marco Rente,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Groningen,Travis Hernes,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Groningen,Tika de Jonge,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Groningen,Brynjólfur Darri Willumsson,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Groningen,Jacob Ondrejka,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Groningen,Nikolas Brandis,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Groningen,Lovro Štubljar,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Groningen,Jorg Schreuders,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Groningen,Elvis van der Laan,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Groningen,Alvin Nordin,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Groningen,David van der Werff,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Groningen,Tygo Land,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Groningen,Oskar Zawada,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Groningen,Nils Eggens,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Groningen,Malcolm Jeng,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Groningen,Pelle Clement,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Groningen,Thom van Bergen,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Groningen,Tyrique Mercera,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Groningen,Pelle Boevink,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Groningen,Rijk Janse,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Groningen,Hans Hateboer,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Groningen,Ryan Metu,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Groningen,Jesper Mosselaar,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Groningen,Jismerai Dillema,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Groningen,Jahelille Hall,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Groningen,Yénio Holder,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Groningen,Mark Hoekstra,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Groningen,Daan Erdman,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Groningen,Stije Resink,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Groningen,Sven Bouland,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Groningen,Noam Emeran,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Heerenveen,Mees Hilgers,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Heerenveen,Maas Willemsen,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Heerenveen,Sam Kersten,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Heerenveen,Dirk Proper,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Heerenveen,Maxence Rivera,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Heerenveen,Dylan Vente,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Heerenveen,Ringo Meerveld,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Heerenveen,Luca Oyen,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Heerenveen,Mats Egbring,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Heerenveen,Levi Smans,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Heerenveen,Marcus Linday,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Heerenveen,Roberts Uldriķis,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Heerenveen,Vassilis Zagaritis,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Heerenveen,Jacob Trenskow,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Heerenveen,Marko Farji,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Heerenveen,Bernt Klaverboer,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Heerenveen,Darling Bladi,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Heerenveen,Hristiyan Petrov,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Heerenveen,Lanroy Machine,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Heerenveen,Timo Schreuder,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Heerenveen,Nolhan Courtens,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Heerenveen,Jimte Scholten,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Heerenveen,Andries Noppert,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Heerenveen,Oliver Braude,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Heerenveen,Kirayno Schaken,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Heerenveen,Anass Bouziane,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Heerenveen,Sten Kremers,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Heerenveen,Nikolai Hopland,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Heerenveen,Luuk Brouwers,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Nijmegen,Gonzalo Crettaz,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Nijmegen,Philippe Sandler,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Nijmegen,Perr Schuurs,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Nijmegen,Mitchel Bakker,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Nijmegen,Darko Nejašmić,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Nijmegen,Isak Hansen-Aarøen,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Nijmegen,Tjaronn Chery,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Nijmegen,Dušan Tadić,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Nijmegen,Willum Þór Willumsson,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Nijmegen,Nikolas Polster,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Nijmegen,Kaj Sierhuis,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Nijmegen,Bram Nuytinck,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Nijmegen,Dennis Geiger,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Nijmegen,Adam Tahaui,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Nijmegen,Noé Lebreton,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Nijmegen,Tobias Storm,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Nijmegen,Ahmetcan Kaplan,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Nijmegen,Deveron Fonville,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Nijmegen,Sam de Laat,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Nijmegen,Bryan Linssen,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Nijmegen,Kevin Kers,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Nijmegen,Jamiro Monteiro,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Nijmegen,Freek Entius,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Nijmegen,Merijn van de Wiel,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Nijmegen,Joep Geneste,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Nijmegen,Yassin Moslih,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Nijmegen,Almugera Kabar,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Nijmegen,Gabriel Brás,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Nijmegen,Ayodele Thomas,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Nijmegen,Clement Bischoff,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Nijmegen,Koki Ogawa,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Nijmegen,Brayann Pereira,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Nijmegen,Thomas Ouwejan,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Nijmegen,Sami Ouaissa,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Nijmegen,Vito van Crooij,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Nijmegen,Emre Mor,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Zwolle,Jasper Schendelaar,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Zwolle,Sherel Floranus,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Zwolle,Olivier Aertssen,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Zwolle,Tijs Velthuis,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Zwolle,Jan Bürger,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Zwolle,Younes Namli,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Zwolle,Tobias Sommer,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Zwolle,Elias Sørensen,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Zwolle,Koen Kostons,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Zwolle,Dylan Mbayo,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Zwolle,Tom de Graaff,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Zwolle,Sydney van Hooijdonk,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Zwolle,Odysseus Velanas,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Zwolle,Gabriël Reiziger,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Zwolle,Ibrahim Cissoko,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Zwolle,Nick Viergever,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Zwolle,Thijs Oosting,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Zwolle,Jadiel Pereira da Gama,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Zwolle,Simon Graves Jensen,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Zwolle,Ryan Thomas,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Zwolle,Damian van der Haar,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Zwolle,Nick Fichtinger,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Zwolle,Gilles van der Wal,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Zwolle,Givaro Rahajaän,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Zwolle,Milan Westerhuis,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Zwolle,Duke Verduin,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Zwolle,Dylan Ruward,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Zwolle,Filip Krastev,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-PSV Eindhoven,Nick Olij,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-PSV Eindhoven,Lutsharel Geertruida,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-PSV Eindhoven,Yarek Gasiorowski,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-PSV Eindhoven,Armando Obispo,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-PSV Eindhoven,Ivan Perišić,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-PSV Eindhoven,Ryan Flamingo,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-PSV Eindhoven,Ruben van Bommel,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-PSV Eindhoven,Sergiño Dest,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-PSV Eindhoven,Ricardo Pepi,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-PSV Eindhoven,Paul Wanner,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-PSV Eindhoven,Sami Ouaissa,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-PSV Eindhoven,Alassane Pléa,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-PSV Eindhoven,Mauro Júnior,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-PSV Eindhoven,Filip Kostić,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-PSV Eindhoven,Esmir Bajraktarević,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-PSV Eindhoven,Guus Til,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-PSV Eindhoven,Sven Mijnans,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-PSV Eindhoven,Jerdy Schouten,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-PSV Eindhoven,Mikkel Bro Hansen,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-PSV Eindhoven,Kodai Sano,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-PSV Eindhoven,Kiliann Sildillia,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-PSV Eindhoven,Dennis Man,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-PSV Eindhoven,Sam Lammers,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-PSV Eindhoven,Noah Fernandez,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-PSV Eindhoven,Matěj Kovář,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-PSV Eindhoven,Ayoni Santos,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-PSV Eindhoven,Amir Bouhamdi,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-PSV Eindhoven,Fabian Merién,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-PSV Eindhoven,Khadim Ngom,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-PSV Eindhoven,Shuryjano Cornecion,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-PSV Eindhoven,Tijn Smolenaars,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-PSV Eindhoven,Joey Veerman,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-PSV Eindhoven,Couhaib Driouech,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-PSV Eindhoven,Essiën Bassey,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-PSV Eindhoven,Joel van den Berg,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Sparta Rotterdam,Filip Bednarek,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Sparta Rotterdam,Michael Brouwer,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Sparta Rotterdam,Pascal Kuiper,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Sparta Rotterdam,Duncan Lindhout,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Sparta Rotterdam,Rik Suur,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Sparta Rotterdam,Bas Kuipers,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Sparta Rotterdam,Max de Ligt,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Sparta Rotterdam,Lushendry Martes,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Sparta Rotterdam,Bruno Martins Indi,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Sparta Rotterdam,Teo Quintero,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Sparta Rotterdam,Boyd Reith,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Sparta Rotterdam,Nick Verschuren,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Sparta Rotterdam,Giannino Vianello,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Sparta Rotterdam,Marvin Young,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Sparta Rotterdam,Isaac Babadi,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Sparta Rotterdam,Julian Baas,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Sparta Rotterdam,Robin van Cruijsen,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Sparta Rotterdam,Cedric Hatenboer,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Sparta Rotterdam,Alwande Roaldsøy,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Sparta Rotterdam,Jens Toornstra,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Sparta Rotterdam,Mitchell van Bergen,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Sparta Rotterdam,Joel Ideho,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Sparta Rotterdam,Andrej Kostić,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Sparta Rotterdam,Shunsuke Mito,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Sparta Rotterdam,Casper Terho,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Sparta Rotterdam,Milan Zonneveld,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Sparta Rotterdam,Nökkvi Þórisson,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Sparta Rotterdam,Younes Jaber El Meftahi,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Sparta Rotterdam,Ayoni Santos,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Telstar,Ronald Koeman Jr,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Telstar,Jeff Hardeveld,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Telstar,Gerald Alders,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Telstar,Abdelnour Soualhia,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Telstar,Prince Aning,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Telstar,Isaiah Ahmed,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Telstar,Rui Mendes,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Telstar,Emirhan Demircan,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Telstar,Jelani Seedorf,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Telstar,Tyrone Owusu,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Telstar,Nökkvi Þórisson,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Telstar,Finn Mulder,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Telstar,Harrie Kuster,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Telstar,Nigel Ogidi Nwankwo,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Telstar,Sem Valk,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Telstar,Nils Rossen,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Telstar,Gabi Caschili,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Telstar,Fabiano Rust,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Telstar,Daan Reiziger,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Telstar,Fofin Turay,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Telstar,Noach Shenkman,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Telstar,Patrick Brouwer,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Telstar,Rojendro Oudsten,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Telstar,Ar'Jany Martha,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Telstar,Marvin Peersman,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Telstar,Kay Tejan,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Telstar,Soufiane Hetli,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Twente,Lars Unnerstall,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Twente,Michał Rosiak,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Twente,Robin Pröpper,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Twente,Ruud Nijstad,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Twente,Ramiz Zerrouki,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Twente,Marko Pjaca,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Twente,Daouda Weidmann,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Twente,Wout Weghorst,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Twente,Younes Taha,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Twente,Daan Rots,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Twente,Kristian Hlynsson,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Twente,Joël Drommel,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Twente,Filip Erik Thorvaldsen,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Twente,Jordy Bawuah,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Twente,Thomas van den Belt,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Twente,Remko Pasveer,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Twente,Stav Lemkin,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Twente,Krzysztof Kurowski,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Twente,Lucas Vennegoor of Hesselink,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Twente,Benjamin Nagel,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Twente,Sondre Ørjasæter,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Twente,Bart van Rooij,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Twente,Aske Adelgaard,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Twente,Yannick Gerritsen,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Twente,Nigel Groenewald,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Twente,Naci Ünüvar,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Twente,Max Bruns,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Twente,Jip Meilink,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Twente,Gijs Besselink,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Twente,Mees Hilgers,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Twente,Mathias Kjølø,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Twente,Arno Verschueren,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Twente,Taylor Booth,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Twente,Sam Lammers,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Twente,Guilherme Peixoto,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Twente,Issam El Maach,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Utrecht,Vasilios Barkas,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Utrecht,Siebe Horemans,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Utrecht,Matisse Didden,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Utrecht,Nikolas Panagiotou,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Utrecht,Guus Offerhaus,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Utrecht,Victor Jensen,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Utrecht,Joris van Overeem,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Utrecht,Artem Stepanov,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Utrecht,Yoann Cathline,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Utrecht,Ángel Alarcón,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Utrecht,Adrian Blake,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Utrecht,Sem van Duijn,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Utrecht,Jakov Medić,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Utrecht,Dani de Wit,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Utrecht,Neville Ogidi Nwankwo,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Utrecht,Sergio Padt,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Utrecht,Niklas Vesterlund,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Utrecht,Jamie Schuldes,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Utrecht,Miliano Jonathans,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Utrecht,Alonzo Engwanda,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Utrecht,Noah Ohio,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Utrecht,Kevin Paredes,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Utrecht,Mees Eppink,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Utrecht,Per Kloosterboer,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Utrecht,Kevin Gadellaa,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Utrecht,Davy van den Berg,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Utrecht,Viggo Plantinga,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Utrecht,Oualid Agougil,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Utrecht,Nordin Amrabat,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Utrecht,Emmanuel Chigozie Owen,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Utrecht,Ferdinand Pohl,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Utrecht,Marius Broholm,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Utrecht,Arthur Zagré,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Utrecht,Emeka Adiele,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Utrecht,Mike Eerdhuijzen,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Utrecht,David Min,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Utrecht,Michael Brouwer,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Utrecht,Zidane Iqbal,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Willem II,Thomas Didillon-Hödl,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Willem II,Alessandro Ciranni,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Willem II,Finn Stam,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Willem II,Justin Hoogma,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Willem II,Hidde ter Avest,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Willem II,Calvin Twigt,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Willem II,Jaden Slory,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Willem II,Kasper Boogaard,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Willem II,Devin Haen,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Willem II,Jari Schuurman,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Willem II,Armin Ćulum,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Willem II,Jens Mathijsen,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Willem II,Amine Et-Taïbi,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Willem II,Chido Obi,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Willem II,Anass Zarrouk,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Willem II,Uriël van Aalst,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Willem II,Thijs Muller,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Willem II,Wouter van der Steen,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Willem II,Per van Loon,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Willem II,Maxim Dekker,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Willem II,Nathan Tjoe-A-On,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Willem II,Maxime Delanghe,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Willem II,Thomas Verheydt,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Willem II,Karst de Leeuw,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Willem II,Vito van Crooij,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Willem II,Amine Lachkar,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Willem II,Divano Iglesias,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Willem II,Tygo Kotte,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Willem II,Luca Maal,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Willem II,Sebas Wermenbol,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Willem II,Julian van Esdonk,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Willem II,Ismael Mouhoul,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Willem II,Eser Gürbüz,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Willem II,Tonny Vilhena,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Willem II,Mats Lemmens,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Willem II,Lasse Abildgaard,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+team,name,position,finishing,creativity,defense,pace,stamina,discipline,goalkeeping,form,fitness,injured,minutes,market_value_eur,tm_id,age
+PSV Eindhoven,Matěj Kovář,GK,0.40383183415626367,1.0038318341562635,1.3038318341562636,1.0238318341562636,1.1038318341562636,1.1538318341562637,1.2829557097734614,1.0,1.0,False,0,12222222,550829,26
+PSV Eindhoven,Nick Olij,GK,0.32393103952496194,0.923931039524962,1.2239310395249619,0.943931039524962,1.023931039524962,1.073931039524962,1.1418793191686836,1.0,1.0,False,0,1833333,215094,31
+PSV Eindhoven,Tijn Smolenaars,GK,0.3,0.855,1.155,0.875,0.955,1.0050000000000001,1.02,1.0,1.0,False,0,305555,720805,21
+PSV Eindhoven,Lutsharel Geertruida,DF,0.5811981973984438,1.1311981973984437,1.4308468454472765,1.1311981973984437,1.1511981973984438,1.1511981973984438,0.2,1.0,1.0,False,0,24444444,420210,26
+PSV Eindhoven,Yarek Gasiorowski,DF,0.5510301292515023,1.1010301292515023,1.375552726190129,1.1010301292515023,1.1210301292515024,1.1210301292515024,0.2,1.0,1.0,False,0,14666666,895334,21
+PSV Eindhoven,Ryan Flamingo,DF,0.5538318341562637,1.1038318341562636,1.3829557097734613,1.1038318341562636,1.1238318341562636,1.1238318341562636,0.2,1.0,1.0,False,0,12222222,586429,23
+PSV Eindhoven,Armando Obispo,DF,0.5424737671918728,1.0924737671918727,1.3630790925857772,1.0924737671918727,1.1124737671918727,1.1124737671918727,0.2,1.0,1.0,False,0,9166666,339337,27
+PSV Eindhoven,Fabian Merién,DF,0.4441127420646222,0.9941127420646222,1.1884472986130887,0.9941127420646222,1.0141127420646223,1.0141127420646223,0.2,1.0,1.0,False,0,977777,1135623,18
+PSV Eindhoven,Filip Kostic,DF,0.46593103952496195,1.0159310395249619,1.2258793191686834,1.0159310395249619,1.035931039524962,1.035931039524962,0.2,1.0,1.0,False,0,1833333,161011,34
+PSV Eindhoven,Sergiño Dest,DF,0.5849611687764643,1.134961168776464,1.4374320453588123,1.134961168776464,1.154961168776464,1.154961168776464,0.2,1.0,1.0,False,0,26888888,361104,26
+PSV Eindhoven,Kiliann Sildillia,DF,0.5264654709140836,1.0764654709140835,1.335064574099646,1.0764654709140835,1.0964654709140835,1.0964654709140835,0.2,1.0,1.0,False,0,6111111,548348,24
+PSV Eindhoven,Kodai Sano,MF,0.9849611687764642,1.3874320453588123,1.134961168776464,1.154961168776464,1.1849611687764643,1.134961168776464,0.2,1.0,1.0,False,0,26888888,957544,23
+PSV Eindhoven,Paul Wanner,MF,0.9749611687764642,1.3674320453588122,1.1249611687764642,1.1449611687764643,1.1749611687764645,1.1249611687764642,0.2,1.0,1.0,False,0,26888888,900909,20
+PSV Eindhoven,Noah Fernandez,MF,0.9510301292515023,1.3255527261901288,1.1010301292515023,1.1210301292515024,1.1510301292515024,1.1010301292515023,0.2,1.0,1.0,False,0,14666666,1095107,18
+PSV Eindhoven,Sven Mijnans,MF,0.9770384255292915,1.37356724467626,1.1270384255292913,1.1470384255292914,1.1770384255292914,1.1270384255292913,0.2,1.0,1.0,False,0,22000000,578804,26
+PSV Eindhoven,Guus Til,MF,0.9698401304340528,1.3609702282595924,1.1198401304340528,1.1398401304340529,1.1698401304340529,1.1198401304340528,0.2,1.0,1.0,False,0,18333333,372267,28
+PSV Eindhoven,Shuryjano Cornecion,MF,0.8802891064893529,1.2017559363563675,1.030289106489353,1.050289106489353,1.080289106489353,1.030289106489353,0.2,1.0,1.0,False,0,2444444,1239626,18
+PSV Eindhoven,Ruben van Bommel,FW,1.4137684468072373,1.1900081985809943,0.7400081985809943,1.2000081985809943,1.1400081985809942,1.1200081985809942,0.2,1.0,1.0,False,0,30555555,735701,22
+PSV Eindhoven,Ayoni Santos,FW,1.2309748068959492,1.107655469731533,0.657655469731533,1.117655469731533,1.057655469731533,1.037655469731533,0.2,1.0,1.0,False,0,4888888,1064184,21
+PSV Eindhoven,Amir Bouhamdi,FW,1.2309748068959492,1.107655469731533,0.657655469731533,1.117655469731533,1.057655469731533,1.037655469731533,0.2,1.0,1.0,False,0,4888888,1146474,18
+PSV Eindhoven,Esmir Bajraktarevic,FW,1.335678221641628,1.1541903207296127,0.7041903207296124,1.1641903207296127,1.1041903207296127,1.0841903207296126,0.2,1.0,1.0,False,0,15888888,925862,21
+PSV Eindhoven,Dennis Man,FW,1.3230121401460007,1.1496720622871113,0.6996720622871114,1.1596720622871113,1.0996720622871112,1.0796720622871112,0.2,1.0,1.0,False,0,11000000,397486,28
+PSV Eindhoven,Ricardo Pepi,FW,1.4206051240659316,1.1930467218070806,0.7430467218070806,1.2030467218070806,1.1430467218070806,1.1230467218070805,0.2,1.0,1.0,False,0,33000000,627207,23
+PSV Eindhoven,Mikkel Bro Hansen,FW,1.2054191562260697,1.0962974027671422,0.6462974027671421,1.1062974027671422,1.0462974027671421,1.026297402767142,0.2,1.0,1.0,False,0,3666666,1189915,17
+PSV Eindhoven,Sam Lammers,FW,1.179400489601044,1.0852891064893528,0.6352891064893529,1.0952891064893528,1.0352891064893528,1.0152891064893528,0.2,1.0,1.0,False,0,2444444,386914,29
+Feyenoord,Tjark Ernst,GK,0.37646547091408356,0.9764654709140835,1.2764654709140835,0.9964654709140836,1.0764654709140835,1.1264654709140836,1.2350645740996462,1.0,1.0,False,0,6111111,553282,23
+Feyenoord,Florian Kastenmeier,GK,0.32393103952496194,0.923931039524962,1.2239310395249619,0.943931039524962,1.023931039524962,1.073931039524962,1.1418793191686836,1.0,1.0,False,0,1833333,255294,29
+Feyenoord,Liam Bossin,GK,0.3,0.8603883118580512,1.1603883118580511,0.8803883118580512,0.9603883118580512,1.0103883118580512,1.0306795457515896,1.0,1.0,False,0,366666,264176,30
+Feyenoord,Mannou Berger,GK,0.3,0.865,1.1649999999999998,0.885,0.965,1.015,1.04,1.0,1.0,False,0,0,746973,22
+Feyenoord,Mika Mármol,DF,0.5698401304340529,1.1198401304340528,1.4109702282595924,1.1198401304340528,1.1398401304340529,1.1398401304340529,0.2,1.0,1.0,False,0,18333333,617060,25
+Feyenoord,Thijs Kraaijeveld,DF,0.5350218329737131,1.0850218329737131,1.347538207703998,1.0850218329737131,1.1050218329737131,1.1050218329737131,0.2,1.0,1.0,False,0,9777777,987370,19
+Feyenoord,Tsuyoshi Watanabe,DF,0.5286637660093222,1.0786637660093221,1.3376615905163138,1.0786637660093221,1.0986637660093221,1.0986637660093221,0.2,1.0,1.0,False,0,7333333,598791,29
+Feyenoord,Javi López,DF,0.5336637660093222,1.083663766009322,1.3476615905163138,1.083663766009322,1.103663766009322,1.103663766009322,0.2,1.0,1.0,False,0,7333333,568158,24
+Feyenoord,Gijs Smal,DF,0.512655469731533,1.062655469731533,1.3096470720301827,1.062655469731533,1.082655469731533,1.082655469731533,0.2,1.0,1.0,False,0,4888888,374212,29
+Feyenoord,Givairo Read,DF,0.587206493676233,1.1372064936762332,1.4388613639334076,1.1372064936762332,1.1572064936762332,1.1572064936762332,0.2,1.0,1.0,False,0,36666666,997903,20
+Feyenoord,Mats Deijl,DF,0.45792274324717275,1.0079227432471727,1.2138648006825523,1.0079227432471727,1.0279227432471727,1.0279227432471727,0.2,1.0,1.0,False,0,1222222,369554,29
+Feyenoord,Oussama Targhalline,MF,0.9770384255292915,1.37356724467626,1.1270384255292913,1.1470384255292914,1.1770384255292914,1.1270384255292913,0.2,1.0,1.0,False,0,22000000,667965,24
+Feyenoord,Charles Vanhoutte,MF,0.9397498377939234,1.3083122161393659,1.0897498377939232,1.1097498377939232,1.1397498377939232,1.0897498377939232,0.2,1.0,1.0,False,0,8555555,569845,28
+Feyenoord,Jakub Moder,MF,0.9264654709140835,1.285064574099646,1.0764654709140835,1.0964654709140835,1.1264654709140836,1.0764654709140835,0.2,1.0,1.0,False,0,6111111,384461,27
+Feyenoord,Gjivai Zechiël,MF,0.9849611687764642,1.3874320453588123,1.134961168776464,1.154961168776464,1.1849611687764643,1.134961168776464,0.2,1.0,1.0,False,0,26888888,571149,22
+Feyenoord,Sem Steijn,MF,0.9450218329737131,1.3175382077039979,1.095021832973713,1.115021832973713,1.145021832973713,1.095021832973713,0.2,1.0,1.0,False,0,9777777,593519,25
+Feyenoord,Tobias van den Elshout,MF,0.8890991076719034,1.2171734384258308,1.0390991076719036,1.0590991076719036,1.0890991076719037,1.0390991076719036,0.2,1.0,1.0,False,0,3055555,1087982,19
+Feyenoord,Reiss Nelson,FW,1.286993473520975,1.133663766009322,0.6836637660093222,1.143663766009322,1.083663766009322,1.063663766009322,0.2,1.0,1.0,False,0,7333333,340325,26
+Feyenoord,Gaoussou Diarra,FW,1.2018159569461009,1.0958070919760448,0.6458070919760448,1.1058070919760448,1.0458070919760447,1.0258070919760447,0.2,1.0,1.0,False,0,2811111,1233996,24
+Feyenoord,Jerayno Schaken,FW,1.266993473520975,1.1236637660093223,0.6736637660093222,1.1336637660093223,1.0736637660093222,1.0536637660093222,0.2,1.0,1.0,False,0,7333333,1353447,17
+Feyenoord,Gonçalo Borges,FW,1.2254191562260697,1.106297402767142,0.6562974027671421,1.116297402767142,1.056297402767142,1.0362974027671419,0.2,1.0,1.0,False,0,3666666,479649,25
+Feyenoord,Nacho Ferri,FW,1.355678221641628,1.1641903207296125,0.7141903207296124,1.1741903207296125,1.1141903207296124,1.0941903207296124,0.2,1.0,1.0,False,0,15888888,867357,22
+Feyenoord,Shaqueel van Persie,FW,1.250797309556688,1.1164654709140838,0.6664654709140835,1.1264654709140838,1.0664654709140837,1.0464654709140837,0.2,1.0,1.0,False,0,6111111,517811,20
+Ajax,Maarten Paes,GK,0.32893103952496194,0.928931039524962,1.2289310395249617,0.948931039524962,1.0289310395249618,1.0789310395249618,1.1518793191686836,1.0,1.0,False,0,1833333,396077,28
+Ajax,Joeri Heerkens,GK,0.3,0.8888407468848325,1.1888407468848325,0.9088407468848325,0.9888407468848325,1.0388407468848326,1.0792213070484569,1.0,1.0,False,0,855555,923667,20
+Ajax,Youri Baas,DF,0.5770384255292915,1.1270384255292913,1.4235672446762602,1.1270384255292913,1.1470384255292914,1.1470384255292914,0.2,1.0,1.0,False,0,22000000,559327,23
+Ajax,Aaron Bouwman,DF,0.5598401304340529,1.109840130434053,1.3909702282595924,1.109840130434053,1.129840130434053,1.129840130434053,0.2,1.0,1.0,False,0,18333333,987366,19
+Ajax,Dies Janse,DF,0.5350218329737131,1.0850218329737131,1.347538207703998,1.0850218329737131,1.1050218329737131,1.1050218329737131,0.2,1.0,1.0,False,0,9777777,765743,20
+Ajax,Thilo Kehrer,DF,0.5347498377939234,1.0847498377939233,1.348312216139366,1.0847498377939233,1.1047498377939233,1.1047498377939233,0.2,1.0,1.0,False,0,8555555,228948,30
+Ajax,Daley Blind,DF,0.4411127420646222,0.9911127420646222,1.1824472986130887,0.9911127420646222,1.0111127420646222,1.0111127420646222,0.2,1.0,1.0,False,0,977777,12282,36
+Ajax,Jofre Torrents,DF,0.45292274324717274,1.0029227432471728,1.2038648006825523,1.0029227432471728,1.0229227432471728,1.0229227432471728,0.2,1.0,1.0,False,0,1222222,1009765,19
+Ajax,Lucas Rosa,DF,0.5336637660093222,1.083663766009322,1.3476615905163138,1.083663766009322,1.103663766009322,1.103663766009322,0.2,1.0,1.0,False,0,7333333,468309,26
+Ajax,Anton Gaaei,DF,0.5264654709140836,1.0764654709140835,1.335064574099646,1.0764654709140835,1.0964654709140835,1.0964654709140835,0.2,1.0,1.0,False,0,6111111,701055,24
+Ajax,Sofyan Amrabat,MF,0.9347498377939234,1.2983122161393659,1.0847498377939233,1.1047498377939233,1.1347498377939234,1.0847498377939233,0.2,1.0,1.0,False,0,8555555,287579,30
+Ajax,Mohamed Abdalla,MF,0.8802891064893529,1.2017559363563675,1.030289106489353,1.050289106489353,1.080289106489353,1.030289106489353,0.2,1.0,1.0,False,0,2444444,1242209,17
+Ajax,Oscar Gloukh,MF,0.9641903207296124,1.3510830612768217,1.1141903207296124,1.1341903207296125,1.1641903207296125,1.1141903207296124,0.2,1.0,1.0,False,0,15888888,930571,22
+Ajax,Julian Brandt,MF,0.9488318341562636,1.3229557097734612,1.0988318341562637,1.1188318341562637,1.1488318341562638,1.0988318341562637,0.2,1.0,1.0,False,0,12222222,187492,30
+Ajax,Rayane Bounida,MF,0.9350218329737131,1.2975382077039979,1.0850218329737131,1.1050218329737131,1.1350218329737132,1.0850218329737131,0.2,1.0,1.0,False,0,9777777,598491,20
+Ajax,Abdellah Ouazane,FW,1.3739459441464985,1.171198197398444,0.7211981973984437,1.181198197398444,1.121198197398444,1.101198197398444,0.2,1.0,1.0,False,0,24444444,1194905,17
+Ajax,Oliver Edvardsen,FW,1.189400489601044,1.0902891064893527,0.6402891064893529,1.1002891064893527,1.0402891064893527,1.0202891064893527,0.2,1.0,1.0,False,0,2444444,374326,27
+Ajax,Steven Berghuis,FW,1.1378448389311644,1.065931039524962,0.615931039524962,1.075931039524962,1.0159310395249619,0.9959310395249619,0.2,1.0,1.0,False,0,1833333,129554,34
+Ajax,Tolu Arokodare,FW,1.4137684468072373,1.1900081985809943,0.7400081985809943,1.2000081985809943,1.1400081985809942,1.1200081985809942,0.2,1.0,1.0,False,0,30555555,683571,26
+Ajax,Marcos Leonardo,FW,1.368390293476619,1.1698401304340529,0.7198401304340528,1.179840130434053,1.1198401304340528,1.0998401304340528,0.2,1.0,1.0,False,0,18333333,668267,23
+AZ Alkmaar,Jari De Busser,GK,0.37646547091408356,0.9764654709140835,1.2764654709140835,0.9964654709140836,1.0764654709140835,1.1264654709140836,1.2350645740996462,1.0,1.0,False,0,6111111,426849,27
+AZ Alkmaar,Rome-Jayden Owusu-Oduro,GK,0.35629740276714206,0.9562974027671421,1.2562974027671419,0.9762974027671422,1.056297402767142,1.106297402767142,1.1997704548424988,1.0,1.0,False,0,3666666,704772,22
+AZ Alkmaar,Wouter Goes,DF,0.5698401304340529,1.1198401304340528,1.4109702282595924,1.1198401304340528,1.1398401304340529,1.1398401304340529,0.2,1.0,1.0,False,0,18333333,646707,22
+AZ Alkmaar,Andrea Natali,DF,0.48028910648935286,1.030289106489353,1.2517559363563675,1.030289106489353,1.050289106489353,1.050289106489353,0.2,1.0,1.0,False,0,2444444,1058353,18
+AZ Alkmaar,Wesley Hoedt,DF,0.45792274324717275,1.0079227432471727,1.2138648006825523,1.0079227432471727,1.0279227432471727,1.0279227432471727,0.2,1.0,1.0,False,0,1222222,253765,32
+AZ Alkmaar,Rion Ichihara,DF,0.45292274324717274,1.0029227432471728,1.2038648006825523,1.0029227432471728,1.0229227432471728,1.0229227432471728,0.2,1.0,1.0,False,0,1222222,936294,21
+AZ Alkmaar,Mateo Chávez,DF,0.5450218329737131,1.095021832973713,1.367538207703998,1.095021832973713,1.115021832973713,1.115021832973713,0.2,1.0,1.0,False,0,9777777,1066953,22
+AZ Alkmaar,Mees de Wit,DF,0.517655469731533,1.0676554697315328,1.3196470720301827,1.0676554697315328,1.0876554697315328,1.0876554697315328,0.2,1.0,1.0,False,0,4888888,315254,28
+AZ Alkmaar,Elijah Dijkstra,DF,0.5438318341562637,1.0938318341562638,1.3629557097734613,1.0938318341562638,1.1138318341562639,1.1138318341562639,0.2,1.0,1.0,False,0,12222222,957241,20
+AZ Alkmaar,Denso Kasius,DF,0.5223056990449313,1.0723056990449311,1.3277849733286298,1.0723056990449311,1.0923056990449311,1.0923056990449311,0.2,1.0,1.0,False,0,5500000,577394,24
+AZ Alkmaar,Seiya Maikuma,DF,0.47393103952496196,1.023931039524962,1.2418793191686834,1.023931039524962,1.043931039524962,1.043931039524962,0.2,1.0,1.0,False,0,1833333,733438,29
+AZ Alkmaar,Peer Koopmeiners,MF,0.9698401304340528,1.3609702282595924,1.1198401304340528,1.1398401304340529,1.1698401304340529,1.1198401304340528,0.2,1.0,1.0,False,0,18333333,361074,26
+AZ Alkmaar,Dave Kwakman,MF,0.9450218329737131,1.3175382077039979,1.095021832973713,1.115021832973713,1.145021832973713,1.095021832973713,0.2,1.0,1.0,False,0,9777777,747017,22
+AZ Alkmaar,Valdemar Byskov,MF,0.9236637660093222,1.2776615905163138,1.0736637660093222,1.0936637660093222,1.1236637660093223,1.0736637660093222,0.2,1.0,1.0,False,0,7333333,747487,21
+AZ Alkmaar,Hessel de Wit,MF,0.8327546751002313,1.1185706814254046,0.9827546751002313,1.0027546751002314,1.0327546751002314,0.9827546751002313,0.2,1.0,1.0,False,0,733333,1024701,19
+AZ Alkmaar,Ro-Zangelo Daal,FW,1.355678221641628,1.1641903207296125,0.7141903207296124,1.1741903207296125,1.1141903207296124,1.0941903207296124,0.2,1.0,1.0,False,0,15888888,800995,22
+AZ Alkmaar,Wassim Bouziane,FW,1.0264293523504948,1.0167463788224422,0.566746378822442,1.0267463788224422,0.9667463788224421,0.9467463788224421,0.2,1.0,1.0,False,0,488888,990008,19
+AZ Alkmaar,Ayoub Oufkir,FW,1.266993473520975,1.1236637660093223,0.6736637660093222,1.1336637660093223,1.0736637660093222,1.0536637660093222,0.2,1.0,1.0,False,0,7333333,1078350,20
+AZ Alkmaar,Calvin Stengs,FW,1.2509748068959492,1.1176554697315328,0.667655469731533,1.1276554697315329,1.0676554697315328,1.0476554697315328,0.2,1.0,1.0,False,0,4888888,409344,27
+AZ Alkmaar,Jerolldino Bergraaf,FW,1.0008737016806153,1.0053883118580513,0.5553883118580512,1.0153883118580513,0.9553883118580512,0.9353883118580512,0.2,1.0,1.0,False,0,366666,1142631,20
+AZ Alkmaar,Mexx Meerdink,FW,1.384586457440906,1.1770384255292914,0.7270384255292915,1.1870384255292914,1.1270384255292913,1.1070384255292913,0.2,1.0,1.0,False,0,22000000,678546,23
+AZ Alkmaar,Bendegúz Kovács,FW,1.1892229922617827,1.0890991076719037,0.6390991076719034,1.0990991076719037,1.0390991076719036,1.0190991076719036,0.2,1.0,1.0,False,0,3055555,1129402,19
+Twente,Joël Drommel,GK,0.34409910767190344,0.9440991076719034,1.2440991076719035,0.9640991076719034,1.0440991076719035,1.0940991076719035,1.177173438425831,1.0,1.0,False,0,3055555,333640,30
+Twente,Remko Pasveer,GK,0.3,0.852,1.152,0.872,0.952,1.002,1.014,1.0,1.0,False,0,0,25520,43
+Twente,Yannick Gerritsen,GK,0.3,0.855,1.155,0.875,0.955,1.0050000000000001,1.02,1.0,1.0,False,0,0,1014172,20
+Twente,Stav Lemkin,DF,0.5264654709140836,1.0764654709140835,1.335064574099646,1.0764654709140835,1.0964654709140835,1.0964654709140835,0.2,1.0,1.0,False,0,6111111,761326,23
+Twente,Juliën Mesbahi,DF,0.405,0.955,1.1199999999999999,0.955,0.975,0.975,0.2,1.0,1.0,False,0,122222,895089,20
+Twente,Aske Adelgaard,DF,0.517655469731533,1.0676554697315328,1.3196470720301827,1.0676554697315328,1.0876554697315328,1.0876554697315328,0.2,1.0,1.0,False,0,4888888,656132,23
+Twente,Bart van Rooij,DF,0.5538318341562637,1.1038318341562636,1.3829557097734613,1.1038318341562636,1.1238318341562636,1.1238318341562636,0.2,1.0,1.0,False,0,12222222,547499,25
+Twente,Michal Rosiak,DF,0.45292274324717274,1.0029227432471728,1.2038648006825523,1.0029227432471728,1.0229227432471728,1.0229227432471728,0.2,1.0,1.0,False,0,1222222,742943,21
+Twente,Ramiz Zerrouki,MF,0.9397498377939234,1.3083122161393659,1.0897498377939232,1.1097498377939232,1.1397498377939232,1.0897498377939232,0.2,1.0,1.0,False,0,8555555,416660,28
+Twente,Jordy Bawuah,MF,0.8802891064893529,1.2017559363563675,1.030289106489353,1.050289106489353,1.080289106489353,1.030289106489353,0.2,1.0,1.0,False,0,2444444,1024739,20
+Twente,Daouda Weidmann,MF,0.9538318341562636,1.3329557097734612,1.1038318341562636,1.1238318341562636,1.1538318341562637,1.1038318341562636,0.2,1.0,1.0,False,0,12222222,808578,23
+Twente,Gijs Besselink,MF,0.8153883118580512,1.0906795457515894,0.9653883118580512,0.9853883118580512,1.0153883118580511,0.9653883118580512,0.2,1.0,1.0,False,0,366666,704075,22
+Twente,Benjamin Nagel,MF,0.845,1.14,0.995,1.0150000000000001,1.0450000000000002,0.995,0.2,1.0,1.0,False,0,,987360,19
+Twente,Younes Taha,MF,0.9450218329737131,1.3175382077039979,1.095021832973713,1.115021832973713,1.145021832973713,1.095021832973713,0.2,1.0,1.0,False,0,9777777,866328,24
+Twente,Kristian Hlynsson,MF,0.9062974027671421,1.2497704548424986,1.056297402767142,1.076297402767142,1.106297402767142,1.056297402767142,0.2,1.0,1.0,False,0,3666666,694186,22
+Twente,Sondre Ørjasæter,FW,1.384586457440906,1.1770384255292914,0.7270384255292915,1.1870384255292914,1.1270384255292913,1.1070384255292913,0.2,1.0,1.0,False,0,22000000,1002305,23
+Twente,Marko Pjaca,FW,1.1538448389311644,1.073931039524962,0.623931039524962,1.083931039524962,1.023931039524962,1.0039310395249619,0.2,1.0,1.0,False,0,1833333,205940,31
+Twente,Naci Ünüvar,FW,1.0961416804908732,1.0488407468848324,0.5988407468848325,1.0588407468848324,0.9988407468848325,0.9788407468848325,0.2,1.0,1.0,False,0,855555,508639,23
+Twente,Daan Rots,FW,1.2614378228510954,1.1223056990449312,0.6723056990449313,1.1323056990449312,1.0723056990449311,1.052305699044931,0.2,1.0,1.0,False,0,5500000,591363,25
+Twente,Wout Weghorst,FW,1.1489634516789675,1.0708726451906523,0.6208726451906522,1.0808726451906523,1.0208726451906522,1.0008726451906522,0.2,1.0,1.0,False,0,2077777,228645,34
+Twente,Lucas Vennegoor of Hesselink,FW,1.0462518550112334,1.0255563800049927,0.5755563800049927,1.0355563800049927,0.9755563800049927,0.9555563800049927,0.2,1.0,1.0,False,0,611111,997646,20
+Heerenveen,Bernt Klaverboer,GK,0.37366376600932216,0.9736637660093223,1.2736637660093222,0.9936637660093223,1.0736637660093222,1.1236637660093223,1.227661590516314,1.0,1.0,False,0,7333333,725816,21
+Heerenveen,Andries Noppert,GK,0.3,0.86,1.16,0.88,0.96,1.01,1.03,1.0,1.0,False,0,305555,276853,32
+Heerenveen,Sten Kremers,GK,0.3,0.865,1.1649999999999998,0.885,0.965,1.015,1.04,1.0,1.0,False,0,0,740040,22
+Heerenveen,Timo Schreuder,GK,0.3,0.895,1.195,0.915,0.995,1.0450000000000002,1.09,1.0,1.0,False,0,,946616,20
+Heerenveen,Sam Kersten,DF,0.49580709197604483,1.0458070919760447,1.2814124109580785,1.0458070919760447,1.0658070919760447,1.0658070919760447,0.2,1.0,1.0,False,0,2811111,430797,28
+Heerenveen,Mees Hilgers,DF,0.47893103952496197,1.0289310395249618,1.2518793191686834,1.0289310395249618,1.0489310395249618,1.0489310395249618,0.2,1.0,1.0,False,0,1833333,562702,25
+Heerenveen,Hristiyan Petrov,DF,0.4313966081358404,0.9813966081358404,1.1686940642377206,0.9813966081358404,1.0013966081358403,1.0013966081358403,0.2,1.0,1.0,False,0,550000,628042,24
+Heerenveen,Vasilios Zagaritis,DF,0.517655469731533,1.0676554697315328,1.3196470720301827,1.0676554697315328,1.0876554697315328,1.0876554697315328,0.2,1.0,1.0,False,0,4888888,613781,25
+Heerenveen,Darling Bladi,DF,0.4153883118580512,0.9653883118580512,1.1406795457515895,0.9653883118580512,0.9853883118580512,0.9853883118580512,0.2,1.0,1.0,False,0,366666,1052283,22
+Heerenveen,Oliver Braude,DF,0.5336637660093222,1.083663766009322,1.3476615905163138,1.083663766009322,1.103663766009322,1.103663766009322,0.2,1.0,1.0,False,0,7333333,869067,22
+Heerenveen,Mats Egbring,DF,0.4167463788224421,0.9667463788224421,1.1405561629392735,0.9667463788224421,0.9867463788224421,0.9867463788224421,0.2,1.0,1.0,False,0,488888,1030525,20
+Heerenveen,Dirk Proper,MF,0.8990991076719034,1.2371734384258308,1.0490991076719034,1.0690991076719034,1.0990991076719034,1.0490991076719034,0.2,1.0,1.0,False,0,3055555,485587,24
+Heerenveen,Anass Bouziane,MF,0.8049999999999999,1.0699999999999998,0.955,0.975,1.0050000000000001,0.955,0.2,1.0,1.0,False,0,0,1196804,19
+Heerenveen,Marcus Linday,MF,0.9450218329737131,1.3175382077039979,1.095021832973713,1.115021832973713,1.145021832973713,1.095021832973713,0.2,1.0,1.0,False,0,9777777,899163,23
+Heerenveen,Nolhan Courtens,MF,0.9164654709140835,1.265064574099646,1.0664654709140837,1.0864654709140837,1.1164654709140838,1.0664654709140837,0.2,1.0,1.0,False,0,6111111,952414,19
+Heerenveen,Ringo Meerveld,MF,0.930228442292104,1.2916497740111819,1.0802284422921038,1.1002284422921038,1.130228442292104,1.0802284422921038,0.2,1.0,1.0,False,0,6722222,577455,23
+Heerenveen,Levi Smans,MF,0.917655469731533,1.2696470720301827,1.0676554697315328,1.0876554697315328,1.1176554697315328,1.0676554697315328,0.2,1.0,1.0,False,0,4888888,918365,23
+Heerenveen,Maxence Rivera,FW,1.2092229922617828,1.0990991076719034,0.6490991076719034,1.1090991076719035,1.0490991076719034,1.0290991076719034,0.2,1.0,1.0,False,0,3055555,735700,24
+Heerenveen,Marko Farji,FW,1.1638448389311644,1.0789310395249618,0.628931039524962,1.0889310395249618,1.0289310395249618,1.0089310395249618,0.2,1.0,1.0,False,0,1833333,663153,22
+Heerenveen,Luca Oyen,FW,1.1440223362704258,1.0701210383424113,0.6201210383424114,1.0801210383424114,1.0201210383424113,1.0001210383424113,0.2,1.0,1.0,False,0,1466666,551085,23
+Heerenveen,Jacob Trenskow,FW,1.3323716268515933,1.1538318341562637,0.7038318341562636,1.1638318341562637,1.1038318341562636,1.0838318341562636,0.2,1.0,1.0,False,0,12222222,542684,26
+Heerenveen,Dylan Vente,FW,1.2018159569461009,1.0958070919760448,0.6458070919760448,1.1058070919760448,1.0458070919760447,1.0258070919760447,0.2,1.0,1.0,False,0,2811111,369319,27
+Heerenveen,Lanroy Machine,FW,1.1078261723061387,1.0529227432471728,0.6029227432471728,1.0629227432471728,1.0029227432471728,0.9829227432471728,0.2,1.0,1.0,False,0,1222222,1096744,21
+Heerenveen,Roberts Uldriķis,FW,1.056892368305641,1.0313966081358403,0.5813966081358404,1.0413966081358403,0.9813966081358404,0.9613966081358404,0.2,1.0,1.0,False,0,550000,342152,28
+Nijmegen,Gonzalo Crettaz,GK,0.37646547091408356,0.9764654709140835,1.2764654709140835,0.9964654709140836,1.0764654709140835,1.1264654709140836,1.2350645740996462,1.0,1.0,False,0,6111111,631049,26
+Nijmegen,Nikolas Polster,GK,0.31292274324717273,0.9129227432471728,1.2129227432471725,0.9329227432471728,1.0129227432471726,1.0629227432471726,1.1238648006825525,1.0,1.0,False,0,1222222,488063,24
+Nijmegen,Freek Entius,GK,0.3,0.895,1.195,0.915,0.995,1.0450000000000002,1.09,1.0,1.0,False,0,,953858,20
+Nijmegen,Joep Geneste,GK,0.3,0.895,1.195,0.915,0.995,1.0450000000000002,1.09,1.0,1.0,False,0,,986873,19
+Nijmegen,Ahmetcan Kaplan,DF,0.5397498377939234,1.0897498377939232,1.358312216139366,1.0897498377939232,1.1097498377939232,1.1097498377939232,0.2,1.0,1.0,False,0,8555555,662131,23
+Nijmegen,Deveron Fonville,DF,0.5336637660093222,1.083663766009322,1.3476615905163138,1.083663766009322,1.103663766009322,1.103663766009322,0.2,1.0,1.0,False,0,7333333,708989,23
+Nijmegen,Tobias Storm,DF,0.517655469731533,1.0676554697315328,1.3196470720301827,1.0676554697315328,1.0876554697315328,1.0876554697315328,0.2,1.0,1.0,False,0,4888888,715836,22
+Nijmegen,Gabriel Brás,DF,0.5062974027671421,1.056297402767142,1.2997704548424986,1.056297402767142,1.076297402767142,1.076297402767142,0.2,1.0,1.0,False,0,3666666,670715,22
+Nijmegen,Almugera Kabar,DF,0.48028910648935286,1.030289106489353,1.2517559363563675,1.030289106489353,1.050289106489353,1.050289106489353,0.2,1.0,1.0,False,0,2444444,884820,20
+Nijmegen,Darko Nejašmić,MF,0.9264654709140835,1.285064574099646,1.0764654709140835,1.0964654709140835,1.1264654709140836,1.0764654709140835,0.2,1.0,1.0,False,0,6111111,526566,27
+Nijmegen,Merijn van de Wiel,MF,0.8049999999999999,1.0699999999999998,0.955,0.975,1.0050000000000001,0.955,0.2,1.0,1.0,False,0,122222,775984,20
+Nijmegen,Noé Lebreton,MF,0.9397498377939234,1.3083122161393659,1.0897498377939232,1.1097498377939232,1.1397498377939232,1.0897498377939232,0.2,1.0,1.0,False,0,8555555,926389,22
+Nijmegen,Dennis Geiger,MF,0.8629227432471728,1.1738648006825523,1.0129227432471726,1.0329227432471726,1.0629227432471726,1.0129227432471726,0.2,1.0,1.0,False,0,1222222,251309,28
+Nijmegen,Jamiro Monteiro,MF,0.8297546751002313,1.1125706814254046,0.9797546751002313,0.9997546751002313,1.0297546751002313,0.9797546751002313,0.2,1.0,1.0,False,0,733333,272930,33
+Nijmegen,Sam de Laat,MF,0.8049999999999999,1.0699999999999998,0.955,0.975,1.0050000000000001,0.955,0.2,1.0,1.0,False,0,0,1052803,20
+Nijmegen,Willum Thór Willumsson,MF,0.878931039524962,1.2018793191686834,1.0289310395249618,1.0489310395249618,1.0789310395249618,1.0289310395249618,0.2,1.0,1.0,False,0,1833333,455127,28
+Nijmegen,Dušan Tadić,MF,0.8499227432471728,1.1478648006825523,0.9999227432471727,1.0199227432471727,1.0499227432471727,0.9999227432471727,0.2,1.0,1.0,False,0,1222222,36139,38
+Nijmegen,Clement Bischoff,FW,1.2309748068959492,1.107655469731533,0.657655469731533,1.117655469731533,1.057655469731533,1.037655469731533,0.2,1.0,1.0,False,0,4888888,953893,20
+Nijmegen,Kevin Kers,FW,1.1438448389311644,1.068931039524962,0.618931039524962,1.078931039524962,1.018931039524962,0.9989310395249619,0.2,1.0,1.0,False,0,1833333,930985,20
+Nijmegen,Kaj Sierhuis,FW,1.1638448389311644,1.0789310395249618,0.628931039524962,1.0889310395249618,1.0289310395249618,1.0089310395249618,0.2,1.0,1.0,False,0,1833333,315283,28
+Nijmegen,Bryan Linssen,FW,0.994,1.002,0.5519999999999999,1.012,0.952,0.9319999999999999,0.2,1.0,1.0,False,0,305555,82410,36
+Utrecht,Vasilios Barkas,GK,0.32393103952496194,0.923931039524962,1.2239310395249619,0.943931039524962,1.023931039524962,1.073931039524962,1.1418793191686836,1.0,1.0,False,0,1833333,248658,32
+Utrecht,Mees Eppink,GK,0.3,0.855,1.155,0.875,0.955,1.0050000000000001,1.02,1.0,1.0,False,0,305555,933914,20
+Utrecht,Kevin Gadellaa,GK,0.3,0.865,1.1649999999999998,0.885,0.965,1.015,1.04,1.0,1.0,False,0,305555,607133,23
+Utrecht,Sergio Padt,GK,0.3,0.852,1.152,0.872,0.952,1.002,1.014,1.0,1.0,False,0,214444,79573,36
+Utrecht,Matisse Didden,DF,0.5062974027671421,1.056297402767142,1.2997704548424986,1.056297402767142,1.076297402767142,1.076297402767142,0.2,1.0,1.0,False,0,3666666,570597,25
+Utrecht,Nikolas Panagiotou,DF,0.46292274324717275,1.0129227432471726,1.2238648006825523,1.0129227432471726,1.0329227432471726,1.0329227432471726,0.2,1.0,1.0,False,0,1222222,562665,26
+Utrecht,Jakov Medić,DF,0.46292274324717275,1.0129227432471726,1.2238648006825523,1.0129227432471726,1.0329227432471726,1.0329227432471726,0.2,1.0,1.0,False,0,1222222,488755,28
+Utrecht,Guus Offerhaus,DF,0.4427546751002313,0.9927546751002313,1.1885706814254047,0.9927546751002313,1.0127546751002312,1.0127546751002312,0.2,1.0,1.0,False,0,733333,590777,25
+Utrecht,Neville Ogidi Nwankwo,DF,0.43555638000499264,0.9855563800049927,1.1759736650087371,0.9855563800049927,1.0055563800049925,1.0055563800049925,0.2,1.0,1.0,False,0,611111,951398,24
+Utrecht,Per Kloosterboer,DF,0.4167463788224421,0.9667463788224421,1.1405561629392735,0.9667463788224421,0.9867463788224421,0.9867463788224421,0.2,1.0,1.0,False,0,488888,937571,21
+Utrecht,Arthur Zagré,DF,0.47893103952496197,1.0289310395249618,1.2518793191686834,1.0289310395249618,1.0489310395249618,1.0489310395249618,0.2,1.0,1.0,False,0,1833333,536477,25
+Utrecht,Siebe Horemans,DF,0.49028910648935287,1.0402891064893527,1.2717559363563675,1.0402891064893527,1.0602891064893527,1.0602891064893527,0.2,1.0,1.0,False,0,2444444,314915,28
+Utrecht,Niklas Vesterlund,DF,0.47328122982052157,1.0232812298205214,1.2419921521859127,1.0232812298205214,1.0432812298205214,1.0432812298205214,0.2,1.0,1.0,False,0,1588888,422932,27
+Utrecht,Oualid Agougil,MF,0.8441127420646222,1.1384472986130887,0.9941127420646222,1.0141127420646223,1.0441127420646223,0.9941127420646222,0.2,1.0,1.0,False,0,977777,738475,21
+Utrecht,Davy van den Berg,MF,0.8732812298205216,1.1919921521859127,1.0232812298205214,1.0432812298205214,1.0732812298205214,1.0232812298205214,0.2,1.0,1.0,False,0,1588888,361066,26
+Utrecht,Dani de Wit,MF,0.9062974027671421,1.2497704548424986,1.056297402767142,1.076297402767142,1.106297402767142,1.056297402767142,0.2,1.0,1.0,False,0,3666666,340459,28
+Utrecht,Yoann Cathline,FW,1.286993473520975,1.133663766009322,0.6836637660093222,1.143663766009322,1.083663766009322,1.063663766009322,0.2,1.0,1.0,False,0,7333333,782476,24
+Utrecht,Adrian Blake,FW,1.169400489601044,1.080289106489353,0.6302891064893529,1.090289106489353,1.030289106489353,1.0102891064893529,0.2,1.0,1.0,False,0,2444444,875581,21
+Utrecht,Marius Broholm,FW,1.2309748068959492,1.107655469731533,0.657655469731533,1.117655469731533,1.057655469731533,1.037655469731533,0.2,1.0,1.0,False,0,4888888,903359,21
+Utrecht,Emmanuel Chigozie Owen,FW,1.0462518550112334,1.0255563800049927,0.5755563800049927,1.0355563800049927,0.9755563800049927,0.9555563800049927,0.2,1.0,1.0,False,0,611111,1136980,19
+Utrecht,Nordin Amrabat,FW,0.994,1.002,0.5519999999999999,1.012,0.952,0.9319999999999999,0.2,1.0,1.0,False,0,122222,55619,39
+Utrecht,Artem Stepanov,FW,1.3123716268515933,1.1438318341562639,0.6938318341562636,1.153831834156264,1.0938318341562638,1.0738318341562638,0.2,1.0,1.0,False,0,12222222,1045344,19
+Utrecht,Sem van Duijn,FW,1.1080036696454,1.0541127420646221,0.6041127420646222,1.0641127420646221,1.004112742064622,0.9841127420646222,0.2,1.0,1.0,False,0,977777,926491,22
+Groningen,Etienne Vaessen,GK,0.33528910648935284,0.9352891064893529,1.2352891064893528,0.955289106489353,1.0352891064893528,1.0852891064893528,1.1617559363563676,1.0,1.0,False,0,2444444,387197,31
+Groningen,Pelle Boevink,GK,0.3,0.865,1.1649999999999998,0.885,0.965,1.015,1.04,1.0,1.0,False,0,305555,406889,28
+Groningen,Lovro Štubljar,GK,0.3,0.865,1.1649999999999998,0.885,0.965,1.015,1.04,1.0,1.0,False,0,183333,728516,22
+Groningen,Márk Csinger,DF,0.47893103952496197,1.0289310395249618,1.2518793191686834,1.0289310395249618,1.0489310395249618,1.0489310395249618,0.2,1.0,1.0,False,0,1833333,705121,23
+Groningen,Marco Rente,DF,0.46828122982052156,1.0182812298205215,1.2319921521859127,1.0182812298205215,1.0382812298205215,1.0382812298205215,0.2,1.0,1.0,False,0,1588888,237244,29
+Groningen,Elvis van der Laan,DF,0.4167463788224421,0.9667463788224421,1.1405561629392735,0.9667463788224421,0.9867463788224421,0.9867463788224421,0.2,1.0,1.0,False,0,488888,1172424,18
+Groningen,Jesper Mosselaar,DF,0.405,0.955,1.1199999999999999,0.955,0.975,0.975,0.2,1.0,1.0,False,0,0,1052786,21
+Groningen,Wouter Prins,DF,0.4488407468848325,0.9988407468848325,1.1992213070484568,0.9988407468848325,1.0188407468848324,1.0188407468848324,0.2,1.0,1.0,False,0,855555,671734,22
+Groningen,Nikolas Brandis,DF,0.42555638000499263,0.9755563800049927,1.155973665008737,0.9755563800049927,0.9955563800049926,0.9955563800049926,0.2,1.0,1.0,False,0,611111,930390,21
+Groningen,Hans Hateboer,DF,0.4712071101270126,1.0212071101270126,1.237112442722272,1.0212071101270126,1.0412071101270126,1.0412071101270126,0.2,1.0,1.0,False,0,1711111,275303,32
+Groningen,Tyrique Mercera,DF,0.4427546751002313,0.9927546751002313,1.1885706814254047,0.9927546751002313,1.0127546751002312,1.0127546751002312,0.2,1.0,1.0,False,0,733333,913289,22
+Groningen,Tygo Land,MF,0.8962974027671421,1.2297704548424986,1.0462974027671421,1.0662974027671421,1.0962974027671422,1.0462974027671421,0.2,1.0,1.0,False,0,3666666,816974,20
+Groningen,Tika de Jonge,MF,0.917655469731533,1.2696470720301827,1.0676554697315328,1.0876554697315328,1.1176554697315328,1.0676554697315328,0.2,1.0,1.0,False,0,4888888,653725,23
+Groningen,Pelle Clement,MF,0.8438407468848325,1.1392213070484567,0.9938407468848325,1.0138407468848325,1.0438407468848325,0.9938407468848325,0.2,1.0,1.0,False,0,855555,297693,30
+Groningen,Alvin Nordin,MF,0.8327546751002313,1.1185706814254046,0.9827546751002313,1.0027546751002314,1.0327546751002314,0.9827546751002313,0.2,1.0,1.0,False,0,733333,1331451,18
+Groningen,Jismerai Dillema,MF,0.8049999999999999,1.0699999999999998,0.955,0.975,1.0050000000000001,0.955,0.2,1.0,1.0,False,0,0,1024694,19
+Groningen,Jahelille Hall,MF,0.845,1.14,0.995,1.0150000000000001,1.0450000000000002,0.995,0.2,1.0,1.0,False,0,,1174487,19
+Groningen,Thom van Bergen,MF,0.9496720622871114,1.325676109002445,1.0996720622871112,1.1196720622871112,1.1496720622871113,1.0996720622871112,0.2,1.0,1.0,False,0,11000000,671738,22
+Groningen,Jacob Ondrejka,FW,1.270797309556688,1.1264654709140836,0.6764654709140835,1.1364654709140836,1.0764654709140835,1.0564654709140835,0.2,1.0,1.0,False,0,6111111,663237,24
+Groningen,Ryan Metu,FW,1.0624480189755205,1.0327546751002314,0.5827546751002313,1.0427546751002315,0.9827546751002313,0.9627546751002313,0.2,1.0,1.0,False,0,733333,1143430,18
+Groningen,David van der Werff,FW,1.286993473520975,1.133663766009322,0.6836637660093222,1.143663766009322,1.083663766009322,1.063663766009322,0.2,1.0,1.0,False,0,7333333,671737,22
+Groningen,Jorg Schreuders,FW,1.2391128177414223,1.1123834745517431,0.6623834745517433,1.1223834745517431,1.062383474551743,1.042383474551743,0.2,1.0,1.0,False,0,4277777,671735,22
+Groningen,Brynjólfur Willumsson,FW,1.2254191562260697,1.106297402767142,0.6562974027671421,1.116297402767142,1.056297402767142,1.0362974027671419,0.2,1.0,1.0,False,0,3666666,464444,26
+Groningen,Oskar Zawada,FW,1.0364293523504948,1.0217463788224421,0.5717463788224421,1.0317463788224421,0.9717463788224421,0.9517463788224421,0.2,1.0,1.0,False,0,488888,232015,30
+Groningen,Nils Eggens,FW,1.014567363195968,1.0114743836426525,0.5614743836426523,1.0214743836426525,0.9614743836426524,0.9414743836426523,0.2,1.0,1.0,False,0,427777,847498,21
+Sparta Rotterdam,Filip Bednarek,GK,0.3,0.852,1.152,0.872,0.952,1.002,1.014,1.0,1.0,False,0,183333,155158,34
+Sparta Rotterdam,Pascal Kuiper,GK,0.3,0.865,1.1649999999999998,0.885,0.965,1.015,1.04,1.0,1.0,False,0,0,796490,22
+Sparta Rotterdam,Rik Suur,GK,0.3,0.895,1.195,0.915,0.995,1.0450000000000002,1.09,1.0,1.0,False,0,,1064187,20
+Sparta Rotterdam,Marvin Young,DF,0.5164654709140836,1.0664654709140837,1.315064574099646,1.0664654709140837,1.0864654709140837,1.0864654709140837,0.2,1.0,1.0,False,0,6111111,928592,21
+Sparta Rotterdam,Nick Verschuren,DF,0.45292274324717274,1.0029227432471728,1.2038648006825523,1.0029227432471728,1.0229227432471728,1.0229227432471728,0.2,1.0,1.0,False,0,1222222,891835,21
+Sparta Rotterdam,Max de Ligt,DF,0.41500000000000004,0.965,1.14,0.965,0.985,0.985,0.2,1.0,1.0,False,0,0,804775,22
+Sparta Rotterdam,Bas Kuipers,DF,0.4438407468848325,0.9938407468848325,1.1892213070484567,0.9938407468848325,1.0138407468848325,1.0138407468848325,0.2,1.0,1.0,False,0,855555,187188,32
+Sparta Rotterdam,Giannino Vianello,DF,0.405,0.955,1.1199999999999999,0.955,0.975,0.975,0.2,1.0,1.0,False,0,244444,1102425,19
+Sparta Rotterdam,Lushendry Martes,DF,0.5236637660093222,1.0736637660093222,1.3276615905163138,1.0736637660093222,1.0936637660093222,1.0936637660093222,0.2,1.0,1.0,False,0,7333333,1255744,18
+Sparta Rotterdam,Boyd Reith,DF,0.4153883118580512,0.9653883118580512,1.1406795457515895,0.9653883118580512,0.9853883118580512,0.9853883118580512,0.2,1.0,1.0,False,0,366666,393240,27
+Sparta Rotterdam,Julian Baas,MF,0.8541127420646222,1.1584472986130887,1.004112742064622,1.024112742064622,1.0541127420646221,1.004112742064622,0.2,1.0,1.0,False,0,977777,616340,24
+Sparta Rotterdam,Cedric Hatenboer,MF,0.8962974027671421,1.2297704548424986,1.0462974027671421,1.0662974027671421,1.0962974027671422,1.0462974027671421,0.2,1.0,1.0,False,0,3666666,682568,21
+Sparta Rotterdam,Alwande Roaldsøy,MF,0.8427546751002313,1.1385706814254046,0.9927546751002313,1.0127546751002312,1.0427546751002312,0.9927546751002313,0.2,1.0,1.0,False,0,733333,670105,22
+Sparta Rotterdam,Isaac Babadi,MF,0.8962974027671421,1.2297704548424986,1.0462974027671421,1.0662974027671421,1.0962974027671422,1.0462974027671421,0.2,1.0,1.0,False,0,3666666,813437,21
+Sparta Rotterdam,Shunsuke Mito,MF,0.8902891064893529,1.2217559363563675,1.0402891064893527,1.0602891064893527,1.0902891064893527,1.0402891064893527,0.2,1.0,1.0,False,0,2444444,566013,24
+Sparta Rotterdam,Robin van Cruijsen,MF,0.8601210383424114,1.1664618170992198,1.0101210383424115,1.0301210383424115,1.0601210383424116,1.0101210383424115,0.2,1.0,1.0,False,0,1466666,1175048,20
+Sparta Rotterdam,Jens Toornstra,MF,0.8019999999999999,1.0639999999999998,0.952,0.972,1.002,0.952,0.2,1.0,1.0,False,0,214444,134999,37
+Sparta Rotterdam,Joel Ideho,FW,1.0208737016806153,1.0153883118580511,0.5653883118580512,1.0253883118580511,0.9653883118580512,0.9453883118580512,0.2,1.0,1.0,False,0,366666,760508,23
+Sparta Rotterdam,Mitchell van Bergen,FW,1.1440223362704258,1.0701210383424113,0.6201210383424114,1.0801210383424114,1.0201210383424113,1.0001210383424113,0.2,1.0,1.0,False,0,1466666,393239,27
+Sparta Rotterdam,Casper Terho,FW,1.1080036696454,1.0541127420646221,0.6041127420646222,1.0641127420646221,1.004112742064622,0.9841127420646222,0.2,1.0,1.0,False,0,977777,679597,23
+Sparta Rotterdam,Andrej Kostić,FW,1.2309748068959492,1.107655469731533,0.657655469731533,1.117655469731533,1.057655469731533,1.037655469731533,0.2,1.0,1.0,False,0,4888888,987672,19
+Sparta Rotterdam,Milan Zonneveld,FW,1.2254191562260697,1.106297402767142,0.6562974027671421,1.116297402767142,1.056297402767142,1.0362974027671419,0.2,1.0,1.0,False,0,3666666,818445,23
+Go Ahead Eagles,Kjetil Haug,GK,0.3,0.8767463788224421,1.176746378822442,0.8967463788224421,0.9767463788224421,1.026746378822442,1.0605561629392737,1.0,1.0,False,0,488888,328770,28
+Go Ahead Eagles,Jasper Cillessen,GK,0.3,0.852,1.152,0.872,0.952,1.002,1.014,1.0,1.0,False,0,244444,146227,37
+Go Ahead Eagles,Nando Verdoni,GK,0.3,0.865,1.1649999999999998,0.885,0.965,1.015,1.04,1.0,1.0,False,0,0,783017,23
+Go Ahead Eagles,Thomas Hulleman,GK,0.3,0.895,1.195,0.915,0.995,1.0450000000000002,1.09,1.0,1.0,False,0,,1313181,16
+Go Ahead Eagles,Julius Dirksen,DF,0.47893103952496197,1.0289310395249618,1.2518793191686834,1.0289310395249618,1.0489310395249618,1.0489310395249618,0.2,1.0,1.0,False,0,1833333,566930,23
+Go Ahead Eagles,Tino Jukić,DF,0.4267463788224421,0.9767463788224421,1.1605561629392736,0.9767463788224421,0.9967463788224421,0.9967463788224421,0.2,1.0,1.0,False,0,488888,528211,25
+Go Ahead Eagles,Giovanni van Zwam,DF,0.4267463788224421,0.9767463788224421,1.1605561629392736,0.9767463788224421,0.9967463788224421,0.9967463788224421,0.2,1.0,1.0,False,0,488888,805149,22
+Go Ahead Eagles,Gerrit Nauber,DF,0.402,0.952,1.1139999999999999,0.952,0.972,0.972,0.2,1.0,1.0,False,0,244444,85904,34
+Go Ahead Eagles,Dani Tijman,DF,0.445,0.995,1.19,0.995,1.0150000000000001,1.0150000000000001,0.2,1.0,1.0,False,0,,1309041,20
+Go Ahead Eagles,Tomas Galvez,DF,0.44156467628278184,0.9915646762827819,1.1839881834948682,0.9915646762827819,1.011564676282782,1.011564676282782,0.2,1.0,1.0,False,0,916666,741582,21
+Go Ahead Eagles,Alfons Sampsted,DF,0.47328122982052157,1.0232812298205214,1.2419921521859127,1.0232812298205214,1.0432812298205214,1.0432812298205214,0.2,1.0,1.0,False,0,1588888,332530,28
+Go Ahead Eagles,Eus Waayers,DF,0.4053883118580512,0.9553883118580512,1.1206795457515895,0.9553883118580512,0.9753883118580512,0.9753883118580512,0.2,1.0,1.0,False,0,366666,921306,20
+Go Ahead Eagles,Terence Lantveld,DF,0.445,0.995,1.19,0.995,1.0150000000000001,1.0150000000000001,0.2,1.0,1.0,False,0,,1106645,19
+Go Ahead Eagles,Melle Meulensteen,MF,0.8990991076719034,1.2371734384258308,1.0490991076719034,1.0690991076719034,1.0990991076719034,1.0490991076719034,0.2,1.0,1.0,False,0,3055555,426280,27
+Go Ahead Eagles,Yassir Salah Rahmouni,MF,0.8255563800049927,1.105973665008737,0.9755563800049927,0.9955563800049926,1.0255563800049927,0.9755563800049927,0.2,1.0,1.0,False,0,611111,1088311,20
+Go Ahead Eagles,Robbin Weijenberg,MF,0.815,1.0899999999999999,0.965,0.985,1.015,0.965,0.2,1.0,1.0,False,0,244444,690665,22
+Go Ahead Eagles,Victor Edvardsen,MF,0.8491127420646222,1.1484472986130887,0.9991127420646222,1.0191127420646222,1.0491127420646222,0.9991127420646222,0.2,1.0,1.0,False,0,977777,265324,30
+Go Ahead Eagles,Mathis Suray,FW,1.2509748068959492,1.1176554697315328,0.667655469731533,1.1276554697315329,1.0676554697315328,1.0476554697315328,0.2,1.0,1.0,False,0,4888888,422760,25
+Go Ahead Eagles,Oskar Sivertsen,FW,1.0662518550112334,1.0355563800049925,0.5855563800049927,1.0455563800049925,0.9855563800049927,0.9655563800049927,0.2,1.0,1.0,False,0,611111,715510,22
+Go Ahead Eagles,Thibo Baeten,FW,1.0662518550112334,1.0355563800049925,0.5855563800049927,1.0455563800049925,0.9855563800049927,0.9655563800049927,0.2,1.0,1.0,False,0,611111,486043,24
+Go Ahead Eagles,Søren Tengstedt,FW,1.2509748068959492,1.1176554697315328,0.667655469731533,1.1276554697315329,1.0676554697315328,1.0476554697315328,0.2,1.0,1.0,False,0,4888888,541601,26
+Go Ahead Eagles,Stefán Ingi Sigurdarson,FW,1.189400489601044,1.0902891064893527,0.6402891064893529,1.1002891064893527,1.0402891064893527,1.0202891064893527,0.2,1.0,1.0,False,0,2444444,464454,25
+Go Ahead Eagles,Erik Flataker,FW,1.0880036696454,1.0441127420646223,0.5941127420646222,1.0541127420646224,0.9941127420646222,0.9741127420646222,0.2,1.0,1.0,False,0,977777,893929,21
+Go Ahead Eagles,Ofosu Boakye,FW,1.0,1.0050000000000001,0.5549999999999999,1.0150000000000001,0.955,0.9349999999999999,0.2,1.0,1.0,False,0,0,1184614,19
+Cambuur,Thijs Jansen,GK,0.31292274324717273,0.9129227432471728,1.2129227432471725,0.9329227432471728,1.0129227432471726,1.0629227432471726,1.1238648006825525,1.0,1.0,False,0,1222222,514287,25
+Cambuur,Luca Plogmann,GK,0.3,0.865,1.1649999999999998,0.885,0.965,1.015,1.04,1.0,1.0,False,0,244444,335997,26
+Cambuur,Matthijs Kalisvaart,GK,0.3,0.855,1.155,0.875,0.955,1.0050000000000001,1.02,1.0,1.0,False,0,0,1197636,20
+Cambuur,Ismaël Baouf,DF,0.5164654709140836,1.0664654709140837,1.315064574099646,1.0664654709140837,1.0864654709140837,1.0864654709140837,0.2,1.0,1.0,False,0,6111111,961050,20
+Cambuur,Billy van Duijl,DF,0.49629740276714207,1.0462974027671421,1.2797704548424986,1.0462974027671421,1.0662974027671421,1.0662974027671421,0.2,1.0,1.0,False,0,3666666,1008564,21
+Cambuur,Morgan Costarelli,DF,0.46328122982052156,1.0132812298205216,1.2219921521859127,1.0132812298205216,1.0332812298205216,1.0332812298205216,0.2,1.0,1.0,False,0,1588888,1119911,21
+Cambuur,Lucas Jetten,DF,0.42555638000499263,0.9755563800049927,1.155973665008737,0.9755563800049927,0.9955563800049926,0.9955563800049926,0.2,1.0,1.0,False,0,611111,987355,19
+Cambuur,Devid Bouah,DF,0.4541127420646222,1.004112742064622,1.2084472986130887,1.004112742064622,1.024112742064622,1.024112742064622,0.2,1.0,1.0,False,0,977777,457235,25
+Cambuur,Rik Mulders,DF,0.43555638000499264,0.9855563800049927,1.1759736650087371,0.9855563800049927,1.0055563800049925,1.0055563800049925,0.2,1.0,1.0,False,0,611111,469084,26
+Cambuur,Wiebe Kooistra,DF,0.405,0.955,1.1199999999999999,0.955,0.975,0.975,0.2,1.0,1.0,False,0,305555,1149884,20
+Cambuur,Nicky Souren,MF,0.8427546751002313,1.1385706814254046,0.9927546751002313,1.0127546751002312,1.0427546751002312,0.9927546751002313,0.2,1.0,1.0,False,0,733333,364246,26
+Cambuur,Wout Asselman,MF,0.816746378822442,1.0905561629392735,0.9667463788224421,0.9867463788224421,1.0167463788224422,0.9667463788224421,0.2,1.0,1.0,False,0,488888,931525,21
+Cambuur,Ethan Apkakou,MF,0.8114743836426523,1.0813301713746415,0.9614743836426524,0.9814743836426524,1.0114743836426525,0.9614743836426524,0.2,1.0,1.0,False,0,427777,1178714,20
+Cambuur,Daan Visser,MF,0.815,1.0899999999999999,0.965,0.985,1.015,0.965,0.2,1.0,1.0,False,0,244444,963511,22
+Cambuur,Rafik El Arguioui,MF,0.8962974027671421,1.2297704548424986,1.0462974027671421,1.0662974027671421,1.0962974027671422,1.0462974027671421,0.2,1.0,1.0,False,0,3666666,738479,21
+Cambuur,Mathieu Maertens,MF,0.8377546751002313,1.1285706814254046,0.9877546751002313,1.0077546751002313,1.0377546751002313,0.9877546751002313,0.2,1.0,1.0,False,0,733333,310131,31
+Cambuur,Wiebe van der Heide,MF,0.845,1.14,0.995,1.0150000000000001,1.0450000000000002,0.995,0.2,1.0,1.0,False,0,,1177941,20
+Cambuur,Ilyes Hamache,FW,1.2092229922617828,1.0990991076719034,0.6490991076719034,1.1090991076719035,1.0490991076719034,1.0290991076719034,0.2,1.0,1.0,False,0,3055555,911990,23
+Cambuur,Fabian Kvam,FW,1.0264293523504948,1.0167463788224422,0.566746378822442,1.0267463788224422,0.9667463788224421,0.9467463788224421,0.2,1.0,1.0,False,0,488888,1242714,21
+Cambuur,Danyello Look,FW,1.0,1.0050000000000001,0.5549999999999999,1.0150000000000001,0.955,0.9349999999999999,0.2,1.0,1.0,False,0,0,1177939,19
+Cambuur,Jason Çeka,FW,1.1278261723061387,1.0629227432471726,0.6129227432471728,1.0729227432471726,1.0129227432471726,0.9929227432471728,0.2,1.0,1.0,False,0,1222222,390661,27
+Cambuur,Iwan Henstra,FW,1.0008737016806153,1.0053883118580513,0.5553883118580512,1.0153883118580513,0.9553883118580512,0.9353883118580512,0.2,1.0,1.0,False,0,366666,1177948,20
+Cambuur,Nicolas Binder,FW,1.1278261723061387,1.0629227432471726,0.6129227432471728,1.0729227432471726,1.0129227432471726,0.9929227432471728,0.2,1.0,1.0,False,0,1222222,500584,24
+Cambuur,Sami Bouhoudane,FW,1.0462518550112334,1.0255563800049927,0.5755563800049927,1.0355563800049927,0.9755563800049927,0.9555563800049927,0.2,1.0,1.0,False,0,611111,987359,18
+Fortuna Sittard,Luuk Koopmans,GK,0.3,0.852,1.152,0.872,0.952,1.002,1.014,1.0,1.0,False,0,183333,235108,33
+Fortuna Sittard,Kaylen,GK,0.3,0.865,1.1649999999999998,0.885,0.965,1.015,1.04,1.0,1.0,False,0,0,810846,22
+Fortuna Sittard,Justin Hubner,DF,0.49028910648935287,1.0402891064893527,1.2717559363563675,1.0402891064893527,1.0602891064893527,1.0602891064893527,0.2,1.0,1.0,False,0,2444444,678641,23
+Fortuna Sittard,Rodrigo Guth,DF,0.47893103952496197,1.0289310395249618,1.2518793191686834,1.0289310395249618,1.0489310395249618,1.0489310395249618,0.2,1.0,1.0,False,0,1833333,492313,26
+Fortuna Sittard,Syb van Ottele,DF,0.4701210383424114,1.0201210383424113,1.2364618170992199,1.0201210383424113,1.0401210383424113,1.0401210383424113,0.2,1.0,1.0,False,0,1466666,485586,24
+Fortuna Sittard,Iván Márquez,DF,0.41924614020155243,0.9692461402015524,1.1461807453527166,0.9692461402015524,0.9892461402015524,0.9892461402015524,0.2,1.0,1.0,False,0,458888,296227,32
+Fortuna Sittard,Kevin van Burgsteden,DF,0.405,0.955,1.1199999999999999,0.955,0.975,0.975,0.2,1.0,1.0,False,0,0,1537558,19
+Fortuna Sittard,Sven Simons,MF,0.8393193513830131,1.132558864920273,0.9893193513830131,1.009319351383013,1.039319351383013,0.9893193513830131,0.2,1.0,1.0,False,0,672222,746987,22
+Fortuna Sittard,Moussa Gbemou,MF,0.8049999999999999,1.0699999999999998,0.955,0.975,1.0050000000000001,0.955,0.2,1.0,1.0,False,0,244444,1161423,19
+Fortuna Sittard,Siebe Wylin,MF,0.8393193513830131,1.132558864920273,0.9893193513830131,1.009319351383013,1.039319351383013,0.9893193513830131,0.2,1.0,1.0,False,0,672222,583920,23
+Fortuna Sittard,Jasper Dahlhaus,MF,0.8762071101270126,1.197112442722272,1.0262071101270125,1.0462071101270125,1.0762071101270125,1.0262071101270125,0.2,1.0,1.0,False,0,1711111,576682,25
+Fortuna Sittard,Nick de Groot,MF,0.8313966081358404,1.1186940642377206,0.9813966081358404,1.0013966081358403,1.0313966081358403,0.9813966081358404,0.2,1.0,1.0,False,0,550000,639974,25
+Fortuna Sittard,Mohamed Ihattaren,MF,0.9123834745517433,1.2604210804655507,1.062383474551743,1.082383474551743,1.1123834745517431,1.062383474551743,0.2,1.0,1.0,False,0,4277777,503638,24
+Fortuna Sittard,Shiloh 't Zand,MF,0.878931039524962,1.2018793191686834,1.0289310395249618,1.0489310395249618,1.0789310395249618,1.0289310395249618,0.2,1.0,1.0,False,0,1833333,595247,23
+Fortuna Sittard,Gani Büyükhan,MF,0.8049999999999999,1.0699999999999998,0.955,0.975,1.0050000000000001,0.955,0.2,1.0,1.0,False,0,183333,1491843,17
+Fortuna Sittard,Kristoffer Peterson,FW,1.0364293523504948,1.0217463788224421,0.5717463788224421,1.0317463788224421,0.9717463788224421,0.9517463788224421,0.2,1.0,1.0,False,0,488888,186704,32
+Fortuna Sittard,Anthony Descotte,FW,1.1577159977857785,1.0762071101270125,0.6262071101270126,1.0862071101270125,1.0262071101270125,1.0062071101270125,0.2,1.0,1.0,False,0,1711111,565434,23
+Zwolle,Jasper Schendelaar,GK,0.32893103952496194,0.928931039524962,1.2289310395249617,0.948931039524962,1.0289310395249618,1.0789310395249618,1.1518793191686836,1.0,1.0,False,0,1833333,361082,26
+Zwolle,Tom de Graaff,GK,0.3,0.8827546751002313,1.1827546751002314,0.9027546751002313,0.9827546751002313,1.0327546751002314,1.0685706814254048,1.0,1.0,False,0,733333,729010,21
+Zwolle,Duke Verduin,GK,0.3,0.865,1.1649999999999998,0.885,0.965,1.015,1.04,1.0,1.0,False,0,0,933570,23
+Zwolle,Simon Graves,DF,0.47893103952496197,1.0289310395249618,1.2518793191686834,1.0289310395249618,1.0489310395249618,1.0489310395249618,0.2,1.0,1.0,False,0,1833333,542858,27
+Zwolle,Tijs Velthuis,DF,0.4313966081358404,0.9813966081358404,1.1686940642377206,0.9813966081358404,1.0013966081358403,1.0013966081358403,0.2,1.0,1.0,False,0,550000,568377,24
+Zwolle,Nick Viergever,DF,0.402,0.952,1.1139999999999999,0.952,0.972,0.972,0.2,1.0,1.0,False,0,244444,93081,37
+Zwolle,Dylan Ruward,DF,0.445,0.995,1.19,0.995,1.0150000000000001,1.0150000000000001,0.2,1.0,1.0,False,0,,946855,21
+Zwolle,Sherel Floranus,DF,0.4488407468848325,0.9988407468848325,1.1992213070484568,0.9988407468848325,1.0188407468848324,1.0188407468848324,0.2,1.0,1.0,False,0,855555,315211,28
+Zwolle,Damian van der Haar,DF,0.4427546751002313,0.9927546751002313,1.1885706814254047,0.9927546751002313,1.0127546751002312,1.0127546751002312,0.2,1.0,1.0,False,0,733333,640558,22
+Zwolle,Jan Bürger,DF,0.48909910767190345,1.0390991076719036,1.2671734384258309,1.0390991076719036,1.0590991076719036,1.0590991076719036,0.2,1.0,1.0,False,0,3055555,1009440,19
+Zwolle,Olivier Aertssen,DF,0.4541127420646222,1.004112742064622,1.2084472986130887,1.004112742064622,1.024112742064622,1.024112742064622,0.2,1.0,1.0,False,0,977777,720791,22
+Zwolle,Jadiel Pereira da Gama,MF,0.868931039524962,1.1818793191686834,1.018931039524962,1.038931039524962,1.068931039524962,1.018931039524962,0.2,1.0,1.0,False,0,1833333,1347762,16
+Zwolle,Nick Fichtinger,MF,0.8153883118580512,1.0906795457515894,0.9653883118580512,0.9853883118580512,1.0153883118580511,0.9653883118580512,0.2,1.0,1.0,False,0,366666,806384,22
+Zwolle,Tobias Sommer,MF,0.878931039524962,1.2018793191686834,1.0289310395249618,1.0489310395249618,1.0789310395249618,1.0289310395249618,0.2,1.0,1.0,False,0,1833333,572051,25
+Zwolle,Thijs Oosting,MF,0.8587629713780205,1.1665851999115358,1.0087629713780204,1.0287629713780204,1.0587629713780204,1.0087629713780204,0.2,1.0,1.0,False,0,1100000,441216,26
+Zwolle,Odysseus Velanas,MF,0.8267463788224421,1.1105561629392735,0.9767463788224421,0.9967463788224421,1.026746378822442,0.9767463788224421,0.2,1.0,1.0,False,0,488888,360520,28
+Zwolle,Ibrahim Cissoko,FW,1.1080036696454,1.0541127420646221,0.6041127420646222,1.0641127420646221,1.004112742064622,0.9841127420646222,0.2,1.0,1.0,False,0,977777,575693,23
+Zwolle,Elias Sørensen,FW,1.1022705216362592,1.0515646762827817,0.6015646762827819,1.0615646762827817,1.001564676282782,0.9815646762827819,0.2,1.0,1.0,False,0,916666,422930,27
+Zwolle,Dylan Mbayo,FW,1.1749634516789675,1.0838726451906522,0.6338726451906522,1.0938726451906522,1.0338726451906521,1.0138726451906521,0.2,1.0,1.0,False,0,2077777,502289,25
+Zwolle,Younes Namli,FW,1.0922705216362592,1.0465646762827818,0.5965646762827819,1.0565646762827818,0.9965646762827819,0.9765646762827819,0.2,1.0,1.0,False,0,916666,227039,32
+Zwolle,Gabriël Reiziger,FW,1.0,1.0050000000000001,0.5549999999999999,1.0150000000000001,0.955,0.9349999999999999,0.2,1.0,1.0,False,0,305555,827711,21
+Zwolle,Sydney van Hooijdonk,FW,1.1511327670961735,1.0732812298205214,0.6232812298205216,1.0832812298205214,1.0232812298205214,1.0032812298205216,0.2,1.0,1.0,False,0,1588888,439292,26
+Zwolle,Koen Kostons,FW,1.1278261723061387,1.0629227432471726,0.6129227432471728,1.0729227432471726,1.0129227432471726,0.9929227432471728,0.2,1.0,1.0,False,0,1222222,453121,27
+Willem II,Maxime Delanghe,GK,0.31292274324717273,0.9129227432471728,1.2129227432471725,0.9329227432471728,1.0129227432471726,1.0629227432471726,1.1238648006825525,1.0,1.0,False,0,1222222,409490,25
+Willem II,Wouter van der Steen,GK,0.3,0.852,1.152,0.872,0.952,1.002,1.014,1.0,1.0,False,0,0,159896,36
+Willem II,Karst de Leeuw,GK,0.3,0.865,1.1649999999999998,0.885,0.965,1.015,1.04,1.0,1.0,False,0,0,928390,22
+Willem II,Maxim Dekker,DF,0.44591486657834145,0.9959148665783415,1.1941010165120975,0.9959148665783415,1.0159148665783413,1.0159148665783413,0.2,1.0,1.0,False,0,794444,646704,22
+Willem II,Mats Lemmens,DF,0.4313966081358404,0.9813966081358404,1.1686940642377206,0.9813966081358404,1.0013966081358403,1.0013966081358403,0.2,1.0,1.0,False,0,550000,805696,24
+Willem II,Jens Mathijsen,DF,0.405,0.955,1.1199999999999999,0.955,0.975,0.975,0.2,1.0,1.0,False,0,244444,1175838,19
+Willem II,Nathan Tjoe-A-On,DF,0.4427546751002313,0.9927546751002313,1.1885706814254047,0.9927546751002313,1.0127546751002312,1.0127546751002312,0.2,1.0,1.0,False,0,733333,606023,24
+Willem II,Per van Loon,DF,0.405,0.955,1.1199999999999999,0.955,0.975,0.975,0.2,1.0,1.0,False,0,305555,1003716,21
+Willem II,Hidde ter Avest,DF,0.4438407468848325,0.9938407468848325,1.1892213070484567,0.9938407468848325,1.0138407468848325,1.0138407468848325,0.2,1.0,1.0,False,0,855555,258519,29
+Willem II,Amine Et-Taïbi,DF,0.4153883118580512,0.9653883118580512,1.1406795457515895,0.9653883118580512,0.9853883118580512,0.9853883118580512,0.2,1.0,1.0,False,0,366666,565401,23
+Willem II,Alessandro Ciranni,DF,0.41000000000000003,0.96,1.13,0.96,0.98,0.98,0.2,1.0,1.0,False,0,305555,338680,30
+Willem II,Kasper Boogaard,MF,0.868931039524962,1.1818793191686834,1.018931039524962,1.038931039524962,1.068931039524962,1.018931039524962,0.2,1.0,1.0,False,0,1833333,988406,20
+Willem II,Calvin Twigt,MF,0.8701210383424114,1.1864618170992198,1.0201210383424113,1.0401210383424113,1.0701210383424113,1.0201210383424113,0.2,1.0,1.0,False,0,1466666,612758,23
+Willem II,Anass Zarrouk,MF,0.8114743836426523,1.0813301713746415,0.9614743836426524,0.9814743836426524,1.0114743836426525,0.9614743836426524,0.2,1.0,1.0,False,0,427777,1054634,20
+Willem II,Tonny Vilhena,MF,0.8263966081358404,1.1086940642377205,0.9763966081358404,0.9963966081358404,1.0263966081358404,0.9763966081358404,0.2,1.0,1.0,False,0,550000,182581,31
+Willem II,Thijs Muller,MF,0.8114743836426523,1.0813301713746415,0.9614743836426524,0.9814743836426524,1.0114743836426525,0.9614743836426524,0.2,1.0,1.0,False,0,427777,1152029,19
+Willem II,Jari Schuurman,MF,0.8099999999999999,1.0799999999999998,0.96,0.98,1.01,0.96,0.2,1.0,1.0,False,0,305555,264857,29
+Willem II,Vito van Crooij,FW,1.1033891343840623,1.0515062819484722,0.6015062819484721,1.0615062819484722,1.0015062819484721,0.9815062819484721,0.2,1.0,1.0,False,0,1038888,312493,30
+Willem II,Jaden Slory,FW,1.0761416804908732,1.0388407468848326,0.5888407468848325,1.0488407468848326,0.9888407468848325,0.9688407468848325,0.2,1.0,1.0,False,0,855555,727480,21
+Willem II,Armin Ćulum,FW,1.034567363195968,1.0214743836426523,0.5714743836426524,1.0314743836426523,0.9714743836426524,0.9514743836426524,0.2,1.0,1.0,False,0,427777,1101894,23
+Willem II,Eser Gürbüz,FW,1.0624480189755205,1.0327546751002314,0.5827546751002313,1.0427546751002315,0.9827546751002313,0.9627546751002313,0.2,1.0,1.0,False,0,733333,1130803,19
+Willem II,Chido Obi,FW,1.2309748068959492,1.107655469731533,0.657655469731533,1.117655469731533,1.057655469731533,1.037655469731533,0.2,1.0,1.0,False,0,4888888,1042886,19
+Willem II,Devin Haen,FW,1.2092229922617828,1.0990991076719034,0.6490991076719034,1.1090991076719035,1.0490991076719034,1.0290991076719034,0.2,1.0,1.0,False,0,3055555,704771,22
+Willem II,Thomas Verheydt,FW,0.994,1.002,0.5519999999999999,1.012,0.952,0.9319999999999999,0.2,1.0,1.0,False,0,122222,297365,34
+Den Haag,Kilian Nikièma,GK,0.34028910648935284,0.9402891064893529,1.2402891064893526,0.960289106489353,1.0402891064893527,1.0902891064893527,1.1717559363563677,1.0,1.0,False,0,2444444,559319,23
+Den Haag,Niclas Thiede,GK,0.3,0.865,1.1649999999999998,0.885,0.965,1.015,1.04,1.0,1.0,False,0,305555,348778,27
+Den Haag,Sem Eekhout,GK,0.3,0.895,1.195,0.915,0.995,1.0450000000000002,1.09,1.0,1.0,False,0,,981969,20
+Den Haag,Caleb Kramer,GK,0.3,0.895,1.195,0.915,0.995,1.0450000000000002,1.09,1.0,1.0,False,0,,989995,20
+Den Haag,Milan Hokke,DF,0.4762071101270126,1.0262071101270125,1.247112442722272,1.0262071101270125,1.0462071101270125,1.0462071101270125,0.2,1.0,1.0,False,0,1711111,595240,23
+Den Haag,Matteo Waem,DF,0.4541127420646222,1.004112742064622,1.2084472986130887,1.004112742064622,1.024112742064622,1.024112742064622,0.2,1.0,1.0,False,0,977777,719382,26
+Den Haag,Pascal Mulder,DF,0.4427546751002313,0.9927546751002313,1.1885706814254047,0.9927546751002313,1.0127546751002312,1.0127546751002312,0.2,1.0,1.0,False,0,733333,460619,27
+Den Haag,Lasse Wilhelm,DF,0.4267463788224421,0.9767463788224421,1.1605561629392736,0.9767463788224421,0.9967463788224421,0.9967463788224421,0.2,1.0,1.0,False,0,488888,692020,23
+Den Haag,Sekou Sylla,DF,0.4214743836426524,0.9714743836426524,1.1513301713746416,0.9714743836426524,0.9914743836426524,0.9914743836426524,0.2,1.0,1.0,False,0,427777,587333,27
+Den Haag,Othniël Raterink,DF,0.4441127420646222,0.9941127420646222,1.1884472986130887,0.9941127420646222,1.0141127420646223,1.0141127420646223,0.2,1.0,1.0,False,0,977777,997478,20
+Den Haag,Jonas Jensen-Abbew,DF,0.44591486657834145,0.9959148665783415,1.1941010165120975,0.9959148665783415,1.0159148665783413,1.0159148665783413,0.2,1.0,1.0,False,0,794444,658530,24
+Den Haag,Sanyika Bergtop,DF,0.405,0.955,1.1199999999999999,0.955,0.975,0.975,0.2,1.0,1.0,False,0,0,1104230,19
+Den Haag,Juho Kilo,MF,0.878931039524962,1.2018793191686834,1.0289310395249618,1.0489310395249618,1.0789310395249618,1.0289310395249618,0.2,1.0,1.0,False,0,1833333,538642,24
+Den Haag,Mylian Jiménez,MF,0.8313966081358404,1.1186940642377206,0.9813966081358404,1.0013966081358403,1.0313966081358403,0.9813966081358404,0.2,1.0,1.0,False,0,550000,617754,23
+Den Haag,Jan Žambůrek,MF,0.8267463788224421,1.1105561629392735,0.9767463788224421,0.9967463788224421,1.026746378822442,0.9767463788224421,0.2,1.0,1.0,False,0,488888,487924,25
+Den Haag,Finn de Bruin,MF,0.815,1.0899999999999999,0.965,0.985,1.015,0.965,0.2,1.0,1.0,False,0,244444,928630,22
+Den Haag,Matěj Šín,MF,0.8902891064893529,1.2217559363563675,1.0402891064893527,1.0602891064893527,1.0902891064893527,1.0402891064893527,0.2,1.0,1.0,False,0,2444444,724025,22
+Den Haag,Evan Rottier,MF,0.8732812298205216,1.1919921521859127,1.0232812298205214,1.0432812298205214,1.0732812298205214,1.0232812298205214,0.2,1.0,1.0,False,0,1588888,548937,24
+Den Haag,Nigel Thomas,FW,1.0961416804908732,1.0488407468848324,0.5988407468848325,1.0588407468848324,0.9988407468848325,0.9788407468848325,0.2,1.0,1.0,False,0,855555,412952,25
+Den Haag,Cameron Peupion,FW,1.056892368305641,1.0313966081358403,0.5813966081358404,1.0413966081358403,0.9813966081358404,0.9613966081358404,0.2,1.0,1.0,False,0,550000,703626,24
+Den Haag,Illaijh de Ruijter,FW,1.0264293523504948,1.0167463788224422,0.566746378822442,1.0267463788224422,0.9667463788224421,0.9467463788224421,0.2,1.0,1.0,False,0,488888,848089,20
+Den Haag,Dani van Loenen,FW,1.09,1.0450000000000002,0.595,1.0550000000000002,0.995,0.975,0.2,1.0,1.0,False,0,,1088642,19
+Den Haag,Álex Pozo,FW,1.1440223362704258,1.0701210383424113,0.6201210383424114,1.0801210383424114,1.0201210383424113,1.0001210383424113,0.2,1.0,1.0,False,0,1466666,341272,27
+Den Haag,Jalen Hawkins,FW,1.0464293523504948,1.026746378822442,0.5767463788224421,1.036746378822442,0.9767463788224421,0.9567463788224421,0.2,1.0,1.0,False,0,488888,433091,25
+Den Haag,Yannick Eduardo,FW,1.1892229922617827,1.0890991076719037,0.6390991076719034,1.0990991076719037,1.0390991076719036,1.0190991076719036,0.2,1.0,1.0,False,0,3055555,930998,20
+Den Haag,Donát Bárány,FW,1.1022705216362592,1.0515646762827817,0.6015646762827819,1.0615646762827817,1.001564676282782,0.9815646762827819,0.2,1.0,1.0,False,0,916666,633057,26
+Den Haag,Jesse Bal,FW,1.0264293523504948,1.0167463788224422,0.566746378822442,1.0267463788224422,0.9667463788224421,0.9467463788224421,0.2,1.0,1.0,False,0,488888,953857,20
+Excelsior,Stijn van Gassel,GK,0.3037629713780205,0.9037629713780205,1.2037629713780205,0.9237629713780205,1.0037629713780205,1.0537629713780206,1.106585199911536,1.0,1.0,False,0,1100000,301696,30
+Excelsior,Celton Biai,GK,0.3,0.8714743836426524,1.1714743836426522,0.8914743836426524,0.9714743836426524,1.0214743836426523,1.0513301713746417,1.0,1.0,False,0,427777,461963,26
+Excelsior,Tijmen Holla,GK,0.3,0.855,1.155,0.875,0.955,1.0050000000000001,1.02,1.0,1.0,False,0,0,1088035,20
+Excelsior,Jan Plug,DF,0.46893103952496196,1.018931039524962,1.2318793191686834,1.018931039524962,1.038931039524962,1.038931039524962,0.2,1.0,1.0,False,0,1833333,745625,21
+Excelsior,Casper Widell,DF,0.47328122982052157,1.0232812298205214,1.2419921521859127,1.0232812298205214,1.0432812298205214,1.0432812298205214,0.2,1.0,1.0,False,0,1588888,605395,23
+Excelsior,Rick Meissen,DF,0.46292274324717275,1.0129227432471726,1.2238648006825523,1.0129227432471726,1.0329227432471726,1.0329227432471726,0.2,1.0,1.0,False,0,1222222,596178,24
+Excelsior,Guilliano Cairo,DF,0.405,0.955,1.1199999999999999,0.955,0.975,0.975,0.2,1.0,1.0,False,0,0,1175060,20
+Excelsior,Simon Janssen,DF,0.4427546751002313,0.9927546751002313,1.1885706814254047,0.9927546751002313,1.0127546751002312,1.0127546751002312,0.2,1.0,1.0,False,0,733333,457092,26
+Excelsior,Osman Turay,DF,0.4327546751002313,0.9827546751002313,1.1685706814254047,0.9827546751002313,1.0027546751002314,1.0027546751002314,0.2,1.0,1.0,False,0,733333,1131926,18
+Excelsior,Kasey Bos,DF,0.43555638000499264,0.9855563800049927,1.1759736650087371,0.9855563800049927,1.0055563800049925,1.0055563800049925,0.2,1.0,1.0,False,0,611111,1154876,22
+Excelsior,Eric da Silva Moreira,DF,0.4388407468848325,0.9888407468848325,1.1792213070484567,0.9888407468848325,1.0088407468848326,1.0088407468848326,0.2,1.0,1.0,False,0,855555,897481,20
+Excelsior,Glenn Bijl,DF,0.4217463788224421,0.9717463788224421,1.1505561629392735,0.9717463788224421,0.9917463788224421,0.9917463788224421,0.2,1.0,1.0,False,0,488888,203961,31
+Excelsior,Marlon van de Wetering,DF,0.405,0.955,1.1199999999999999,0.955,0.975,0.975,0.2,1.0,1.0,False,0,183333,1152022,19
+Excelsior,Lennard Hartjes,MF,0.8701210383424114,1.1864618170992198,1.0201210383424113,1.0401210383424113,1.0701210383424113,1.0201210383424113,0.2,1.0,1.0,False,0,1466666,595238,23
+Excelsior,Valentin Sulzbacher,MF,0.8415646762827819,1.1339881834948682,0.9915646762827819,1.011564676282782,1.041564676282782,0.9915646762827819,0.2,1.0,1.0,False,0,916666,804034,21
+Excelsior,Daniel van Vianen,MF,0.8488407468848325,1.1492213070484567,0.9988407468848325,1.0188407468848324,1.0488407468848324,0.9988407468848325,0.2,1.0,1.0,False,0,855555,942960,23
+Excelsior,Irakli Yegoian,MF,0.9123834745517433,1.2604210804655507,1.062383474551743,1.082383474551743,1.1123834745517431,1.062383474551743,0.2,1.0,1.0,False,0,4277777,806245,22
+Excelsior,Yacqub Finey,MF,0.8214743836426524,1.1013301713746415,0.9714743836426524,0.9914743836426524,1.0214743836426523,0.9714743836426524,0.2,1.0,1.0,False,0,427777,1235199,23
+Excelsior,Ágúst Orri Thorsteinsson,FW,1.0624480189755205,1.0327546751002314,0.5827546751002313,1.0427546751002315,0.9827546751002313,0.9627546751002313,0.2,1.0,1.0,False,0,733333,908857,21
+Excelsior,Ilano Silva Timas,FW,1.0208737016806153,1.0153883118580511,0.5653883118580512,1.0253883118580511,0.9653883118580512,0.9453883118580512,0.2,1.0,1.0,False,0,366666,1021770,24
+Excelsior,Aymen Sliti,FW,1.169400489601044,1.080289106489353,0.6302891064893529,1.090289106489353,1.030289106489353,1.0102891064893529,0.2,1.0,1.0,False,0,2444444,775257,20
+Excelsior,Alireza Jahanbakhsh,FW,0.9948737016806153,1.0023883118580512,0.5523883118580512,1.0123883118580512,0.9523883118580512,0.9323883118580512,0.2,1.0,1.0,False,0,366666,213268,33
+Excelsior,David Garden,FW,1.0662518550112334,1.0355563800049925,0.5855563800049927,1.0455563800049925,0.9855563800049927,0.9655563800049927,0.2,1.0,1.0,False,0,611111,806281,22
+Excelsior,Mario Domínguez,FW,1.0464293523504948,1.026746378822442,0.5767463788224421,1.036746378822442,0.9767463788224421,0.9567463788224421,0.2,1.0,1.0,False,0,488888,941867,22
+Excelsior,Nesto Groen,FW,1.02,1.015,0.565,1.025,0.965,0.945,0.2,1.0,1.0,False,0,305555,775044,22
+Telstar,Ronald Koeman Jr.,GK,0.3,0.8938407468848325,1.1938407468848324,0.9138407468848325,0.9938407468848325,1.0438407468848325,1.0892213070484569,1.0,1.0,False,0,855555,271549,31
+Telstar,Daan Reiziger,GK,0.3,0.865,1.1649999999999998,0.885,0.965,1.015,1.04,1.0,1.0,False,0,0,412946,25
+Telstar,Finn Mulder,GK,0.3,0.895,1.195,0.915,0.995,1.0450000000000002,1.09,1.0,1.0,False,0,,1146456,18
+Telstar,Abdelnour Soualhia,DF,0.46292274324717275,1.0129227432471726,1.2238648006825523,1.0129227432471726,1.0329227432471726,1.0329227432471726,0.2,1.0,1.0,False,0,1222222,944694,25
+Telstar,Sem Valk,DF,0.4488407468848325,0.9988407468848325,1.1992213070484568,0.9988407468848325,1.0188407468848324,1.0188407468848324,0.2,1.0,1.0,False,0,855555,612824,24
+Telstar,Abdelraffie Benzzine,DF,0.445,0.995,1.19,0.995,1.0150000000000001,1.0150000000000001,0.2,1.0,1.0,False,0,,1086915,20
+Telstar,Yamano Olfers,DF,0.445,0.995,1.19,0.995,1.0150000000000001,1.0150000000000001,0.2,1.0,1.0,False,0,,1086920,20
+Telstar,Marvin Peersman,DF,0.402,0.952,1.1139999999999999,0.952,0.972,0.972,0.2,1.0,1.0,False,0,244444,125769,35
+Telstar,Prince Aning,DF,0.41500000000000004,0.965,1.14,0.965,0.985,0.985,0.2,1.0,1.0,False,0,183333,646701,22
+Telstar,Nigel Ogidi Nwankwo,DF,0.41500000000000004,0.965,1.14,0.965,0.985,0.985,0.2,1.0,1.0,False,0,122222,399350,28
+Telstar,Gerald Alders,DF,0.4388407468848325,0.9888407468848325,1.1792213070484567,0.9888407468848325,1.0088407468848326,1.0088407468848326,0.2,1.0,1.0,False,0,855555,891854,21
+Telstar,Gabi Caschili,DF,0.4153883118580512,0.9653883118580512,1.1406795457515895,0.9653883118580512,0.9853883118580512,0.9853883118580512,0.2,1.0,1.0,False,0,366666,648541,23
+Telstar,Rojendro Oudsten,DF,0.405,0.955,1.1199999999999999,0.955,0.975,0.975,0.2,1.0,1.0,False,0,305555,1104231,19
+Telstar,Nils Rossen,MF,0.8541127420646222,1.1584472986130887,1.004112742064622,1.024112742064622,1.0541127420646221,1.004112742064622,0.2,1.0,1.0,False,0,977777,694039,22
+Telstar,Noach Shenkman,MF,0.8053883118580512,1.0706795457515894,0.9553883118580512,0.9753883118580512,1.0053883118580513,0.9553883118580512,0.2,1.0,1.0,False,0,366666,1227404,20
+Telstar,Tyrone Owusu,MF,0.8629227432471728,1.1738648006825523,1.0129227432471726,1.0329227432471726,1.0629227432471726,1.0129227432471726,0.2,1.0,1.0,False,0,1222222,461644,27
+Telstar,Isaiah Ahmed,MF,0.8114743836426523,1.0813301713746415,0.9614743836426524,0.9814743836426524,1.0114743836426525,0.9614743836426524,0.2,1.0,1.0,False,0,427777,886252,20
+Telstar,Patrick Brouwer,MF,0.8587629713780205,1.1665851999115358,1.0087629713780204,1.0287629713780204,1.0587629713780204,1.0087629713780204,0.2,1.0,1.0,False,0,1100000,593824,25
+Telstar,Harrie Kuster,MF,0.8255563800049927,1.105973665008737,0.9755563800049927,0.9955563800049926,1.0255563800049927,0.9755563800049927,0.2,1.0,1.0,False,0,611111,936605,21
+Telstar,Fabiano Rust,MF,0.8049999999999999,1.0699999999999998,0.955,0.975,1.0050000000000001,0.955,0.2,1.0,1.0,False,0,153333,738489,21
+Telstar,Fofin Turay,FW,1.02,1.015,0.565,1.025,0.965,0.945,0.2,1.0,1.0,False,0,153333,671736,22
+Telstar,Ar'jany Martha,FW,1.1080036696454,1.0541127420646221,0.6041127420646222,1.0641127420646221,1.004112742064622,0.9841127420646222,0.2,1.0,1.0,False,0,977777,572519,23
+Telstar,Emirhan Demircan,FW,1.0264293523504948,1.0167463788224422,0.566746378822442,1.0267463788224422,0.9667463788224421,0.9467463788224421,0.2,1.0,1.0,False,0,488888,918445,21
+Telstar,Rui Mendes,FW,1.0208737016806153,1.0153883118580511,0.5653883118580512,1.0253883118580511,0.9653883118580512,0.9453883118580512,0.2,1.0,1.0,False,0,366666,387996,27
+Telstar,Nökkvi Thórisson,FW,1.0464293523504948,1.026746378822442,0.5767463788224421,1.036746378822442,0.9767463788224421,0.9567463788224421,0.2,1.0,1.0,False,0,488888,381349,27

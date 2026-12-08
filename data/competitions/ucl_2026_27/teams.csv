@@ -1,0 +1,37 @@
+name,attack,defense,elo,tm_id
+Manchester City,1.45,0.72,1900,281
+Paris Saint-Germain,1.434,0.733,1890,583
+FC Bayern Munich,1.419,0.746,1880,27
+Atlético de Madrid,1.403,0.759,1870,13
+Como 1907,1.387,0.771,1860,1047
+Sporting CP,1.371,0.784,1850,336
+VfB Stuttgart,1.356,0.797,1840,79
+Galatasaray,1.34,0.81,1830,141
+Villarreal CF,1.324,0.823,1820,1050
+Fenerbahce,1.309,0.836,1810,36
+Real Betis Balompié,1.293,0.849,1800,150
+LOSC Lille,1.277,0.861,1790,1082
+Feyenoord Rotterdam,1.261,0.874,1780,234
+RC Lens,1.246,0.887,1770,826
+Club Brugge KV,1.23,0.9,1760,2282
+AEK Athens,1.214,0.913,1750,2441
+FK Bodø/Glimt,1.199,0.926,1740,501
+Viking FK,1.183,0.939,1730,239
+Sabah FK,1.167,0.951,1720,63993
+Real Madrid,1.151,0.964,1710,418
+Manchester United,1.136,0.977,1700,985
+Inter Milan,1.12,0.99,1690,46
+Shakhtar Donetsk,1.104,1.003,1680,660
+LASK,1.089,1.016,1670,413
+Slovan Bratislava,1.073,1.029,1660,540
+Arsenal FC,1.057,1.041,1650,11
+FC Barcelona,1.041,1.054,1640,131
+Liverpool FC,1.026,1.067,1630,31
+Aston Villa,1.01,1.08,1620,405
+Borussia Dortmund,0.994,1.093,1610,16
+RB Leipzig,0.979,1.106,1600,23826
+AS Roma,0.963,1.119,1590,12
+FC Porto,0.947,1.131,1580,720
+SSC Napoli,0.931,1.144,1570,6195
+PSV Eindhoven,0.916,1.157,1560,383
+SK Slavia Prague,0.9,1.17,1550,62

@@ -1,0 +1,12 @@
+{
+  "name": "UEFA Europa League (2026-27)",
+  "kind": "competition",
+  "season": "2026-27",
+  "source": "Transfermarkt (participants + squads/rosters, season 2026/27)",
+  "source_url": "https://www.transfermarkt.co.in/europa-league/teilnehmer/pokalwettbewerb/EL/saison_id/2026",
+  "teams": 36,
+  "players": 849,
+  "as_of": "2026-12-08",
+  "id": "uel_2026_27",
+  "source_note": "Real competition participant pool and rosters from Transfermarkt (season 2026/27, as of 2026-12-08). Ratings are approximate simulation seeds derived from market value/age/position."
+}

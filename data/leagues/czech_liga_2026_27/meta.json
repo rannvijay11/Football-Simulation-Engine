@@ -1,0 +1,14 @@
+{
+  "name": "Czech First League (2026-27)",
+  "country": "Czech Republic",
+  "level": 1,
+  "kind": "league",
+  "season": "2026-27",
+  "source": "Transfermarkt (squads/rosters, season 2026/27) + football-data.co.uk (matches where available)",
+  "source_url": "https://www.transfermarkt.co.in/x/startseite/wettbewerb/TS1/saison_id/2026",
+  "teams": 16,
+  "players": 430,
+  "as_of": "2026-12-08",
+  "id": "czech_liga_2026_27",
+  "source_note": "Rosters imported from Transfermarkt squad pages (season 2026/27, as of 2026-12-08). Player attributes are approximate simulation seeds derived from market value/age/position."
+}

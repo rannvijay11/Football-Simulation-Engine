@@ -1,862 +1,605 @@
-team,name,position,finishing,creativity,defense,pace,stamina,discipline,goalkeeping,form,fitness,injured,minutes
-Birmingham,James Beadle,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Birmingham,Ethan Laird,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Birmingham,Lee Buchanan,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Birmingham,Christoph Klarer,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Birmingham,Phil Neumann,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Birmingham,Carlos Vicente,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Birmingham,Paik Seung-Ho,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Birmingham,August Priske,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Birmingham,Demarai Gray,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Birmingham,Scott Wright,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Birmingham,Marc Leonard,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Birmingham,Jhon Solís,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Birmingham,Patrick Roberts,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Birmingham,Liam Millar,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Birmingham,Max Bird,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Birmingham,Taylor Gardner-Hickman,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Birmingham,Alex Cochrane,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Birmingham,Ryan Allsop,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Birmingham,Dael Fry,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Birmingham,Tomoki Iwata,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Birmingham,Kristoffer Lund,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Birmingham,Bright Osayi-Samuel,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Birmingham,Jay Stansfield,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Birmingham,Bradley Mayo,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Birmingham,Luis Vázquez,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Birmingham,Marvin Ducksch,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Birmingham,Menzi Mazwi,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Birmingham,Jack Robinson,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Birmingham,Kanya Fujimoto,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Blackburn,Aynsley Pears,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Blackburn,Ryan Alebiosu,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Blackburn,Harry Pickering,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Blackburn,Yuri Ribeiro,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Blackburn,Tom Atcheson,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Blackburn,Augustus Kargbo,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Blackburn,Sam Morsy,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Blackburn,Andri Guðjohnsen,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Blackburn,Todd Cantwell,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Blackburn,Jayden Fevrier,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Blackburn,Dion De Neve,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Blackburn,Sean McLoughlin,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Blackburn,Scott Wharton,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Blackburn,Hayden Carter,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Blackburn,Oladapo Afolayan,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Blackburn,Balázs Tóth,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Blackburn,Yuki Ohashi,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Blackburn,Moussa Baradji,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Blackburn,Ryoya Morishita,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Blackburn,Gady Beyuku,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Blackburn,Adam Forshaw,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Blackburn,Mathias Jørgensen,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Blackburn,Jake Garrett,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Blackburn,Kristi Montgomery,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Blackburn,Lewis Miller,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Blackburn,Jack Barrett,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Blackburn,James Edmondson,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Blackburn,Felix Goddard,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Blackburn,Harvey Pates,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Blackburn,Matty Litherland,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Blackburn,Harry Lister,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Blackburn,Harvey Higgins,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Blackburn,Michael Decandia,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Blackburn,Isaac Dunn,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Blackburn,Frank Vare,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Blackburn,Connor O'Riordan,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Blackburn,George Pratt,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Blackburn,Axel Henriksson,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Blackburn,Igor Tyjon,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Blackburn,Sidnei Tavares,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Blackburn,Lucas Houghton,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Bolton,Jack Bonham,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Bolton,Chris Forino-Joseph,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Bolton,Xavier Simons,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Bolton,Lewis Brunt,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Bolton,Ben Davies,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Bolton,Kyliane Dong,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Bolton,Josh Sheehan,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Bolton,Theo Bair,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Bolton,Sam Dalby,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Bolton,Thierry Gale,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Bolton,David Watson,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Bolton,Nathan Broome,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Bolton,Akin Famewo,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Bolton,Samuel Iling-Junior,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Bolton,Atsuki Ito,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Bolton,Eoin Toal,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Bolton,Rúben Rodrigues,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Bolton,Ethan Erhahon,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Bolton,Gaizka Larrazabal,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Bolton,David Harrington,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Bolton,Max Conway,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Bolton,Jayden Nelson,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Bolton,Luca Stephenson,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Bolton,Gavin Bazunu,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Bolton,Max Lott,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Bolton,Daeshon Lawrence,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Bolton,Ryan Hardie,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Bolton,John McAtee,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Bolton,Luke Lomax,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Bolton,Toby Ritchie,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Bolton,Sam Inwood,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Bolton,Lewis Temple,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Bolton,Cyrus Christie,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Bolton,Charlie Warren,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Bolton,Joel Randall,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Bolton,Luke Hutchinson,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Bristol City,Sam Tickle,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Bristol City,Lisav Eissat,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Bristol City,Cameron Pring,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Bristol City,Adam Randell,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Bristol City,Rob Atkinson,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Bristol City,Brian De Keersmaecker,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Bristol City,Yu Hirakawa,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Bristol City,Joe Williams,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Bristol City,Lorent Tolaj,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Bristol City,Scott Twine,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Bristol City,Sam Bell,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Bristol City,Jason Knight,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Bristol City,Tomi Horvat,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Bristol City,Luke McNally,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Bristol City,Rob Dickie,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Bristol City,Jed Wallace,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Bristol City,George Tanner,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Bristol City,Sam Greenwood,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Bristol City,Rio Cardines,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Bristol City,Dominic Ballard,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Bristol City,Gibson Yah,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Bristol City,Leo Pecover,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Bristol City,Elijah Morrison,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Bristol City,Lewis Thomas,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Bristol City,Noah Eile,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Bristol City,Bradley Collins,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Bristol City,Daniel Ezendu,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Bristol City,Elijah Adebayo,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Bristol City,Max Bird,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Bristol City,Emil Riis Jakobsen,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Bristol City,Sebastian Naylor,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Burnley,Max Weiß,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Burnley,Kyle Walker,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Burnley,Max Alleyne,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Burnley,Reo Hatate,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Burnley,Bashir Humphreys,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Burnley,Jacob Bruun Larsen,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Burnley,Ugo Raghouber,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Burnley,Jamie Vardy,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Burnley,Marcus Edwards,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Burnley,Zeki Amdouni,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Burnley,Dastan Satpayev,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Burnley,Ben Amos,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Burnley,Connor Roberts,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Burnley,Anel Ahmedhodžić,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Burnley,Andréas Hountondji,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Burnley,Hjalmar Ekdal,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Burnley,Largie Ramazani,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Burnley,Shurandy Sambo,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Burnley,Aaron Ramsey,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Burnley,Oliver Sonne,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Burnley,Lucas Pires,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Burnley,Josh Cullen,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Burnley,Armando Broja,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Burnley,Hannibal Mejbri,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Burnley,Josh Laurent,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Burnley,Lluc Castell,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Burnley,Mike Trésor,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Burnley,Jaydon Banel,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Burnley,Ashley Barnes,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Burnley,Gregoire Coudert,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Burnley,George Brierley,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Burnley,Delfim Luwawu,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Burnley,Igor,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Burnley,Michael Obafemi,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Burnley,Ellis Clark,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Burnley,Enock Agyei,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Burnley,Joe Worrall,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Burnley,Zian Flemming,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Burnley,Lyle Foster,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Cardiff,Nathan Trott,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Cardiff,William Fish,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Cardiff,Joel Bagan,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Cardiff,Gabriel Osho,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Cardiff,Krystian Bielik,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Cardiff,Jack Moylan,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Cardiff,Yousef Salech,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Cardiff,Rubin Colwill,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Cardiff,Ollie Tanner,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Cardiff,Calum Chambers,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Cardiff,David Turnbull,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Cardiff,Chris Willock,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Cardiff,Alex Robertson,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Cardiff,Calum Scanlon,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Cardiff,Joel Colwill,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Cardiff,Harry Tyrer,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Cardiff,Rob Tankiewicz,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Cardiff,Perry Ng,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Cardiff,Isaak Davies,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Cardiff,Noah Anyadike,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Cardiff,Matthew Turner,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Cardiff,Paul Moreno,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Cardiff,Ronan Kpakio,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Cardiff,Cian Ashford,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Cardiff,Callum Robinson,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Cardiff,Dylan Lawlor,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Cardiff,Charlie Holt,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Cardiff,Troy Perrett,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Cardiff,Jake Davies,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Cardiff,Jac Thomas,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Cardiff,Eli King,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Cardiff,Luey Giles,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Charlton,Thomas Kaminski,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Charlton,Kayne Ramsay,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Charlton,Josh Edwards,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Charlton,Reece Burke,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Charlton,Lloyd Jones,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Charlton,Conor Coventry,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Charlton,Tyreece Campbell,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Charlton,Harvey Knibbs,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Charlton,Karlan Grant,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Charlton,Miles Leaburn,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Charlton,Billy Koumetio,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Charlton,Arthur Okonkwo,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Charlton,Sonny Carey,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Charlton,Nathaniel Chalobah,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Charlton,Timothy Noor Ouma,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Charlton,Amari'i Bell,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Charlton,Ivan Mesík,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Charlton,Millenic Alli,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Charlton,Dan McNamara,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Charlton,Tiernan Brooks,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Charlton,Charlie Kelman,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Charlton,Matthew Godden,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Charlton,Will Mannion,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Charlton,Joseph Rankin-Costello,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Charlton,Collins Sichenje,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Charlton,Rob Apter,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Charlton,Alan Mwamba,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Charlton,Micah Mbick,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Charlton,Oliver Skipp,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Charlton,Junior Nkeng,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Charlton,Tyler Bindon,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Charlton,Bradley Tagoe,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Charlton,Josh Hebert,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Charlton,Isaac Olaofe,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Charlton,Keenan Gough,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Charlton,Daniel Kanu,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Charlton,Ibrahim Fullah,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Charlton,Nathan Asiimwe,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Charlton,Greg Docherty,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Charlton,Josh Laqeretabua,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Derby,Jacob Widell Zetterström,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Derby,Derry John Murkin,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Derby,Craig Forsyth,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Derby,David Ozoh,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Derby,Matthew Clarke,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Derby,Sondre Langås,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Derby,Patrick Agyemang,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Derby,Bobby Clark,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Derby,Carlton Morris,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Derby,Rhian Brewster,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Derby,Sammie Szmodics,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Derby,Richard O'Donnell,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Derby,Filip Bilbija,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Derby,Jack Robinson,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Derby,Lars-Jørgen Salvesen,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Derby,Mohammed Fuseini,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Derby,Charlie Taylor,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Derby,Henrik Meister,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Derby,Alex Mowatt,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Derby,Max Johnston,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Derby,Joe Ward,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Derby,Ryan Nyambe,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Derby,Shane Duffy,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Derby,Ryan Hedges,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Derby,Lewis Travis,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Derby,Dion Sanderson,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Derby,Oscar Fraulo,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Derby,Josh Vickers,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Derby,Corey Blackett-Taylor,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Derby,Nicholas Bilokapic,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Derby,Charlie Smith,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Derby,Raymond Offor,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Derby,Eiran Cashin,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Derby,Rio Canoville,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Derby,Cruz Allen,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Derby,Owen Eames,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Derby,Kenzo Goudmijn,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Derby,Isaac Gordon,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Lincoln,George Wickens,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Lincoln,Tendayi Darikwa,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Lincoln,Adam Reach,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Lincoln,Andrei Coubiș,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Lincoln,Ryley Towler,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Lincoln,Reeco Hackett-Fairchild,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Lincoln,Tom Bayliss,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Lincoln,Mason Melia,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Lincoln,Mikkel Ladefoged,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Lincoln,Conor McGrandles,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Lincoln,Sonny Bradley,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Lincoln,Dominic Jefferies,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Lincoln,Rob Street,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Lincoln,Ben House,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Lincoln,Isaac Olaofe,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Lincoln,Callum Elder,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Lincoln,Jamie Pardington,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Lincoln,Tom Hamer,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Lincoln,Josh Honohan,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Lincoln,Ivan Varfolomeyev,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Lincoln,Deji Elerewe,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Lincoln,Yunus Emre Konak,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Lincoln,Chiedozie Ogbene,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Lincoln,Ethan Wheatley,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Lincoln,Daniel Oyegoke,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Lincoln,Freddie Draper,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Lincoln,Charlie Parks,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Lincoln,Joe Gauci,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Lincoln,James Collins,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Lincoln,Adam Jackson,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Middlesbrough,Radek Vítek,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Middlesbrough,Callum Brittain,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Middlesbrough,Sam Byram,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Middlesbrough,Ashley Phillips,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Middlesbrough,Alfie Jones,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Middlesbrough,Sebastian Berhalter,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Middlesbrough,Will Lankshear,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Middlesbrough,Riley McGree,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Middlesbrough,Tommy Conway,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Middlesbrough,Aidan Morris,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Middlesbrough,Amario Cozier-Duberry,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Middlesbrough,Luke Ayling,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Middlesbrough,David Strelec,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Middlesbrough,Myles Peart-Harris,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Middlesbrough,Jeremy Sarmiento,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Middlesbrough,Max Arfsten,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Middlesbrough,Connor Barron,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Middlesbrough,Leo Castledine,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Middlesbrough,Rokas Pukštas,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Middlesbrough,Kyle Joseph,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Middlesbrough,George Edmundson,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Middlesbrough,Law McCabe,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Middlesbrough,Adilson Malanda,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Middlesbrough,Neto Borges,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Middlesbrough,Sol Brynn,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Middlesbrough,Jon McLaughlin,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Middlesbrough,George McCormick,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Middlesbrough,Cruz Ibeh,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Middlesbrough,Isaac Greenup,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Middlesbrough,Josh Dede,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Middlesbrough,Finley Munroe,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Middlesbrough,Seny Dieng,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Middlesbrough,Sontje Hansen,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Middlesbrough,Abdoulaye Kanté,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Middlesbrough,Jack Daley,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Middlesbrough,Fin Cartwright,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Middlesbrough,Morgan Whittaker,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Millwall,Lukas Jensen,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Millwall,Jordi Osei-Tutu,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Millwall,Zak Sturge,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Millwall,Tristan Crama,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Millwall,Jake Cooper,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Millwall,Caleb Taylor,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Millwall,Taïryk Arconte,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Millwall,Mathis Servais,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Millwall,Mihailo Ivanović,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Millwall,Camiel Neghli,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Millwall,Romain Esse,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Millwall,Elkan Baggott,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Millwall,Lyndon Dykes,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Millwall,Jenson Metcalfe,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Millwall,Max Crocombe,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Millwall,Daniel Kelly,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Millwall,Mark Sykes,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Millwall,Ryan Leonard,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Millwall,Josh Coburn,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Millwall,Massimo Luongo,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Millwall,Kyrell Lisbie,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Millwall,Danny Batth,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Millwall,Casper de Norre,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Millwall,Luke Cundle,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Millwall,Zak Lovelace,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Millwall,Filip Marschall,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Millwall,Yanis Issoufou,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Millwall,George Beaumont,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Millwall,George Evans,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Millwall,Joel Coleman,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Millwall,Alfie Doughty,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Millwall,Jack Howland,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Millwall,Archie Kirby,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Millwall,Derek Mazou-Sacko,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Millwall,Sacha Tsugita Vieira,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Millwall,Tristan Parkes,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Millwall,Regan Anderson,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Millwall,Ra'ees Bangura-Williams,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Millwall,Femi Azeez,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Millwall,Ajay Matthews,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Millwall,Alfie Massey,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Norwich,Vladan Kovačević,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Norwich,Jack Stacey,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Norwich,Harry Darling,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Norwich,Pelle Mattsson,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Norwich,Andre Brooks,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Norwich,Lucien Mahovo,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Norwich,Darlin Yongwa,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Norwich,Ben Chrisene,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Norwich,Ruairi McConville,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Norwich,Jacob Wright,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Norwich,Ante Crnac,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Norwich,Forson Amankwah,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Norwich,Papa Amadou Diallo,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Norwich,Anis Ben Slimane,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Norwich,Mohamed Touré,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Norwich,Mirko Topić,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Norwich,Kenny McLean,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Norwich,Jovon Makama,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Norwich,Paris Maghoma,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Norwich,Sam Field,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Norwich,Bruno Alves,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Norwich,Oscar Schwartau,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Norwich,Mathias Kvistgaarden,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Norwich,Daniel Grimshaw,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Norwich,José Córdoba,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Norwich,Kellen Fisher,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Norwich,Ali Ahmed,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Norwich,Caleb Ansen,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Norwich,Gabriel Forsyth,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Norwich,Vatan Özcan,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Norwich,Elliot Myles,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Norwich,Errol Mundle-Smith,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Norwich,Anthony Musaba,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Norwich,Louie Moulden,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Norwich,Matěj Jurásek,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Norwich,Jakov Medić,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Norwich,Liam Gibbs,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Norwich,Vicente Reyes,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Portsmouth,Nicolas Schmid,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Portsmouth,Benjamin Arthur,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Portsmouth,Connor Ogilvie,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Portsmouth,Regan Poole,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Portsmouth,Conor Shaughnessy,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Portsmouth,Marlon Pack,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Portsmouth,John Swift,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Portsmouth,Colby Bishop,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Portsmouth,Adrian Segečić,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Portsmouth,Abu Kamara,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Portsmouth,Franco Umeh-Chibueze,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Portsmouth,Jayden Meghoma,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Portsmouth,Tyrese Shade,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Portsmouth,Márk Kosznovszky,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Portsmouth,Rocco Robert Shein,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Portsmouth,Thomas Waddingham,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Portsmouth,Keshi Anderson,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Portsmouth,Zak Swanson,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Portsmouth,Josh Murphy,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Portsmouth,Terry Devlin,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Portsmouth,Ryan Kavuma-McQueen,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Portsmouth,Odin Bailey,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Portsmouth,Luke Brooke-Smith,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Portsmouth,Marko Milovanović,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Portsmouth,Ben Killip,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Portsmouth,Daniel Bielica,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Portsmouth,Eoin Kenny,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Portsmouth,Harvey Blair,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Portsmouth,Iyad Mohamed,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Portsmouth,Ebou Adams,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Portsmouth,Ashton Sizer,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Portsmouth,Chinedu Agu,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Portsmouth,Tayo Singerr,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Portsmouth,Nathaniel Chioma,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Portsmouth,Michael Ani,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Portsmouth,Madiodio Dia,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Portsmouth,Josh Knight,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Portsmouth,Hayden Matthews,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Portsmouth,Josef Bursik,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Portsmouth,Luke Le Roux,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Portsmouth,Jacob Farrell,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Preston,Daniel Iversen,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Preston,Pol Valentín,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Preston,Andrija Vukčević,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Preston,Harry Clarke,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Preston,Greg Docherty,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Preston,Liam Lindsay,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Preston,Alfie Devine,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Preston,Ali McCann,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Preston,Jusef Erabi,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Preston,Callum Lang,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Preston,Thierry Small,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Preston,Caleb Wiley,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Preston,Jordan Storey,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Preston,Jordan Thompson,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Preston,Andrew Hughes,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Preston,Stanley Mills,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Preston,Lewis Gibson,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Preston,Liam Gibbs,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Preston,Lee Nicholls,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Preston,Andy Moran,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Preston,Odel Offiah,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Preston,Léo Leroy,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Preston,George Gryba,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Preston,Ed Nolan,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Preston,Nathan Snowball,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Preston,Isaac Irwin,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Preston,Max Wilson,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Preston,Delano Burgzorg,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Preston,Johnny Kenny,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Preston,Cathal O'Sullivan,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Preston,Li-Bau Stowell,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Preston,Brad Potts,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Preston,Milutin Osmajić,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-QPR,Pierce Charles,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-QPR,Kealey Adamson,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-QPR,Jimmy Dunne,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-QPR,Liam Morrison,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-QPR,Ronnie Edwards,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-QPR,Jake Clarke-Salter,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-QPR,Karamoko Dembélé,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-QPR,Ilias Chair,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-QPR,Paul Smyth,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-QPR,Boy Kemper,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-QPR,Calum Ward,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-QPR,Koki Saito,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-QPR,Alfie Lloyd,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-QPR,Rumarn Burrell,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-QPR,Kwame Poku,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-QPR,Glen Kamara,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-QPR,Dennis Cirkin,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-QPR,Harvey Vale,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-QPR,Richard Koné,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-QPR,Isak Alemayehu,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-QPR,Nicolas Madsen,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-QPR,Justin Obikwu,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-QPR,Rayan Kolli,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-QPR,Amadou Mbengue,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-QPR,Matteo Salamon,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-QPR,Leon Scarlett,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-QPR,Jonathan Varane,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-QPR,Tariq Lamptey,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-QPR,Tylon Smith,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-QPR,Phil Sanyaolu,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-QPR,Ziyad Larkeche,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-QPR,Kieran Morgan,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Sheffield United,Michael Cooper,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Sheffield United,Matt Doherty,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Sheffield United,Sam McCallum,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Sheffield United,Oliver Arblaster,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Sheffield United,Japhet Tanganga,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Sheffield United,Joe Rothwell,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Sheffield United,Hamza Choudhury,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Sheffield United,Tom Cannon,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Sheffield United,Jordan Ayew,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Sheffield United,Romelle Donovan,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Sheffield United,Harrison Burrows,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Sheffield United,Liam Kitching,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Sheffield United,Jamie Shackleton,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Sheffield United,Adam Davies,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Sheffield United,Tahith Chong,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Sheffield United,Ben Brereton Díaz,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Sheffield United,Tyrese Campbell,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Sheffield United,Mark McGuinness,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Sheffield United,Ryan Oné,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Sheffield United,Kalvin Phillips,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Sheffield United,Rhys Norrington-Davies,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Sheffield United,Tommy Betts,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Sheffield United,Jamal Baptiste,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Sheffield United,Harry McGlinchey,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Sheffield United,Femi Seriki,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Sheffield United,Lamine Sidibe,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Sheffield United,Sydie Peck,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Sheffield United,Jaïro Riedewald,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Sheffield United,Patrick Bamford,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Sheffield United,Gustavo Hamer,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Sheffield United,Louie Marsh,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Sheffield United,Callum O'Hare,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Sheffield United,Ivo Grbić,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Sheffield United,Nils Zätterström,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Southampton,Daniel Peretz,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Southampton,Mads Roerslev,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Southampton,Ryan Manning,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Southampton,Flynn Downes,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Southampton,Jack Stephens,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Southampton,Zach Abbott,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Southampton,Léo Scienza,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Southampton,Caspar Jander,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Southampton,Cyle Larin,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Southampton,Finn Azaz,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Southampton,Lewis Dobbin,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Southampton,Keven Schlotterbeck,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Southampton,James Bree,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Southampton,Nathan Wood,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Southampton,Tom Fellows,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Southampton,Samuel Edozie,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Southampton,George Long,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Southampton,Cameron Bragg,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Southampton,Kuryu Matsuki,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Southampton,Divin Mubama,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Southampton,Romeo Akachukwu,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Southampton,James Ward-Prowse,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Southampton,Jamie Jones,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Southampton,Aaron Ramsdale,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Southampton,Welington,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Southampton,Joachim Kayi Sanda,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Southampton,Princewill Ehibhatiomhan,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Southampton,Barnaby Williams,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Southampton,Shea Charles,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Southampton,Moses Sesay,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Southampton,Joshua Quarshie,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Southampton,Ben Brereton Díaz,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Southampton,Gavin Bazunu,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Southampton,Taylor Harwood-Bellis,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Southampton,Yukinari Sugawara,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Southampton,Cameron Archer,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Southampton,Damion Downs,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Stoke,Viktor Johansson,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Stoke,Ben Johnson,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Stoke,Aaron Cresswell,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Stoke,Ben Pearson,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Stoke,Luke Graham,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Stoke,Svante Ingelsson,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Stoke,Jack McGlynn,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Stoke,Ethan Galbraith,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Stoke,Róbert Boženík,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Stoke,Bae Jun-Ho,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Stoke,Lamine Cissé,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Stoke,Justin Devenny,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Stoke,Ato Ampah,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Stoke,George Hirst,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Stoke,Ben Wilmot,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Stoke,Eric Bocat,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Stoke,Bosun Lawal,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Stoke,Tomáš Rigo,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Stoke,Sam Gallagher,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Stoke,Luca Bombino,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Stoke,Junior Tchamadeu,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Stoke,Ben Gibson,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Stoke,Josh Griffiths,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Stoke,Djibril Soumaré,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Stoke,Frank Fielding,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Stoke,Maksym Talovierov,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Stoke,Million Manhoef,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Stoke,Freddie Anderson,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Stoke,Laurence Giani,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Stoke,Tyler Martin,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Stoke,Nathan Lowe,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Stoke,Emre Tezgel,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Stoke,Milan Smit,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Stoke,Tatsuki Seko,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Stoke,Sorba Thomas,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Stoke,Gabriel Kelly,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Swansea,Andy Fisher,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Swansea,Josh Key,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Swansea,Jenson Seelt,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Swansea,Jay Fulton,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Swansea,Ben Cabango,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Swansea,Marko Stamenić,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Swansea,Melker Widell,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Swansea,Elijah Just,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Swansea,Žan Vipotnik,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Swansea,Eom Ji-Sung,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Swansea,Jeremy Monga,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Swansea,Josh Tymon,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Swansea,Cameron Burgess,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Swansea,Tom Iorpenda,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Swansea,Gonçalo Franco,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Swansea,Tiago Parente,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Swansea,Lawrence Vigouroux,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Swansea,Stephen Welsh,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Swansea,Filip Lissah,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Swansea,Paul Farman,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Swansea,Joseph Opoku,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Swansea,Ross Stewart,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Swansea,Adam Idah,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Swansea,Ronald,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Swansea,Evan Watts,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Swansea,Thomas Woodward,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Swansea,Stephen Eustáquio,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Swansea,Moussa Yeo,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Swansea,Carter Heywood,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Swansea,Bobby Wales,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Swansea,Leo Walta,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Swansea,Zeidane Inoussa,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Watford,Federico Ravaglia,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Watford,Jeremy Ngakia,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Watford,Soumaïla Coulibaly,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Watford,Kévin Keben,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Watford,Hector Kyprianou,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Watford,Mattie Pollock,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Watford,Othmane Maamma,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Watford,Edoardo Bove,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Watford,Luca Kjerrumgaard,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Watford,Myron Boadu,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Watford,Rocco Vata,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Watford,Kwadwo Baah,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Watford,Krépin Diatta,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Watford,Marc Bola,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Watford,Iker Bravo,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Watford,Michail Antonio,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Watford,Nikoloz Chikovani,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Watford,Mamadou Doumbia,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Watford,Amin Nabizada,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Watford,Martín Payero,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Watford,Omar Traoré,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Watford,Sam Walker,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Watford,Daniel Bachmann,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Watford,Branimir Mlačić,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Watford,Jordan Zemura,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Watford,Edo Kayembe,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Watford,Jack Grieves,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Watford,Stephy Mavididi,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Watford,Travis Akomeah,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Watford,Leo Ramirez-Espain,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Watford,James Clarridge,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Watford,Albert Eames,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Watford,Tomiwa Akinyimika,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Watford,Raphie London,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Watford,Jeremy Petris,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Watford,Egil Selvik,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Watford,Nestory Irankunda,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Watford,Imrân Louza,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Watford,Michael Adu-Poku,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-West Brom,Max O'Leary,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-West Brom,Chris Mepham,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-West Brom,Nathaniel Phillips,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-West Brom,Callum Styles,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-West Brom,George Campbell,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-West Brom,Felix Horn Myhre,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-West Brom,Jayson Molumby,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-West Brom,Barney Stewart,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-West Brom,Mikey Johnston,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-West Brom,Jimmy Jay-Morgan,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-West Brom,Matt Ingram,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-West Brom,Toby Collyer,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-West Brom,Ousmane Diakité,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-West Brom,Brayann Pereira,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-West Brom,Aune Heggebø,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-West Brom,Rabby Nzingoula,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-West Brom,Isaac Price,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-West Brom,Conor Townsend,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-West Brom,Tammer Bany,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-West Brom,Nolan Galves,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-West Brom,Kareem Tunde,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-West Brom,Harry Whitwell,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-West Brom,Joe Wallis,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-West Brom,Alfie Maughan,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-West Brom,Rio Parmar,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-West Brom,Matty Crowther,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-West Brom,Ben Cisse,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-West Brom,Alfie Gilchrist,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-West Brom,Alex Mowatt,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-West Brom,Krystian Bielik,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-West Brom,Alex Williams,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-West Brom,Ollie Bostock,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-West Ham,Mads Hermansen,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-West Ham,Kyle Walker-Peters,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-West Ham,Max Kilman,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-West Ham,Edson Álvarez,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-West Ham,Morato,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-West Ham,Arne Engels,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-West Ham,Joël Piroe,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-West Ham,Manor Solomon,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-West Ham,Valentin Castellanos,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-West Ham,Divine Mukasa,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-West Ham,Konstantinos Mavropanos,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-West Ham,Mohamadou Kanté,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-West Ham,Adama Boiro,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-West Ham,Pablo,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-West Ham,Jarrod Bowen,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-West Ham,Keiber Lamadrid,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-West Ham,Maxwel Cornet,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-West Ham,Alphonse Areola,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-West Ham,Soungoutou Magassa,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-West Ham,Tomáš Souček,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-West Ham,Oliver Scarles,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-West Ham,Joël Veltman,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-West Ham,Edvin Austbø,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-West Ham,Finlay Herrick,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-West Ham,Airidas Golambeckis,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-West Ham,Lewis Orford,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-West Ham,Ezra Mayers,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-West Ham,Joshua Ajala,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-West Ham,George Earthy,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-West Ham,Aaron Wan-Bissaka,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-West Ham,El Hadji Malick Diouf,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-West Ham,James Ward-Prowse,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-West Ham,Jean-Clair Todibo,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-West Ham,Kaelan Casey,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-West Ham,Josh Landers,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Wolves,José Sá,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Wolves,Kieran Trippier,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Wolves,Hugo Bueno,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Wolves,Marshall Munetsi,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Wolves,André,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Wolves,Jordan James,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Wolves,Raúl Jiménez,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Wolves,Adam Armstrong,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Wolves,Bertrand Traoré,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Wolves,Boubacar Traoré,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Wolves,João Virgínia,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Wolves,Sean Neave,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Wolves,Yerson Mosquera,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Wolves,Rafiki Saïd,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Wolves,Tommy Doyle,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Wolves,Rodrigo Gomes,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Wolves,Tawanda Chirewa,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Wolves,Toti Gomes,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Wolves,John Ruddy,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Wolves,Jean-Ricner Bellegarde,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Wolves,Fer López,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Wolves,Enso González,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Wolves,Ghislain Konan,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Wolves,Nasser Djiga,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Wolves,Mateus Mané,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Wolves,Ladislav Krejčí,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Wolves,Jackson Tchatchoua,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Wolves,Jerome Abbey,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Wolves,Saheed Olagunju,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Wolves,Luke Rawlings,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Wolves,Josh Gracey,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Wolves,Tom Edozie,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Wolves,Daniel Bentley,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Wolves,Saša Kalajdžić,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Wolves,David Møller Wolfe,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Wolves,Hwang Hee-Chan,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Wolves,Sam Johnstone,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Wolves,Santiago Bueno,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Wolves,Pedro Lima,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Wrexham,Callum Doyle,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Wrexham,Jacques Ekomié,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Wrexham,Max Cleworth,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Wrexham,Dominic Hyam,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Wrexham,Joe Worrall,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Wrexham,Ben Whiteman,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Wrexham,Josh Windass,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Wrexham,Bailey-Tye Cadamarteri,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Wrexham,Issa Kaboré,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Wrexham,Liberato Cacace,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Wrexham,George Thomason,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Wrexham,George Dobson,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Wrexham,Callum O'Hare,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Wrexham,Ben Sheaf,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Wrexham,Kieffer Moore,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Wrexham,Ollie Rathbone,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Wrexham,Danny Ward,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Wrexham,Anthony Patterson,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Wrexham,Sebastian Revan,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Wrexham,Callum Burton,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Wrexham,Zak Vyner,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Wrexham,Lewis O'Brien,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Wrexham,Sam Smith,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Wrexham,Danny Imray,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Wrexham,Nathan Broadhead,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Wrexham,Aaron James,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Wrexham,Matthew James,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Wrexham,Alex Moore,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Wrexham,Ryan Longman,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Wrexham,Sammy Chesworth,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Wrexham,Ryan Hardie,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Wrexham,Lewis Brunt,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Wrexham,Arthur Okonkwo,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Wrexham,Ryan Barnett,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Wrexham,Conor Coady,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Wrexham,Davis Keillor-Dunn,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Wrexham,Dan Scarr,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Wrexham,Elliot Lee,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Wrexham,Harry Ashfield,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+team,name,position,finishing,creativity,defense,pace,stamina,discipline,goalkeeping,form,fitness,injured,minutes,market_value_eur,tm_id,age
+West Ham,Mads Hermansen,GK,0.4110301292515023,1.0110301292515023,1.311030129251502,1.0310301292515023,1.1110301292515021,1.1610301292515022,1.295552726190129,1.0,1.0,False,0,14666666,400536,26
+West Ham,Alphonse Areola,GK,0.31593103952496193,0.915931039524962,1.2159310395249618,0.935931039524962,1.0159310395249619,1.065931039524962,1.1258793191686836,1.0,1.0,False,0,1833333,120629,33
+West Ham,Finlay Herrick,GK,0.3,0.895,1.195,0.915,0.995,1.0450000000000002,1.09,1.0,1.0,False,0,,848439,20
+West Ham,Konstantinos Mavropanos,DF,0.5770384255292915,1.1270384255292913,1.4235672446762602,1.1270384255292913,1.1470384255292914,1.1470384255292914,0.2,1.0,1.0,False,0,22000000,415912,28
+West Ham,Morato,DF,0.5575948055342842,1.107594805534284,1.389540909684997,1.107594805534284,1.127594805534284,1.127594805534284,0.2,1.0,1.0,False,0,13444444,673492,25
+West Ham,Maximilian Kilman,DF,0.5488318341562637,1.0988318341562637,1.3729557097734613,1.0988318341562637,1.1188318341562637,1.1188318341562637,0.2,1.0,1.0,False,0,12222222,525247,29
+West Ham,Ezra Mayers,DF,0.48028910648935286,1.030289106489353,1.2517559363563675,1.030289106489353,1.050289106489353,1.050289106489353,0.2,1.0,1.0,False,0,2444444,1107726,19
+West Ham,Airidas Golambeckis,DF,0.46893103952496196,1.018931039524962,1.2318793191686834,1.018931039524962,1.038931039524962,1.038931039524962,0.2,1.0,1.0,False,0,1833333,1108668,19
+West Ham,Oliver Scarles,DF,0.5438318341562637,1.0938318341562638,1.3629557097734613,1.0938318341562638,1.1138318341562639,1.1138318341562639,0.2,1.0,1.0,False,0,12222222,922563,20
+West Ham,Adama Boiro,DF,0.49028910648935287,1.0402891064893527,1.2717559363563675,1.0402891064893527,1.0602891064893527,1.0602891064893527,0.2,1.0,1.0,False,0,2444444,710671,24
+West Ham,Kyle Walker-Peters,DF,0.5400218329737131,1.090021832973713,1.357538207703998,1.090021832973713,1.110021832973713,1.110021832973713,0.2,1.0,1.0,False,0,9777777,341051,29
+West Ham,Joël Veltman,DF,0.4411127420646222,0.9911127420646222,1.1824472986130887,0.9911127420646222,1.0111127420646222,1.0111127420646222,0.2,1.0,1.0,False,0,977777,111195,34
+West Ham,Soungoutou Magassa,MF,0.9610301292515023,1.3455527261901288,1.1110301292515021,1.1310301292515021,1.1610301292515022,1.1110301292515021,0.2,1.0,1.0,False,0,14666666,745181,23
+West Ham,Mohamadou Kanté,MF,0.9350218329737131,1.2975382077039979,1.0850218329737131,1.1050218329737131,1.1350218329737132,1.0850218329737131,0.2,1.0,1.0,False,0,9777777,1081995,21
+West Ham,Edson Álvarez,MF,0.9347498377939234,1.2983122161393659,1.0847498377939233,1.1047498377939233,1.1347498377939234,1.0847498377939233,0.2,1.0,1.0,False,0,8555555,401356,29
+West Ham,Tomáš Souček,MF,0.9012974027671421,1.2397704548424986,1.051297402767142,1.071297402767142,1.101297402767142,1.051297402767142,0.2,1.0,1.0,False,0,3666666,283628,31
+West Ham,Arne Engels,MF,0.9900081985809943,1.39626434751674,1.1400081985809942,1.1600081985809942,1.1900081985809943,1.1400081985809942,0.2,1.0,1.0,False,0,30555555,565435,23
+West Ham,Lewis Orford,MF,0.8802891064893529,1.2017559363563675,1.030289106489353,1.050289106489353,1.080289106489353,1.030289106489353,0.2,1.0,1.0,False,0,2444444,845809,20
+West Ham,Divine Mukasa,MF,0.9598401304340528,1.3409702282595923,1.109840130434053,1.129840130434053,1.159840130434053,1.109840130434053,0.2,1.0,1.0,False,0,18333333,1047280,19
+West Ham,Keiber Lamadrid,MF,0.8701210383424114,1.1864618170992198,1.0201210383424113,1.0401210383424113,1.0701210383424113,1.0201210383424113,0.2,1.0,1.0,False,0,1466666,1004203,23
+West Ham,Edvin Austbø,FW,1.3285677908158802,1.1510301292515024,0.7010301292515023,1.1610301292515024,1.1010301292515023,1.0810301292515023,0.2,1.0,1.0,False,0,14666666,980787,21
+West Ham,Manor Solomon,FW,1.3125491241908545,1.145021832973713,0.6950218329737131,1.155021832973713,1.095021832973713,1.075021832973713,0.2,1.0,1.0,False,0,9777777,396638,27
+West Ham,Maxwel Cornet,FW,1.0861416804908732,1.0438407468848325,0.5938407468848325,1.0538407468848325,0.9938407468848325,0.9738407468848325,0.2,1.0,1.0,False,0,855555,234781,30
+West Ham,Taty Castellanos,FW,1.384586457440906,1.1770384255292914,0.7270384255292915,1.1870384255292914,1.1270384255292913,1.1070384255292913,0.2,1.0,1.0,False,0,22000000,522784,28
+West Ham,Pablo,FW,1.3741234414857597,1.172388196215893,0.7223881962158932,1.182388196215893,1.122388196215893,1.102388196215893,0.2,1.0,1.0,False,0,19555555,817665,22
+West Ham,Joël Piroe,FW,1.3230121401460007,1.1496720622871113,0.6996720622871114,1.1596720622871113,1.0996720622871112,1.0796720622871112,0.2,1.0,1.0,False,0,11000000,369962,27
+West Ham,Joshua Ajala,FW,1.0,1.0050000000000001,0.5549999999999999,1.0150000000000001,0.955,0.9349999999999999,0.2,1.0,1.0,False,0,183333,1138200,20
+Wolves,José Sá,GK,0.33609910767190343,0.9360991076719034,1.2360991076719035,0.9560991076719034,1.0360991076719035,1.0860991076719035,1.161173438425831,1.0,1.0,False,0,3055555,249994,33
+Wolves,João Virgínia,GK,0.32893103952496194,0.928931039524962,1.2289310395249617,0.948931039524962,1.0289310395249618,1.0789310395249618,1.1518793191686836,1.0,1.0,False,0,1833333,329813,27
+Wolves,John Ruddy,GK,0.3,0.852,1.152,0.872,0.952,1.002,1.014,1.0,1.0,False,0,0,29712,40
+Wolves,Ladislav Krejci,DF,0.5849611687764643,1.134961168776464,1.4374320453588123,1.134961168776464,1.154961168776464,1.154961168776464,0.2,1.0,1.0,False,0,26888888,345911,27
+Wolves,Nasser Djiga,DF,0.5538318341562637,1.1038318341562636,1.3829557097734613,1.1038318341562636,1.1238318341562636,1.1238318341562636,0.2,1.0,1.0,False,0,12222222,862297,24
+Wolves,Yerson Mosquera,DF,0.5450218329737131,1.095021832973713,1.367538207703998,1.095021832973713,1.115021832973713,1.115021832973713,0.2,1.0,1.0,False,0,9777777,716276,25
+Wolves,Hugo Bueno,DF,0.5610301292515023,1.1110301292515021,1.395552726190129,1.1110301292515021,1.1310301292515021,1.1310301292515021,0.2,1.0,1.0,False,0,14666666,698678,24
+Wolves,Jackson Tchatchoua,DF,0.5538318341562637,1.1038318341562636,1.3829557097734613,1.1038318341562636,1.1238318341562636,1.1238318341562636,0.2,1.0,1.0,False,0,12222222,848509,25
+Wolves,Kieran Trippier,DF,0.44992274324717274,0.9999227432471727,1.1978648006825523,0.9999227432471727,1.0199227432471727,1.0199227432471727,0.2,1.0,1.0,False,0,1222222,95810,36
+Wolves,André,MF,0.9867161828851357,1.3905033200489874,1.1367161828851355,1.1567161828851356,1.1867161828851356,1.1367161828851355,0.2,1.0,1.0,False,0,28111111,800176,25
+Wolves,Boubacar Traoré,MF,0.9123834745517433,1.2604210804655507,1.062383474551743,1.082383474551743,1.1123834745517431,1.062383474551743,0.2,1.0,1.0,False,0,4277777,649020,25
+Wolves,Jean-Ricner Bellegarde,MF,0.9641903207296124,1.3510830612768217,1.1141903207296124,1.1341903207296125,1.1641903207296125,1.1141903207296124,0.2,1.0,1.0,False,0,15888888,450050,28
+Wolves,Jordan James,MF,0.9538318341562636,1.3329557097734612,1.1038318341562636,1.1238318341562636,1.1538318341562637,1.1038318341562636,0.2,1.0,1.0,False,0,12222222,667517,22
+Wolves,Tommy Doyle,MF,0.9397498377939234,1.3083122161393659,1.0897498377939232,1.1097498377939232,1.1397498377939232,1.0897498377939232,0.2,1.0,1.0,False,0,8555555,433183,25
+Wolves,Marshall Munetsi,MF,0.9286637660093222,1.2876615905163138,1.0786637660093221,1.0986637660093221,1.1286637660093222,1.0786637660093221,0.2,1.0,1.0,False,0,7333333,414908,30
+Wolves,Fer López,MF,0.9900081985809943,1.39626434751674,1.1400081985809942,1.1600081985809942,1.1900081985809943,1.1400081985809942,0.2,1.0,1.0,False,0,30555555,1064471,22
+Wolves,Tawanda Chirewa,MF,0.8629227432471728,1.1738648006825523,1.0129227432471726,1.0329227432471726,1.0629227432471726,1.0129227432471726,0.2,1.0,1.0,False,0,1222222,724783,23
+Wolves,Mateus Mané,FW,1.3863614114915555,1.1767161828851358,0.7267161828851357,1.1867161828851358,1.1267161828851358,1.1067161828851357,0.2,1.0,1.0,False,0,28111111,1230661,19
+Wolves,Rafiki Saïd,FW,1.3125491241908545,1.145021832973713,0.6950218329737131,1.155021832973713,1.095021832973713,1.075021832973713,0.2,1.0,1.0,False,0,9777777,780147,26
+Wolves,Enso González,FW,1.1892229922617827,1.0890991076719037,0.6390991076719034,1.0990991076719037,1.0390991076719036,1.0190991076719036,0.2,1.0,1.0,False,0,3055555,1060740,21
+Wolves,Rodrigo Gomes,FW,1.368390293476619,1.1698401304340529,0.7198401304340528,1.179840130434053,1.1198401304340528,1.0998401304340528,0.2,1.0,1.0,False,0,18333333,667121,23
+Wolves,Bertrand Traoré,FW,1.179400489601044,1.0852891064893528,0.6352891064893529,1.0952891064893528,1.0352891064893528,1.0152891064893528,0.2,1.0,1.0,False,0,2444444,131996,31
+Wolves,Tom Edozie,FW,1.0,1.0050000000000001,0.5549999999999999,1.0150000000000001,0.955,0.9349999999999999,0.2,1.0,1.0,False,0,244444,1065227,20
+Wolves,Adam Armstrong,FW,1.260797309556688,1.1214654709140837,0.6714654709140835,1.1314654709140837,1.0714654709140836,1.0514654709140836,0.2,1.0,1.0,False,0,6111111,250426,29
+Wolves,Sean Neave,FW,1.2054191562260697,1.0962974027671422,0.6462974027671421,1.1062974027671422,1.0462974027671421,1.026297402767142,0.2,1.0,1.0,False,0,3666666,1071818,19
+Wolves,Raúl Jiménez,FW,1.1378448389311644,1.065931039524962,0.615931039524962,1.075931039524962,1.0159310395249619,0.9959310395249619,0.2,1.0,1.0,False,0,1833333,206040,35
+Wolves,Nathan Fraser,FW,1.0624480189755205,1.0327546751002314,0.5827546751002313,1.0427546751002315,0.9827546751002313,0.9627546751002313,0.2,1.0,1.0,False,0,733333,863741,21
+Middlesbrough,Radek Vítek,GK,0.4110301292515023,1.0110301292515023,1.311030129251502,1.0310301292515023,1.1110301292515021,1.1610301292515022,1.295552726190129,1.0,1.0,False,0,14666666,622236,23
+Middlesbrough,Sol Brynn,GK,0.38974983779392336,0.9897498377939234,1.2897498377939232,1.0097498377939234,1.0897498377939232,1.1397498377939232,1.258312216139366,1.0,1.0,False,0,8555555,465952,26
+Middlesbrough,Jon McLaughlin,GK,0.3,0.852,1.152,0.872,0.952,1.002,1.014,1.0,1.0,False,0,0,92983,39
+Middlesbrough,Adilson Malanda,DF,0.5671162010361035,1.1171162010361033,1.4062033518131811,1.1171162010361033,1.1371162010361033,1.1371162010361033,0.2,1.0,1.0,False,0,17111111,847772,25
+Middlesbrough,Ashley Phillips,DF,0.5510301292515023,1.1010301292515023,1.375552726190129,1.1010301292515023,1.1210301292515024,1.1210301292515024,0.2,1.0,1.0,False,0,14666666,859951,21
+Middlesbrough,George Edmundson,DF,0.43055638000499263,0.9805563800049927,1.1659736650087371,0.9805563800049927,1.0005563800049926,1.0005563800049926,0.2,1.0,1.0,False,0,611111,385848,29
+Middlesbrough,Luke Ayling,DF,0.4023883118580512,0.9523883118580512,1.1146795457515895,0.9523883118580512,0.9723883118580512,0.9723883118580512,0.2,1.0,1.0,False,0,366666,67420,35
+Middlesbrough,Neto Borges,DF,0.48905207786737337,1.0390520778673733,1.2683411362679033,1.0390520778673733,1.0590520778673733,1.0590520778673733,0.2,1.0,1.0,False,0,2688888,557939,30
+Middlesbrough,Alex Bangura,DF,0.4488407468848325,0.9988407468848325,1.1992213070484568,0.9988407468848325,1.0188407468848324,1.0188407468848324,0.2,1.0,1.0,False,0,855555,435821,27
+Middlesbrough,Callum Brittain,DF,0.5450218329737131,1.095021832973713,1.367538207703998,1.095021832973713,1.115021832973713,1.115021832973713,0.2,1.0,1.0,False,0,9777777,416368,28
+Middlesbrough,Sam Byram,DF,0.4023883118580512,0.9523883118580512,1.1146795457515895,0.9523883118580512,0.9723883118580512,0.9723883118580512,0.2,1.0,1.0,False,0,366666,236953,33
+Middlesbrough,Connor Barron,MF,0.8902891064893529,1.2217559363563675,1.0402891064893527,1.0602891064893527,1.0902891064893527,1.0402891064893527,0.2,1.0,1.0,False,0,2444444,567151,24
+Middlesbrough,Aidan Morris,MF,0.9698401304340528,1.3609702282595924,1.1198401304340528,1.1398401304340529,1.1698401304340529,1.1198401304340528,0.2,1.0,1.0,False,0,18333333,513968,25
+Middlesbrough,Sebastian Berhalter,MF,0.9610301292515023,1.3455527261901288,1.1110301292515021,1.1310301292515021,1.1610301292515022,1.1110301292515021,0.2,1.0,1.0,False,0,14666666,734761,25
+Middlesbrough,Riley McGree,MF,0.9223056990449313,1.2777849733286297,1.0723056990449311,1.0923056990449311,1.1223056990449312,1.0723056990449311,0.2,1.0,1.0,False,0,5500000,428061,28
+Middlesbrough,Law McCabe,MF,0.8049999999999999,1.0699999999999998,0.955,0.975,1.0050000000000001,0.955,0.2,1.0,1.0,False,0,122222,981342,20
+Middlesbrough,Myles Peart-Harris,MF,0.8990991076719034,1.2371734384258308,1.0490991076719034,1.0690991076719034,1.0990991076719034,1.0490991076719034,0.2,1.0,1.0,False,0,3055555,587002,24
+Middlesbrough,Leo Castledine,MF,0.8738726451906522,1.1905271290836412,1.0238726451906524,1.0438726451906524,1.0738726451906524,1.0238726451906524,0.2,1.0,1.0,False,0,2077777,796303,21
+Middlesbrough,Max Arfsten,FW,1.2941039043467228,1.1368239574874324,0.6868239574874323,1.1468239574874324,1.0868239574874323,1.0668239574874323,0.2,1.0,1.0,False,0,7944444,993063,25
+Middlesbrough,Jeremy Sarmiento,FW,1.2509748068959492,1.1176554697315328,0.667655469731533,1.1276554697315329,1.0676554697315328,1.0476554697315328,0.2,1.0,1.0,False,0,4888888,568005,24
+Middlesbrough,Micah Hamilton,FW,1.1638448389311644,1.0789310395249618,0.628931039524962,1.0889310395249618,1.0289310395249618,1.0089310395249618,0.2,1.0,1.0,False,0,1833333,652797,23
+Middlesbrough,Amario Cozier-Duberry,FW,1.348390293476619,1.159840130434053,0.7098401304340528,1.169840130434053,1.109840130434053,1.089840130434053,0.2,1.0,1.0,False,0,18333333,878150,21
+Middlesbrough,Will Lankshear,FW,1.403835769626138,1.1844825642782837,0.7344825642782836,1.1944825642782837,1.1344825642782836,1.1144825642782836,0.2,1.0,1.0,False,0,34222222,879768,21
+Middlesbrough,Tommy Conway,FW,1.3622614523312329,1.1671162010361034,0.7171162010361035,1.1771162010361034,1.1171162010361033,1.0971162010361033,0.2,1.0,1.0,False,0,17111111,801426,24
+Middlesbrough,David Strelec,FW,1.3006871350363276,1.1397498377939232,0.6897498377939234,1.1497498377939233,1.0897498377939232,1.0697498377939232,0.2,1.0,1.0,False,0,8555555,482836,25
+Middlesbrough,Kyle Joseph,FW,1.270797309556688,1.1264654709140836,0.6764654709140835,1.1364654709140836,1.0764654709140835,1.0564654709140835,0.2,1.0,1.0,False,0,6111111,647395,25
+Southampton,Daniel Peretz,GK,0.39502183297371307,0.9950218329737132,1.2950218329737129,1.015021832973713,1.095021832973713,1.145021832973713,1.267538207703998,1.0,1.0,False,0,9777777,468539,26
+Southampton,Aaron Ramsdale,GK,0.37646547091408356,0.9764654709140835,1.2764654709140835,0.9964654709140836,1.0764654709140835,1.1264654709140836,1.2350645740996462,1.0,1.0,False,0,6111111,427568,28
+Southampton,George Long,GK,0.3,0.852,1.152,0.872,0.952,1.002,1.014,1.0,1.0,False,0,122222,151334,33
+Southampton,Jamie Jones,GK,0.3,0.892,1.192,0.912,0.992,1.042,1.084,1.0,1.0,False,0,,57057,37
+Southampton,Nathan Wood,DF,0.5538318341562637,1.1038318341562636,1.3829557097734613,1.1038318341562636,1.1238318341562636,1.1238318341562636,0.2,1.0,1.0,False,0,12222222,503990,24
+Southampton,Zach Abbott,DF,0.507655469731533,1.057655469731533,1.2996470720301827,1.057655469731533,1.077655469731533,1.077655469731533,0.2,1.0,1.0,False,0,4888888,933017,20
+Southampton,Joachim Kayi Sanda,DF,0.4601210383424114,1.0101210383424115,1.2164618170992199,1.0101210383424115,1.0301210383424115,1.0301210383424115,0.2,1.0,1.0,False,0,1466666,986298,20
+Southampton,Welington,DF,0.5062974027671421,1.056297402767142,1.2997704548424986,1.056297402767142,1.076297402767142,1.076297402767142,0.2,1.0,1.0,False,0,3666666,729264,25
+Southampton,Ryan Manning,DF,0.49409910767190346,1.0440991076719035,1.2771734384258309,1.0440991076719035,1.0640991076719035,1.0640991076719035,0.2,1.0,1.0,False,0,3055555,262300,30
+Southampton,Mads Roerslev,DF,0.5123834745517433,1.062383474551743,1.3104210804655507,1.062383474551743,1.082383474551743,1.082383474551743,0.2,1.0,1.0,False,0,4277777,391005,27
+Southampton,James Bree,DF,0.4940520778673734,1.0440520778673732,1.2783411362679034,1.0440520778673732,1.0640520778673732,1.0640520778673732,0.2,1.0,1.0,False,0,2688888,324223,28
+Southampton,Flynn Downes,MF,0.9538318341562636,1.3329557097734612,1.1038318341562636,1.1238318341562636,1.1538318341562637,1.1038318341562636,0.2,1.0,1.0,False,0,12222222,506189,27
+Southampton,Barnaby Williams,MF,0.8049999999999999,1.0699999999999998,0.955,0.975,1.0050000000000001,0.955,0.2,1.0,1.0,False,0,244444,1108782,20
+Southampton,Cameron Bragg,MF,0.8990991076719034,1.2371734384258308,1.0490991076719034,1.0690991076719034,1.0990991076719034,1.0490991076719034,0.2,1.0,1.0,False,0,3055555,866656,22
+Southampton,James Ward-Prowse,MF,0.8852891064893529,1.2117559363563675,1.0352891064893528,1.0552891064893528,1.0852891064893528,1.0352891064893528,0.2,1.0,1.0,False,0,2444444,181579,32
+Southampton,Tom Fellows,MF,0.9397498377939234,1.3083122161393659,1.0897498377939232,1.1097498377939232,1.1397498377939232,1.0897498377939232,0.2,1.0,1.0,False,0,8555555,626319,23
+Southampton,Finn Azaz,MF,0.9849611687764642,1.3874320453588123,1.134961168776464,1.154961168776464,1.1849611687764643,1.134961168776464,0.2,1.0,1.0,False,0,26888888,480723,26
+Southampton,Kuryu Matsuki,MF,0.9336637660093222,1.2976615905163138,1.083663766009322,1.103663766009322,1.133663766009322,1.083663766009322,0.2,1.0,1.0,False,0,7333333,902021,23
+Southampton,Romeo Akachukwu,MF,0.8049999999999999,1.0699999999999998,0.955,0.975,1.0050000000000001,0.955,0.2,1.0,1.0,False,0,183333,990836,20
+Southampton,Léo Scienza,FW,1.3622614523312329,1.1671162010361034,0.7171162010361035,1.1771162010361034,1.1171162010361033,1.0971162010361033,0.2,1.0,1.0,False,0,17111111,804219,28
+Southampton,Lewis Dobbin,FW,1.3323716268515933,1.1538318341562637,0.7038318341562636,1.1638318341562637,1.1038318341562636,1.0838318341562636,0.2,1.0,1.0,False,0,12222222,627248,23
+Southampton,Samuel Edozie,FW,1.2509748068959492,1.1176554697315328,0.667655469731533,1.1276554697315329,1.0676554697315328,1.0476554697315328,0.2,1.0,1.0,False,0,4888888,680806,23
+Southampton,Divin Mubama,FW,1.286993473520975,1.133663766009322,0.6836637660093222,1.143663766009322,1.083663766009322,1.063663766009322,0.2,1.0,1.0,False,0,7333333,670848,22
+Southampton,Princewill Ehibhatiomhan,FW,1.0,1.0050000000000001,0.5549999999999999,1.0150000000000001,0.955,0.9349999999999999,0.2,1.0,1.0,False,0,183333,930568,21
+Burnley,Max Weiß,GK,0.36765546973153296,0.967655469731533,1.2676554697315328,0.9876554697315331,1.0676554697315328,1.1176554697315328,1.2196470720301829,1.0,1.0,False,0,4888888,829299,22
+Burnley,Grégoire Coudert,GK,0.35629740276714206,0.9562974027671421,1.2562974027671419,0.9762974027671422,1.056297402767142,1.106297402767142,1.1997704548424988,1.0,1.0,False,0,3666666,525155,27
+Burnley,Ben Amos,GK,0.3,0.852,1.152,0.872,0.952,1.002,1.014,1.0,1.0,False,0,0,73472,36
+Burnley,Max Alleyne,DF,0.5350218329737131,1.0850218329737131,1.347538207703998,1.0850218329737131,1.1050218329737131,1.1050218329737131,0.2,1.0,1.0,False,0,9777777,843595,21
+Burnley,Anel Ahmedhodzic,DF,0.5336637660093222,1.083663766009322,1.3476615905163138,1.083663766009322,1.103663766009322,1.103663766009322,0.2,1.0,1.0,False,0,7333333,377468,27
+Burnley,Igor Julio,DF,0.5223056990449313,1.0723056990449311,1.3277849733286298,1.0723056990449311,1.0923056990449311,1.0923056990449311,0.2,1.0,1.0,False,0,5500000,380350,28
+Burnley,Hjalmar Ekdal,DF,0.517655469731533,1.0676554697315328,1.3196470720301827,1.0676554697315328,1.0876554697315328,1.0876554697315328,0.2,1.0,1.0,False,0,4888888,392179,28
+Burnley,Jordan Beyer,DF,0.46292274324717275,1.0129227432471726,1.2238648006825523,1.0129227432471726,1.0329227432471726,1.0329227432471726,0.2,1.0,1.0,False,0,1222222,403898,26
+Burnley,Lucas Pires,DF,0.517655469731533,1.0676554697315328,1.3196470720301827,1.0676554697315328,1.0876554697315328,1.0876554697315328,0.2,1.0,1.0,False,0,4888888,927768,25
+Burnley,Oliver Sonne,DF,0.517655469731533,1.0676554697315328,1.3196470720301827,1.0676554697315328,1.0876554697315328,1.0876554697315328,0.2,1.0,1.0,False,0,4888888,541628,26
+Burnley,Kyle Walker,DF,0.44992274324717274,0.9999227432471727,1.1978648006825523,0.9999227432471727,1.0199227432471727,1.0199227432471727,0.2,1.0,1.0,False,0,1222222,95424,36
+Burnley,Connor Roberts,DF,0.45792274324717275,1.0079227432471727,1.2138648006825523,1.0079227432471727,1.0279227432471727,1.0279227432471727,0.2,1.0,1.0,False,0,1222222,214666,31
+Burnley,Shurandy Sambo,DF,0.46292274324717275,1.0129227432471726,1.2238648006825523,1.0129227432471726,1.0329227432471726,1.0329227432471726,0.2,1.0,1.0,False,0,1222222,412937,25
+Burnley,Ugo Raghouber,MF,0.9264654709140835,1.285064574099646,1.0764654709140835,1.0964654709140835,1.1264654709140836,1.0764654709140835,0.2,1.0,1.0,False,0,6111111,707230,23
+Burnley,Reo Hatate,MF,0.9286637660093222,1.2876615905163138,1.0786637660093221,1.0986637660093221,1.1286637660093222,1.0786637660093221,0.2,1.0,1.0,False,0,7333333,496656,29
+Burnley,Josh Laurent,MF,0.8651210383424114,1.1764618170992198,1.0151210383424114,1.0351210383424114,1.0651210383424115,1.0151210383424114,0.2,1.0,1.0,False,0,1466666,314241,31
+Burnley,Aaron Ramsey,MF,0.9264654709140835,1.285064574099646,1.0764654709140835,1.0964654709140835,1.1264654709140836,1.0764654709140835,0.2,1.0,1.0,False,0,6111111,646658,23
+Burnley,Mike Tresor,MF,0.878931039524962,1.2018793191686834,1.0289310395249618,1.0489310395249618,1.0789310395249618,1.0289310395249618,0.2,1.0,1.0,False,0,1833333,381963,27
+Burnley,Largie Ramazani,FW,1.3230121401460007,1.1496720622871113,0.6996720622871114,1.1596720622871113,1.0996720622871112,1.0796720622871112,0.2,1.0,1.0,False,0,11000000,518644,25
+Burnley,Lluc Castell,FW,1.1549634516789675,1.0738726451906524,0.6238726451906522,1.0838726451906524,1.0238726451906524,1.0038726451906523,0.2,1.0,1.0,False,0,2077777,1101356,20
+Burnley,Jaydon Banel,FW,1.1278261723061387,1.0629227432471726,0.6129227432471728,1.0729227432471726,1.0129227432471726,0.9929227432471728,0.2,1.0,1.0,False,0,1222222,706889,22
+Burnley,Marcus Edwards,FW,1.2614378228510954,1.1223056990449312,0.6723056990449313,1.1323056990449312,1.0723056990449311,1.052305699044931,0.2,1.0,1.0,False,0,5500000,314367,28
+Burnley,Enock Agyei,FW,1.0624480189755205,1.0327546751002314,0.5827546751002313,1.0427546751002315,0.9827546751002313,0.9627546751002313,0.2,1.0,1.0,False,0,733333,724041,21
+Burnley,Zeki Amdouni,FW,1.3006871350363276,1.1397498377939232,0.6897498377939234,1.1497498377939233,1.0897498377939232,1.0697498377939232,0.2,1.0,1.0,False,0,8555555,548729,26
+Burnley,Andréas Hountondji,FW,1.2254191562260697,1.106297402767142,0.6562974027671421,1.116297402767142,1.056297402767142,1.0362974027671419,0.2,1.0,1.0,False,0,3666666,704155,24
+Burnley,Jamie Vardy,FW,1.0762705216362591,1.0385646762827818,0.5885646762827819,1.0485646762827818,0.9885646762827819,0.9685646762827819,0.2,1.0,1.0,False,0,916666,197838,39
+Burnley,Michael Obafemi,FW,1.0662518550112334,1.0355563800049925,0.5855563800049927,1.0455563800049925,0.9855563800049927,0.9655563800049927,0.2,1.0,1.0,False,0,611111,444208,26
+Burnley,Ashley Barnes,FW,0.994,1.002,0.5519999999999999,1.012,0.952,0.9319999999999999,0.2,1.0,1.0,False,0,122222,63200,37
+Stoke,Josh Griffiths,GK,0.3,0.8988407468848325,1.1988407468848323,0.9188407468848325,0.9988407468848325,1.0488407468848324,1.0992213070484569,1.0,1.0,False,0,855555,565979,25
+Stoke,Frank Fielding,GK,0.3,0.852,1.152,0.872,0.952,1.002,1.014,1.0,1.0,False,0,0,57070,38
+Stoke,Ben Wilmot,DF,0.5336637660093222,1.083663766009322,1.3476615905163138,1.083663766009322,1.103663766009322,1.103663766009322,0.2,1.0,1.0,False,0,7333333,467599,27
+Stoke,Luke Graham,DF,0.5302284422921041,1.0802284422921038,1.341649774011182,1.0802284422921038,1.1002284422921038,1.1002284422921038,0.2,1.0,1.0,False,0,6722222,1001839,22
+Stoke,Bosun Lawal,DF,0.5062974027671421,1.056297402767142,1.2997704548424986,1.056297402767142,1.076297402767142,1.076297402767142,0.2,1.0,1.0,False,0,3666666,724540,23
+Stoke,Maksym Taloverov,DF,0.49028910648935287,1.0402891064893527,1.2717559363563675,1.0402891064893527,1.0602891064893527,1.0602891064893527,0.2,1.0,1.0,False,0,2444444,668557,26
+Stoke,Ben Gibson,DF,0.40847438364265237,0.9584743836426524,1.1253301713746415,0.9584743836426524,0.9784743836426524,0.9784743836426524,0.2,1.0,1.0,False,0,427777,128904,33
+Stoke,Freddie Anderson,DF,0.405,0.955,1.1199999999999999,0.955,0.975,0.975,0.2,1.0,1.0,False,0,122222,1169857,20
+Stoke,Luca Bombino,DF,0.507655469731533,1.057655469731533,1.2996470720301827,1.057655469731533,1.077655469731533,1.077655469731533,0.2,1.0,1.0,False,0,4888888,1137865,20
+Stoke,Eric-Junior Bocat,DF,0.5035734733691927,1.0535734733691926,1.2950035783960872,1.0535734733691926,1.0735734733691926,1.0735734733691926,0.2,1.0,1.0,False,0,3422222,740529,27
+Stoke,Aaron Cresswell,DF,0.402,0.952,1.1139999999999999,0.952,0.972,0.972,0.2,1.0,1.0,False,0,244444,92571,36
+Stoke,Ben Johnson,DF,0.5336637660093222,1.083663766009322,1.3476615905163138,1.083663766009322,1.103663766009322,1.103663766009322,0.2,1.0,1.0,False,0,7333333,468002,26
+Stoke,Djibril Soumaré,MF,0.917655469731533,1.2696470720301827,1.0676554697315328,1.0876554697315328,1.1176554697315328,1.0676554697315328,0.2,1.0,1.0,False,0,4888888,1041532,23
+Stoke,Ben Pearson,MF,0.8305563800049927,1.115973665008737,0.9805563800049927,1.0005563800049926,1.0305563800049926,0.9805563800049927,0.2,1.0,1.0,False,0,611111,183302,31
+Stoke,Ethan Galbraith,MF,0.9723881962158932,1.3654293433778129,1.122388196215893,1.142388196215893,1.172388196215893,1.122388196215893,0.2,1.0,1.0,False,0,19555555,433991,25
+Stoke,Jack McGlynn,MF,0.9538318341562636,1.3329557097734612,1.1038318341562636,1.1238318341562636,1.1538318341562637,1.1038318341562636,0.2,1.0,1.0,False,0,12222222,724547,23
+Stoke,Tomas Rigo,MF,0.9123834745517433,1.2604210804655507,1.062383474551743,1.082383474551743,1.1123834745517431,1.062383474551743,0.2,1.0,1.0,False,0,4277777,728679,24
+Stoke,Svante Ingelsson,MF,0.8541127420646222,1.1584472986130887,1.004112742064622,1.024112742064622,1.0541127420646221,1.004112742064622,0.2,1.0,1.0,False,0,977777,321079,28
+Stoke,Justin Devenny,MF,0.9671162010361035,1.3562033518131809,1.1171162010361033,1.1371162010361033,1.1671162010361034,1.1171162010361033,0.2,1.0,1.0,False,0,17111111,747009,23
+Stoke,Million Manhoef,FW,1.286993473520975,1.133663766009322,0.6836637660093222,1.143663766009322,1.083663766009322,1.063663766009322,0.2,1.0,1.0,False,0,7333333,564449,24
+Stoke,Lamine Cissé,FW,1.2254191562260697,1.106297402767142,0.6562974027671421,1.116297402767142,1.056297402767142,1.0362974027671419,0.2,1.0,1.0,False,0,3666666,627362,23
+Stoke,Ato Ampah,FW,1.169400489601044,1.080289106489353,0.6302891064893529,1.090289106489353,1.030289106489353,1.0102891064893529,0.2,1.0,1.0,False,0,2444444,1016556,20
+Stoke,George Hirst,FW,1.3006871350363276,1.1397498377939232,0.6897498377939234,1.1497498377939233,1.0897498377939232,1.0697498377939232,0.2,1.0,1.0,False,0,8555555,420808,27
+Stoke,Róbert Boženík,FW,1.2092229922617828,1.0990991076719034,0.6490991076719034,1.1090991076719035,1.0490991076719034,1.0290991076719034,0.2,1.0,1.0,False,0,3055555,454576,27
+Stoke,Sam Gallagher,FW,1.0861416804908732,1.0438407468848325,0.5938407468848325,1.0538407468848325,0.9938407468848325,0.9738407468848325,0.2,1.0,1.0,False,0,855555,227183,31
+Birmingham,James Beadle,GK,0.39502183297371307,0.9950218329737132,1.2950218329737129,1.015021832973713,1.095021832973713,1.145021832973713,1.267538207703998,1.0,1.0,False,0,9777777,670860,22
+Birmingham,Ryan Allsop,GK,0.3,0.8637463788224421,1.163746378822442,0.8837463788224421,0.9637463788224421,1.0137463788224421,1.0345561629392737,1.0,1.0,False,0,488888,111073,34
+Birmingham,Bradley Mayo,GK,0.3,0.865,1.1649999999999998,0.885,0.965,1.015,1.04,1.0,1.0,False,0,0,927953,22
+Birmingham,Phil Neumann,DF,0.512655469731533,1.062655469731533,1.3096470720301827,1.062655469731533,1.082655469731533,1.082655469731533,0.2,1.0,1.0,False,0,4888888,265176,29
+Birmingham,Dael Fry,DF,0.48528910648935286,1.0352891064893528,1.2617559363563675,1.0352891064893528,1.0552891064893528,1.0552891064893528,0.2,1.0,1.0,False,0,2444444,314140,29
+Birmingham,Alex Cochrane,DF,0.517655469731533,1.0676554697315328,1.3196470720301827,1.0676554697315328,1.0876554697315328,1.0876554697315328,0.2,1.0,1.0,False,0,4888888,392773,26
+Birmingham,Kristoffer Lund,DF,0.517655469731533,1.0676554697315328,1.3196470720301827,1.0676554697315328,1.0876554697315328,1.0876554697315328,0.2,1.0,1.0,False,0,4888888,623773,24
+Birmingham,Bright Osayi-Samuel,DF,0.517655469731533,1.0676554697315328,1.3196470720301827,1.0676554697315328,1.0876554697315328,1.0876554697315328,0.2,1.0,1.0,False,0,4888888,358948,28
+Birmingham,Ethan Laird,DF,0.49909910767190346,1.0490991076719034,1.2871734384258309,1.0490991076719034,1.0690991076719034,1.0690991076719034,0.2,1.0,1.0,False,0,3055555,531679,25
+Birmingham,Tomoki Iwata,MF,0.8890520778673733,1.2183411362679033,1.0390520778673733,1.0590520778673733,1.0890520778673733,1.0390520778673733,0.2,1.0,1.0,False,0,2688888,356236,29
+Birmingham,Jhon Solís,MF,0.9610301292515023,1.3455527261901288,1.1110301292515021,1.1310301292515021,1.1610301292515022,1.1110301292515021,0.2,1.0,1.0,False,0,14666666,742521,22
+Birmingham,Seung-ho Paik,MF,0.8788726451906522,1.2005271290836412,1.0288726451906522,1.0488726451906523,1.0788726451906523,1.0288726451906522,0.2,1.0,1.0,False,0,2077777,282689,29
+Birmingham,Liam Millar,FW,1.286993473520975,1.133663766009322,0.6836637660093222,1.143663766009322,1.083663766009322,1.063663766009322,0.2,1.0,1.0,False,0,7333333,487417,27
+Birmingham,Demarai Gray,FW,1.1992229922617827,1.0940991076719035,0.6440991076719034,1.1040991076719036,1.0440991076719035,1.0240991076719035,0.2,1.0,1.0,False,0,3055555,292417,30
+Birmingham,Carlos Vicente,FW,1.3006871350363276,1.1397498377939232,0.6897498377939234,1.1497498377939233,1.0897498377939232,1.0697498377939232,0.2,1.0,1.0,False,0,8555555,540536,27
+Birmingham,Patrick Roberts,FW,1.2291128177414223,1.1073834745517432,0.6573834745517433,1.1173834745517432,1.0573834745517432,1.0373834745517432,0.2,1.0,1.0,False,0,4277777,225452,29
+Birmingham,Scott Wright,FW,1.0108737016806153,1.0103883118580512,0.5603883118580512,1.0203883118580512,0.9603883118580512,0.9403883118580512,0.2,1.0,1.0,False,0,366666,276914,29
+Birmingham,Jay Stansfield,FW,1.3741234414857597,1.172388196215893,0.7223881962158932,1.182388196215893,1.122388196215893,1.102388196215893,0.2,1.0,1.0,False,0,19555555,696346,24
+Birmingham,August Priske,FW,1.3485677908158802,1.1610301292515022,0.7110301292515023,1.1710301292515022,1.1110301292515021,1.0910301292515021,0.2,1.0,1.0,False,0,14666666,664808,22
+Birmingham,Luis Vázquez,FW,1.2092229922617828,1.0990991076719034,0.6490991076719034,1.1090991076719035,1.0490991076719034,1.0290991076719034,0.2,1.0,1.0,False,0,3055555,844516,25
+Birmingham,Marvin Ducksch,FW,1.1178261723061387,1.0579227432471727,0.6079227432471728,1.0679227432471727,1.0079227432471727,0.9879227432471728,0.2,1.0,1.0,False,0,1222222,125103,32
+Sheffield United,Michael Cooper,GK,0.40383183415626367,1.0038318341562635,1.3038318341562636,1.0238318341562636,1.1038318341562636,1.1538318341562637,1.2829557097734614,1.0,1.0,False,0,12222222,533078,27
+Sheffield United,Adam Davies,GK,0.3,0.852,1.152,0.872,0.952,1.002,1.014,1.0,1.0,False,0,183333,121254,34
+Sheffield United,Liam Kitching,DF,0.5671162010361035,1.1171162010361033,1.4062033518131811,1.1171162010361033,1.1371162010361033,1.1371162010361033,0.2,1.0,1.0,False,0,17111111,534701,27
+Sheffield United,Mark McGuinness,DF,0.5397498377939234,1.0897498377939232,1.358312216139366,1.0897498377939232,1.1097498377939232,1.1097498377939232,0.2,1.0,1.0,False,0,8555555,561454,25
+Sheffield United,Jamal Baptiste,DF,0.4267463788224421,0.9767463788224421,1.1605561629392736,0.9767463788224421,0.9967463788224421,0.9967463788224421,0.2,1.0,1.0,False,0,488888,610706,23
+Sheffield United,Harrison Burrows,DF,0.5538318341562637,1.1038318341562636,1.3829557097734613,1.1038318341562636,1.1238318341562636,1.1238318341562636,0.2,1.0,1.0,False,0,12222222,533980,24
+Sheffield United,Sam McCallum,DF,0.5062974027671421,1.056297402767142,1.2997704548424986,1.056297402767142,1.076297402767142,1.076297402767142,0.2,1.0,1.0,False,0,3666666,618901,26
+Sheffield United,Rhys Norrington-Davies,DF,0.49028910648935287,1.0402891064893527,1.2717559363563675,1.0402891064893527,1.0602891064893527,1.0602891064893527,0.2,1.0,1.0,False,0,2444444,543164,27
+Sheffield United,Matt Doherty,DF,0.43856467628278184,0.9885646762827819,1.1779881834948682,0.9885646762827819,1.0085646762827818,1.0085646762827818,0.2,1.0,1.0,False,0,916666,171679,34
+Sheffield United,Hamza Choudhury,MF,0.912655469731533,1.2596470720301827,1.062655469731533,1.082655469731533,1.112655469731533,1.062655469731533,0.2,1.0,1.0,False,0,4888888,341501,29
+Sheffield United,Kalvin Phillips,MF,0.873931039524962,1.1918793191686834,1.023931039524962,1.043931039524962,1.073931039524962,1.023931039524962,0.2,1.0,1.0,False,0,1833333,351749,31
+Sheffield United,Jaïro Riedewald,MF,0.873931039524962,1.1918793191686834,1.023931039524962,1.043931039524962,1.073931039524962,1.023931039524962,0.2,1.0,1.0,False,0,1833333,241481,30
+Sheffield United,Sydie Peck,MF,0.9770384255292915,1.37356724467626,1.1270384255292913,1.1470384255292914,1.1770384255292914,1.1270384255292913,0.2,1.0,1.0,False,0,22000000,745851,22
+Sheffield United,Oliver Arblaster,MF,0.8902891064893529,1.2217559363563675,1.0402891064893527,1.0602891064893527,1.0902891064893527,1.0402891064893527,0.2,1.0,1.0,False,0,2444444,874066,22
+Sheffield United,Joe Rothwell,MF,0.8305563800049927,1.115973665008737,0.9805563800049927,1.0005563800049926,1.0305563800049926,0.9805563800049927,0.2,1.0,1.0,False,0,611111,183293,31
+Sheffield United,Tahith Chong,MF,0.9123834745517433,1.2604210804655507,1.062383474551743,1.082383474551743,1.1123834745517431,1.062383474551743,0.2,1.0,1.0,False,0,4277777,344830,27
+Sheffield United,Romelle Donovan,FW,1.250797309556688,1.1164654709140838,0.6664654709140835,1.1264654709140838,1.0664654709140837,1.0464654709140837,0.2,1.0,1.0,False,0,6111111,1091562,20
+Sheffield United,Tom Cannon,FW,1.3006871350363276,1.1397498377939232,0.6897498377939234,1.1497498377939233,1.0897498377939232,1.0697498377939232,0.2,1.0,1.0,False,0,8555555,669366,23
+Sheffield United,Tyrese Campbell,FW,1.270797309556688,1.1264654709140836,0.6764654709140835,1.1364654709140836,1.0764654709140835,1.0564654709140835,0.2,1.0,1.0,False,0,6111111,382554,26
+Sheffield United,Ben Brereton Díaz,FW,1.2614378228510954,1.1223056990449312,0.6723056990449313,1.1323056990449312,1.0723056990449311,1.052305699044931,0.2,1.0,1.0,False,0,5500000,426192,27
+Sheffield United,Ryan Oné,FW,1.0984666856005463,1.0487629713780207,0.5987629713780205,1.0587629713780207,0.9987629713780205,0.9787629713780205,0.2,1.0,1.0,False,0,1100000,1031293,20
+Sheffield United,Patrick Bamford,FW,1.0820036696454,1.0411127420646222,0.5911127420646222,1.0511127420646222,0.9911127420646222,0.9711127420646222,0.2,1.0,1.0,False,0,977777,183334,33
+Sheffield United,Jordan Ayew,FW,1.0204293523504948,1.0137463788224421,0.563746378822442,1.0237463788224421,0.9637463788224421,0.9437463788224421,0.2,1.0,1.0,False,0,488888,108354,35
+Swansea,Lawrence Vigouroux,GK,0.3,0.8858407468848325,1.1858407468848324,0.9058407468848325,0.9858407468848325,1.0358407468848325,1.0732213070484569,1.0,1.0,False,0,855555,243591,33
+Swansea,Andy Fisher,GK,0.3,0.8855563800049927,1.1855563800049924,0.9055563800049927,0.9855563800049927,1.0355563800049925,1.0759736650087373,1.0,1.0,False,0,611111,359199,28
+Swansea,Paul Farman,GK,0.3,0.852,1.152,0.872,0.952,1.002,1.014,1.0,1.0,False,0,0,97930,37
+Swansea,Jenson Seelt,DF,0.5223056990449313,1.0723056990449311,1.3277849733286298,1.0723056990449311,1.0923056990449311,1.0923056990449311,0.2,1.0,1.0,False,0,5500000,617755,23
+Swansea,Stephen Welsh,DF,0.49909910767190346,1.0490991076719034,1.2871734384258309,1.0490991076719034,1.0690991076719034,1.0690991076719034,0.2,1.0,1.0,False,0,3055555,403568,26
+Swansea,Josh Tymon,DF,0.5538318341562637,1.1038318341562636,1.3829557097734613,1.1038318341562636,1.1238318341562636,1.1238318341562636,0.2,1.0,1.0,False,0,12222222,419929,27
+Swansea,Tiago Parente,DF,0.42555638000499263,0.9755563800049927,1.155973665008737,0.9755563800049927,0.9955563800049926,0.9955563800049926,0.2,1.0,1.0,False,0,611111,1093811,20
+Swansea,Filip Lissah,DF,0.47893103952496197,1.0289310395249618,1.2518793191686834,1.0289310395249618,1.0489310395249618,1.0489310395249618,0.2,1.0,1.0,False,0,1833333,863734,22
+Swansea,Marko Stamenić,MF,0.9123834745517433,1.2604210804655507,1.062383474551743,1.082383474551743,1.1123834745517431,1.062383474551743,0.2,1.0,1.0,False,0,4277777,617018,24
+Swansea,Stephen Eustaquio,MF,0.9173056990449313,1.2677849733286297,1.0673056990449312,1.0873056990449312,1.1173056990449313,1.0673056990449312,0.2,1.0,1.0,False,0,5500000,512913,29
+Swansea,Gonçalo Franco,MF,0.9123834745517433,1.2604210804655507,1.062383474551743,1.082383474551743,1.1123834745517431,1.062383474551743,0.2,1.0,1.0,False,0,4277777,674798,26
+Swansea,Melker Widell,MF,0.8940520778673733,1.2283411362679033,1.0440520778673732,1.0640520778673732,1.0940520778673732,1.0440520778673732,0.2,1.0,1.0,False,0,2688888,579295,24
+Swansea,Tom Iorpenda,MF,0.8441127420646222,1.1384472986130887,0.9941127420646222,1.0141127420646223,1.0441127420646223,0.9941127420646222,0.2,1.0,1.0,False,0,977777,969372,21
+Swansea,Jay Fulton,MF,0.8263966081358404,1.1086940642377205,0.9763966081358404,0.9963966081358404,1.0263966081358404,0.9763966081358404,0.2,1.0,1.0,False,0,550000,171260,32
+Swansea,Elijah Just,MF,0.9336637660093222,1.2976615905163138,1.083663766009322,1.103663766009322,1.133663766009322,1.083663766009322,0.2,1.0,1.0,False,0,7333333,485672,26
+Swansea,Ben Lloyd,MF,0.8049999999999999,1.0699999999999998,0.955,0.975,1.0050000000000001,0.955,0.2,1.0,1.0,False,0,122222,732109,21
+Swansea,Jeremy Monga,FW,1.335678221641628,1.1541903207296127,0.7041903207296124,1.1641903207296127,1.1041903207296127,1.0841903207296126,0.2,1.0,1.0,False,0,15888888,1245948,17
+Swansea,Joseph Opoku,FW,1.3123716268515933,1.1438318341562639,0.6938318341562636,1.153831834156264,1.0938318341562638,1.0738318341562638,0.2,1.0,1.0,False,0,12222222,1310437,21
+Swansea,Moussa Yeo,FW,1.286993473520975,1.133663766009322,0.6836637660093222,1.143663766009322,1.083663766009322,1.063663766009322,0.2,1.0,1.0,False,0,7333333,1041861,22
+Swansea,Ronald,FW,1.2254191562260697,1.106297402767142,0.6562974027671421,1.116297402767142,1.056297402767142,1.0362974027671419,0.2,1.0,1.0,False,0,3666666,862554,25
+Swansea,Žan Vipotnik,FW,1.3741234414857597,1.172388196215893,0.7223881962158932,1.182388196215893,1.122388196215893,1.102388196215893,0.2,1.0,1.0,False,0,19555555,506942,24
+Swansea,Adam Idah,FW,1.3006871350363276,1.1397498377939232,0.6897498377939234,1.1497498377939233,1.0897498377939232,1.0697498377939232,0.2,1.0,1.0,False,0,8555555,434223,25
+Swansea,Ross Stewart,FW,1.1700410028954515,1.0811293346202007,0.6311293346202006,1.0911293346202007,1.0311293346202006,1.0111293346202006,0.2,1.0,1.0,False,0,2200000,447995,30
+Norwich,Vladan Kovacevic,GK,0.34405207786737335,0.9440520778673733,1.2440520778673732,0.9640520778673733,1.0440520778673732,1.0940520778673732,1.1783411362679035,1.0,1.0,False,0,2688888,429070,28
+Norwich,Daniel Grimshaw,GK,0.3,0.8767463788224421,1.176746378822442,0.8967463788224421,0.9767463788224421,1.026746378822442,1.0605561629392737,1.0,1.0,False,0,488888,339253,28
+Norwich,José Córdoba,DF,0.5302284422921041,1.0802284422921038,1.341649774011182,1.0802284422921038,1.1002284422921038,1.1002284422921038,0.2,1.0,1.0,False,0,6722222,698415,25
+Norwich,Ruairi McConville,DF,0.507655469731533,1.057655469731533,1.2996470720301827,1.057655469731533,1.077655469731533,1.077655469731533,0.2,1.0,1.0,False,0,4888888,701021,21
+Norwich,Harry Darling,DF,0.5123834745517433,1.062383474551743,1.3104210804655507,1.062383474551743,1.082383474551743,1.082383474551743,0.2,1.0,1.0,False,0,4277777,475554,27
+Norwich,Bruno Alves,DF,0.405,0.955,1.1199999999999999,0.955,0.975,0.975,0.2,1.0,1.0,False,0,305555,1083247,21
+Norwich,Darlin Yongwa,DF,0.517655469731533,1.0676554697315328,1.3196470720301827,1.0676554697315328,1.0876554697315328,1.0876554697315328,0.2,1.0,1.0,False,0,4888888,717118,26
+Norwich,Ben Chrisene,DF,0.5123834745517433,1.062383474551743,1.3104210804655507,1.062383474551743,1.082383474551743,1.082383474551743,0.2,1.0,1.0,False,0,4277777,670846,22
+Norwich,Lucien Mahovo,DF,0.4167463788224421,0.9667463788224421,1.1405561629392735,0.9667463788224421,0.9867463788224421,0.9867463788224421,0.2,1.0,1.0,False,0,488888,1052890,21
+Norwich,Kellen Fisher,DF,0.5062974027671421,1.056297402767142,1.2997704548424986,1.056297402767142,1.076297402767142,1.076297402767142,0.2,1.0,1.0,False,0,3666666,855298,22
+Norwich,Jack Stacey,DF,0.47393103952496196,1.023931039524962,1.2418793191686834,1.023931039524962,1.043931039524962,1.043931039524962,0.2,1.0,1.0,False,0,1833333,249356,30
+Norwich,Jacob Wright,MF,0.9023834745517433,1.2404210804655507,1.0523834745517433,1.0723834745517433,1.1023834745517433,1.0523834745517433,0.2,1.0,1.0,False,0,4277777,983702,21
+Norwich,Mirko Topic,MF,0.9088454685489824,1.254229569960719,1.0588454685489823,1.0788454685489823,1.1088454685489824,1.0588454685489823,0.2,1.0,1.0,False,0,3911111,615302,25
+Norwich,Sam Field,MF,0.8902891064893529,1.2217559363563675,1.0402891064893527,1.0602891064893527,1.0902891064893527,1.0402891064893527,0.2,1.0,1.0,False,0,2444444,387331,28
+Norwich,Gabe Forsyth,MF,0.8049999999999999,1.0699999999999998,0.955,0.975,1.0050000000000001,0.955,0.2,1.0,1.0,False,0,244444,948932,20
+Norwich,Anis Ben Slimane,MF,0.917655469731533,1.2696470720301827,1.0676554697315328,1.0876554697315328,1.1176554697315328,1.0676554697315328,0.2,1.0,1.0,False,0,4888888,546712,25
+Norwich,Paris Maghoma,MF,0.8902891064893529,1.2217559363563675,1.0402891064893527,1.0602891064893527,1.0902891064893527,1.0402891064893527,0.2,1.0,1.0,False,0,2444444,470596,25
+Norwich,Elliot Myles,MF,0.8049999999999999,1.0699999999999998,0.955,0.975,1.0050000000000001,0.955,0.2,1.0,1.0,False,0,0,985536,19
+Norwich,Anthony Musaba,FW,1.3006871350363276,1.1397498377939232,0.6897498377939234,1.1497498377939233,1.0897498377939232,1.0697498377939232,0.2,1.0,1.0,False,0,8555555,511401,26
+Norwich,Andre Brooks,FW,1.3323716268515933,1.1538318341562637,0.7038318341562636,1.1638318341562637,1.1038318341562636,1.0838318341562636,0.2,1.0,1.0,False,0,12222222,746739,23
+Norwich,Jovon Makama,FW,1.3125491241908545,1.145021832973713,0.6950218329737131,1.155021832973713,1.095021832973713,1.075021832973713,0.2,1.0,1.0,False,0,9777777,854885,22
+Norwich,Mathias Kvistgaarden,FW,1.3006871350363276,1.1397498377939232,0.6897498377939234,1.1497498377939233,1.0897498377939232,1.0697498377939232,0.2,1.0,1.0,False,0,8555555,569663,24
+Norwich,Ante Crnac,FW,1.2254191562260697,1.106297402767142,0.6562974027671421,1.116297402767142,1.056297402767142,1.0362974027671419,0.2,1.0,1.0,False,0,3666666,580635,22
+Norwich,Errol Mundle-Smith,FW,1.0264293523504948,1.0167463788224422,0.566746378822442,1.0267463788224422,0.9667463788224421,0.9467463788224421,0.2,1.0,1.0,False,0,488888,1172824,20
+Wrexham,Anthony Patterson,GK,0.3996720622871114,0.9996720622871115,1.2996720622871112,1.0196720622871114,1.0996720622871112,1.1496720622871113,1.275676109002445,1.0,1.0,False,0,11000000,475946,26
+Wrexham,Danny Ward,GK,0.3,0.8637463788224421,1.163746378822442,0.8837463788224421,0.9637463788224421,1.0137463788224421,1.0345561629392737,1.0,1.0,False,0,488888,203026,33
+Wrexham,Callum Burton,GK,0.3,0.86,1.16,0.88,0.96,1.01,1.03,1.0,1.0,False,0,0,236495,30
+Wrexham,Callum Doyle,DF,0.5671162010361035,1.1171162010361033,1.4062033518131811,1.1171162010361033,1.1371162010361033,1.1371162010361033,0.2,1.0,1.0,False,0,17111111,817688,23
+Wrexham,Max Cleworth,DF,0.5538318341562637,1.1038318341562636,1.3829557097734613,1.1038318341562636,1.1238318341562636,1.1238318341562636,0.2,1.0,1.0,False,0,12222222,705160,24
+Wrexham,Zak Vyner,DF,0.49409910767190346,1.0440991076719035,1.2771734384258309,1.0440991076719035,1.0640991076719035,1.0640991076719035,0.2,1.0,1.0,False,0,3055555,417955,29
+Wrexham,Joe Worrall,DF,0.48112933462020063,1.0311293346202006,1.254476335585351,1.0311293346202006,1.0511293346202006,1.0511293346202006,0.2,1.0,1.0,False,0,2200000,415970,29
+Wrexham,Dominic Hyam,DF,0.47393103952496196,1.023931039524962,1.2418793191686834,1.023931039524962,1.043931039524962,1.043931039524962,0.2,1.0,1.0,False,0,1833333,263268,30
+Wrexham,Jacques Ekomié,DF,0.5496720622871114,1.0996720622871112,1.375676109002445,1.0996720622871112,1.1196720622871112,1.1196720622871112,0.2,1.0,1.0,False,0,11000000,970279,23
+Wrexham,Liberato Cacace,DF,0.49028910648935287,1.0402891064893527,1.2717559363563675,1.0402891064893527,1.0602891064893527,1.0602891064893527,0.2,1.0,1.0,False,0,2444444,469211,26
+Wrexham,Danny Imray,DF,0.5336637660093222,1.083663766009322,1.3476615905163138,1.083663766009322,1.103663766009322,1.103663766009322,0.2,1.0,1.0,False,0,7333333,862109,23
+Wrexham,Issa Kaboré,DF,0.5062974027671421,1.056297402767142,1.2997704548424986,1.056297402767142,1.076297402767142,1.076297402767142,0.2,1.0,1.0,False,0,3666666,649452,25
+Wrexham,Aaron James,DF,0.445,0.995,1.19,0.995,1.0150000000000001,1.0150000000000001,0.2,1.0,1.0,False,0,,895724,21
+Wrexham,George Dobson,MF,0.8682812298205216,1.1819921521859127,1.0182812298205215,1.0382812298205215,1.0682812298205215,1.0182812298205215,0.2,1.0,1.0,False,0,1588888,292734,29
+Wrexham,Lewis O'Brien,MF,0.9336637660093222,1.2976615905163138,1.083663766009322,1.103663766009322,1.133663766009322,1.083663766009322,0.2,1.0,1.0,False,0,7333333,560694,28
+Wrexham,Ben Whiteman,MF,0.8940991076719034,1.2271734384258308,1.0440991076719035,1.0640991076719035,1.0940991076719035,1.0440991076719035,0.2,1.0,1.0,False,0,3055555,347389,30
+Wrexham,George Thomason,MF,0.8902891064893529,1.2217559363563675,1.0402891064893527,1.0602891064893527,1.0902891064893527,1.0402891064893527,0.2,1.0,1.0,False,0,2444444,735674,25
+Wrexham,Oliver Rathbone,MF,0.8438407468848325,1.1392213070484567,0.9938407468848325,1.0138407468848325,1.0438407468848325,0.9938407468848325,0.2,1.0,1.0,False,0,855555,404553,30
+Wrexham,Matty James,MF,0.8019999999999999,1.0639999999999998,0.952,0.972,1.002,0.952,0.2,1.0,1.0,False,0,244444,73522,35
+Wrexham,Ryan Longman,MF,0.8902891064893529,1.2217559363563675,1.0402891064893527,1.0602891064893527,1.0902891064893527,1.0402891064893527,0.2,1.0,1.0,False,0,2444444,512175,26
+Wrexham,Callum O'Hare,MF,0.9397498377939234,1.3083122161393659,1.0897498377939232,1.1097498377939232,1.1397498377939232,1.0897498377939232,0.2,1.0,1.0,False,0,8555555,371262,28
+Wrexham,Josh Windass,MF,0.8491127420646222,1.1484472986130887,0.9991127420646222,1.0191127420646222,1.0491127420646222,0.9991127420646222,0.2,1.0,1.0,False,0,977777,280813,32
+Wrexham,Nathan Broadhead,FW,1.270797309556688,1.1264654709140836,0.6764654709140835,1.1364654709140836,1.0764654709140835,1.0564654709140835,0.2,1.0,1.0,False,0,6111111,344009,28
+Wrexham,Bailey Cadamarteri,FW,1.1549634516789675,1.0738726451906524,0.6238726451906522,1.0838726451906524,1.0238726451906524,1.0038726451906523,0.2,1.0,1.0,False,0,2077777,871170,21
+Wrexham,Kieffer Moore,FW,1.1018261723061387,1.0499227432471727,0.5999227432471728,1.0599227432471727,0.9999227432471727,0.9799227432471728,0.2,1.0,1.0,False,0,1222222,275590,34
+West Brom,Max O'Leary,GK,0.34409910767190344,0.9440991076719034,1.2440991076719035,0.9640991076719034,1.0440991076719035,1.0940991076719035,1.177173438425831,1.0,1.0,False,0,3055555,296582,30
+West Brom,Matt Ingram,GK,0.3,0.86,1.16,0.88,0.96,1.01,1.03,1.0,1.0,False,0,244444,164499,32
+West Brom,Chris Mepham,DF,0.5012974027671421,1.051297402767142,1.2897704548424986,1.051297402767142,1.071297402767142,1.071297402767142,0.2,1.0,1.0,False,0,3666666,480987,29
+West Brom,Nat Phillips,DF,0.49409910767190346,1.0440991076719035,1.2771734384258309,1.0440991076719035,1.0640991076719035,1.0640991076719035,0.2,1.0,1.0,False,0,3055555,371814,29
+West Brom,Callum Styles,DF,0.5336637660093222,1.083663766009322,1.3476615905163138,1.083663766009322,1.103663766009322,1.103663766009322,0.2,1.0,1.0,False,0,7333333,435062,26
+West Brom,Conor Townsend,DF,0.4023883118580512,0.9523883118580512,1.1146795457515895,0.9523883118580512,0.9723883118580512,0.9723883118580512,0.2,1.0,1.0,False,0,366666,146509,33
+West Brom,Nolan Galves,DF,0.4940520778673734,1.0440520778673732,1.2783411362679034,1.0440520778673732,1.0640520778673732,1.0640520778673732,0.2,1.0,1.0,False,0,2688888,855098,23
+West Brom,Brayann Pereira,DF,0.47893103952496197,1.0289310395249618,1.2518793191686834,1.0289310395249618,1.0489310395249618,1.0489310395249618,0.2,1.0,1.0,False,0,1833333,620317,23
+West Brom,Toby Collyer,MF,0.917655469731533,1.2696470720301827,1.0676554697315328,1.0876554697315328,1.1176554697315328,1.0676554697315328,0.2,1.0,1.0,False,0,4888888,654253,22
+West Brom,Rabby Nzingoula,MF,0.907655469731533,1.2496470720301827,1.057655469731533,1.077655469731533,1.107655469731533,1.057655469731533,0.2,1.0,1.0,False,0,4888888,1068110,21
+West Brom,Ousmane Diakité,MF,0.9123834745517433,1.2604210804655507,1.062383474551743,1.082383474551743,1.1123834745517431,1.062383474551743,0.2,1.0,1.0,False,0,4277777,402007,26
+West Brom,Isaac Price,MF,0.9849611687764642,1.3874320453588123,1.134961168776464,1.154961168776464,1.1849611687764643,1.134961168776464,0.2,1.0,1.0,False,0,26888888,612749,23
+West Brom,Felix Horn Myhre,MF,0.9223056990449313,1.2777849733286297,1.0723056990449311,1.0923056990449311,1.1223056990449312,1.0723056990449311,0.2,1.0,1.0,False,0,5500000,367274,27
+West Brom,Jayson Molumby,MF,0.9223056990449313,1.2777849733286297,1.0723056990449311,1.0923056990449311,1.1223056990449312,1.0723056990449311,0.2,1.0,1.0,False,0,5500000,357656,27
+West Brom,Harry Whitwell,MF,0.8962974027671421,1.2297704548424986,1.0462974027671421,1.0662974027671421,1.0962974027671422,1.0462974027671421,0.2,1.0,1.0,False,0,3666666,930547,21
+West Brom,Matthew Crowther,MF,0.8049999999999999,1.0699999999999998,0.955,0.975,1.0050000000000001,0.955,0.2,1.0,1.0,False,0,122222,1281422,18
+West Brom,Kareem Tunde,FW,1.2054191562260697,1.0962974027671422,0.6462974027671421,1.1062974027671422,1.0462974027671421,1.026297402767142,0.2,1.0,1.0,False,0,3666666,1063340,21
+West Brom,Jimmy-Jay Morgan,FW,1.3123716268515933,1.1438318341562639,0.6938318341562636,1.153831834156264,1.0938318341562638,1.0738318341562638,0.2,1.0,1.0,False,0,12222222,936867,20
+West Brom,Aune Heggebø,FW,1.3006871350363276,1.1397498377939232,0.6897498377939234,1.1497498377939233,1.0897498377939232,1.0697498377939232,0.2,1.0,1.0,False,0,8555555,587222,25
+West Brom,Barney Stewart,FW,1.1638448389311644,1.0789310395249618,0.628931039524962,1.0889310395249618,1.0289310395249618,1.0089310395249618,0.2,1.0,1.0,False,0,1833333,1360186,22
+West Brom,Tammer Bany,FW,1.02,1.015,0.565,1.025,0.965,0.945,0.2,1.0,1.0,False,0,305555,801989,23
+Watford,Federico Ravaglia,GK,0.38366376600932217,0.9836637660093223,1.283663766009322,1.0036637660093222,1.083663766009322,1.133663766009322,1.247661590516314,1.0,1.0,False,0,7333333,390304,27
+Watford,Sam Walker,GK,0.3,0.852,1.152,0.872,0.952,1.002,1.014,1.0,1.0,False,0,0,129558,35
+Watford,Soumaïla Coulibaly,DF,0.5264654709140836,1.0764654709140835,1.335064574099646,1.0764654709140835,1.0964654709140835,1.0964654709140835,0.2,1.0,1.0,False,0,6111111,659513,23
+Watford,Branimir Mlačić,DF,0.5164654709140836,1.0664654709140837,1.315064574099646,1.0664654709140837,1.0864654709140837,1.0864654709140837,0.2,1.0,1.0,False,0,6111111,1300966,19
+Watford,Kévin Keben,DF,0.5123834745517433,1.062383474551743,1.3104210804655507,1.062383474551743,1.082383474551743,1.082383474551743,0.2,1.0,1.0,False,0,4277777,855014,22
+Watford,James Clarridge,DF,0.455,1.005,1.21,1.005,1.025,1.025,0.2,1.0,1.0,False,0,,670853,22
+Watford,Jordan Zemura,DF,0.5264654709140836,1.0764654709140835,1.335064574099646,1.0764654709140835,1.0964654709140835,1.0964654709140835,0.2,1.0,1.0,False,0,6111111,633530,27
+Watford,Marc Bola,DF,0.4701210383424114,1.0201210383424113,1.2364618170992199,1.0201210383424113,1.0401210383424113,1.0401210383424113,0.2,1.0,1.0,False,0,1466666,340310,28
+Watford,Jeremy Ngakia,DF,0.49909910767190346,1.0490991076719034,1.2871734384258309,1.0490991076719034,1.0690991076719034,1.0690991076719034,0.2,1.0,1.0,False,0,3055555,503795,26
+Watford,Omar Traoré,DF,0.48612933462020064,1.0361293346202005,1.264476335585351,1.0361293346202005,1.0561293346202005,1.0561293346202005,0.2,1.0,1.0,False,0,2200000,388294,28
+Watford,Albert Eames,DF,0.4053883118580512,0.9553883118580512,1.1206795457515895,0.9553883118580512,0.9753883118580512,0.9753883118580512,0.2,1.0,1.0,False,0,366666,1078691,20
+Watford,Hector Kyprianou,MF,0.8861293346202006,1.214476335585351,1.0361293346202005,1.0561293346202005,1.0861293346202006,1.0361293346202005,0.2,1.0,1.0,False,0,2200000,661253,25
+Watford,Martín Payero,MF,0.917655469731533,1.2696470720301827,1.0676554697315328,1.0876554697315328,1.1176554697315328,1.0676554697315328,0.2,1.0,1.0,False,0,4888888,555820,28
+Watford,Edo Kayembe,MF,0.917655469731533,1.2696470720301827,1.0676554697315328,1.0876554697315328,1.1176554697315328,1.0676554697315328,0.2,1.0,1.0,False,0,4888888,486477,28
+Watford,Edoardo Bove,MF,0.9088454685489824,1.254229569960719,1.0588454685489823,1.0788454685489823,1.1088454685489824,1.0588454685489823,0.2,1.0,1.0,False,0,3911111,562049,24
+Watford,Jack Grieves,MF,0.815,1.0899999999999999,0.965,0.985,1.015,0.965,0.2,1.0,1.0,False,0,183333,974327,22
+Watford,Krépin Diatta,MF,0.9264654709140835,1.285064574099646,1.0764654709140835,1.0964654709140835,1.1264654709140836,1.0764654709140835,0.2,1.0,1.0,False,0,6111111,490426,27
+Watford,Stephy Mavididi,FW,1.2509748068959492,1.1176554697315328,0.667655469731533,1.1276554697315329,1.0676554697315328,1.0476554697315328,0.2,1.0,1.0,False,0,4888888,340328,28
+Watford,Amin Nabizada,FW,1.2054191562260697,1.0962974027671422,0.6462974027671421,1.1062974027671422,1.0462974027671421,1.026297402767142,0.2,1.0,1.0,False,0,3666666,1221601,19
+Watford,Rocco Vata,FW,1.1892229922617827,1.0890991076719037,0.6390991076719034,1.0990991076719037,1.0390991076719036,1.0190991076719036,0.2,1.0,1.0,False,0,3055555,741229,21
+Watford,Nikoloz Chikovani,FW,1.0,1.0050000000000001,0.5549999999999999,1.0150000000000001,0.955,0.9349999999999999,0.2,1.0,1.0,False,0,183333,1193797,19
+Watford,Othmane Maamma,FW,1.2925491241908544,1.1350218329737132,0.6850218329737131,1.1450218329737132,1.0850218329737131,1.0650218329737131,0.2,1.0,1.0,False,0,9777777,1081219,21
+Watford,Luca Kjerrumgaard,FW,1.3125491241908545,1.145021832973713,0.6950218329737131,1.155021832973713,1.095021832973713,1.075021832973713,0.2,1.0,1.0,False,0,9777777,668950,23
+Watford,Myron Boadu,FW,1.2509748068959492,1.1176554697315328,0.667655469731533,1.1276554697315329,1.0676554697315328,1.0476554697315328,0.2,1.0,1.0,False,0,4888888,412932,25
+Watford,Iker Bravo,FW,1.2309748068959492,1.107655469731533,0.657655469731533,1.117655469731533,1.057655469731533,1.037655469731533,0.2,1.0,1.0,False,0,4888888,741292,21
+Watford,Mamadou Doumbia,FW,1.2309748068959492,1.107655469731533,0.657655469731533,1.117655469731533,1.057655469731533,1.037655469731533,0.2,1.0,1.0,False,0,4888888,1101539,20
+Watford,Michail Antonio,FW,0.994,1.002,0.5519999999999999,1.012,0.952,0.9319999999999999,0.2,1.0,1.0,False,0,244444,104124,36
+Millwall,Filip Marschall,GK,0.3201210383424114,0.9201210383424114,1.2201210383424113,0.9401210383424115,1.0201210383424113,1.0701210383424113,1.13646181709922,1.0,1.0,False,0,1466666,610863,23
+Millwall,Max Crocombe,GK,0.3,0.8911127420646222,1.1911127420646221,0.9111127420646222,0.9911127420646222,1.0411127420646222,1.0824472986130889,1.0,1.0,False,0,977777,207843,33
+Millwall,Lukas Jensen,GK,0.3,0.8988407468848325,1.1988407468848323,0.9188407468848325,0.9988407468848325,1.0488407468848324,1.0992213070484569,1.0,1.0,False,0,855555,581890,27
+Millwall,George Evans,GK,0.3,0.8614743836426524,1.1614743836426524,0.8814743836426524,0.9614743836426524,1.0114743836426525,1.0313301713746417,1.0,1.0,False,0,427777,967307,21
+Millwall,Caleb Taylor,DF,0.5336637660093222,1.083663766009322,1.3476615905163138,1.083663766009322,1.103663766009322,1.103663766009322,0.2,1.0,1.0,False,0,7333333,671074,23
+Millwall,Jake Cooper,DF,0.4764791053068023,1.0264791053068023,1.246338434286904,1.0264791053068023,1.0464791053068023,1.0464791053068023,0.2,1.0,1.0,False,0,1955555,243603,31
+Millwall,Elkan Baggott,DF,0.4701210383424114,1.0201210383424113,1.2364618170992199,1.0201210383424113,1.0401210383424113,1.0401210383424113,0.2,1.0,1.0,False,0,1466666,758030,24
+Millwall,Danny Batth,DF,0.402,0.952,1.1139999999999999,0.952,0.972,0.972,0.2,1.0,1.0,False,0,0,129049,36
+Millwall,Zak Sturge,DF,0.5264654709140836,1.0764654709140835,1.335064574099646,1.0764654709140835,1.0964654709140835,1.0964654709140835,0.2,1.0,1.0,False,0,6111111,801472,22
+Millwall,Jordi Osei-Tutu,DF,0.4427546751002313,0.9927546751002313,1.1885706814254047,0.9927546751002313,1.0127546751002312,1.0127546751002312,0.2,1.0,1.0,False,0,733333,397099,28
+Millwall,Casper De Norre,MF,0.8788726451906522,1.2005271290836412,1.0288726451906522,1.0488726451906523,1.0788726451906523,1.0288726451906522,0.2,1.0,1.0,False,0,2077777,292806,29
+Millwall,Luke Cundle,MF,0.9088454685489824,1.254229569960719,1.0588454685489823,1.0788454685489823,1.1088454685489824,1.0588454685489823,0.2,1.0,1.0,False,0,3911111,532541,24
+Millwall,Jenson Metcalfe,MF,0.9062974027671421,1.2497704548424986,1.056297402767142,1.076297402767142,1.106297402767142,1.056297402767142,0.2,1.0,1.0,False,0,3666666,855890,22
+Millwall,Derek Mazou-Sacko,MF,0.878931039524962,1.2018793191686834,1.0289310395249618,1.0489310395249618,1.0789310395249618,1.0289310395249618,0.2,1.0,1.0,False,0,1833333,917104,22
+Millwall,Daniel Kelly,MF,0.8388407468848325,1.1292213070484567,0.9888407468848325,1.0088407468848326,1.0388407468848326,0.9888407468848325,0.2,1.0,1.0,False,0,855555,854633,21
+Millwall,Massimo Luongo,MF,0.8019999999999999,1.0639999999999998,0.952,0.972,1.002,0.952,0.2,1.0,1.0,False,0,244444,181687,34
+Millwall,Mark Sykes,MF,0.8764791053068023,1.196338434286904,1.0264791053068023,1.0464791053068023,1.0764791053068024,1.0264791053068023,0.2,1.0,1.0,False,0,1955555,320403,29
+Millwall,Alfie Doughty,MF,0.917655469731533,1.2696470720301827,1.0676554697315328,1.0876554697315328,1.1176554697315328,1.0676554697315328,0.2,1.0,1.0,False,0,4888888,608175,26
+Millwall,Mathis Servais,MF,0.9123834745517433,1.2604210804655507,1.062383474551743,1.082383474551743,1.1123834745517431,1.062383474551743,0.2,1.0,1.0,False,0,4277777,708455,22
+Millwall,Kyrell Lisbie,FW,1.1440223362704258,1.0701210383424113,0.6201210383424114,1.0801210383424114,1.0201210383424113,1.0001210383424113,0.2,1.0,1.0,False,0,1466666,922572,23
+Millwall,Yanis Issoufou,FW,1.1078261723061387,1.0529227432471728,0.6029227432471728,1.0629227432471728,1.0029227432471728,0.9829227432471728,0.2,1.0,1.0,False,0,1222222,1047104,20
+Millwall,Zak Lovelace,FW,1.0880036696454,1.0441127420646223,0.5941127420646222,1.0541127420646224,0.9941127420646222,0.9741127420646222,0.2,1.0,1.0,False,0,977777,913136,20
+Millwall,Camiel Neghli,FW,1.3006871350363276,1.1397498377939232,0.6897498377939234,1.1497498377939233,1.0897498377939232,1.0697498377939232,0.2,1.0,1.0,False,0,8555555,587588,25
+Millwall,Romain Esse,FW,1.2806871350363276,1.1297498377939235,0.6797498377939234,1.1397498377939235,1.0797498377939234,1.0597498377939234,0.2,1.0,1.0,False,0,8555555,967319,21
+Millwall,Mihailo Ivanović,FW,1.3230121401460007,1.1496720622871113,0.6996720622871114,1.1596720622871113,1.0996720622871112,1.0796720622871112,0.2,1.0,1.0,False,0,11000000,849865,22
+Millwall,Josh Coburn,FW,1.3230121401460007,1.1496720622871113,0.6996720622871114,1.1596720622871113,1.0996720622871112,1.0796720622871112,0.2,1.0,1.0,False,0,11000000,646727,24
+Millwall,Taïryk Arconte,FW,1.2254191562260697,1.106297402767142,0.6562974027671421,1.116297402767142,1.056297402767142,1.0362974027671419,0.2,1.0,1.0,False,0,3666666,855056,23
+Millwall,Lyndon Dykes,FW,1.0861416804908732,1.0438407468848325,0.5938407468848325,1.0538407468848325,0.9938407468848325,0.9738407468848325,0.2,1.0,1.0,False,0,855555,347138,31
+Queens Park Rangers,Pierce Charles,GK,0.36646547091408355,0.9664654709140835,1.2664654709140837,0.9864654709140835,1.0664654709140837,1.1164654709140838,1.2150645740996462,1.0,1.0,False,0,6111111,861600,21
+Queens Park Rangers,Calum Ward,GK,0.3041127420646222,0.9041127420646222,1.204112742064622,0.9241127420646222,1.004112742064622,1.0541127420646221,1.1084472986130889,1.0,1.0,False,0,977777,655135,26
+Queens Park Rangers,Matteo Salamon,GK,0.305,0.905,1.2049999999999998,0.925,1.005,1.055,1.11,1.0,1.0,False,0,,879371,22
+Queens Park Rangers,Ronnie Edwards,DF,0.5397498377939234,1.0897498377939232,1.358312216139366,1.0897498377939232,1.1097498377939232,1.1097498377939232,0.2,1.0,1.0,False,0,8555555,732165,23
+Queens Park Rangers,Amadou Mbengue,DF,0.49909910767190346,1.0490991076719034,1.2871734384258309,1.0490991076719034,1.0690991076719034,1.0690991076719034,0.2,1.0,1.0,False,0,3055555,806310,24
+Queens Park Rangers,Liam Morrison,DF,0.46292274324717275,1.0129227432471726,1.2238648006825523,1.0129227432471726,1.0329227432471726,1.0329227432471726,0.2,1.0,1.0,False,0,1222222,567114,23
+Queens Park Rangers,Jake Clarke-Salter,DF,0.45792274324717275,1.0079227432471727,1.2138648006825523,1.0079227432471727,1.0279227432471727,1.0279227432471727,0.2,1.0,1.0,False,0,1222222,316551,29
+Queens Park Rangers,Denniss Cirkins,DF,0.5264654709140836,1.0764654709140835,1.335064574099646,1.0764654709140835,1.0964654709140835,1.0964654709140835,0.2,1.0,1.0,False,0,6111111,568006,24
+Queens Park Rangers,Boy Kemper,DF,0.46292274324717275,1.0129227432471726,1.2238648006825523,1.0129227432471726,1.0329227432471726,1.0329227432471726,0.2,1.0,1.0,False,0,1222222,428502,27
+Queens Park Rangers,Tariq Lamptey,DF,0.49909910767190346,1.0490991076719034,1.2871734384258309,1.0490991076719034,1.0690991076719034,1.0690991076719034,0.2,1.0,1.0,False,0,3055555,504148,26
+Queens Park Rangers,Kealey Adamson,DF,0.47328122982052157,1.0232812298205214,1.2419921521859127,1.0232812298205214,1.0432812298205214,1.0432812298205214,0.2,1.0,1.0,False,0,1588888,1109828,23
+Queens Park Rangers,Jonathan Varane,MF,0.8990991076719034,1.2371734384258308,1.0490991076719034,1.0690991076719034,1.0990991076719034,1.0490991076719034,0.2,1.0,1.0,False,0,3055555,812902,25
+Queens Park Rangers,Nicolas Madsen,MF,0.9264654709140835,1.285064574099646,1.0764654709140835,1.0964654709140835,1.1264654709140836,1.0764654709140835,0.2,1.0,1.0,False,0,6111111,464599,26
+Queens Park Rangers,Glen Kamara,MF,0.873931039524962,1.1918793191686834,1.023931039524962,1.043931039524962,1.073931039524962,1.023931039524962,0.2,1.0,1.0,False,0,1833333,242632,31
+Queens Park Rangers,Harvey Vale,MF,0.917655469731533,1.2696470720301827,1.0676554697315328,1.0876554697315328,1.1176554697315328,1.0676554697315328,0.2,1.0,1.0,False,0,4888888,581675,23
+Queens Park Rangers,Ilias Chair,MF,0.9173056990449313,1.2677849733286297,1.0673056990449312,1.0873056990449312,1.1173056990449313,1.0673056990449312,0.2,1.0,1.0,False,0,5500000,380473,29
+Queens Park Rangers,Karamoko Dembélé,MF,0.878931039524962,1.2018793191686834,1.0289310395249618,1.0489310395249618,1.0789310395249618,1.0289310395249618,0.2,1.0,1.0,False,0,1833333,466602,23
+Queens Park Rangers,Isak Alemayehu,MF,0.816746378822442,1.0905561629392735,0.9667463788224421,0.9867463788224421,1.0167463788224422,0.9667463788224421,0.2,1.0,1.0,False,0,488888,935469,20
+Queens Park Rangers,Koki Saito,FW,1.2311523042352106,1.1088454685489824,0.6588454685489824,1.1188454685489824,1.0588454685489823,1.0388454685489823,0.2,1.0,1.0,False,0,3911111,501743,25
+Queens Park Rangers,Leon Scarlett,FW,1.0462518550112334,1.0255563800049927,0.5755563800049927,1.0355563800049927,0.9755563800049927,0.9555563800049927,0.2,1.0,1.0,False,0,611111,1376840,17
+Queens Park Rangers,Paul Smyth,FW,1.1178261723061387,1.0579227432471727,0.6079227432471728,1.0679227432471727,1.0079227432471727,0.9879227432471728,0.2,1.0,1.0,False,0,1222222,408872,29
+Queens Park Rangers,Kwame Poku,FW,1.1278261723061387,1.0629227432471726,0.6129227432471728,1.0729227432471726,1.0129227432471726,0.9929227432471728,0.2,1.0,1.0,False,0,1222222,701062,25
+Queens Park Rangers,Richard Kone,FW,1.3230121401460007,1.1496720622871113,0.6996720622871114,1.1596720622871113,1.0996720622871112,1.0796720622871112,0.2,1.0,1.0,False,0,11000000,1218761,23
+Queens Park Rangers,Rumarn Burrell,FW,1.286993473520975,1.133663766009322,0.6836637660093222,1.143663766009322,1.083663766009322,1.063663766009322,0.2,1.0,1.0,False,0,7333333,624946,25
+Queens Park Rangers,Rayan Kolli,FW,1.169400489601044,1.080289106489353,0.6302891064893529,1.090289106489353,1.030289106489353,1.0102891064893529,0.2,1.0,1.0,False,0,2444444,867699,21
+Queens Park Rangers,Alfie Lloyd,FW,1.1080036696454,1.0541127420646221,0.6041127420646222,1.0641127420646221,1.004112742064622,0.9841127420646222,0.2,1.0,1.0,False,0,977777,838926,23
+Queens Park Rangers,Justin Obikwu,FW,1.02,1.015,0.565,1.025,0.965,0.945,0.2,1.0,1.0,False,0,183333,873270,22
+Bristol City,Sam Tickle,GK,0.34028910648935284,0.9402891064893529,1.2402891064893526,0.960289106489353,1.0402891064893527,1.0902891064893527,1.1717559363563677,1.0,1.0,False,0,2444444,647396,24
+Bristol City,Brad Collins,GK,0.3,0.8938407468848325,1.1938407468848324,0.9138407468848325,0.9938407468848325,1.0438407468848325,1.0892213070484569,1.0,1.0,False,0,855555,258914,29
+Bristol City,Lewis Thomas,GK,0.3,0.86,1.16,0.88,0.96,1.01,1.03,1.0,1.0,False,0,122222,319306,29
+Bristol City,Noah Eile,DF,0.5123834745517433,1.062383474551743,1.3104210804655507,1.062383474551743,1.082383474551743,1.082383474551743,0.2,1.0,1.0,False,0,4277777,585329,24
+Bristol City,Lisav Eissat,DF,0.49629740276714207,1.0462974027671421,1.2797704548424986,1.0462974027671421,1.0662974027671421,1.0662974027671421,0.2,1.0,1.0,False,0,3666666,1057319,21
+Bristol City,Rob Atkinson,DF,0.49028910648935287,1.0402891064893527,1.2717559363563675,1.0402891064893527,1.0602891064893527,1.0602891064893527,0.2,1.0,1.0,False,0,2444444,531783,28
+Bristol City,Luke McNally,DF,0.49028910648935287,1.0402891064893527,1.2717559363563675,1.0402891064893527,1.0602891064893527,1.0602891064893527,0.2,1.0,1.0,False,0,2444444,535927,27
+Bristol City,Rob Dickie,DF,0.46828122982052156,1.0182812298205215,1.2319921521859127,1.0182812298205215,1.0382812298205215,1.0382812298205215,0.2,1.0,1.0,False,0,1588888,257437,30
+Bristol City,Rio Cardines,DF,0.507655469731533,1.057655469731533,1.2996470720301827,1.057655469731533,1.077655469731533,1.077655469731533,0.2,1.0,1.0,False,0,4888888,1047257,20
+Bristol City,Elijah Morrison,DF,0.405,0.955,1.1199999999999999,0.955,0.975,0.975,0.2,1.0,1.0,False,0,122222,1062863,20
+Bristol City,George Tanner,DF,0.49909910767190346,1.0490991076719034,1.2871734384258309,1.0490991076719034,1.0690991076719034,1.0690991076719034,0.2,1.0,1.0,False,0,3055555,420811,27
+Bristol City,Adam Randell,MF,0.8990991076719034,1.2371734384258308,1.0490991076719034,1.0690991076719034,1.0990991076719034,1.0490991076719034,0.2,1.0,1.0,False,0,3055555,633463,26
+Bristol City,Brian De Keersmaecker,MF,0.8902891064893529,1.2217559363563675,1.0402891064893527,1.0602891064893527,1.0902891064893527,1.0402891064893527,0.2,1.0,1.0,False,0,2444444,429916,26
+Bristol City,Gibson Yah,MF,0.8732812298205216,1.1919921521859127,1.0232812298205214,1.0432812298205214,1.0732812298205214,1.0232812298205214,0.2,1.0,1.0,False,0,1588888,559325,23
+Bristol City,Joe Williams,MF,0.8438407468848325,1.1392213070484567,0.9938407468848325,1.0138407468848325,1.0438407468848325,0.9938407468848325,0.2,1.0,1.0,False,0,855555,268185,30
+Bristol City,Tomi Horvat,MF,0.9123834745517433,1.2604210804655507,1.062383474551743,1.082383474551743,1.1123834745517431,1.062383474551743,0.2,1.0,1.0,False,0,4277777,340415,27
+Bristol City,Scott Twine,MF,0.9671162010361035,1.3562033518131809,1.1171162010361033,1.1371162010361033,1.1671162010361034,1.1171162010361033,0.2,1.0,1.0,False,0,17111111,433818,27
+Bristol City,Sam Greenwood,MF,0.8861293346202006,1.214476335585351,1.0361293346202005,1.0561293346202005,1.0861293346202006,1.0361293346202005,0.2,1.0,1.0,False,0,2200000,532178,24
+Bristol City,Sam Bell,FW,1.1278261723061387,1.0629227432471726,0.6129227432471728,1.0729227432471726,1.0129227432471726,0.9929227432471728,0.2,1.0,1.0,False,0,1222222,801425,24
+Bristol City,Yu Hirakawa,FW,1.1440223362704258,1.0701210383424113,0.6201210383424114,1.0801210383424114,1.0201210383424113,1.0001210383424113,0.2,1.0,1.0,False,0,1466666,936237,25
+Bristol City,Jed Wallace,FW,1.1178261723061387,1.0579227432471727,0.6079227432471728,1.0679227432471727,1.0079227432471727,0.9879227432471728,0.2,1.0,1.0,False,0,1222222,198358,32
+Bristol City,Dom Ballard,FW,1.266993473520975,1.1236637660093223,0.6736637660093222,1.1336637660093223,1.0736637660093222,1.0536637660093222,0.2,1.0,1.0,False,0,7333333,864496,21
+Bristol City,Elijah Adebayo,FW,1.1278261723061387,1.0629227432471726,0.6129227432471728,1.0729227432471726,1.0129227432471726,0.9929227432471728,0.2,1.0,1.0,False,0,1222222,319900,28
+Derby,Jacob Widell Zetterström,GK,0.34909910767190344,0.9490991076719034,1.2490991076719034,0.9690991076719034,1.0490991076719034,1.0990991076719034,1.187173438425831,1.0,1.0,False,0,3055555,549440,28
+Derby,Nicholas Bilokapic,GK,0.3,0.865,1.1649999999999998,0.885,0.965,1.015,1.04,1.0,1.0,False,0,244444,703661,24
+Derby,Josh Vickers,GK,0.3,0.86,1.16,0.88,0.96,1.01,1.03,1.0,1.0,False,0,122222,242681,31
+Derby,Richard O'Donnell,GK,0.3,0.852,1.152,0.872,0.952,1.002,1.014,1.0,1.0,False,0,0,49667,38
+Derby,Eiran Cashin,DF,0.517655469731533,1.0676554697315328,1.3196470720301827,1.0676554697315328,1.0876554697315328,1.0876554697315328,0.2,1.0,1.0,False,0,4888888,581330,25
+Derby,Dion Sanderson,DF,0.5035734733691927,1.0535734733691926,1.2950035783960872,1.0535734733691926,1.0735734733691926,1.0735734733691926,0.2,1.0,1.0,False,0,3422222,495993,26
+Derby,Shane Duffy,DF,0.4023883118580512,0.9523883118580512,1.1146795457515895,0.9523883118580512,0.9723883118580512,0.9723883118580512,0.2,1.0,1.0,False,0,366666,119269,34
+Derby,Jack Robinson,DF,0.402,0.952,1.1139999999999999,0.952,0.972,0.972,0.2,1.0,1.0,False,0,305555,128909,33
+Derby,Max Johnston,DF,0.49909910767190346,1.0490991076719034,1.2871734384258309,1.0490991076719034,1.0690991076719034,1.0690991076719034,0.2,1.0,1.0,False,0,3055555,652632,22
+Derby,Ryan Nyambe,DF,0.4438407468848325,0.9938407468848325,1.1892213070484567,0.9938407468848325,1.0138407468848325,1.0138407468848325,0.2,1.0,1.0,False,0,855555,348469,29
+Derby,David Ozoh,MF,0.907655469731533,1.2496470720301827,1.057655469731533,1.077655469731533,1.107655469731533,1.057655469731533,0.2,1.0,1.0,False,0,4888888,865993,21
+Derby,Bobby Clark,MF,0.9350218329737131,1.2975382077039979,1.0850218329737131,1.1050218329737131,1.1350218329737132,1.0850218329737131,0.2,1.0,1.0,False,0,9777777,712117,21
+Derby,Oscar Fraulo,MF,0.8990991076719034,1.2371734384258308,1.0490991076719034,1.0690991076719034,1.0990991076719034,1.0490991076719034,0.2,1.0,1.0,False,0,3055555,610428,23
+Derby,Alex Mowatt,MF,0.8491127420646222,1.1484472986130887,0.9991127420646222,1.0191127420646222,1.0491127420646222,0.9991127420646222,0.2,1.0,1.0,False,0,977777,283514,31
+Derby,Sammie Szmodics,MF,0.8940991076719034,1.2271734384258308,1.0440991076719035,1.0640991076719035,1.0940991076719035,1.0440991076719035,0.2,1.0,1.0,False,0,3055555,292139,31
+Derby,Filip Bilbija,FW,1.1978671752015901,1.0940520778673732,0.6440520778673733,1.1040520778673732,1.0440520778673732,1.0240520778673732,0.2,1.0,1.0,False,0,2688888,602796,26
+Derby,Corey Blackett-Taylor,FW,1.024567363195968,1.0164743836426524,0.5664743836426523,1.0264743836426524,0.9664743836426524,0.9464743836426524,0.2,1.0,1.0,False,0,427777,282821,29
+Derby,Ryan Hedges,FW,1.0562518550112334,1.0305563800049926,0.5805563800049927,1.0405563800049926,0.9805563800049927,0.9605563800049927,0.2,1.0,1.0,False,0,611111,326230,31
+Derby,Carlton Morris,FW,1.1992229922617827,1.0940991076719035,0.6440991076719034,1.1040991076719036,1.0440991076719035,1.0240991076719035,0.2,1.0,1.0,False,0,3055555,246963,30
+Derby,Mohammed Fuseini,FW,1.2092229922617828,1.0990991076719034,0.6490991076719034,1.1090991076719035,1.0490991076719034,1.0290991076719034,0.2,1.0,1.0,False,0,3055555,979410,24
+Derby,Rhian Brewster,FW,1.189400489601044,1.0902891064893527,0.6402891064893529,1.1002891064893527,1.0402891064893527,1.0202891064893527,0.2,1.0,1.0,False,0,2444444,406560,26
+Derby,Lars-Jørgen Salvesen,FW,1.0364293523504948,1.0217463788224421,0.5717463788224421,1.0317463788224421,0.9717463788224421,0.9517463788224421,0.2,1.0,1.0,False,0,488888,336640,30
+Preston,Daniel Iversen,GK,0.33905207786737335,0.9390520778673733,1.2390520778673733,0.9590520778673733,1.0390520778673733,1.0890520778673733,1.1683411362679035,1.0,1.0,False,0,2688888,260841,29
+Preston,Lee Nicholls,GK,0.3,0.8523883118580512,1.1523883118580511,0.8723883118580512,0.9523883118580512,1.0023883118580512,1.0146795457515896,1.0,1.0,False,0,366666,126258,34
+Preston,Jordan Storey,DF,0.512655469731533,1.062655469731533,1.3096470720301827,1.062655469731533,1.082655469731533,1.082655469731533,0.2,1.0,1.0,False,0,4888888,435198,29
+Preston,Odel Offiah,DF,0.49909910767190346,1.0490991076719034,1.2871734384258309,1.0490991076719034,1.0690991076719034,1.0690991076719034,0.2,1.0,1.0,False,0,3055555,567597,24
+Preston,Lewis Gibson,DF,0.49028910648935287,1.0402891064893527,1.2717559363563675,1.0402891064893527,1.0602891064893527,1.0602891064893527,0.2,1.0,1.0,False,0,2444444,419325,26
+Preston,Liam Lindsay,DF,0.4438407468848325,0.9938407468848325,1.1892213070484567,0.9938407468848325,1.0138407468848325,1.0138407468848325,0.2,1.0,1.0,False,0,855555,228912,31
+Preston,Andrew Hughes,DF,0.402,0.952,1.1139999999999999,0.952,0.972,0.972,0.2,1.0,1.0,False,0,244444,191865,34
+Preston,Ed Nolan,DF,0.405,0.955,1.1199999999999999,0.955,0.975,0.975,0.2,1.0,1.0,False,0,183333,1366886,18
+Preston,Caleb Wiley,DF,0.5236637660093222,1.0736637660093222,1.3276615905163138,1.0736637660093222,1.0936637660093222,1.0936637660093222,0.2,1.0,1.0,False,0,7333333,746833,21
+Preston,Thierry Small,DF,0.5223056990449313,1.0723056990449311,1.3277849733286298,1.0723056990449311,1.0923056990449311,1.0923056990449311,0.2,1.0,1.0,False,0,5500000,746554,22
+Preston,Andrija Vukcevic,DF,0.4217463788224421,0.9717463788224421,1.1505561629392735,0.9717463788224421,0.9917463788224421,0.9917463788224421,0.2,1.0,1.0,False,0,488888,294987,30
+Preston,Pol Valentín,DF,0.43055638000499263,0.9805563800049927,1.1659736650087371,0.9805563800049927,1.0005563800049926,1.0005563800049926,0.2,1.0,1.0,False,0,611111,380737,29
+Preston,Brad Potts,DF,0.4217463788224421,0.9717463788224421,1.1505561629392735,0.9717463788224421,0.9917463788224421,0.9917463788224421,0.2,1.0,1.0,False,0,488888,237013,32
+Preston,Léo Leroy,MF,0.8990991076719034,1.2371734384258308,1.0490991076719034,1.0690991076719034,1.0990991076719034,1.0490991076719034,0.2,1.0,1.0,False,0,3055555,650350,26
+Preston,Jordan Thompson,MF,0.8377546751002313,1.1285706814254046,0.9877546751002313,1.0077546751002313,1.0377546751002313,0.9877546751002313,0.2,1.0,1.0,False,0,733333,321169,29
+Preston,Greg Docherty,MF,0.8305563800049927,1.115973665008737,0.9805563800049927,1.0005563800049926,1.0305563800049926,0.9805563800049927,0.2,1.0,1.0,False,0,611111,227618,30
+Preston,Alfie Devine,MF,0.9336637660093222,1.2976615905163138,1.083663766009322,1.103663766009322,1.133663766009322,1.083663766009322,0.2,1.0,1.0,False,0,7333333,728734,22
+Preston,Andy Moran,MF,0.8732812298205216,1.1919921521859127,1.0232812298205214,1.0432812298205214,1.0732812298205214,1.0232812298205214,0.2,1.0,1.0,False,0,1588888,724537,23
+Preston,Theo Carroll,MF,0.845,1.14,0.995,1.0150000000000001,1.0450000000000002,0.995,0.2,1.0,1.0,False,0,,1088577,19
+Preston,Delano Burgzorg,FW,1.2092229922617828,1.0990991076719034,0.6490991076719034,1.1090991076719035,1.0490991076719034,1.0290991076719034,0.2,1.0,1.0,False,0,3055555,436585,28
+Preston,Callum Lang,FW,1.2092229922617828,1.0990991076719034,0.6490991076719034,1.1090991076719035,1.0490991076719034,1.0290991076719034,0.2,1.0,1.0,False,0,3055555,425865,28
+Preston,Stanley Mills,FW,1.1278261723061387,1.0629227432471726,0.6129227432471728,1.0729227432471726,1.0129227432471726,0.9929227432471728,0.2,1.0,1.0,False,0,1222222,801005,23
+Preston,Johnny Kenny,FW,1.2254191562260697,1.106297402767142,0.6562974027671421,1.116297402767142,1.056297402767142,1.0362974027671419,0.2,1.0,1.0,False,0,3666666,875208,23
+Preston,Jusef Erabi,FW,1.1638448389311644,1.0789310395249618,0.628931039524962,1.0889310395249618,1.0289310395249618,1.0089310395249618,0.2,1.0,1.0,False,0,1833333,851699,23
+Preston,George Gryba,FW,1.0,1.0050000000000001,0.5549999999999999,1.0150000000000001,0.955,0.9349999999999999,0.2,1.0,1.0,False,0,244444,1447745,17
+Blackburn,Aynsley Pears,GK,0.3041127420646222,0.9041127420646222,1.204112742064622,0.9241127420646222,1.004112742064622,1.0541127420646221,1.1084472986130889,1.0,1.0,False,0,977777,354456,28
+Blackburn,Tom Atcheson,DF,0.5297498377939234,1.0797498377939234,1.338312216139366,1.0797498377939234,1.0997498377939234,1.0997498377939234,0.2,1.0,1.0,False,0,8555555,1087362,20
+Blackburn,Hayden Carter,DF,0.49028910648935287,1.0402891064893527,1.2717559363563675,1.0402891064893527,1.0602891064893527,1.0602891064893527,0.2,1.0,1.0,False,0,2444444,503780,26
+Blackburn,Scott Wharton,DF,0.45792274324717275,1.0079227432471727,1.2138648006825523,1.0079227432471727,1.0279227432471727,1.0279227432471727,0.2,1.0,1.0,False,0,1222222,364803,29
+Blackburn,Sean McLoughlin,DF,0.4537629713780205,1.0037629713780205,1.2065851999115358,1.0037629713780205,1.0237629713780205,1.0237629713780205,0.2,1.0,1.0,False,0,1100000,524210,30
+Blackburn,Harry Pickering,DF,0.49028910648935287,1.0402891064893527,1.2717559363563675,1.0402891064893527,1.0602891064893527,1.0602891064893527,0.2,1.0,1.0,False,0,2444444,426412,27
+Blackburn,Yuri Ribeiro,DF,0.4377546751002313,0.9877546751002313,1.1785706814254047,0.9877546751002313,1.0077546751002313,1.0077546751002313,0.2,1.0,1.0,False,0,733333,258032,29
+Blackburn,Harvey Pates,DF,0.405,0.955,1.1199999999999999,0.955,0.975,0.975,0.2,1.0,1.0,False,0,244444,1257581,18
+Blackburn,Ryan Alebiosu,DF,0.5123834745517433,1.062383474551743,1.3104210804655507,1.062383474551743,1.082383474551743,1.082383474551743,0.2,1.0,1.0,False,0,4277777,610649,24
+Blackburn,Gady Beyuku,DF,0.48909910767190345,1.0390991076719036,1.2671734384258309,1.0390991076719036,1.0590991076719036,1.0590991076719036,0.2,1.0,1.0,False,0,3055555,1175798,21
+Blackburn,Lewis Miller,DF,0.46292274324717275,1.0129227432471726,1.2238648006825523,1.0129227432471726,1.0329227432471726,1.0329227432471726,0.2,1.0,1.0,False,0,1222222,603864,26
+Blackburn,Jake Garrett,MF,0.8267463788224421,1.1105561629392735,0.9767463788224421,0.9967463788224421,1.026746378822442,0.9767463788224421,0.2,1.0,1.0,False,0,488888,570458,23
+Blackburn,Kristi Montgomery,MF,0.9062974027671421,1.2497704548424986,1.056297402767142,1.076297402767142,1.106297402767142,1.056297402767142,0.2,1.0,1.0,False,0,3666666,719680,22
+Blackburn,Moussa Baradji,MF,0.8701210383424114,1.1864618170992198,1.0201210383424113,1.0401210383424113,1.0701210383424113,1.0201210383424113,0.2,1.0,1.0,False,0,1466666,821542,26
+Blackburn,Sam Morsy,MF,0.8023883118580512,1.0646795457515894,0.9523883118580512,0.9723883118580512,1.0023883118580512,0.9523883118580512,0.2,1.0,1.0,False,0,366666,123551,35
+Blackburn,Frank Vare,MF,0.8049999999999999,1.0699999999999998,0.955,0.975,1.0050000000000001,0.955,0.2,1.0,1.0,False,0,183333,1083748,19
+Blackburn,Adam Forshaw,MF,0.8019999999999999,1.0639999999999998,0.952,0.972,1.002,0.952,0.2,1.0,1.0,False,0,122222,121257,35
+Blackburn,Dion De Neve,MF,0.8427546751002313,1.1385706814254046,0.9927546751002313,1.0127546751002312,1.0427546751002312,0.9927546751002313,0.2,1.0,1.0,False,0,733333,502245,25
+Blackburn,Todd Cantwell,MF,0.8990991076719034,1.2371734384258308,1.0490991076719034,1.0690991076719034,1.0990991076719034,1.0490991076719034,0.2,1.0,1.0,False,0,3055555,332341,28
+Blackburn,Ryoya Morishita,MF,0.8811293346202006,1.204476335585351,1.0311293346202006,1.0511293346202006,1.0811293346202007,1.0311293346202006,0.2,1.0,1.0,False,0,2200000,679903,29
+Blackburn,Oladapo Afolayan,FW,1.1538448389311644,1.073931039524962,0.623931039524962,1.083931039524962,1.023931039524962,1.0039310395249619,0.2,1.0,1.0,False,0,1833333,487850,29
+Blackburn,Jayden Fevrier,FW,1.1278261723061387,1.0629227432471726,0.6129227432471728,1.0729227432471726,1.0129227432471726,0.9929227432471728,0.2,1.0,1.0,False,0,1222222,559172,23
+Blackburn,Andri Guðjohnsen,FW,1.3323716268515933,1.1538318341562637,0.7038318341562636,1.1638318341562637,1.1038318341562636,1.0838318341562636,0.2,1.0,1.0,False,0,12222222,490967,24
+Blackburn,Yuki Ohashi,FW,1.1411327670961735,1.0682812298205215,0.6182812298205216,1.0782812298205215,1.0182812298205215,0.9982812298205216,0.2,1.0,1.0,False,0,1588888,592116,30
+Blackburn,Harvey Higgins,FW,1.0008737016806153,1.0053883118580513,0.5553883118580512,1.0153883118580513,0.9553883118580512,0.9353883118580512,0.2,1.0,1.0,False,0,366666,1135367,17
+Portsmouth,Nicolas Schmid,GK,0.3311293346202006,0.9311293346202006,1.2311293346202006,0.9511293346202007,1.0311293346202006,1.0811293346202007,1.1544763355853511,1.0,1.0,False,0,2200000,291097,29
+Portsmouth,Daniel Bielica,GK,0.3,0.8988407468848325,1.1988407468848323,0.9188407468848325,0.9988407468848325,1.0488407468848324,1.0992213070484569,1.0,1.0,False,0,855555,463233,27
+Portsmouth,Ben Killip,GK,0.3,0.86,1.16,0.88,0.96,1.01,1.03,1.0,1.0,False,0,0,244970,31
+Portsmouth,Regan Poole,DF,0.4701210383424114,1.0201210383424113,1.2364618170992199,1.0201210383424113,1.0401210383424113,1.0401210383424113,0.2,1.0,1.0,False,0,1466666,340194,28
+Portsmouth,Benjamin Arthur,DF,0.45292274324717274,1.0029227432471728,1.2038648006825523,1.0029227432471728,1.0229227432471728,1.0229227432471728,0.2,1.0,1.0,False,0,1222222,1144158,21
+Portsmouth,Madiodio Dia,DF,0.46292274324717275,1.0129227432471726,1.2238648006825523,1.0129227432471726,1.0329227432471726,1.0329227432471726,0.2,1.0,1.0,False,0,1222222,1176365,22
+Portsmouth,Conor Shaughnessy,DF,0.4438407468848325,0.9938407468848325,1.1892213070484567,0.9938407468848325,1.0138407468848325,1.0138407468848325,0.2,1.0,1.0,False,0,855555,255626,30
+Portsmouth,Jayden Meghoma,DF,0.48909910767190345,1.0390991076719036,1.2671734384258309,1.0390991076719036,1.0590991076719036,1.0590991076719036,0.2,1.0,1.0,False,0,3055555,954104,20
+Portsmouth,Connor Ogilvie,DF,0.4217463788224421,0.9717463788224421,1.1505561629392735,0.9717463788224421,0.9917463788224421,0.9917463788224421,0.2,1.0,1.0,False,0,488888,236509,30
+Portsmouth,Terry Devlin,DF,0.5264654709140836,1.0764654709140835,1.335064574099646,1.0764654709140835,1.0964654709140835,1.0964654709140835,0.2,1.0,1.0,False,0,6111111,693440,23
+Portsmouth,Zak Swanson,DF,0.49028910648935287,1.0402891064893527,1.2717559363563675,1.0402891064893527,1.0602891064893527,1.0602891064893527,0.2,1.0,1.0,False,0,2444444,540687,26
+Portsmouth,Chinedu Agu,DF,0.445,0.995,1.19,0.995,1.0150000000000001,1.0150000000000001,0.2,1.0,1.0,False,0,,1354021,19
+Portsmouth,Michael Ani,DF,0.445,0.995,1.19,0.995,1.0150000000000001,1.0150000000000001,0.2,1.0,1.0,False,0,,1354013,18
+Portsmouth,Iyad Mohamed,MF,0.8541127420646222,1.1584472986130887,1.004112742064622,1.024112742064622,1.0541127420646221,1.004112742064622,0.2,1.0,1.0,False,0,977777,805065,25
+Portsmouth,Rocco Shein,MF,0.8958070919760448,1.2314124109580784,1.0458070919760447,1.0658070919760447,1.0958070919760448,1.0458070919760447,0.2,1.0,1.0,False,0,2811111,488296,23
+Portsmouth,Márk Kosznovszky,MF,0.8541127420646222,1.1584472986130887,1.004112742064622,1.024112742064622,1.0541127420646221,1.004112742064622,0.2,1.0,1.0,False,0,977777,543729,24
+Portsmouth,Ebou Adams,MF,0.8438407468848325,1.1392213070484567,0.9938407468848325,1.0138407468848325,1.0438407468848325,0.9938407468848325,0.2,1.0,1.0,False,0,855555,323652,30
+Portsmouth,Odin Bailey,MF,0.8488407468848325,1.1492213070484567,0.9988407468848325,1.0188407468848324,1.0488407468848324,0.9988407468848325,0.2,1.0,1.0,False,0,855555,346485,27
+Portsmouth,John Swift,MF,0.8377546751002313,1.1285706814254046,0.9877546751002313,1.0077546751002313,1.0377546751002313,0.9877546751002313,0.2,1.0,1.0,False,0,733333,197693,31
+Portsmouth,Ryan Kavuma-McQueen,FW,1.2191128177414223,1.1023834745517433,0.6523834745517433,1.1123834745517434,1.0523834745517433,1.0323834745517433,0.2,1.0,1.0,False,0,4277777,1255573,17
+Portsmouth,Josh Murphy,FW,1.1340223362704258,1.0651210383424115,0.6151210383424114,1.0751210383424115,1.0151210383424114,0.9951210383424114,0.2,1.0,1.0,False,0,1466666,199528,31
+Portsmouth,Luke Brooke-Smith,FW,1.0462518550112334,1.0255563800049927,0.5755563800049927,1.0355563800049927,0.9755563800049927,0.9555563800049927,0.2,1.0,1.0,False,0,611111,1225803,18
+Portsmouth,Keshi Anderson,FW,1.0364293523504948,1.0217463788224421,0.5717463788224421,1.0317463788224421,0.9717463788224421,0.9517463788224421,0.2,1.0,1.0,False,0,488888,353674,31
+Portsmouth,Harvey Blair,FW,1.0208737016806153,1.0153883118580511,0.5653883118580512,1.0253883118580511,0.9653883118580512,0.9453883118580512,0.2,1.0,1.0,False,0,366666,707164,23
+Portsmouth,Adrian Segečić,FW,1.3006871350363276,1.1397498377939232,0.6897498377939234,1.1497498377939233,1.0897498377939232,1.0697498377939232,0.2,1.0,1.0,False,0,8555555,867760,22
+Portsmouth,Abu Kamara,FW,1.2092229922617828,1.0990991076719034,0.6490991076719034,1.1090991076719035,1.0490991076719034,1.0290991076719034,0.2,1.0,1.0,False,0,3055555,696764,23
+Portsmouth,Tyrese Shade,FW,1.189400489601044,1.0902891064893527,0.6402891064893529,1.1002891064893527,1.0402891064893527,1.0202891064893527,0.2,1.0,1.0,False,0,2444444,500687,26
+Portsmouth,Marko Milovanović,FW,1.2391128177414223,1.1123834745517431,0.6623834745517433,1.1223834745517431,1.062383474551743,1.042383474551743,0.2,1.0,1.0,False,0,4277777,845568,23
+Portsmouth,Colby Bishop,FW,1.1178261723061387,1.0579227432471727,0.6079227432471728,1.0679227432471727,1.0079227432471727,0.9879227432471728,0.2,1.0,1.0,False,0,1222222,307069,30
+Portsmouth,Thomas Waddingham,FW,1.0880036696454,1.0441127420646223,0.5941127420646222,1.0541127420646224,0.9941127420646222,0.9741127420646222,0.2,1.0,1.0,False,0,977777,1069559,21
+Portsmouth,Eoin Kenny,FW,1.0,1.0050000000000001,0.5549999999999999,1.0150000000000001,0.955,0.9349999999999999,0.2,1.0,1.0,False,0,183333,1079595,20
+Charlton,Arthur Okonkwo,GK,0.37646547091408356,0.9764654709140835,1.2764654709140835,0.9964654709140836,1.0764654709140835,1.1264654709140836,1.2350645740996462,1.0,1.0,False,0,6111111,503769,25
+Charlton,Will Mannion,GK,0.3,0.8653883118580512,1.165388311858051,0.8853883118580512,0.9653883118580512,1.0153883118580511,1.0406795457515896,1.0,1.0,False,0,366666,456111,28
+Charlton,Tiernan Brooks,GK,0.305,0.905,1.2049999999999998,0.925,1.005,1.055,1.11,1.0,1.0,False,0,,814499,24
+Charlton,Tyler Bindon,DF,0.5123056990449313,1.0623056990449313,1.3077849733286298,1.0623056990449313,1.0823056990449313,1.0823056990449313,0.2,1.0,1.0,False,0,5500000,1007720,21
+Charlton,Lloyd Jones,DF,0.4651210383424114,1.0151210383424114,1.2264618170992199,1.0151210383424114,1.0351210383424114,1.0351210383424114,0.2,1.0,1.0,False,0,1466666,244040,31
+Charlton,Reece Burke,DF,0.4491127420646222,0.9991127420646222,1.1984472986130887,0.9991127420646222,1.0191127420646222,1.0191127420646222,0.2,1.0,1.0,False,0,977777,264220,30
+Charlton,Billy Koumetio,DF,0.4541127420646222,1.004112742064622,1.2084472986130887,1.004112742064622,1.024112742064622,1.024112742064622,0.2,1.0,1.0,False,0,977777,696324,24
+Charlton,Ivan Mesík,DF,0.4541127420646222,1.004112742064622,1.2084472986130887,1.004112742064622,1.024112742064622,1.024112742064622,0.2,1.0,1.0,False,0,977777,482838,25
+Charlton,Amari'i Bell,DF,0.4377546751002313,0.9877546751002313,1.1785706814254047,0.9877546751002313,1.0077546751002313,1.0077546751002313,0.2,1.0,1.0,False,0,733333,278166,32
+Charlton,Collins Sichenje,DF,0.4313966081358404,0.9813966081358404,1.1686940642377206,0.9813966081358404,1.0013966081358403,1.0013966081358403,0.2,1.0,1.0,False,0,550000,872295,23
+Charlton,Josh Edwards,DF,0.4427546751002313,0.9927546751002313,1.1885706814254047,0.9927546751002313,1.0127546751002312,1.0127546751002312,0.2,1.0,1.0,False,0,733333,540378,26
+Charlton,Danny McNamara,DF,0.47893103952496197,1.0289310395249618,1.2518793191686834,1.0289310395249618,1.0489310395249618,1.0489310395249618,0.2,1.0,1.0,False,0,1833333,647138,27
+Charlton,Joe Rankin-Costello,DF,0.46292274324717275,1.0129227432471726,1.2238648006825523,1.0129227432471726,1.0329227432471726,1.0329227432471726,0.2,1.0,1.0,False,0,1222222,411229,27
+Charlton,Kayne Ramsay,DF,0.4541127420646222,1.004112742064622,1.2084472986130887,1.004112742064622,1.024112742064622,1.024112742064622,0.2,1.0,1.0,False,0,977777,530879,26
+Charlton,Oliver Skipp,MF,0.8990991076719034,1.2371734384258308,1.0490991076719034,1.0690991076719034,1.0990991076719034,1.0490991076719034,0.2,1.0,1.0,False,0,3055555,406638,26
+Charlton,Conor Coventry,MF,0.8940520778673733,1.2283411362679033,1.0440520778673732,1.0640520778673732,1.0940520778673732,1.0440520778673732,0.2,1.0,1.0,False,0,2688888,419025,26
+Charlton,Timothy Ouma,MF,0.8629227432471728,1.1738648006825523,1.0129227432471726,1.0329227432471726,1.0629227432471726,1.0129227432471726,0.2,1.0,1.0,False,0,1222222,952979,22
+Charlton,Nathaniel Chalobah,MF,0.8217463788224421,1.1005561629392735,0.9717463788224421,0.9917463788224421,1.0217463788224421,0.9717463788224421,0.2,1.0,1.0,False,0,488888,128900,31
+Charlton,Sonny Carey,MF,0.9123834745517433,1.2604210804655507,1.062383474551743,1.082383474551743,1.1123834745517431,1.062383474551743,0.2,1.0,1.0,False,0,4277777,820999,25
+Charlton,Harvey Knibbs,MF,0.8732812298205216,1.1919921521859127,1.0232812298205214,1.0432812298205214,1.0732812298205214,1.0232812298205214,0.2,1.0,1.0,False,0,1588888,484735,27
+Charlton,Alan Mwamba,MF,0.8255563800049927,1.105973665008737,0.9755563800049927,0.9955563800049926,1.0255563800049927,0.9755563800049927,0.2,1.0,1.0,False,0,611111,1215440,20
+Charlton,Tyreece Campbell,FW,1.2792639951572342,1.130228442292104,0.680228442292104,1.1402284422921038,1.0802284422921038,1.0602284422921038,0.2,1.0,1.0,False,0,6722222,747267,23
+Charlton,Millenic Alli,FW,1.1638448389311644,1.0789310395249618,0.628931039524962,1.0889310395249618,1.0289310395249618,1.0089310395249618,0.2,1.0,1.0,False,0,1833333,916542,26
+Charlton,Junior Nkeng,FW,1.0,1.0050000000000001,0.5549999999999999,1.0150000000000001,0.955,0.9349999999999999,0.2,1.0,1.0,False,0,183333,1201750,19
+Charlton,Rob Apter,FW,1.1749634516789675,1.0838726451906522,0.6338726451906522,1.0938726451906522,1.0338726451906521,1.0138726451906521,0.2,1.0,1.0,False,0,2077777,837050,23
+Charlton,Charlie Kelman,FW,1.189400489601044,1.0902891064893527,0.6402891064893529,1.1002891064893527,1.0402891064893527,1.0202891064893527,0.2,1.0,1.0,False,0,2444444,633492,25
+Charlton,Karlan Grant,FW,1.1595779869403053,1.0764791053068024,0.6264791053068023,1.0864791053068024,1.0264791053068023,1.0064791053068023,0.2,1.0,1.0,False,0,1955555,314183,29
+Charlton,Miles Leaburn,FW,1.1440223362704258,1.0701210383424113,0.6201210383424114,1.0801210383424114,1.0201210383424113,1.0001210383424113,0.2,1.0,1.0,False,0,1466666,874064,23
+Charlton,Matty Godden,FW,0.994,1.002,0.5519999999999999,1.012,0.952,0.9319999999999999,0.2,1.0,1.0,False,0,0,145553,35
+Cardiff,Nathan Trott,GK,0.34028910648935284,0.9402891064893529,1.2402891064893526,0.960289106489353,1.0402891064893527,1.0902891064893527,1.1717559363563677,1.0,1.0,False,0,2444444,431422,28
+Cardiff,Harry Tyrer,GK,0.3,0.8767463788224421,1.176746378822442,0.8967463788224421,0.9767463788224421,1.026746378822442,1.0605561629392737,1.0,1.0,False,0,488888,574448,25
+Cardiff,Matthew Turner,GK,0.3,0.865,1.1649999999999998,0.885,0.965,1.015,1.04,1.0,1.0,False,0,0,559805,24
+Cardiff,Krystian Bielik,DF,0.49909910767190346,1.0490991076719034,1.2871734384258309,1.0490991076719034,1.0690991076719034,1.0690991076719034,0.2,1.0,1.0,False,0,3055555,287247,28
+Cardiff,Gabriel Osho,DF,0.46292274324717275,1.0129227432471726,1.2238648006825523,1.0129227432471726,1.0329227432471726,1.0329227432471726,0.2,1.0,1.0,False,0,1222222,364409,28
+Cardiff,Will Fish,DF,0.4541127420646222,1.004112742064622,1.2084472986130887,1.004112742064622,1.024112742064622,1.024112742064622,0.2,1.0,1.0,False,0,977777,640245,23
+Cardiff,Joel Bagan,DF,0.4701210383424114,1.0201210383424113,1.2364618170992199,1.0201210383424113,1.0401210383424113,1.0401210383424113,0.2,1.0,1.0,False,0,1466666,742163,25
+Cardiff,Calum Scanlon,DF,0.4388407468848325,0.9888407468848325,1.1792213070484567,0.9888407468848325,1.0088407468848326,1.0088407468848326,0.2,1.0,1.0,False,0,855555,796298,21
+Cardiff,Ronan Kpakio,DF,0.4601210383424114,1.0101210383424115,1.2164618170992199,1.0101210383424115,1.0301210383424115,1.0301210383424115,0.2,1.0,1.0,False,0,1466666,1005855,19
+Cardiff,Perry Ng,DF,0.45792274324717275,1.0079227432471727,1.2138648006825523,1.0079227432471727,1.0279227432471727,1.0279227432471727,0.2,1.0,1.0,False,0,1222222,322677,30
+Cardiff,Alex Robertson,MF,0.8902891064893529,1.2217559363563675,1.0402891064893527,1.0602891064893527,1.0902891064893527,1.0402891064893527,0.2,1.0,1.0,False,0,2444444,609887,23
+Cardiff,David Turnbull,MF,0.878931039524962,1.2018793191686834,1.0289310395249618,1.0489310395249618,1.0789310395249618,1.0289310395249618,0.2,1.0,1.0,False,0,1833333,345760,27
+Cardiff,Charlie Holt,MF,0.8049999999999999,1.0699999999999998,0.955,0.975,1.0050000000000001,0.955,0.2,1.0,1.0,False,0,183333,1263699,17
+Cardiff,Rob Tankiewicz,MF,0.845,1.14,0.995,1.0150000000000001,1.0450000000000002,0.995,0.2,1.0,1.0,False,0,,1191367,17
+Cardiff,Jack Moylan,MF,0.9496720622871114,1.325676109002445,1.0996720622871112,1.1196720622871112,1.1496720622871113,1.0996720622871112,0.2,1.0,1.0,False,0,11000000,728480,25
+Cardiff,Rubin Colwill,MF,0.9123834745517433,1.2604210804655507,1.062383474551743,1.082383474551743,1.1123834745517431,1.062383474551743,0.2,1.0,1.0,False,0,4277777,626474,24
+Cardiff,Joel Colwill,MF,0.8902891064893529,1.2217559363563675,1.0402891064893527,1.0602891064893527,1.0902891064893527,1.0402891064893527,0.2,1.0,1.0,False,0,2444444,837334,22
+Cardiff,Cian Ashford,MF,0.8902891064893529,1.2217559363563675,1.0402891064893527,1.0602891064893527,1.0902891064893527,1.0402891064893527,0.2,1.0,1.0,False,0,2444444,667521,22
+Cardiff,Chris Willock,FW,1.1278261723061387,1.0629227432471726,0.6129227432471728,1.0729227432471726,1.0129227432471726,0.9929227432471728,0.2,1.0,1.0,False,0,1222222,314341,28
+Cardiff,Ollie Tanner,FW,1.1800410028954516,1.0861293346202006,0.6361293346202006,1.0961293346202006,1.0361293346202005,1.0161293346202005,0.2,1.0,1.0,False,0,2200000,700405,24
+Cardiff,Yousef Salech,FW,1.2614378228510954,1.1223056990449312,0.6723056990449313,1.1323056990449312,1.0723056990449311,1.052305699044931,0.2,1.0,1.0,False,0,5500000,701226,24
+Cardiff,Callum Robinson,FW,1.0562518550112334,1.0305563800049926,0.5805563800049927,1.0405563800049926,0.9805563800049927,0.9605563800049927,0.2,1.0,1.0,False,0,611111,183299,31
+Bolton,Jack Bonham,GK,0.3,0.852,1.152,0.872,0.952,1.002,1.014,1.0,1.0,False,0,244444,209291,33
+Bolton,David Harrington,GK,0.3,0.865,1.1649999999999998,0.885,0.965,1.015,1.04,1.0,1.0,False,0,183333,625838,26
+Bolton,Chris Forino,DF,0.49028910648935287,1.0402891064893527,1.2717559363563675,1.0402891064893527,1.0602891064893527,1.0602891064893527,0.2,1.0,1.0,False,0,2444444,906254,26
+Bolton,Lewis Brunt,DF,0.4541127420646222,1.004112742064622,1.2084472986130887,1.004112742064622,1.024112742064622,1.024112742064622,0.2,1.0,1.0,False,0,977777,533657,26
+Bolton,Ben Davies,DF,0.4438407468848325,0.9938407468848325,1.1892213070484567,0.9938407468848325,1.0138407468848325,1.0138407468848325,0.2,1.0,1.0,False,0,855555,257097,31
+Bolton,Akin Famewo,DF,0.4488407468848325,0.9988407468848325,1.1992213070484568,0.9988407468848325,1.0188407468848324,1.0188407468848324,0.2,1.0,1.0,False,0,855555,425713,28
+Bolton,Max Conway,DF,0.46292274324717275,1.0129227432471726,1.2238648006825523,1.0129227432471726,1.0329227432471726,1.0329227432471726,0.2,1.0,1.0,False,0,1222222,803421,23
+Bolton,Gaizka Larrazabal,DF,0.517655469731533,1.0676554697315328,1.3196470720301827,1.0676554697315328,1.0876554697315328,1.0876554697315328,0.2,1.0,1.0,False,0,4888888,439465,28
+Bolton,Luca Stephenson,DF,0.4587629713780205,1.0087629713780204,1.2165851999115358,1.0087629713780204,1.0287629713780204,1.0287629713780204,0.2,1.0,1.0,False,0,1100000,734424,23
+Bolton,Xavier Simons,MF,0.8541127420646222,1.1584472986130887,1.004112742064622,1.024112742064622,1.0541127420646221,1.004112742064622,0.2,1.0,1.0,False,0,977777,599739,23
+Bolton,Atsuki Ito,MF,0.8902891064893529,1.2217559363563675,1.0402891064893527,1.0602891064893527,1.0902891064893527,1.0402891064893527,0.2,1.0,1.0,False,0,2444444,492715,28
+Bolton,David Watson,MF,0.8738726451906522,1.1905271290836412,1.0238726451906524,1.0438726451906524,1.0738726451906524,1.0238726451906524,0.2,1.0,1.0,False,0,2077777,931102,21
+Bolton,Ethan Erhahon,MF,0.8629227432471728,1.1738648006825523,1.0129227432471726,1.0329227432471726,1.0629227432471726,1.0129227432471726,0.2,1.0,1.0,False,0,1222222,463760,25
+Bolton,Josh Sheehan,MF,0.8217463788224421,1.1005561629392735,0.9717463788224421,0.9917463788224421,1.0217463788224421,0.9717463788224421,0.2,1.0,1.0,False,0,488888,197830,31
+Bolton,Rúben Rodrigues,MF,0.8217463788224421,1.1005561629392735,0.9717463788224421,0.9917463788224421,1.0217463788224421,0.9717463788224421,0.2,1.0,1.0,False,0,488888,531674,30
+Bolton,Max Lott,MF,0.8049999999999999,1.0699999999999998,0.955,0.975,1.0050000000000001,0.955,0.2,1.0,1.0,False,0,305555,1098415,19
+Bolton,Samuel Iling-Junior,FW,1.2792639951572342,1.130228442292104,0.680228442292104,1.1402284422921038,1.0802284422921038,1.0602284422921038,0.2,1.0,1.0,False,0,6722222,581672,23
+Bolton,Thierry Gale,FW,1.1440223362704258,1.0701210383424113,0.6201210383424114,1.0801210383424114,1.0201210383424113,1.0001210383424113,0.2,1.0,1.0,False,0,1466666,576125,24
+Bolton,Jayden Nelson,FW,1.1440223362704258,1.0701210383424113,0.6201210383424114,1.0801210383424114,1.0201210383424113,1.0001210383424113,0.2,1.0,1.0,False,0,1466666,635445,24
+Bolton,Kyliane Dong,FW,1.1184666856005463,1.0587629713780204,0.6087629713780205,1.0687629713780205,1.0087629713780204,0.9887629713780205,0.2,1.0,1.0,False,0,1100000,982863,22
+Bolton,John McAtee,FW,1.0464293523504948,1.026746378822442,0.5767463788224421,1.036746378822442,0.9767463788224421,0.9567463788224421,0.2,1.0,1.0,False,0,488888,504855,27
+Bolton,Theo Bair,FW,1.1638448389311644,1.0789310395249618,0.628931039524962,1.0889310395249618,1.0289310395249618,1.0089310395249618,0.2,1.0,1.0,False,0,1833333,501709,27
+Bolton,Sam Dalby,FW,1.1638448389311644,1.0789310395249618,0.628931039524962,1.0889310395249618,1.0289310395249618,1.0089310395249618,0.2,1.0,1.0,False,0,1833333,470128,27
+Bolton,Ryan Hardie,FW,1.0724480189755206,1.0377546751002313,0.5877546751002313,1.0477546751002313,0.9877546751002313,0.9677546751002313,0.2,1.0,1.0,False,0,733333,249063,29
+Lincoln,George Wickens,GK,0.3361293346202006,0.9361293346202006,1.2361293346202005,0.9561293346202007,1.0361293346202005,1.0861293346202006,1.1644763355853511,1.0,1.0,False,0,2200000,502070,25
+Lincoln,Joe Gauci,GK,0.31292274324717273,0.9129227432471728,1.2129227432471725,0.9329227432471728,1.0129227432471726,1.0629227432471726,1.1238648006825525,1.0,1.0,False,0,1222222,591844,26
+Lincoln,Jamie Pardington,GK,0.3,0.865,1.1649999999999998,0.885,0.965,1.015,1.04,1.0,1.0,False,0,0,610898,26
+Lincoln,Andrei Coubiș,DF,0.5062974027671421,1.056297402767142,1.2997704548424986,1.056297402767142,1.076297402767142,1.076297402767142,0.2,1.0,1.0,False,0,3666666,692349,23
+Lincoln,Deji Elerewe,DF,0.4541127420646222,1.004112742064622,1.2084472986130887,1.004112742064622,1.024112742064622,1.024112742064622,0.2,1.0,1.0,False,0,977777,874090,23
+Lincoln,Ryley Towler,DF,0.4427546751002313,0.9927546751002313,1.1885706814254047,0.9927546751002313,1.0127546751002312,1.0127546751002312,0.2,1.0,1.0,False,0,733333,801422,24
+Lincoln,Tom Hamer,DF,0.4427546751002313,0.9927546751002313,1.1885706814254047,0.9927546751002313,1.0127546751002312,1.0127546751002312,0.2,1.0,1.0,False,0,733333,533833,27
+Lincoln,Sonny Bradley,DF,0.402,0.952,1.1139999999999999,0.952,0.972,0.972,0.2,1.0,1.0,False,0,183333,127794,35
+Lincoln,Charlie Parks,DF,0.445,0.995,1.19,0.995,1.0150000000000001,1.0150000000000001,0.2,1.0,1.0,False,0,,1205952,19
+Lincoln,Adam Reach,DF,0.4023883118580512,0.9523883118580512,1.1146795457515895,0.9523883118580512,0.9723883118580512,0.9723883118580512,0.2,1.0,1.0,False,0,366666,163530,33
+Lincoln,Callum Elder,DF,0.4103883118580512,0.9603883118580512,1.1306795457515895,0.9603883118580512,0.9803883118580512,0.9803883118580512,0.2,1.0,1.0,False,0,366666,271997,31
+Lincoln,Josh Honohan,DF,0.41500000000000004,0.965,1.14,0.965,0.985,0.985,0.2,1.0,1.0,False,0,305555,718171,25
+Lincoln,Daniel Oyegoke,DF,0.46292274324717275,1.0129227432471726,1.2238648006825523,1.0129227432471726,1.0329227432471726,1.0329227432471726,0.2,1.0,1.0,False,0,1222222,586984,23
+Lincoln,Yunus Emre Konak,MF,0.9023834745517433,1.2404210804655507,1.0523834745517433,1.0723834745517433,1.1023834745517433,1.0523834745517433,0.2,1.0,1.0,False,0,4277777,1141628,20
+Lincoln,Ivan Varfolomeev,MF,0.8990991076719034,1.2371734384258308,1.0490991076719034,1.0690991076719034,1.0990991076719034,1.0490991076719034,0.2,1.0,1.0,False,0,3055555,779244,22
+Lincoln,Tom Bayliss,MF,0.8488407468848325,1.1492213070484567,0.9988407468848325,1.0188407468848324,1.0488407468848324,0.9988407468848325,0.2,1.0,1.0,False,0,855555,425799,27
+Lincoln,Conor McGrandles,MF,0.8103883118580512,1.0806795457515894,0.9603883118580512,0.9803883118580512,1.0103883118580512,0.9603883118580512,0.2,1.0,1.0,False,0,366666,203127,31
+Lincoln,Dom Jefferies,MF,0.8488407468848325,1.1492213070484567,0.9988407468848325,1.0188407468848324,1.0488407468848324,0.9988407468848325,0.2,1.0,1.0,False,0,855555,712422,24
+Lincoln,Ben House,FW,1.1080036696454,1.0541127420646221,0.6041127420646222,1.0641127420646221,1.004112742064622,0.9841127420646222,0.2,1.0,1.0,False,0,977777,503759,27
+Lincoln,Chiedozie Ogbene,FW,1.1992229922617827,1.0940991076719035,0.6440991076719034,1.1040991076719036,1.0440991076719035,1.0240991076719035,0.2,1.0,1.0,False,0,3055555,392591,29
+Lincoln,Reeco Hackett,FW,1.0747185406117796,1.039319351383013,0.5893193513830131,1.049319351383013,0.9893193513830131,0.9693193513830131,0.2,1.0,1.0,False,0,672222,459843,28
+Lincoln,Mikkel Ladefoged,FW,1.2614378228510954,1.1223056990449312,0.6723056990449313,1.1323056990449312,1.0723056990449311,1.052305699044931,0.2,1.0,1.0,False,0,5500000,806994,23
+Lincoln,Freddie Draper,FW,1.1440223362704258,1.0701210383424113,0.6201210383424114,1.0801210383424114,1.0201210383424113,1.0001210383424113,0.2,1.0,1.0,False,0,1466666,854884,22
+Lincoln,Mason Melia,FW,1.1078261723061387,1.0529227432471728,0.6029227432471728,1.0629227432471728,1.0029227432471728,0.9829227432471728,0.2,1.0,1.0,False,0,1222222,1005766,19
+Lincoln,Rob Street,FW,1.0824480189755206,1.0427546751002312,0.5927546751002313,1.0527546751002312,0.9927546751002313,0.9727546751002313,0.2,1.0,1.0,False,0,733333,703474,25
+Lincoln,Tanto Olaofe,FW,1.0662518550112334,1.0355563800049925,0.5855563800049927,1.0455563800049925,0.9855563800049927,0.9655563800049927,0.2,1.0,1.0,False,0,611111,747681,27
+Lincoln,Ethan Wheatley,FW,1.0,1.0050000000000001,0.5549999999999999,1.0150000000000001,0.955,0.9349999999999999,0.2,1.0,1.0,False,0,305555,888639,20

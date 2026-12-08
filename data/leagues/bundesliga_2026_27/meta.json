@@ -5,11 +5,12 @@
   "level": 1,
   "kind": "league",
   "season": "2026-27",
-  "source": "football-data.co.uk + FootballSquads (squads)",
-  "source_url": "https://www.football-data.co.uk/mmz4281/2627/D1.csv",
-  "source_note": "Real 2026-27 teams and played match results from football-data.co.uk. Ratings derived from played results (approximate simulation seeds). Squad rosters imported from FootballSquads 2026/27 pages.",
+  "source": "Transfermarkt (squads/rosters, season 2026/27) + football-data.co.uk (matches where available)",
+  "source_url": "https://www.transfermarkt.co.in/x/startseite/wettbewerb/L1/saison_id/2026",
+  "source_note": "Real 2026-27 teams and played match results from football-data.co.uk. Ratings derived from played results (approximate simulation seeds). Squad rosters imported from FootballSquads 2026/27 pages. | Rosters refreshed from Transfermarkt squad pages (season 2026/27, as of 2026-12-08).",
   "matches_total": 108,
   "matches_played": 108,
   "teams": 18,
-  "players": 605
+  "players": 394,
+  "as_of": "2026-12-08"
 }

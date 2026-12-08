@@ -1,728 +1,461 @@
-team,name,position,finishing,creativity,defense,pace,stamina,discipline,goalkeeping,form,fitness,injured,minutes
-Alaves,Antonio Sivera,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Alaves,Nicolás Valentini,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Alaves,Yusi,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Alaves,Denis Suárez,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Alaves,Facundo Garcés,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Alaves,Ander Guevara,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Alaves,Ángel Pérez,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Alaves,Antonio Blanco,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Alaves,Mariano,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Alaves,Carles Aleñà,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Alaves,Toni Martínez,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Alaves,Hugo Novoa,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Alaves,Adrián Rodríguez,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Alaves,Nahuel Tenaglia,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Alaves,Lucas Boyé,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Alaves,Ville Koski,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Alaves,Jonny,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Alaves,Mikel Rodríguez,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Alaves,Pablo Ibáñez,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Alaves,Aitor Mañas,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Alaves,Abde Rebbach,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Alaves,Miguel Rodríguez,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Alaves,Carlos Benavidez,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Alaves,Selu Diallo,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Alaves,Xanet Olaiz,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Alaves,Izei Hernández,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Alaves,Carlos Ballestero,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Alaves,Grégoire Swiderski,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Alaves,Ibón Martínez,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Alaves,Rubén Montero,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Alaves,Moussa Diarra,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Alaves,Jesús Owono,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Ath Bilbao,Unai Simón,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Ath Bilbao,Daniel Vivian,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Ath Bilbao,Aitor Paredes,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Ath Bilbao,Yeray,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Ath Bilbao,Beñat Prados,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Ath Bilbao,Alex Berenguer,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Ath Bilbao,Oihan Sancet,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Ath Bilbao,Iñaki Williams,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Ath Bilbao,Nico Williams,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Ath Bilbao,Gorka Guruzeta,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Ath Bilbao,Jesús Areso,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Ath Bilbao,Álex Padilla,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Ath Bilbao,Aymeric Laporte,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Ath Bilbao,Hugo Rincón,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Ath Bilbao,Iñigo Ruiz de Galarreta,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Ath Bilbao,Yuri Berchiche,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Ath Bilbao,Mikel Jauregizar,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Ath Bilbao,Alejandro Rego,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Ath Bilbao,Maroan Sannadi,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Ath Bilbao,Nico Serrano,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Ath Bilbao,Robert Navarro,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Ath Bilbao,Beñat Gerenabarrena,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Ath Bilbao,Álvaro Djaló,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Ath Bilbao,Mikel Santos,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Ath Bilbao,Peio Canales,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Ath Bilbao,Asier Hierro,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Ath Bilbao,Iker Monreal,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Ath Bilbao,Johaneko Louis-Jean,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Ath Bilbao,Christian Imga,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Ath Bilbao,Txus Vizcay,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Ath Bilbao,Aritz Conde,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Ath Bilbao,Beñat Larrea,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Ath Bilbao,Selton Sánchez,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Ath Bilbao,Elijah Gift,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Ath Bilbao,Andoni Gorosabel,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Ath Bilbao,Adama Boiro,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Ath Madrid,Juan Musso,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Ath Madrid,Obed Vargas,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Ath Madrid,Rodrigo Mendoza,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Ath Madrid,Johnny Cardoso,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Ath Madrid,Koke,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Ath Madrid,Lee Kang-In,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Ath Madrid,Pablo Barrios,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Ath Madrid,Alexander Sørloth,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Ath Madrid,Álex Baena,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Ath Madrid,Ademola Lookman,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Ath Madrid,Jan Oblak,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Ath Madrid,Marcos Llorente,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Ath Madrid,Jonathan David,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Ath Madrid,Arnau Ortiz,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Ath Madrid,Dávid Hancko,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Ath Madrid,Marc Pubill,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Ath Madrid,Julián Álvarez,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Ath Madrid,Giuliano Simeone,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Ath Madrid,Cristian Romero,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Ath Madrid,Alex Grimaldo,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Ath Madrid,Morten Hjulmand,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Ath Madrid,Robin Le Normand,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Ath Madrid,Salvi Esquivel,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Ath Madrid,Romeo Hueso,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Ath Madrid,Jorge Domínguez,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Ath Madrid,Sergio Esteban,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Ath Madrid,Miguel Cubo,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Ath Madrid,Dani Martínez,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Ath Madrid,Arnau Solà,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Ath Madrid,Jesús Barrios,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Ath Madrid,Taufik Seidu,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Ath Madrid,Javier Gil,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Ath Madrid,Jorge Castillo,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Ath Madrid,Abdou Kemo Badji,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Ath Madrid,Cristian Grant,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Ath Madrid,Dani Pérez,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Ath Madrid,Rubén Gómez,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Ath Madrid,Álvaro Moreno,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Ath Madrid,Joel Sánchez,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Ath Madrid,Adrián Almeida,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Ath Madrid,Pablo Pan,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Ath Madrid,Daniel Rubio,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Ath Madrid,Adrián Martínez,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Ath Madrid,David Fernández,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Ath Madrid,David Arza,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Ath Madrid,Gonzalo Gross,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Ath Madrid,Miguel Olarieta,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Ath Madrid,José Giménez,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Ath Madrid,Thomas Lemar,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Ath Madrid,Carlos Martín,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Barcelona,Joan García,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Barcelona,João Cancelo,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Barcelona,Alejandro Balde,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Barcelona,Brian Fariñas,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Barcelona,Pau Cubarsí,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Barcelona,Gavi,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Barcelona,Fermín López,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Barcelona,Pedri,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Barcelona,Gabriel Jesus,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Barcelona,Lamine Yamal,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Barcelona,Raphinha,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Barcelona,Xavi Espart,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Barcelona,Wojciech Szczęsny,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Barcelona,Karim Adeyemi,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Barcelona,Andreas Christensen,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Barcelona,Rodri,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Barcelona,Anthony Gordon,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Barcelona,Gerard Martín,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Barcelona,Roony Bardghji,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Barcelona,Dani Olmo,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Barcelona,Frenkie de Jong,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Barcelona,Marc Bernal,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Barcelona,Jules Koundé,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Barcelona,Eric García,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Barcelona,Dominik Livaković,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Barcelona,Jesse Bisiwu,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Barcelona,Hamza Abdelkarim,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Barcelona,Ebrima Tunkara,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Barcelona,Eder Aller,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Barcelona,Orian Goren,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Barcelona,Jordi Pesquer,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Barcelona,Iker Rodríguez,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Barcelona,Shane Kluivert,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Barcelona,Pedro Villar,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Barcelona,Landry Farré,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Barcelona,Guillem Victor,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Barcelona,Alex Campos,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Barcelona,Álvaro Cortés,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Betis,Álvaro Valles,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Betis,Héctor Bellerín,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Betis,Diego Llorente,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Betis,Natan,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Betis,Marc Bartra,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Betis,Facundo Bernal,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Betis,Antony,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Betis,Pablo Fornals,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Betis,Cucho Hernández,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Betis,Abde Ezzalzouli,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Betis,Fran García,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Betis,Ángel Ortiz,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Betis,Diego Conde,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Betis,Iker Losada,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Betis,Álvaro Fidalgo,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Betis,Valentín Gómez,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Betis,Rodrigo Riquelme,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Betis,Nelson Deossa,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Betis,Troy Parrott,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Betis,Giovani Lo Celso,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Betis,Marc Roca,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Betis,Isco,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Betis,Júnior Firpo,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Betis,Aitor Ruibal,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Betis,Dani Ceballos,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Betis,José Antonio Morante,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Betis,Rodrigo Marina,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Betis,Yan Zhuravskyi,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Betis,Manu González,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Betis,Carlos de Roa,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Betis,Ismael Barea,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Betis,Jorge Oreiro,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Betis,Óscar Masqué,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Betis,Rica Fúnez,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Betis,Kwame Sosu,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Betis,Borja Alonso,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Betis,Álvaro de Pablo,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Betis,Iván Corralejo,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Betis,Alejandro Postigo,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Betis,Pablo García,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Celta,Altay Bayındır,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Celta,Carl Starfelt,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Celta,Marcos Alonso,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Celta,Abdoulaye Faye,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Celta,Sergio Carreira,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Celta,Ilaix Moriba,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Celta,Borja Iglesias,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Celta,Miguel Román,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Celta,Ferran Jutglà,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Celta,Iago Aspas,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Celta,Pablo Durán,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Celta,Ionuţ Andrei Radu,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Celta,Aleix Febas,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Celta,Álvaro Núñez,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Celta,Hugo González,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Celta,Javi Rueda,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Celta,Yoel Lago,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Celta,Williot Swedberg,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Celta,Javi Rodríguez,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Celta,Sebastián Cáceres,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Celta,Javi Galán,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Celta,Hugo Álvarez,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Celta,Couhaib Driouech,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Celta,Iván Villar,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Celta,Quique Ribes,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Celta,Andrés Antañón,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Celta,Hugo Burcio,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Celta,Ángel Arcos,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Celta,Anxo Rodríguez,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Celta,Óscar Marcos,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Celta,Germain Milla,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Celta,Pablo Gavián,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Celta,Vlad,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Celta,Jones El-Abdellaoui,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Celta,Marcos González,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Celta,Manu Fernández,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Celta,Matías Vecino,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Celta,Carles Pérez,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-La Coruna,Germán Parreño,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-La Coruna,Adrià Altimira,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-La Coruna,Arnau Comas,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-La Coruna,Lucas Noubi,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-La Coruna,Dani Barcia,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-La Coruna,Marc Casadó,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-La Coruna,Pierre-Emerick Aubameyang,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-La Coruna,Diego Villares,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-La Coruna,Zakaria Eddahchouri,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-La Coruna,Yeremay Hernández,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-La Coruna,David Mella,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-La Coruna,Giacomo Quagliata,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-La Coruna,Leo Román,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-La Coruna,Riki,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-La Coruna,Miguel Loureiro,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-La Coruna,Lorenzo Amatucci,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-La Coruna,Angeliño,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-La Coruna,Jonathan Asp Jensen,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-La Coruna,Luismi Cruz,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-La Coruna,José Giménez,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-La Coruna,Mario Soriano,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-La Coruna,Bright Ede,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-La Coruna,Ximo,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-La Coruna,Adama Traoré,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-La Coruna,Álvaro Fernández,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-La Coruna,Martin Ochoa,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-La Coruna,Bil Nsongo,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-La Coruna,Kevin Sánchez,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-La Coruna,Rubén López,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-La Coruna,Yayo González,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-La Coruna,Noé Carrillo,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-La Coruna,Teun Gijselhart,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Elche,Matías Dituro,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Elche,Buba Sangaré,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Elche,Roy Revivo,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Elche,Bambo Diaby,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Elche,Federico Redondo,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Elche,Pedro Bigas,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Elche,Yago Santiago,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Elche,Marc Aguado,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Elche,Ezequiel Ponce,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Elche,Facundo Buonanotte,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Elche,Germán Valera,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Elche,Gonzalo Villar,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Elche,Alejandro Iturbe,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Elche,Fernando Niño,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Elche,Kevin Lomónaco,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Elche,Martim Neto,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Elche,Josan,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Elche,Thomas Lemar,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Elche,Grady Diangana,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Elche,Tete Morente,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Elche,Lucas Cepeda,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Elche,Rubén Sánchez,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Elche,Víctor Chust,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Elche,Abiel Osorio,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Elche,Matia Barzić,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Elche,Adam Boayar,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Elche,Ali Houary,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Elche,Álvaro Padilla,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Elche,Juan Piera,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Elche,Alejandro Mínguez,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Elche,Javi Morcillo,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Elche,John Chetauya,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Elche,David Affengruber,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Elche,Nordin Al-Lal,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Elche,Umaru Konare,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Espanol,Ángel Fortuño,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Espanol,Andoni Gorosabel,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Espanol,Quilindschy Hartman,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Espanol,Urko González de Zárate,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Espanol,Clemens Riedel,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Espanol,Leandro Cabrera,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Espanol,Javi Puado,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Espanol,Edu Expósito,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Espanol,Roberto Fernández,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Espanol,Pol Lozano,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Espanol,Pere Milla,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Espanol,Marko Dmitrović,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Espanol,Unai Núñez,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Espanol,Bryan Zaragoza,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Espanol,Vanja Drkušić,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Espanol,Jofre Carreras,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Espanol,Marcos Fernández,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Espanol,Kike,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Espanol,Gabriel Moscardo,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Espanol,Roger Hinojo,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Espanol,Álex Calatrava,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Espanol,Omar El Hilali,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Espanol,Tyrhys Dolan,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Espanol,Rafel Bauzà,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Espanol,Adama Timera,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Espanol,Javi Hernández,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Espanol,Víctor Mullerat,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Espanol,Llorenç Serred,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Espanol,José Ángel López,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Espanol,Jan Peries,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Espanol,Makar Kotovshchikov,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Espanol,Alejandro Santiago,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Espanol,Miguel Rubio,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Espanol,Rubén Sánchez,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Getafe,Jiří Letáček,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Getafe,Dakonam Djené,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Getafe,Davinchi,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Getafe,Saba Sazonov,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Getafe,Abdelkabir Abqar,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Getafe,Mario Martín,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Getafe,Juanmi,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Getafe,Nemanja Gudelj,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Getafe,Borja Mayoral,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Getafe,Martín Satriano,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Getafe,Ramon Terrats,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Getafe,David Soria,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Getafe,Daniel Carvajal,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Getafe,Sebastián Boselli,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Getafe,Francho Serrano,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Getafe,Kiko Femenía,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Getafe,Christantus Uche,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Getafe,Enes Ünal,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Getafe,Iván Azón,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Getafe,Andrés García,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Getafe,Johan Mojica,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Getafe,Orel Mangala,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Getafe,Zaid Romero,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Getafe,Jean Ives Valou,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Getafe,Ebrahima Drammeh,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Getafe,Alberto Risco,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Getafe,Curro Burgos,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Getafe,Óscar López,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Getafe,Mohamed Hamdoune,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Getafe,Joselu Pérez,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Getafe,Moha Achraf,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Getafe,Jesús Martínez,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Getafe,Diego Ferrer,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Getafe,Ibrahima Danfakha,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Getafe,Sebas Salazar,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Getafe,Vladyslav Kysil,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Getafe,Mady Macalou,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Getafe,Bafode Gassama,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Getafe,Marcos Pachón,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Getafe,Jorge Benito,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Getafe,Álex Sancris,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Getafe,Javi Muñoz,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Getafe,Juan Berrocal,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Getafe,Yvan Neyou,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Levante,Pablo Campos,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Levante,Aïssa Mandi,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Levante,Ifeanyi Ndukwe,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Levante,Adrián de la Fuente,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Levante,Hugo Sotelo,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Levante,Dani Requena,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Levante,Brugui,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Levante,Jon Ander Olasagasti,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Levante,Iván Romero,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Levante,Petar Ratkov,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Levante,Yanis Musuayi,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Levante,Mat Ryan,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Levante,Jorge Cabello,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Levante,Axel Tape,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Levante,Víctor García,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Levante,Enzo Bardeli,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Levante,Oriol Rey,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Levante,Etta Eyong,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Levante,Jeremy Toljan,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Levante,Manu Sánchez,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Levante,Thiago Fernández,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Levante,Luismi Pérez,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Levante,Paco Cortés,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Levante,Nacho Pérez,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Levante,Alejandro Primo,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Levante,Marc Santos,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Levante,Manel Usedo,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Levante,Huseini Nakoha,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Levante,Ihor Galdin,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Levante,Aldiyar Nurgali,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Levante,Alberto Calatrava,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Levante,Alejandro Moya,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Levante,Kervin Arriaga,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Levante,Kareem Tunde,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Levante,Carlos Álvarez,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Malaga,Alfonso Herrero,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Malaga,Jens Cajuste,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Malaga,Carlos Puga,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Malaga,Einar Galilea,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Malaga,Álex Pastor,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Malaga,Ramón,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Malaga,Haitam Abaida,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Malaga,Carlos Dotor,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Malaga,Chupe,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Malaga,David Larrubia,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Malaga,Joaquín Muñoz,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Malaga,José Salinas,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Malaga,Carlos López,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Malaga,Rafa Rodríguez,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Malaga,Ángel Recio,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Malaga,Diego Murillo,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Malaga,Eneko Jauregi,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Malaga,Pablo Martínez,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Malaga,Juan Cruz,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Malaga,Fernando Calero,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Malaga,Adrián Niño,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Malaga,Dani Lorenzo,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Malaga,Izan Merino,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Malaga,Julen Lobete,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Malaga,Juan Berrocal,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Malaga,Óscar,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Malaga,Joseph Otu,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Malaga,Andrés Céspedes,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Malaga,Rafita,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Malaga,Juani,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Malaga,Adam Aznou,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Osasuna,Sergio Herrera,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Osasuna,Jorge Herrando,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Osasuna,Lucas Torró,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Osasuna,Jon Moncayola,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Osasuna,Iker Muñoz,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Osasuna,Raúl García,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Osasuna,Aimar Oroz,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Osasuna,Kike Barja,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Osasuna,Aitor Fernández,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Osasuna,Rubén García,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Osasuna,Diego Rico,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Osasuna,Moi Gómez,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Osasuna,Ante Budimir,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Osasuna,Raúl Moro,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Osasuna,Valentin Rosier,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Osasuna,Romain Del Castillo,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Osasuna,Jonathan Dubasin,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Osasuna,Flavien Boyomo,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Osasuna,Abel Bretones,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Osasuna,Alejandro Catena,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Osasuna,Mauro Echegoyen,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Osasuna,Íñigo Arguibide,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Osasuna,Asier Osambela,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Osasuna,Asier Bonel,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Osasuna,Rafa Fernández,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Osasuna,Mikel Bermejo,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Osasuna,Unai Santos,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Osasuna,Rockson Yeboah,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Santander,Simon Eriksson,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Santander,Álvaro Mantilla,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Santander,Aarón Martín,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Santander,Manu Hernando,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Santander,Pablo Ramón,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Santander,Íñigo Sainz-Maza,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Santander,Giorgi Guliashvili,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Santander,André Almeida,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Santander,Juan Carlos Arana,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Santander,Íñigo Vicente,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Santander,Andrés Martín,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Santander,Asier Villalibre,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Santander,Julen Agirrezabala,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Santander,Maguette Gueye,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Santander,Pablo García,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Santander,Facundo González,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Santander,Jorge Salinas,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Santander,Matteo Prati,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Santander,Iker Luque,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Santander,Sergio Canales,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Santander,Yassir Zabiri,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Santander,Pedro Felipe,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Santander,Iván Martín,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Santander,Jeanuël Belocian,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Santander,Álvaro Fernández,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Santander,Héctor Mejía,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Santander,Andrés Vallecillo,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Santander,Carlos Sánchez,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Santander,Laro Gómez,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Santander,Jorge Castellanos,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Santander,Hugo Pérez,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Santander,Gabi Jiménez,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Santander,Mario Solórzano,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Santander,Junior Bita,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Santander,Alejandro Laso,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Santander,Sergio Martínez,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Santander,Gustavo Puerta,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Santander,Diego Díaz,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Vallecano,Dani Cárdenas,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Vallecano,Andrei Rațiu,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Vallecano,Marash Kumbulla,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Vallecano,Pedro Díaz,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Vallecano,Luiz Felipe,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Vallecano,Pathé Ciss,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Vallecano,Isi Palazón,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Vallecano,Unai López,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Vallecano,Alexandre Alemão,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Vallecano,Sergio Camello,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Vallecano,Randy Nteka,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Vallecano,Augusto Batalla,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Vallecano,Giorgi Tsitaishvili,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Vallecano,Mujaid Sadick,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Vallecano,Adrià Pedrosa,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Vallecano,Álvaro García,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Vallecano,Jorge De Frutos,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Vallecano,Iván Balliu,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Vallecano,Fran Pérez,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Vallecano,Pelayo Fernández,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Vallecano,Óscar Valentín,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Vallecano,Florian Lejeune,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Vallecano,Emil Audero,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Vallecano,Marco de las Sías,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Vallecano,Sergio Lozano,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Vallecano,Samu Becerra,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Vallecano,Adrián Molina,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Vallecano,Marco Román,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Vallecano,Jozhua Vertrouwd,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Vallecano,Iván Alonso,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Vallecano,Gnangoro Bouare,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Vallecano,Rayane Belaid,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Real Madrid,Thibaut Courtois,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Real Madrid,Raúl Asencio,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Real Madrid,Éder Militão,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Real Madrid,Dean Huijsen,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Real Madrid,Jude Bellingham,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Real Madrid,Eduardo Camavinga,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Real Madrid,Vinícius Júnior,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Real Madrid,Federico Valverde,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Real Madrid,Endrick,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Real Madrid,Kylian Mbappé,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Real Madrid,Rodrygo,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Real Madrid,Trent Alexander-Arnold,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Real Madrid,Andriy Lunin,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Real Madrid,Aurélien Tchouaméni,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Real Madrid,Arda Güler,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Real Madrid,Ibrahima Konaté,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Real Madrid,Marc Cucurella,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Real Madrid,Álvaro Carreras,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Real Madrid,Carlos Espí,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Real Madrid,Bernardo Silva,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Real Madrid,Brahim Díaz,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Real Madrid,Antonio Rüdiger,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Real Madrid,Ferland Mendy,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Real Madrid,Denzel Dumfries,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Real Madrid,Yan Diomande,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Real Madrid,Sergio Mestre,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Real Madrid,Thiago Pitarch,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Real Madrid,Jesús Fortea,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Real Madrid,Jorge Cestero,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Real Madrid,Joan Martínez,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Real Madrid,Javi Navarro,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Real Madrid,Diego Lacosta,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Real Madrid,Mario Rivas,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Real Madrid,Dani Yáñez,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Real Madrid,Alexis Ciria,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Real Madrid,Gabri Valero,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Real Madrid,Sergio Martínez,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Real Madrid,Illia Voloshyn,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Sociedad,Alejandro Remiro,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Sociedad,Jon Mikel Aramburu,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Sociedad,Aihen Muñoz,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Sociedad,Jon Gorrotxategi,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Sociedad,Igor Zubeldia,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Sociedad,Jon Martín,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Sociedad,Ander Barrenetxea,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Sociedad,Beñat Turrientes,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Sociedad,Orri Óskarsson,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Sociedad,Mikel Oyarzabal,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Sociedad,Gonçalo Guedes,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Sociedad,Job Ochieng,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Sociedad,Unai Marrero,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Sociedad,Takefusa Kubo,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Sociedad,Pablo Marín,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Sociedad,Jon Pacheco,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Sociedad,Sergio Gómez,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Sociedad,Carlos Soler,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Sociedad,Mamadou Sarr,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Sociedad,Álvaro Odriozola,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Sociedad,Yangel Herrera,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Sociedad,Héctor Fort,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Sociedad,Arsen Zakharyan,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Sociedad,Luka Sučić,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Sociedad,Ibai Aguirre,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Sociedad,Gorka Carrera,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Sociedad,Alex Lebarbier,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Sociedad,Alex Marchal,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Sociedad,Dani Díaz,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Sociedad,Aitor Fraga,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Sociedad,Kazunari Kita,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Sociedad,Luken Beitia,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Sociedad,Arkaitz Mariezkurrena,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Sociedad,Tomy Carbonell,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Sociedad,Lander Astiazaran,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Sociedad,Theo Folgado,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Sociedad,Jon Karrikaburu,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Sociedad,Mikel Goti,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Sevilla,Odysseas Vlachodimos,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Sevilla,Juan Iglesias,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Sevilla,Julio Díaz,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Sevilla,Kike Salas,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Sevilla,Andrés Castrín,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Sevilla,Lucien Agoumé,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Sevilla,Alfon,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Sevilla,Giorgi Kochorashvili,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Sevilla,Robbie Ure,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Sevilla,Peque,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Sevilla,Ruben Vargas,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Sevilla,Arouna Sanganté,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Sevilla,Fran González,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Sevilla,Manu Bueno,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Sevilla,Isaac Romero,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Sevilla,Gabriel Suazo,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Sevilla,Jon Guridi,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Sevilla,Lucas Stassin,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Sevilla,Félix Correia,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Sevilla,Chidera Ejuke,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Sevilla,José Ángel Carmona,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Sevilla,Marcão,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Sevilla,Youssouf Fofana,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Sevilla,Manuel Ángel,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Sevilla,Nico Guillén,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Sevilla,Jesús Cruz,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Sevilla,Miguel Ángel Sierra,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Sevilla,Rafa Romero,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Sevilla,Iker Muñoz,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Sevilla,Ibrahima Sow,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Sevilla,Jesuly,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Sevilla,Edu Altozano,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Sevilla,Tamiou Kpebane,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Sevilla,Marc Scuri,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Sevilla,Adrián Pérez,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Sevilla,Oso,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Valencia,Stole Dimitrievski,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Valencia,Guido Rodríguez,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Valencia,Copete,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Valencia,Mouctar Diakhaby,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Valencia,César Tárrega,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Valencia,Umar Sadiq,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Valencia,Arnaut Danjuma,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Valencia,Javi Guerra,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Valencia,Hugo Duro,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Valencia,Harvey Elliott,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Valencia,Luis Rioja,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Valencia,Justin de Haas,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Valencia,Cristian Rivero,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Valencia,José Luis Gayà,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Valencia,Aliou Dieng,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Valencia,Diego López,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Valencia,Pepelu,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Valencia,Daniel Raba,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Valencia,Dimitri Foulquier,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Valencia,Jesús Vázquez,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Valencia,Arnau Martínez,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Valencia,Filip Ugrinić,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Valencia,Pablo Maffeo,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Valencia,Kayne van Oevelen,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Valencia,David Otorbi,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Valencia,Alejandro Panach,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Valencia,Rodrigo Gamón,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Valencia,Aarón Mayol,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Valencia,Iker Córdoba,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Valencia,Aimar Blázquez,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Valencia,Jaume Durá,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Valencia,Ryunosuke Sato,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Valencia,Javi Navarro,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Valencia,André Almeida,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Villarreal,Luiz Júnior,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Villarreal,Logan Costa,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Villarreal,Alex Freeman,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Villarreal,Alassane Diatta,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Villarreal,Pau Navarro,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Villarreal,Gerard Moreno,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Villarreal,Juan Foyth,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Villarreal,Georges Mikautadze,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Villarreal,Alberto Moleiro,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Villarreal,Ilias Akhomach,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Villarreal,Renato Veiga,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Villarreal,Rubén Gómez,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Villarreal,Santi Comesaña,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Villarreal,Santiago Mouriño,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Villarreal,Carlos Macià,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Villarreal,Tajon Buchanan,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Villarreal,Pape Gueye,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Villarreal,Nicolas Pépé,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Villarreal,Carlos Romero,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Villarreal,Tani Oluwaseyi,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Villarreal,Ayoze Pérez,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Villarreal,Sergi Cardona,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Villarreal,Nathan-Dylan Saliba,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Villarreal,Péter Gulácsi,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Villarreal,Nizar El Jmili,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Villarreal,Joselillo Gaitán,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Villarreal,Albert García,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Villarreal,Cheikh Thiam,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Villarreal,Mahamoud Barry,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Villarreal,César Bonafé,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Villarreal,Alvaro Alcaide,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Villarreal,Douga Fofana,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Villarreal,Yakiv Kinareykin,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Villarreal,Moussa Traoré,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Villarreal,Mauro Roca,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Villarreal,Sergio Barrera,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Villarreal,Pau Polo,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Villarreal,Willy Kambwala,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+team,name,position,finishing,creativity,defense,pace,stamina,discipline,goalkeeping,form,fitness,injured,minutes,market_value_eur,tm_id,age
+Real Madrid,Thibaut Courtois,GK,0.40684013043405287,1.0068401304340528,1.306840130434053,1.0268401304340529,1.106840130434053,1.156840130434053,1.2849702282595925,1.0,1.0,False,0,18333333,108390,34
+Real Madrid,Andriy Lunin,GK,0.4110301292515023,1.0110301292515023,1.311030129251502,1.0310301292515023,1.1110301292515021,1.1610301292515022,1.295552726190129,1.0,1.0,False,0,14666666,404839,27
+Real Madrid,Dean Huijsen,DF,0.6145728569184131,1.1645728569184133,1.4867524996072228,1.1645728569184133,1.1845728569184133,1.1845728569184133,0.2,1.0,1.0,False,0,73333333,890290,21
+Real Madrid,Éder Militão,DF,0.5770384255292915,1.1270384255292913,1.4235672446762602,1.1270384255292913,1.1470384255292914,1.1470384255292914,0.2,1.0,1.0,False,0,22000000,401530,28
+Real Madrid,Antonio Rüdiger,DF,0.5206637660093222,1.0706637660093221,1.3216615905163138,1.0706637660093221,1.0906637660093221,1.0906637660093221,0.2,1.0,1.0,False,0,7333333,86202,33
+Real Madrid,Marc Cucurella,DF,0.6245728569184131,1.174572856918413,1.5067524996072228,1.174572856918413,1.194572856918413,1.194572856918413,0.2,1.0,1.0,False,0,73333333,284857,28
+Real Madrid,Álvaro Carreras,DF,0.6173745618231744,1.1673745618231743,1.4941554831905552,1.1673745618231743,1.1873745618231744,1.1873745618231744,0.2,1.0,1.0,False,0,61111111,811778,23
+Real Madrid,Trent Alexander-Arnold,DF,0.6245728569184131,1.174572856918413,1.5067524996072228,1.174572856918413,1.194572856918413,1.194572856918413,0.2,1.0,1.0,False,0,73333333,314353,28
+Real Madrid,Denzel Dumfries,DF,0.5850081985809943,1.1350081985809943,1.43626434751674,1.1350081985809943,1.1550081985809943,1.1550081985809943,0.2,1.0,1.0,False,0,30555555,321528,30
+Real Madrid,Aurélien Tchouaméni,MF,1.0306589287030141,1.4674031252302748,1.1806589287030143,1.2006589287030143,1.2306589287030143,1.1806589287030143,0.2,1.0,1.0,False,0,85555555,413112,26
+Real Madrid,Eduardo Camavinga,MF,1.0173745618231744,1.4441554831905552,1.1673745618231743,1.1873745618231744,1.2173745618231744,1.1673745618231743,0.2,1.0,1.0,False,0,61111111,640428,24
+Real Madrid,Thiago Pitarch,MF,0.9711981973984437,1.3608468454472764,1.121198197398444,1.141198197398444,1.171198197398444,1.121198197398444,0.2,1.0,1.0,False,0,24444444,1375227,19
+Real Madrid,Jude Bellingham,MF,1.063297287124984,1.524520252468722,1.213297287124984,1.233297287124984,1.2632972871249841,1.213297287124984,0.2,1.0,1.0,False,0,195555555,581678,23
+Real Madrid,Arda Güler,MF,1.0347409250653548,1.4720466188643704,1.1847409250653547,1.2047409250653547,1.2347409250653547,1.1847409250653547,0.2,1.0,1.0,False,0,122222222,861410,21
+Real Madrid,Bernardo Silva,MF,0.9799611687764642,1.3774320453588123,1.1299611687764641,1.1499611687764641,1.1799611687764644,1.1299611687764641,0.2,1.0,1.0,False,0,26888888,241641,32
+Real Madrid,Vinicius Junior,FW,1.5602236761870827,1.2550994116387033,0.8050994116387034,1.2650994116387033,1.2050994116387033,1.1850994116387032,0.2,1.0,1.0,False,0,158888888,371998,26
+Real Madrid,Yan Diomande,FW,1.5331132453613348,1.2419392201605934,0.7919392201605931,1.2519392201605934,1.1919392201605934,1.1719392201605934,0.2,1.0,1.0,False,0,146666666,1390649,20
+Real Madrid,Brahim Díaz,FW,1.443658272286877,1.2032925654608342,0.7532925654608341,1.2132925654608342,1.1532925654608341,1.1332925654608341,0.2,1.0,1.0,False,0,42777777,314678,27
+Real Madrid,Kylian Mbappé,FW,1.5984913986919531,1.2721072883075346,0.8221072883075347,1.2821072883075346,1.2221072883075346,1.2021072883075345,0.2,1.0,1.0,False,0,244444444,342229,27
+Real Madrid,Endrick,FW,1.4355202614414038,1.198564560640624,0.7485645606406238,1.2085645606406241,1.148564560640624,1.128564560640624,0.2,1.0,1.0,False,0,48888888,971570,20
+Real Madrid,Carlos Espí,FW,1.4355202614414038,1.198564560640624,0.7485645606406238,1.2085645606406241,1.148564560640624,1.128564560640624,0.2,1.0,1.0,False,0,48888888,1063338,21
+Barcelona,Joan García,GK,0.4632147899540222,1.063214789954022,1.3632147899540221,1.083214789954022,1.1632147899540222,1.2132147899540222,1.3868758824195389,1.0,1.0,False,0,55000000,561613,25
+Barcelona,Dominik Livakovic,GK,0.36265546973153295,0.962655469731533,1.2626554697315329,0.9826554697315331,1.062655469731533,1.112655469731533,1.2096470720301828,1.0,1.0,False,0,4888888,205927,31
+Barcelona,Wojciech Szczęsny,GK,0.3,0.8911127420646222,1.1911127420646221,0.9111127420646222,0.9911127420646222,1.0411127420646222,1.0824472986130889,1.0,1.0,False,0,977777,44058,36
+Barcelona,Pau Cubarsí,DF,0.6347409250653545,1.1847409250653547,1.5220466188643704,1.1847409250653547,1.2047409250653547,1.2047409250653547,0.2,1.0,1.0,False,0,122222222,962110,19
+Barcelona,Eric García,DF,0.6132147899540222,1.1632147899540222,1.4868758824195387,1.1632147899540222,1.1832147899540222,1.1832147899540222,0.2,1.0,1.0,False,0,55000000,466794,25
+Barcelona,Gerard Martín,DF,0.6085645606406239,1.1585645606406239,1.4787379811210917,1.1585645606406239,1.1785645606406239,1.1785645606406239,0.2,1.0,1.0,False,0,48888888,705395,24
+Barcelona,Alejandro Balde,DF,0.6085645606406239,1.1585645606406239,1.4787379811210917,1.1585645606406239,1.1785645606406239,1.1785645606406239,0.2,1.0,1.0,False,0,48888888,636688,23
+Barcelona,Jules Koundé,DF,0.6211375332011949,1.1711375332011948,1.500740683102091,1.1711375332011948,1.1911375332011949,1.1911375332011949,0.2,1.0,1.0,False,0,67222222,411975,28
+Barcelona,João Cancelo,DF,0.5347498377939234,1.0847498377939233,1.348312216139366,1.0847498377939233,1.1047498377939233,1.1047498377939233,0.2,1.0,1.0,False,0,8555555,182712,32
+Barcelona,Rodri,MF,1.019572856918413,1.4467524996072227,1.1695728569184132,1.1895728569184132,1.2195728569184132,1.1695728569184132,0.2,1.0,1.0,False,0,73333333,357565,30
+Barcelona,Marc Bernal,MF,0.9985645606406238,1.4087379811210916,1.148564560640624,1.168564560640624,1.198564560640624,1.148564560640624,0.2,1.0,1.0,False,0,48888888,1018920,19
+Barcelona,Gavi,MF,0.9900081985809943,1.39626434751674,1.1400081985809942,1.1600081985809942,1.1900081985809943,1.1400081985809942,0.2,1.0,1.0,False,0,30555555,646740,22
+Barcelona,Brian Fariñas,MF,0.9164654709140835,1.265064574099646,1.0664654709140837,1.0864654709140837,1.1164654709140838,1.0664654709140837,0.2,1.0,1.0,False,0,6111111,938154,20
+Barcelona,Fermín López,MF,1.0485038964433748,1.4986318187759062,1.198503896443375,1.218503896443375,1.248503896443375,1.198503896443375,0.2,1.0,1.0,False,0,134444444,636703,23
+Barcelona,Dani Olmo,MF,1.024572856918413,1.4567524996072228,1.174572856918413,1.194572856918413,1.224572856918413,1.174572856918413,0.2,1.0,1.0,False,0,73333333,293385,28
+Barcelona,Anthony Gordon,FW,1.517094578736309,1.235930923882804,0.785930923882804,1.245930923882804,1.185930923882804,1.165930923882804,0.2,1.0,1.0,False,0,97777777,503733,25
+Barcelona,Jesse Bisiwu,FW,1.2925491241908544,1.1350218329737132,0.6850218329737131,1.1450218329737132,1.0850218329737131,1.0650218329737131,0.2,1.0,1.0,False,0,9777777,1105549,18
+Barcelona,Karim Adeyemi,FW,1.4555202614414038,1.208564560640624,0.7585645606406238,1.218564560640624,1.1585645606406239,1.1385645606406238,0.2,1.0,1.0,False,0,48888888,496094,24
+Barcelona,Gabriel Jesus,FW,1.3695089062244221,1.1697817360997431,0.719781736099743,1.1797817360997431,1.119781736099743,1.099781736099743,0.2,1.0,1.0,False,0,20777777,363205,29
+Atlético de Madrid,Jan Oblak,GK,0.40684013043405287,1.0068401304340528,1.306840130434053,1.0268401304340529,1.106840130434053,1.156840130434053,1.2849702282595925,1.0,1.0,False,0,18333333,121483,33
+Atlético de Madrid,Juan Musso,GK,0.35129740276714205,0.9512974027671421,1.251297402767142,0.9712974027671422,1.051297402767142,1.101297402767142,1.1897704548424988,1.0,1.0,False,0,3666666,242359,32
+Atlético de Madrid,Salvi Esquivel,GK,0.3029227432471727,0.9029227432471728,1.2029227432471727,0.9229227432471728,1.0029227432471728,1.0529227432471728,1.1038648006825524,1.0,1.0,False,0,1222222,895330,21
+Atlético de Madrid,Marc Pubill,DF,0.6173745618231744,1.1673745618231743,1.4941554831905552,1.1673745618231743,1.1873745618231744,1.1873745618231744,0.2,1.0,1.0,False,0,61111111,844637,23
+Atlético de Madrid,Cristian Romero,DF,0.6085645606406239,1.1585645606406239,1.4787379811210917,1.1585645606406239,1.1785645606406239,1.1785645606406239,0.2,1.0,1.0,False,0,48888888,355915,28
+Atlético de Madrid,Dávid Hancko,DF,0.6032925654608342,1.1532925654608341,1.4695119895564597,1.1532925654608341,1.1732925654608342,1.1732925654608342,0.2,1.0,1.0,False,0,42777777,404418,28
+Atlético de Madrid,Robin Le Normand,DF,0.5720384255292915,1.1220384255292914,1.4135672446762602,1.1220384255292914,1.1420384255292915,1.1420384255292915,0.2,1.0,1.0,False,0,22000000,351809,30
+Atlético de Madrid,Alejandro Grimaldo,DF,0.5761981973984438,1.1261981973984438,1.4208468454472765,1.1261981973984438,1.1461981973984439,1.1461981973984439,0.2,1.0,1.0,False,0,24444444,193082,31
+Atlético de Madrid,Dani Martínez,DF,0.49909910767190346,1.0490991076719034,1.2871734384258309,1.0490991076719034,1.0690991076719034,1.0690991076719034,0.2,1.0,1.0,False,0,3055555,945763,22
+Atlético de Madrid,Marcos Llorente,DF,0.5761981973984438,1.1261981973984438,1.4208468454472765,1.1261981973984438,1.1461981973984439,1.1461981973984439,0.2,1.0,1.0,False,0,24444444,282411,31
+Atlético de Madrid,Pablo Barrios,MF,1.0306589287030141,1.4674031252302748,1.1806589287030143,1.2006589287030143,1.2306589287030143,1.1806589287030143,0.2,1.0,1.0,False,0,85555555,775605,23
+Atlético de Madrid,Rodrigo Mendoza,MF,0.9711981973984437,1.3608468454472764,1.121198197398444,1.141198197398444,1.171198197398444,1.121198197398444,0.2,1.0,1.0,False,0,24444444,961297,21
+Atlético de Madrid,Johnny Cardoso,MF,0.9811981973984437,1.3808468454472764,1.1311981973984437,1.1511981973984438,1.1811981973984438,1.1311981973984437,0.2,1.0,1.0,False,0,24444444,689505,25
+Atlético de Madrid,Obed Vargas,MF,0.9438318341562636,1.3129557097734612,1.0938318341562638,1.1138318341562639,1.1438318341562639,1.0938318341562638,0.2,1.0,1.0,False,0,12222222,889435,21
+Atlético de Madrid,Kang-in Lee,MF,1.003292565460834,1.4195119895564596,1.1532925654608341,1.1732925654608342,1.2032925654608342,1.1532925654608341,0.2,1.0,1.0,False,0,42777777,557149,25
+Atlético de Madrid,Álex Baena,FW,1.46598327739655,1.2132147899540222,0.7632147899540221,1.2232147899540222,1.1632147899540222,1.1432147899540221,0.2,1.0,1.0,False,0,55000000,548111,25
+Atlético de Madrid,Arnau Ortiz,FW,1.286993473520975,1.133663766009322,0.6836637660093222,1.143663766009322,1.083663766009322,1.063663766009322,0.2,1.0,1.0,False,0,7333333,802046,25
+Atlético de Madrid,Giuliano Simeone,FW,1.4555202614414038,1.208564560640624,0.7585645606406238,1.218564560640624,1.1585645606406239,1.1385645606406238,0.2,1.0,1.0,False,0,48888888,742201,23
+Atlético de Madrid,Julián Álvarez,FW,1.5453837669975938,1.248503896443375,0.798503896443375,1.258503896443375,1.198503896443375,1.178503896443375,0.2,1.0,1.0,False,0,134444444,576024,26
+Atlético de Madrid,Jonathan David,FW,1.4299646107715243,1.197206493676233,0.7472064936762329,1.207206493676233,1.147206493676233,1.127206493676233,0.2,1.0,1.0,False,0,36666666,533738,26
+Villarreal,Luiz Júnior,GK,0.4110301292515023,1.0110301292515023,1.311030129251502,1.0310301292515023,1.1110301292515021,1.1610301292515022,1.295552726190129,1.0,1.0,False,0,14666666,712107,25
+Villarreal,Péter Gulácsi,GK,0.3,0.8999227432471728,1.1999227432471726,0.9199227432471728,0.9999227432471727,1.0499227432471727,1.0978648006825524,1.0,1.0,False,0,1222222,57071,36
+Villarreal,Rubén Gómez,GK,0.3,0.8767463788224421,1.176746378822442,0.8967463788224421,0.9767463788224421,1.026746378822442,1.0605561629392737,1.0,1.0,False,0,488888,709336,24
+Villarreal,Renato Veiga,DF,0.597206493676233,1.147206493676233,1.4588613639334076,1.147206493676233,1.167206493676233,1.167206493676233,0.2,1.0,1.0,False,0,36666666,805714,23
+Villarreal,Logan Costa,DF,0.5698401304340529,1.1198401304340528,1.4109702282595924,1.1198401304340528,1.1398401304340529,1.1398401304340529,0.2,1.0,1.0,False,0,18333333,484988,25
+Villarreal,Pau Navarro,DF,0.5598401304340529,1.109840130434053,1.3909702282595924,1.109840130434053,1.129840130434053,1.129840130434053,0.2,1.0,1.0,False,0,18333333,1061336,21
+Villarreal,Juan Foyth,DF,0.5450218329737131,1.095021832973713,1.367538207703998,1.095021832973713,1.115021832973713,1.115021832973713,0.2,1.0,1.0,False,0,9777777,480763,28
+Villarreal,Carlos Romero,DF,0.5900081985809943,1.1400081985809942,1.44626434751674,1.1400081985809942,1.1600081985809942,1.1600081985809942,0.2,1.0,1.0,False,0,30555555,709372,25
+Villarreal,Sergi Cardona,DF,0.5496720622871114,1.0996720622871112,1.375676109002445,1.0996720622871112,1.1196720622871112,1.1196720622871112,0.2,1.0,1.0,False,0,11000000,678406,27
+Villarreal,Santiago Mouriño,DF,0.5811981973984438,1.1311981973984437,1.4308468454472765,1.1311981973984437,1.1511981973984438,1.1511981973984438,0.2,1.0,1.0,False,0,24444444,953901,24
+Villarreal,Alex Freeman,DF,0.5698401304340529,1.1198401304340528,1.4109702282595924,1.1198401304340528,1.1398401304340529,1.1398401304340529,0.2,1.0,1.0,False,0,18333333,985806,22
+Villarreal,Pape Gueye,MF,1.0085645606406237,1.4287379811210916,1.1585645606406239,1.1785645606406239,1.208564560640624,1.1585645606406239,0.2,1.0,1.0,False,0,48888888,485963,27
+Villarreal,Carlos Macià,MF,0.9598401304340528,1.3409702282595923,1.109840130434053,1.129840130434053,1.159840130434053,1.109840130434053,0.2,1.0,1.0,False,0,18333333,1453066,18
+Villarreal,Santi Comesaña,MF,0.9400218329737131,1.3075382077039979,1.090021832973713,1.110021832973713,1.140021832973713,1.090021832973713,0.2,1.0,1.0,False,0,9777777,380598,30
+Villarreal,Alassane Diatta,MF,0.9164654709140835,1.265064574099646,1.0664654709140837,1.0864654709140837,1.1164654709140838,1.0664654709140837,0.2,1.0,1.0,False,0,6111111,1249340,21
+Villarreal,Alberto Moleiro,FW,1.4753427641021426,1.2173745618231744,0.7673745618231744,1.2273745618231744,1.1673745618231743,1.1473745618231743,0.2,1.0,1.0,False,0,61111111,733576,23
+Villarreal,Nízar El Jmili,FW,1.02,1.015,0.565,1.025,0.965,0.945,0.2,1.0,1.0,False,0,183333,1354880,22
+Villarreal,Ilias Akhomach,FW,1.3485677908158802,1.1610301292515022,0.7110301292515023,1.1710301292515022,1.1110301292515021,1.0910301292515021,0.2,1.0,1.0,False,0,14666666,709969,22
+Villarreal,Tajon Buchanan,FW,1.3485677908158802,1.1610301292515022,0.7110301292515023,1.1710301292515022,1.1110301292515021,1.0910301292515021,0.2,1.0,1.0,False,0,14666666,638793,27
+Villarreal,Nicolas Pépé,FW,1.276993473520975,1.1286637660093222,0.6786637660093222,1.1386637660093222,1.0786637660093221,1.058663766009322,0.2,1.0,1.0,False,0,7333333,343052,31
+Villarreal,Georges Mikautadze,FW,1.4555202614414038,1.208564560640624,0.7585645606406238,1.218564560640624,1.1585645606406239,1.1385645606406238,0.2,1.0,1.0,False,0,48888888,729814,26
+Villarreal,Tani Oluwaseyi,FW,1.3006871350363276,1.1397498377939232,0.6897498377939234,1.1497498377939233,1.0897498377939232,1.0697498377939232,0.2,1.0,1.0,False,0,8555555,972465,26
+Villarreal,Ayoze Pérez,FW,1.244797309556688,1.1134654709140837,0.6634654709140835,1.1234654709140837,1.0634654709140836,1.0434654709140836,0.2,1.0,1.0,False,0,6111111,246968,33
+Sociedad,Álex Remiro,GK,0.3946720622871114,0.9946720622871115,1.2946720622871113,1.0146720622871115,1.0946720622871113,1.1446720622871114,1.265676109002445,1.0,1.0,False,0,11000000,212862,31
+Sociedad,Unai Marrero,GK,0.31292274324717273,0.9129227432471728,1.2129227432471725,0.9329227432471728,1.0129227432471726,1.0629227432471726,1.1238648006825525,1.0,1.0,False,0,1222222,625657,25
+Sociedad,Mamadou Sarr,DF,0.5749611687764643,1.1249611687764642,1.4174320453588123,1.1249611687764642,1.1449611687764643,1.1449611687764643,0.2,1.0,1.0,False,0,26888888,910905,21
+Sociedad,Igor Zubeldia,DF,0.5286637660093222,1.0786637660093221,1.3376615905163138,1.0786637660093221,1.0986637660093221,1.0986637660093221,0.2,1.0,1.0,False,0,7333333,355628,29
+Sociedad,Jon Pacheco,DF,0.5264654709140836,1.0764654709140835,1.335064574099646,1.0764654709140835,1.0964654709140835,1.0964654709140835,0.2,1.0,1.0,False,0,6111111,580560,25
+Sociedad,Luken Beitia,DF,0.49028910648935287,1.0402891064893527,1.2717559363563675,1.0402891064893527,1.0602891064893527,1.0602891064893527,0.2,1.0,1.0,False,0,2444444,964190,22
+Sociedad,Sergio Gómez,DF,0.5698401304340529,1.1198401304340528,1.4109702282595924,1.1198401304340528,1.1398401304340529,1.1398401304340529,0.2,1.0,1.0,False,0,18333333,366930,26
+Sociedad,Aihen Muñoz,DF,0.49409910767190346,1.0440991076719035,1.2771734384258309,1.0440991076719035,1.0640991076719035,1.0640991076719035,0.2,1.0,1.0,False,0,3055555,517842,29
+Sociedad,Jon Aramburu,DF,0.5698401304340529,1.1198401304340528,1.4109702282595924,1.1198401304340528,1.1398401304340529,1.1398401304340529,0.2,1.0,1.0,False,0,18333333,661145,24
+Sociedad,Héctor Fort,DF,0.5598401304340529,1.109840130434053,1.3909702282595924,1.109840130434053,1.129840130434053,1.129840130434053,0.2,1.0,1.0,False,0,18333333,937955,20
+Sociedad,Álvaro Odriozola,DF,0.4491127420646222,0.9991127420646222,1.1984472986130887,0.9991127420646222,1.0191127420646222,1.0191127420646222,0.2,1.0,1.0,False,0,977777,280730,30
+Sociedad,Jon Gorrotxategi,MF,0.9900081985809943,1.39626434751674,1.1400081985809942,1.1600081985809942,1.1900081985809943,1.1400081985809942,0.2,1.0,1.0,False,0,30555555,711374,24
+Sociedad,Beñat Turrientes,MF,0.9538318341562636,1.3329557097734612,1.1038318341562636,1.1238318341562636,1.1538318341562637,1.1038318341562636,0.2,1.0,1.0,False,0,12222222,634431,24
+Sociedad,Carlos Soler,MF,0.9347498377939234,1.2983122161393659,1.0847498377939233,1.1047498377939233,1.1347498377939234,1.0847498377939233,0.2,1.0,1.0,False,0,8555555,372246,29
+Sociedad,Yangel Herrera,MF,0.9336637660093222,1.2976615905163138,1.083663766009322,1.103663766009322,1.133663766009322,1.083663766009322,0.2,1.0,1.0,False,0,7333333,378293,28
+Sociedad,Luka Sučić,MF,0.9698401304340528,1.3609702282595924,1.1198401304340528,1.1398401304340529,1.1698401304340529,1.1198401304340528,0.2,1.0,1.0,False,0,18333333,502722,24
+Sociedad,Arsen Zakharyan,MF,0.9424737671918727,1.3130790925857772,1.0924737671918727,1.1124737671918727,1.1424737671918728,1.0924737671918727,0.2,1.0,1.0,False,0,9166666,555143,23
+Sociedad,Pablo Marín,MF,0.9397498377939234,1.3083122161393659,1.0897498377939232,1.1097498377939232,1.1397498377939232,1.0897498377939232,0.2,1.0,1.0,False,0,8555555,907813,23
+Sociedad,Gonçalo Guedes,FW,1.276993473520975,1.1286637660093222,0.6786637660093222,1.1386637660093222,1.0786637660093221,1.058663766009322,0.2,1.0,1.0,False,0,7333333,225122,30
+Sociedad,Álex Marchal,FW,1.2054191562260697,1.0962974027671422,0.6462974027671421,1.1062974027671422,1.0462974027671421,1.026297402767142,0.2,1.0,1.0,False,0,3666666,1201530,19
+Sociedad,Takefusa Kubo,FW,1.3939459441464985,1.1811981973984438,0.7311981973984437,1.1911981973984438,1.1311981973984437,1.1111981973984437,0.2,1.0,1.0,False,0,24444444,405398,25
+Sociedad,Job Ochieng,FW,1.2509748068959492,1.1176554697315328,0.667655469731533,1.1276554697315329,1.0676554697315328,1.0476554697315328,0.2,1.0,1.0,False,0,4888888,1105810,23
+Sociedad,Orri Óskarsson,FW,1.3939459441464985,1.1811981973984438,0.7311981973984437,1.1911981973984438,1.1311981973984437,1.1111981973984437,0.2,1.0,1.0,False,0,24444444,660438,22
+Betis,Álvaro Valles,GK,0.39883183415626366,0.9988318341562636,1.2988318341562637,1.0188318341562637,1.0988318341562637,1.1488318341562638,1.2729557097734614,1.0,1.0,False,0,12222222,417913,29
+Betis,Diego Conde,GK,0.35629740276714206,0.9562974027671421,1.2562974027671419,0.9762974027671422,1.056297402767142,1.106297402767142,1.1997704548424988,1.0,1.0,False,0,3666666,341713,28
+Betis,Natan,DF,0.597206493676233,1.147206493676233,1.4588613639334076,1.147206493676233,1.167206493676233,1.167206493676233,0.2,1.0,1.0,False,0,36666666,735568,25
+Betis,Valentín Gómez,DF,0.5610301292515023,1.1110301292515021,1.395552726190129,1.1110301292515021,1.1310301292515021,1.1310301292515021,0.2,1.0,1.0,False,0,14666666,985383,23
+Betis,Diego Llorente,DF,0.48609910767190345,1.0360991076719035,1.2611734384258309,1.0360991076719035,1.0560991076719035,1.0560991076719035,0.2,1.0,1.0,False,0,3055555,246291,33
+Betis,Marc Bartra,DF,0.4457629713780205,0.9957629713780205,1.1905851999115358,0.9957629713780205,1.0157629713780205,1.0157629713780205,0.2,1.0,1.0,False,0,1100000,99922,35
+Betis,Fran García,DF,0.5424737671918728,1.0924737671918727,1.3630790925857772,1.0924737671918727,1.1124737671918727,1.1124737671918727,0.2,1.0,1.0,False,0,9166666,341264,27
+Betis,Junior Firpo,DF,0.5073834745517433,1.0573834745517432,1.3004210804655507,1.0573834745517432,1.0773834745517432,1.0773834745517432,0.2,1.0,1.0,False,0,4277777,374139,30
+Betis,Ángel Ortiz,DF,0.5336637660093222,1.083663766009322,1.3476615905163138,1.083663766009322,1.103663766009322,1.103663766009322,0.2,1.0,1.0,False,0,7333333,933908,22
+Betis,Héctor Bellerín,DF,0.49248740158459153,1.0424874015845915,1.274352952773035,1.0424874015845915,1.0624874015845915,1.0624874015845915,0.2,1.0,1.0,False,0,2933333,191217,31
+Betis,Facundo Bernal,MF,0.9538318341562636,1.3329557097734612,1.1038318341562636,1.1238318341562636,1.1538318341562637,1.1038318341562636,0.2,1.0,1.0,False,0,12222222,898350,23
+Betis,Marc Roca,MF,0.912655469731533,1.2596470720301827,1.062655469731533,1.082655469731533,1.112655469731533,1.062655469731533,0.2,1.0,1.0,False,0,4888888,336869,30
+Betis,Nelson Deossa,MF,0.9496720622871114,1.325676109002445,1.0996720622871112,1.1196720622871112,1.1496720622871113,1.0996720622871112,0.2,1.0,1.0,False,0,11000000,907559,26
+Betis,Pablo Fornals,MF,0.9400218329737131,1.3075382077039979,1.090021832973713,1.110021832973713,1.140021832973713,1.090021832973713,0.2,1.0,1.0,False,0,9777777,357885,30
+Betis,Dani Ceballos,MF,0.9286637660093222,1.2876615905163138,1.0786637660093221,1.0986637660093221,1.1286637660093222,1.0786637660093221,0.2,1.0,1.0,False,0,7333333,319745,30
+Betis,Álvaro Fidalgo,MF,0.9214654709140835,1.275064574099646,1.0714654709140836,1.0914654709140836,1.1214654709140837,1.0714654709140836,0.2,1.0,1.0,False,0,6111111,261503,29
+Betis,Giovani Lo Celso,MF,0.9347498377939234,1.2983122161393659,1.0847498377939233,1.1047498377939233,1.1347498377939234,1.0847498377939233,0.2,1.0,1.0,False,0,8555555,348795,30
+Betis,Iker Losada,MF,0.8861293346202006,1.214476335585351,1.0361293346202005,1.0561293346202005,1.0861293346202006,1.0361293346202005,0.2,1.0,1.0,False,0,2200000,632741,25
+Betis,Abde Ezzalzouli,FW,1.4555202614414038,1.208564560640624,0.7585645606406238,1.218564560640624,1.1585645606406239,1.1385645606406238,0.2,1.0,1.0,False,0,48888888,724520,24
+Betis,Rodrigo Riquelme,FW,1.2509748068959492,1.1176554697315328,0.667655469731533,1.1276554697315329,1.0676554697315328,1.0476554697315328,0.2,1.0,1.0,False,0,4888888,461617,26
+Betis,Antony,FW,1.4555202614414038,1.208564560640624,0.7585645606406238,1.218564560640624,1.1585645606406239,1.1385645606406238,0.2,1.0,1.0,False,0,48888888,602105,26
+Betis,Aitor Ruibal,FW,1.2409748068959492,1.112655469731533,0.662655469731533,1.122655469731533,1.062655469731533,1.042655469731533,0.2,1.0,1.0,False,0,4888888,378139,30
+Betis,José Antonio Morante,FW,1.1078261723061387,1.0529227432471728,0.6029227432471728,1.0629227432471728,1.0029227432471728,0.9829227432471728,0.2,1.0,1.0,False,0,1222222,1335870,19
+Betis,Troy Parrott,FW,1.3939459441464985,1.1811981973984438,0.7311981973984437,1.1911981973984438,1.1311981973984437,1.1111981973984437,0.2,1.0,1.0,False,0,24444444,552655,24
+Betis,Cucho Hernández,FW,1.384586457440906,1.1770384255292914,0.7270384255292915,1.1870384255292914,1.1270384255292913,1.1070384255292913,0.2,1.0,1.0,False,0,22000000,459463,27
+Athletic Club,Unai Simón,GK,0.42996116877646423,1.0299611687764643,1.3299611687764643,1.0499611687764643,1.1299611687764641,1.1799611687764644,1.3274320453588124,1.0,1.0,False,0,26888888,262396,29
+Athletic Club,Álex Padilla,GK,0.35629740276714206,0.9562974027671421,1.2562974027671419,0.9762974027671422,1.056297402767142,1.106297402767142,1.1997704548424988,1.0,1.0,False,0,3666666,834483,23
+Athletic Club,Dani Vivian,DF,0.5811981973984438,1.1311981973984437,1.4308468454472765,1.1311981973984437,1.1511981973984438,1.1511981973984438,0.2,1.0,1.0,False,0,24444444,524000,27
+Athletic Club,Aymeric Laporte,DF,0.5400218329737131,1.090021832973713,1.357538207703998,1.090021832973713,1.110021832973713,1.110021832973713,0.2,1.0,1.0,False,0,9777777,176553,32
+Athletic Club,Aitor Paredes,DF,0.5424737671918728,1.0924737671918727,1.3630790925857772,1.0924737671918727,1.1124737671918727,1.1124737671918727,0.2,1.0,1.0,False,0,9166666,591916,26
+Athletic Club,Yeray Álvarez,DF,0.4537629713780205,1.0037629713780205,1.2065851999115358,1.0037629713780205,1.0237629713780205,1.0237629713780205,0.2,1.0,1.0,False,0,1100000,255488,31
+Athletic Club,Johaneko Louis-Jean,DF,0.49028910648935287,1.0402891064893527,1.2717559363563675,1.0402891064893527,1.0602891064893527,1.0602891064893527,0.2,1.0,1.0,False,0,2444444,926766,22
+Athletic Club,Yuri Berchiche,DF,0.44992274324717274,0.9999227432471727,1.1978648006825523,0.9999227432471727,1.0199227432471727,1.0199227432471727,0.2,1.0,1.0,False,0,1222222,61812,36
+Athletic Club,Jesús Areso,DF,0.5264654709140836,1.0764654709140835,1.335064574099646,1.0764654709140835,1.0964654709140835,1.0964654709140835,0.2,1.0,1.0,False,0,6111111,488626,27
+Athletic Club,Hugo Rincón,DF,0.5123834745517433,1.062383474551743,1.3104210804655507,1.062383474551743,1.082383474551743,1.082383474551743,0.2,1.0,1.0,False,0,4277777,834487,23
+Athletic Club,Mikel Jauregizar,MF,0.9900081985809943,1.39626434751674,1.1400081985809942,1.1600081985809942,1.1900081985809943,1.1400081985809942,0.2,1.0,1.0,False,0,30555555,938729,23
+Athletic Club,Beñat Prados,MF,0.9610301292515023,1.3455527261901288,1.1110301292515021,1.1310301292515021,1.1610301292515022,1.1110301292515021,0.2,1.0,1.0,False,0,14666666,625047,25
+Athletic Club,Alejandro Rego,MF,0.9264654709140835,1.285064574099646,1.0764654709140835,1.0964654709140835,1.1264654709140836,1.0764654709140835,0.2,1.0,1.0,False,0,6111111,834491,23
+Athletic Club,Beñat Gerenabarrena,MF,0.9264654709140835,1.285064574099646,1.0764654709140835,1.0964654709140835,1.1264654709140836,1.0764654709140835,0.2,1.0,1.0,False,0,6111111,709214,23
+Athletic Club,Iñigo Ruiz de Galarreta,MF,0.8772891064893529,1.1957559363563675,1.0272891064893528,1.0472891064893528,1.0772891064893528,1.0272891064893528,0.2,1.0,1.0,False,0,2444444,126751,33
+Athletic Club,Oihan Sancet,MF,0.9900081985809943,1.39626434751674,1.1400081985809942,1.1600081985809942,1.1900081985809943,1.1400081985809942,0.2,1.0,1.0,False,0,30555555,571020,26
+Athletic Club,Peio Canales,MF,0.9438318341562636,1.3129557097734612,1.0938318341562638,1.1138318341562639,1.1438318341562639,1.0938318341562638,0.2,1.0,1.0,False,0,12222222,1056966,21
+Athletic Club,Nico Williams,FW,1.4555202614414038,1.208564560640624,0.7585645606406238,1.218564560640624,1.1585645606406239,1.1385645606406238,0.2,1.0,1.0,False,0,48888888,709187,24
+Athletic Club,Álex Berenguer,FW,1.2409748068959492,1.112655469731533,0.662655469731533,1.122655469731533,1.062655469731533,1.042655469731533,0.2,1.0,1.0,False,0,4888888,338425,31
+Athletic Club,Álvaro Djaló,FW,1.2509748068959492,1.1176554697315328,0.667655469731533,1.1276554697315329,1.0676554697315328,1.0476554697315328,0.2,1.0,1.0,False,0,4888888,671649,27
+Athletic Club,Robert Navarro,FW,1.3006871350363276,1.1397498377939232,0.6897498377939234,1.1497498377939233,1.0897498377939232,1.0697498377939232,0.2,1.0,1.0,False,0,8555555,563137,24
+Athletic Club,Nico Serrano,FW,1.1638448389311644,1.0789310395249618,0.628931039524962,1.0889310395249618,1.0289310395249618,1.0089310395249618,0.2,1.0,1.0,False,0,1833333,668183,23
+Athletic Club,Maroan Sannadi,FW,1.2254191562260697,1.106297402767142,0.6562974027671421,1.116297402767142,1.056297402767142,1.0362974027671419,0.2,1.0,1.0,False,0,3666666,1054934,25
+Celta,Ionuț Radu,GK,0.39883183415626366,0.9988318341562636,1.2988318341562637,1.0188318341562637,1.0988318341562637,1.1488318341562638,1.2729557097734614,1.0,1.0,False,0,12222222,303657,29
+Celta,Altay Bayındır,GK,0.36563034293961,0.96563034293961,1.2656303429396099,0.98563034293961,1.06563034293961,1.11563034293961,1.2161031001443177,1.0,1.0,False,0,4644444,336077,28
+Celta,Iván Villar,GK,0.3037629713780205,0.9037629713780205,1.2037629713780205,0.9237629713780205,1.0037629713780205,1.0537629713780206,1.106585199911536,1.0,1.0,False,0,1100000,297194,29
+Celta,Javi Rodríguez,DF,0.5770384255292915,1.1270384255292913,1.4235672446762602,1.1270384255292913,1.1470384255292914,1.1470384255292914,0.2,1.0,1.0,False,0,22000000,1076815,23
+Celta,Yoel Lago,DF,0.5424737671918728,1.0924737671918727,1.3630790925857772,1.0924737671918727,1.1124737671918727,1.1124737671918727,0.2,1.0,1.0,False,0,9166666,939374,22
+Celta,Carl Starfelt,DF,0.5173056990449313,1.0673056990449312,1.3177849733286298,1.0673056990449312,1.0873056990449312,1.0873056990449312,0.2,1.0,1.0,False,0,5500000,258987,31
+Celta,Abdoulaye Faye,DF,0.5223056990449313,1.0723056990449311,1.3277849733286298,1.0723056990449311,1.0923056990449311,1.0923056990449311,0.2,1.0,1.0,False,0,5500000,1182738,22
+Celta,Sebastián Cáceres,DF,0.5223056990449313,1.0723056990449311,1.3277849733286298,1.0723056990449311,1.0923056990449311,1.0923056990449311,0.2,1.0,1.0,False,0,5500000,532389,27
+Celta,Marcos Alonso,DF,0.4571210383424114,1.0071210383424114,1.2104618170992199,1.0071210383424114,1.0271210383424114,1.0271210383424114,0.2,1.0,1.0,False,0,1466666,112515,35
+Celta,Javi Galán,DF,0.48112933462020063,1.0311293346202006,1.254476335585351,1.0311293346202006,1.0511293346202006,1.0511293346202006,0.2,1.0,1.0,False,0,2200000,448628,32
+Celta,Sergio Carreira,DF,0.5610301292515023,1.1110301292515021,1.395552726190129,1.1110301292515021,1.1310301292515021,1.1310301292515021,0.2,1.0,1.0,False,0,14666666,545647,26
+Celta,Javi Rueda,DF,0.5336637660093222,1.083663766009322,1.3476615905163138,1.083663766009322,1.103663766009322,1.103663766009322,0.2,1.0,1.0,False,0,7333333,652331,24
+Celta,Álvaro Núñez,DF,0.517655469731533,1.0676554697315328,1.3196470720301827,1.0676554697315328,1.0876554697315328,1.0876554697315328,0.2,1.0,1.0,False,0,4888888,626953,26
+Celta,Ilaix Moriba,MF,0.9698401304340528,1.3609702282595924,1.1198401304340528,1.1398401304340529,1.1698401304340529,1.1198401304340528,0.2,1.0,1.0,False,0,18333333,617074,23
+Celta,Miguel Román,MF,0.9698401304340528,1.3609702282595924,1.1198401304340528,1.1398401304340529,1.1698401304340529,1.1198401304340528,0.2,1.0,1.0,False,0,18333333,892932,23
+Celta,Aleix Febas,MF,0.9214654709140835,1.275064574099646,1.0714654709140836,1.0914654709140836,1.1214654709140837,1.0714654709140836,0.2,1.0,1.0,False,0,6111111,217144,30
+Celta,Hugo Burcio,MF,0.8802891064893529,1.2017559363563675,1.030289106489353,1.050289106489353,1.080289106489353,1.030289106489353,0.2,1.0,1.0,False,0,2444444,1262787,20
+Celta,Williot Swedberg,FW,1.3939459441464985,1.1811981973984438,0.7311981973984437,1.1911981973984438,1.1311981973984437,1.1111981973984437,0.2,1.0,1.0,False,0,24444444,764859,22
+Celta,Hugo Álvarez,FW,1.3125491241908545,1.145021832973713,0.6950218329737131,1.155021832973713,1.095021832973713,1.075021832973713,0.2,1.0,1.0,False,0,9777777,892929,23
+Celta,Couhaib Driouech,FW,1.3068159761817137,1.1424737671918728,0.6924737671918727,1.1524737671918728,1.0924737671918727,1.0724737671918727,0.2,1.0,1.0,False,0,9166666,593837,24
+Celta,Ferran Jutglà,FW,1.3323716268515933,1.1538318341562637,0.7038318341562636,1.1638318341562637,1.1038318341562636,1.0838318341562636,0.2,1.0,1.0,False,0,12222222,599231,27
+Celta,Jones El-Abdellaoui,FW,1.2925491241908544,1.1350218329737132,0.6850218329737131,1.1450218329737132,1.0850218329737131,1.0650218329737131,0.2,1.0,1.0,False,0,9777777,960571,20
+Celta,Hugo González,FW,1.2254191562260697,1.106297402767142,0.6562974027671421,1.116297402767142,1.056297402767142,1.0362974027671419,0.2,1.0,1.0,False,0,3666666,707279,23
+Celta,Pablo Durán,FW,1.2509748068959492,1.1176554697315328,0.667655469731533,1.1276554697315329,1.0676554697315328,1.0476554697315328,0.2,1.0,1.0,False,0,4888888,905997,25
+Celta,Borja Iglesias,FW,1.1832229922617827,1.0860991076719035,0.6360991076719034,1.0960991076719035,1.0360991076719035,1.0160991076719035,0.2,1.0,1.0,False,0,3055555,278359,33
+Sevilla,Odysseas Vlachodimos,GK,0.35129740276714205,0.9512974027671421,1.251297402767142,0.9712974027671422,1.051297402767142,1.101297402767142,1.1897704548424988,1.0,1.0,False,0,3666666,124419,32
+Sevilla,Fran González,GK,0.34629740276714205,0.9462974027671421,1.246297402767142,0.9662974027671422,1.0462974027671421,1.0962974027671422,1.1797704548424988,1.0,1.0,False,0,3666666,1055220,21
+Sevilla,Kike Salas,DF,0.5671162010361035,1.1171162010361033,1.4062033518131811,1.1171162010361033,1.1371162010361033,1.1371162010361033,0.2,1.0,1.0,False,0,17111111,766583,24
+Sevilla,Andrés Castrín,DF,0.5450218329737131,1.095021832973713,1.367538207703998,1.095021832973713,1.115021832973713,1.115021832973713,0.2,1.0,1.0,False,0,9777777,719999,23
+Sevilla,Arouna Sangante,DF,0.5450218329737131,1.095021832973713,1.367538207703998,1.095021832973713,1.115021832973713,1.115021832973713,0.2,1.0,1.0,False,0,9777777,768380,24
+Sevilla,Marcão,DF,0.49409910767190346,1.0440991076719035,1.2771734384258309,1.0440991076719035,1.0640991076719035,1.0640991076719035,0.2,1.0,1.0,False,0,3055555,439022,30
+Sevilla,Fábio Cardoso,DF,0.47393103952496196,1.023931039524962,1.2418793191686834,1.023931039524962,1.043931039524962,1.043931039524962,0.2,1.0,1.0,False,0,1833333,155025,32
+Sevilla,Julio Díaz,DF,0.48028910648935286,1.030289106489353,1.2517559363563675,1.030289106489353,1.050289106489353,1.050289106489353,0.2,1.0,1.0,False,0,2444444,945753,21
+Sevilla,Juan Iglesias,DF,0.5336637660093222,1.083663766009322,1.3476615905163138,1.083663766009322,1.103663766009322,1.103663766009322,0.2,1.0,1.0,False,0,7333333,390688,28
+Sevilla,Lucien Agoumé,MF,0.9770384255292915,1.37356724467626,1.1270384255292913,1.1470384255292914,1.1770384255292914,1.1270384255292913,0.2,1.0,1.0,False,0,22000000,569384,24
+Sevilla,Youssouf Fofana,MF,0.9698401304340528,1.3609702282595924,1.1198401304340528,1.1398401304340529,1.1698401304340529,1.1198401304340528,0.2,1.0,1.0,False,0,18333333,569598,27
+Sevilla,Giorgi Kochorashvili,MF,0.9223056990449313,1.2777849733286297,1.0723056990449311,1.0923056990449311,1.1223056990449312,1.0723056990449311,0.2,1.0,1.0,False,0,5500000,405564,27
+Sevilla,Nico Guillén,MF,0.8802891064893529,1.2017559363563675,1.030289106489353,1.050289106489353,1.080289106489353,1.030289106489353,0.2,1.0,1.0,False,0,2444444,1236856,18
+Sevilla,Jon Guridi,MF,0.8811293346202006,1.204476335585351,1.0311293346202006,1.0511293346202006,1.0811293346202007,1.0311293346202006,0.2,1.0,1.0,False,0,2200000,289257,31
+Sevilla,Manu Bueno,MF,0.878931039524962,1.2018793191686834,1.0289310395249618,1.0489310395249618,1.0789310395249618,1.0289310395249618,0.2,1.0,1.0,False,0,1833333,766723,22
+Sevilla,Rubén Vargas,FW,1.368390293476619,1.1698401304340529,0.7198401304340528,1.179840130434053,1.1198401304340528,1.0998401304340528,0.2,1.0,1.0,False,0,18333333,345886,28
+Sevilla,Félix Correia,FW,1.3323716268515933,1.1538318341562637,0.7038318341562636,1.1638318341562637,1.1038318341562636,1.0838318341562636,0.2,1.0,1.0,False,0,12222222,479648,25
+Sevilla,Chidera Ejuke,FW,1.2509748068959492,1.1176554697315328,0.667655469731533,1.1276554697315329,1.0676554697315328,1.0476554697315328,0.2,1.0,1.0,False,0,4888888,500067,28
+Sevilla,Peque Fernández,FW,1.2254191562260697,1.106297402767142,0.6562974027671421,1.116297402767142,1.056297402767142,1.0362974027671419,0.2,1.0,1.0,False,0,3666666,639733,24
+Sevilla,Lucas Stassin,FW,1.368390293476619,1.1698401304340529,0.7198401304340528,1.179840130434053,1.1198401304340528,1.0998401304340528,0.2,1.0,1.0,False,0,18333333,655012,22
+Sevilla,Robbie Ure,FW,1.3006871350363276,1.1397498377939232,0.6897498377939234,1.1497498377939233,1.0897498377939232,1.0697498377939232,0.2,1.0,1.0,False,0,8555555,783373,22
+Sevilla,Isaac Romero,FW,1.270797309556688,1.1264654709140836,0.6764654709140835,1.1364654709140836,1.0764654709140835,1.0564654709140835,0.2,1.0,1.0,False,0,6111111,687609,26
+Valencia,Kayne van Oevelen,GK,0.36765546973153296,0.967655469731533,1.2676554697315328,0.9876554697315331,1.0676554697315328,1.1176554697315328,1.2196470720301829,1.0,1.0,False,0,4888888,790669,23
+Valencia,Stole Dimitrievski,GK,0.33528910648935284,0.9352891064893529,1.2352891064893528,0.955289106489353,1.0352891064893528,1.0852891064893528,1.1617559363563676,1.0,1.0,False,0,2444444,165467,32
+Valencia,Cristian Rivero,GK,0.3,0.865,1.1649999999999998,0.885,0.965,1.015,1.04,1.0,1.0,False,0,122222,398131,28
+Valencia,César Tárrega,DF,0.5496720622871114,1.0996720622871112,1.375676109002445,1.0996720622871112,1.1196720622871112,1.1196720622871112,0.2,1.0,1.0,False,0,11000000,707274,24
+Valencia,Justin de Haas,DF,0.5397498377939234,1.0897498377939232,1.358312216139366,1.0897498377939232,1.1097498377939232,1.1097498377939232,0.2,1.0,1.0,False,0,8555555,420196,26
+Valencia,José Copete,DF,0.5264654709140836,1.0764654709140835,1.335064574099646,1.0764654709140835,1.0964654709140835,1.0964654709140835,0.2,1.0,1.0,False,0,6111111,520840,27
+Valencia,Mouctar Diakhaby,DF,0.47393103952496196,1.023931039524962,1.2418793191686834,1.023931039524962,1.043931039524962,1.043931039524962,0.2,1.0,1.0,False,0,1833333,346289,29
+Valencia,Iker Córdoba,DF,0.45292274324717274,1.0029227432471728,1.2038648006825523,1.0029227432471728,1.0229227432471728,1.0229227432471728,0.2,1.0,1.0,False,0,1222222,834463,21
+Valencia,Jesús Vázquez,DF,0.517655469731533,1.0676554697315328,1.3196470720301827,1.0676554697315328,1.0876554697315328,1.0876554697315328,0.2,1.0,1.0,False,0,4888888,623024,23
+Valencia,Arnau Martínez,DF,0.5538318341562637,1.1038318341562636,1.3829557097734613,1.1038318341562636,1.1238318341562636,1.1238318341562636,0.2,1.0,1.0,False,0,12222222,826224,23
+Valencia,Pablo Maffeo,DF,0.49409910767190346,1.0440991076719035,1.2771734384258309,1.0440991076719035,1.0640991076719035,1.0640991076719035,0.2,1.0,1.0,False,0,3055555,251876,29
+Valencia,Dimitri Foulquier,DF,0.4225563800049926,0.9725563800049927,1.149973665008737,0.9725563800049927,0.9925563800049926,0.9925563800049926,0.2,1.0,1.0,False,0,611111,170472,33
+Valencia,Pepelu,MF,0.9450218329737131,1.3175382077039979,1.095021832973713,1.115021832973713,1.145021832973713,1.095021832973713,0.2,1.0,1.0,False,0,9777777,328480,28
+Valencia,Guido Rodríguez,MF,0.9073834745517433,1.2504210804655507,1.0573834745517432,1.0773834745517432,1.1073834745517432,1.0573834745517432,0.2,1.0,1.0,False,0,4277777,342385,32
+Valencia,Javi Guerra,MF,0.9900081985809943,1.39626434751674,1.1400081985809942,1.1600081985809942,1.1900081985809943,1.1400081985809942,0.2,1.0,1.0,False,0,30555555,834764,23
+Valencia,Filip Ugrinic,MF,0.9336637660093222,1.2976615905163138,1.083663766009322,1.103663766009322,1.133663766009322,1.083663766009322,0.2,1.0,1.0,False,0,7333333,394236,27
+Valencia,Aarón Mayol,MF,0.9164654709140835,1.265064574099646,1.0664654709140837,1.0864654709140837,1.1164654709140838,1.0664654709140837,0.2,1.0,1.0,False,0,6111111,1515724,18
+Valencia,Harvey Elliott,MF,0.9770384255292915,1.37356724467626,1.1270384255292913,1.1470384255292914,1.1770384255292914,1.1270384255292913,0.2,1.0,1.0,False,0,22000000,565822,23
+Valencia,Ryunosuke Sato,FW,1.2309748068959492,1.107655469731533,0.657655469731533,1.117655469731533,1.057655469731533,1.037655469731533,0.2,1.0,1.0,False,0,4888888,948169,20
+Valencia,Arnaut Danjuma,FW,1.2154191562260697,1.101297402767142,0.6512974027671421,1.111297402767142,1.051297402767142,1.031297402767142,0.2,1.0,1.0,False,0,3666666,355861,29
+Valencia,David Otorbi,FW,1.2191128177414223,1.1023834745517433,0.6523834745517433,1.1123834745517434,1.0523834745517433,1.0323834745517433,0.2,1.0,1.0,False,0,4277777,1009766,19
+Valencia,Luis Rioja,FW,1.1540410028954515,1.0731293346202007,0.6231293346202006,1.0831293346202007,1.0231293346202006,1.0031293346202006,0.2,1.0,1.0,False,0,2200000,278837,33
+Valencia,Dani Raba,FW,1.1178261723061387,1.0579227432471727,0.6079227432471728,1.0679227432471727,1.0079227432471727,0.9879227432471728,0.2,1.0,1.0,False,0,1222222,413262,31
+Valencia,Hugo Duro,FW,1.3408383124521395,1.1575948055342842,0.7075948055342841,1.167594805534284,1.107594805534284,1.087594805534284,0.2,1.0,1.0,False,0,13444444,573775,27
+Valencia,Umar Sadiq,FW,1.2291128177414223,1.1073834745517432,0.6573834745517433,1.1173834745517432,1.0573834745517432,1.0373834745517432,0.2,1.0,1.0,False,0,4277777,337715,29
+Valencia,Aimar Blázquez,FW,1.0,1.0050000000000001,0.5549999999999999,1.0150000000000001,0.955,0.9349999999999999,0.2,1.0,1.0,False,0,244444,1254646,20
+Barcelona,Marko Dmitrović,GK,0.3,0.8858407468848325,1.1858407468848324,0.9058407468848325,0.9858407468848325,1.0358407468848325,1.0732213070484569,1.0,1.0,False,0,855555,94308,34
+Barcelona,Ángel Fortuño,GK,0.3,0.8653883118580512,1.165388311858051,0.8853883118580512,0.9653883118580512,1.0153883118580511,1.0406795457515896,1.0,1.0,False,0,366666,628487,25
+Barcelona,Vanja Drkušić,DF,0.5264654709140836,1.0764654709140835,1.335064574099646,1.0764654709140835,1.0964654709140835,1.0964654709140835,0.2,1.0,1.0,False,0,6111111,371856,27
+Barcelona,Clemens Riedel,DF,0.517655469731533,1.0676554697315328,1.3196470720301827,1.0676554697315328,1.0876554697315328,1.0876554697315328,0.2,1.0,1.0,False,0,4888888,692070,23
+Barcelona,Unai Núñez,DF,0.5073834745517433,1.0573834745517432,1.3004210804655507,1.0573834745517432,1.0773834745517432,1.0773834745517432,0.2,1.0,1.0,False,0,4277777,338285,29
+Barcelona,Leandro Cabrera,DF,0.4457629713780205,0.9957629713780205,1.1905851999115358,0.9957629713780205,1.0157629713780205,1.0157629713780205,0.2,1.0,1.0,False,0,1100000,102423,35
+Barcelona,Quilindschy Hartman,DF,0.5610301292515023,1.1110301292515021,1.395552726190129,1.1110301292515021,1.1310301292515021,1.1310301292515021,0.2,1.0,1.0,False,0,14666666,514285,25
+Barcelona,Roger Hinojo,DF,0.49629740276714207,1.0462974027671421,1.2797704548424986,1.0462974027671421,1.0662974027671421,1.0662974027671421,0.2,1.0,1.0,False,0,3666666,1204959,21
+Barcelona,Omar El Hilali,DF,0.5698401304340529,1.1198401304340528,1.4109702282595924,1.1198401304340528,1.1398401304340529,1.1398401304340529,0.2,1.0,1.0,False,0,18333333,822331,23
+Barcelona,Andoni Gorosabel,DF,0.5012974027671421,1.051297402767142,1.2897704548424986,1.051297402767142,1.071297402767142,1.071297402767142,0.2,1.0,1.0,False,0,3666666,289255,30
+Barcelona,Urko González de Zárate,MF,0.9610301292515023,1.3455527261901288,1.1110301292515021,1.1310301292515021,1.1610301292515022,1.1110301292515021,0.2,1.0,1.0,False,0,14666666,625651,25
+Barcelona,Gabriel Moscardo,MF,0.9297498377939234,1.2883122161393659,1.0797498377939234,1.0997498377939234,1.1297498377939235,1.0797498377939234,0.2,1.0,1.0,False,0,8555555,1086636,21
+Barcelona,Pol Lozano,MF,0.9336637660093222,1.2976615905163138,1.083663766009322,1.103663766009322,1.133663766009322,1.083663766009322,0.2,1.0,1.0,False,0,7333333,412045,27
+Barcelona,Edu Expósito,MF,0.9214654709140835,1.275064574099646,1.0714654709140836,1.0914654709140836,1.1214654709140837,1.0714654709140836,0.2,1.0,1.0,False,0,6111111,506248,30
+Barcelona,Rafel Bauzà,MF,0.8601210383424114,1.1664618170992198,1.0101210383424115,1.0301210383424115,1.0601210383424116,1.0101210383424115,0.2,1.0,1.0,False,0,1466666,1178721,21
+Barcelona,Javi Hernández,MF,0.9336637660093222,1.2976615905163138,1.083663766009322,1.103663766009322,1.133663766009322,1.083663766009322,0.2,1.0,1.0,False,0,7333333,946279,22
+Barcelona,Bryan Zaragoza,FW,1.3125491241908545,1.145021832973713,0.6950218329737131,1.155021832973713,1.095021832973713,1.075021832973713,0.2,1.0,1.0,False,0,9777777,713644,25
+Barcelona,Pere Milla,FW,1.1018261723061387,1.0499227432471727,0.5999227432471728,1.0599227432471727,0.9999227432471727,0.9799227432471728,0.2,1.0,1.0,False,0,1222222,225593,34
+Barcelona,Tyrhys Dolan,FW,1.3323716268515933,1.1538318341562637,0.7038318341562636,1.1638318341562637,1.1038318341562636,1.0838318341562636,0.2,1.0,1.0,False,0,12222222,647435,24
+Barcelona,Jofre Carreras,FW,1.2254191562260697,1.106297402767142,0.6562974027671421,1.116297402767142,1.056297402767142,1.0362974027671419,0.2,1.0,1.0,False,0,3666666,628498,25
+Barcelona,Alejandro Santiago,FW,1.0,1.0050000000000001,0.5549999999999999,1.0150000000000001,0.955,0.9349999999999999,0.2,1.0,1.0,False,0,0,1455732,19
+Barcelona,Roberto Fernández,FW,1.3939459441464985,1.1811981973984438,0.7311981973984437,1.1911981973984438,1.1311981973984437,1.1111981973984437,0.2,1.0,1.0,False,0,24444444,720518,24
+Barcelona,Marcos Fernández,FW,1.189400489601044,1.0902891064893527,0.6402891064893529,1.1002891064893527,1.0402891064893527,1.0202891064893527,0.2,1.0,1.0,False,0,2444444,961948,23
+Deportivo A Coruña,Leo Román,GK,0.3996720622871114,0.9996720622871115,1.2996720622871112,1.0196720622871114,1.0996720622871112,1.1496720622871113,1.275676109002445,1.0,1.0,False,0,11000000,562742,26
+Deportivo A Coruña,Álvaro Ferllo,GK,0.32893103952496194,0.928931039524962,1.2289310395249617,0.948931039524962,1.0289310395249618,1.0789310395249618,1.1518793191686836,1.0,1.0,False,0,1833333,453704,28
+Deportivo A Coruña,Germán Parreño,GK,0.3,0.852,1.152,0.872,0.952,1.002,1.014,1.0,1.0,False,0,244444,126746,33
+Deportivo A Coruña,José María Giménez,DF,0.5286637660093222,1.0786637660093221,1.3376615905163138,1.0786637660093221,1.0986637660093221,1.0986637660093221,0.2,1.0,1.0,False,0,7333333,250845,31
+Deportivo A Coruña,Bright Ede,DF,0.5236637660093222,1.0736637660093222,1.3276615905163138,1.0736637660093222,1.0936637660093222,1.0936637660093222,0.2,1.0,1.0,False,0,7333333,1177033,19
+Deportivo A Coruña,Lucas Noubi,DF,0.49629740276714207,1.0462974027671421,1.2797704548424986,1.0462974027671421,1.0662974027671421,1.0662974027671421,0.2,1.0,1.0,False,0,3666666,743379,21
+Deportivo A Coruña,Dani Barcia,DF,0.4701210383424114,1.0201210383424113,1.2364618170992199,1.0201210383424113,1.0401210383424113,1.0401210383424113,0.2,1.0,1.0,False,0,1466666,857949,23
+Deportivo A Coruña,Arnau Comas,DF,0.43555638000499264,0.9855563800049927,1.1759736650087371,0.9855563800049927,1.0055563800049925,1.0055563800049925,0.2,1.0,1.0,False,0,611111,388542,26
+Deportivo A Coruña,Giacomo Quagliata,DF,0.517655469731533,1.0676554697315328,1.3196470720301827,1.0676554697315328,1.0876554697315328,1.0876554697315328,0.2,1.0,1.0,False,0,4888888,458777,26
+Deportivo A Coruña,Angeliño,DF,0.512655469731533,1.062655469731533,1.3096470720301827,1.062655469731533,1.082655469731533,1.082655469731533,0.2,1.0,1.0,False,0,4888888,277179,29
+Deportivo A Coruña,Adrià Altimira,DF,0.48612933462020064,1.0361293346202005,1.264476335585351,1.0361293346202005,1.0561293346202005,1.0561293346202005,0.2,1.0,1.0,False,0,2200000,466807,25
+Deportivo A Coruña,Miguel Loureiro,DF,0.4651210383424114,1.0151210383424114,1.2264618170992199,1.0151210383424114,1.0351210383424114,1.0351210383424114,0.2,1.0,1.0,False,0,1466666,400104,30
+Deportivo A Coruña,Ximo Navarro,DF,0.402,0.952,1.1139999999999999,0.952,0.972,0.972,0.2,1.0,1.0,False,0,122222,184767,36
+Deportivo A Coruña,Marc Casadó,MF,0.9698401304340528,1.3609702282595924,1.1198401304340528,1.1398401304340529,1.1698401304340529,1.1198401304340528,0.2,1.0,1.0,False,0,18333333,636695,23
+Deportivo A Coruña,Lorenzo Amatucci,MF,0.9538318341562636,1.3329557097734612,1.1038318341562636,1.1238318341562636,1.1538318341562637,1.1038318341562636,0.2,1.0,1.0,False,0,12222222,707450,22
+Deportivo A Coruña,Riki Rodríguez,MF,0.873931039524962,1.1918793191686834,1.023931039524962,1.043931039524962,1.073931039524962,1.023931039524962,0.2,1.0,1.0,False,0,1833333,596899,29
+Deportivo A Coruña,Noé Carrillo,MF,0.8529227432471728,1.1538648006825523,1.0029227432471728,1.0229227432471728,1.0529227432471728,1.0029227432471728,0.2,1.0,1.0,False,0,1222222,1309177,19
+Deportivo A Coruña,Jonathan Asp Jensen,MF,0.9236637660093222,1.2776615905163138,1.0736637660093222,1.0936637660093222,1.1236637660093223,1.0736637660093222,0.2,1.0,1.0,False,0,7333333,856274,20
+Deportivo A Coruña,Mario Soriano,MF,0.9336637660093222,1.2976615905163138,1.083663766009322,1.103663766009322,1.133663766009322,1.083663766009322,0.2,1.0,1.0,False,0,7333333,568148,24
+Deportivo A Coruña,Yeremay Hernández,FW,1.4137684468072373,1.1900081985809943,0.7400081985809943,1.2000081985809943,1.1400081985809942,1.1200081985809942,0.2,1.0,1.0,False,0,30555555,636385,23
+Deportivo A Coruña,David Mella,FW,1.250797309556688,1.1164654709140838,0.6664654709140835,1.1264654709140838,1.0664654709140837,1.0464654709140837,0.2,1.0,1.0,False,0,6111111,741256,21
+Deportivo A Coruña,Adama Traoré,FW,1.2409748068959492,1.112655469731533,0.662655469731533,1.122655469731533,1.062655469731533,1.042655469731533,0.2,1.0,1.0,False,0,4888888,204103,30
+Deportivo A Coruña,Luismi Cruz,FW,1.189400489601044,1.0902891064893527,0.6402891064893529,1.1002891064893527,1.0402891064893527,1.0202891064893527,0.2,1.0,1.0,False,0,2444444,610461,25
+Deportivo A Coruña,Bil Nsongo,FW,1.270797309556688,1.1264654709140836,0.6764654709140835,1.1364654709140836,1.0764654709140835,1.0564654709140835,0.2,1.0,1.0,False,0,6111111,1299392,22
+Deportivo A Coruña,Pierre-Emerick Aubameyang,FW,1.1832229922617827,1.0860991076719035,0.6360991076719034,1.0960991076719035,1.0360991076719035,1.0160991076719035,0.2,1.0,1.0,False,0,3055555,58864,37
+Deportivo A Coruña,Zakaria Eddahchouri,FW,1.2092229922617828,1.0990991076719034,0.6490991076719034,1.1090991076719035,1.0490991076719034,1.0290991076719034,0.2,1.0,1.0,False,0,3055555,519651,26
+Santander,Julen Agirrezabala,GK,0.38366376600932217,0.9836637660093223,1.283663766009322,1.0036637660093222,1.083663766009322,1.133663766009322,1.247661590516314,1.0,1.0,False,0,7333333,625014,25
+Santander,Simon Eriksson,GK,0.33028910648935284,0.9302891064893529,1.2302891064893529,0.9502891064893529,1.030289106489353,1.080289106489353,1.1517559363563676,1.0,1.0,False,0,2444444,1088712,20
+Santander,Jeanuël Belocian,DF,0.5510301292515023,1.1010301292515023,1.375552726190129,1.1010301292515023,1.1210301292515024,1.1210301292515024,0.2,1.0,1.0,False,0,14666666,919515,21
+Santander,Facundo González,DF,0.5062974027671421,1.056297402767142,1.2997704548424986,1.056297402767142,1.076297402767142,1.076297402767142,0.2,1.0,1.0,False,0,3666666,825199,23
+Santander,Pedro Felipe,DF,0.47893103952496197,1.0289310395249618,1.2518793191686834,1.0289310395249618,1.0489310395249618,1.0489310395249618,0.2,1.0,1.0,False,0,1833333,1082581,22
+Santander,Manu Hernando,DF,0.4762071101270126,1.0262071101270125,1.247112442722272,1.0262071101270125,1.0462071101270125,1.0462071101270125,0.2,1.0,1.0,False,0,1711111,396161,28
+Santander,Pablo Ramón,DF,0.4762071101270126,1.0262071101270125,1.247112442722272,1.0262071101270125,1.0462071101270125,1.0462071101270125,0.2,1.0,1.0,False,0,1711111,629511,25
+Santander,Jorge Salinas,DF,0.5438318341562637,1.0938318341562638,1.3629557097734613,1.0938318341562638,1.1138318341562639,1.1138318341562639,0.2,1.0,1.0,False,0,12222222,1262996,19
+Santander,Aarón Martín,DF,0.5214654709140836,1.0714654709140836,1.325064574099646,1.0714654709140836,1.0914654709140836,1.0914654709140836,0.2,1.0,1.0,False,0,6111111,251878,29
+Santander,Matteo Prati,MF,0.930228442292104,1.2916497740111819,1.0802284422921038,1.1002284422921038,1.130228442292104,1.0802284422921038,0.2,1.0,1.0,False,0,6722222,876298,22
+Santander,Maguette Gueye,MF,0.8990991076719034,1.2371734384258308,1.0490991076719034,1.0690991076719034,1.0990991076719034,1.0490991076719034,0.2,1.0,1.0,False,0,3055555,933795,23
+Santander,Iván Martín,MF,0.9062974027671421,1.2497704548424986,1.056297402767142,1.076297402767142,1.106297402767142,1.056297402767142,0.2,1.0,1.0,False,0,3666666,341278,27
+Santander,André Almeida,MF,0.9264654709140835,1.285064574099646,1.0764654709140835,1.0964654709140835,1.1264654709140836,1.0764654709140835,0.2,1.0,1.0,False,0,6111111,375382,26
+Santander,Sergio Canales,MF,0.8932974027671421,1.2237704548424986,1.043297402767142,1.063297402767142,1.093297402767142,1.043297402767142,0.2,1.0,1.0,False,0,3666666,66106,35
+Santander,Iñigo Vicente,FW,1.3006871350363276,1.1397498377939232,0.6897498377939234,1.1497498377939233,1.0897498377939232,1.0697498377939232,0.2,1.0,1.0,False,0,8555555,335216,28
+Santander,Giorgi Guliashvili,FW,1.2391128177414223,1.1123834745517431,0.6623834745517433,1.1223834745517431,1.062383474551743,1.042383474551743,0.2,1.0,1.0,False,0,4277777,502682,25
+Santander,Andrés Martín,FW,1.3125491241908545,1.145021832973713,0.6950218329737131,1.155021832973713,1.095021832973713,1.075021832973713,0.2,1.0,1.0,False,0,9777777,531277,27
+Santander,Iker Luque,FW,1.169400489601044,1.080289106489353,0.6302891064893529,1.090289106489353,1.030289106489353,1.0102891064893529,0.2,1.0,1.0,False,0,2444444,1179482,21
+Santander,Yassir Zabiri,FW,1.3739459441464985,1.171198197398444,0.7211981973984437,1.181198197398444,1.121198197398444,1.101198197398444,0.2,1.0,1.0,False,0,24444444,1153105,21
+Santander,Asier Villalibre,FW,1.1538448389311644,1.073931039524962,0.623931039524962,1.083931039524962,1.023931039524962,1.0039310395249619,0.2,1.0,1.0,False,0,1833333,251897,29
+Santander,Juan Carlos Arana,FW,1.1278261723061387,1.0629227432471726,0.6129227432471728,1.0729227432471726,1.0129227432471726,0.9929227432471728,0.2,1.0,1.0,False,0,1222222,461631,26
+Vallecano,Augusto Batalla,GK,0.37866376600932217,0.9786637660093223,1.278663766009322,0.9986637660093223,1.0786637660093221,1.1286637660093222,1.237661590516314,1.0,1.0,False,0,7333333,275218,30
+Vallecano,Emil Audero,GK,0.3485734733691927,0.9485734733691927,1.2485734733691927,0.9685734733691928,1.0485734733691927,1.0985734733691928,1.1850035783960873,1.0,1.0,False,0,3422222,256339,29
+Vallecano,Dani Cárdenas,GK,0.3311293346202006,0.9311293346202006,1.2311293346202006,0.9511293346202007,1.0311293346202006,1.0811293346202007,1.1544763355853511,1.0,1.0,False,0,2200000,397676,29
+Vallecano,Mujaid Sadick,DF,0.5264654709140836,1.0764654709140835,1.335064574099646,1.0764654709140835,1.0964654709140835,1.0964654709140835,0.2,1.0,1.0,False,0,6111111,497663,26
+Vallecano,Marash Kumbulla,DF,0.5062974027671421,1.056297402767142,1.2997704548424986,1.056297402767142,1.076297402767142,1.076297402767142,0.2,1.0,1.0,False,0,3666666,371371,26
+Vallecano,Jozhua Vertrouwd,DF,0.49028910648935287,1.0402891064893527,1.2717559363563675,1.0402891064893527,1.0602891064893527,1.0602891064893527,0.2,1.0,1.0,False,0,2444444,765467,22
+Vallecano,Florian Lejeune,DF,0.4731293346202006,1.0231293346202006,1.238476335585351,1.0231293346202006,1.0431293346202006,1.0431293346202006,0.2,1.0,1.0,False,0,2200000,127108,35
+Vallecano,Pelayo Fernández,DF,0.43555638000499264,0.9855563800049927,1.1759736650087371,0.9855563800049927,1.0055563800049925,1.0055563800049925,0.2,1.0,1.0,False,0,611111,692208,23
+Vallecano,Adrià Pedrosa,DF,0.5035734733691927,1.0535734733691926,1.2950035783960872,1.0535734733691926,1.0735734733691926,1.0735734733691926,0.2,1.0,1.0,False,0,3422222,501418,28
+Vallecano,Andrei Rațiu,DF,0.5883964924936824,1.1383964924936822,1.4434438618639442,1.1383964924936822,1.1583964924936823,1.1583964924936823,0.2,1.0,1.0,False,0,29333333,527966,28
+Vallecano,Iván Balliu,DF,0.44992274324717274,0.9999227432471727,1.1978648006825523,0.9999227432471727,1.0199227432471727,1.0199227432471727,0.2,1.0,1.0,False,0,1222222,85295,34
+Vallecano,Pedro Díaz,MF,0.9062974027671421,1.2497704548424986,1.056297402767142,1.076297402767142,1.106297402767142,1.056297402767142,0.2,1.0,1.0,False,0,3666666,363057,28
+Vallecano,Unai López,MF,0.8940991076719034,1.2271734384258308,1.0440991076719035,1.0640991076719035,1.0940991076719035,1.0440991076719035,0.2,1.0,1.0,False,0,3055555,192009,31
+Vallecano,Pathé Ciss,MF,0.8811293346202006,1.204476335585351,1.0311293346202006,1.0511293346202006,1.0811293346202007,1.0311293346202006,0.2,1.0,1.0,False,0,2200000,525578,32
+Vallecano,Gnangoro Bouare,MF,0.8629227432471728,1.1738648006825523,1.0129227432471726,1.0329227432471726,1.0629227432471726,1.0129227432471726,0.2,1.0,1.0,False,0,1222222,1368893,22
+Vallecano,Isi Palazón,MF,0.8985734733691927,1.235003578396087,1.0485734733691927,1.0685734733691927,1.0985734733691928,1.0485734733691927,0.2,1.0,1.0,False,0,3422222,362086,31
+Vallecano,Randy Nteka,MF,0.8579227432471728,1.1638648006825523,1.0079227432471727,1.0279227432471727,1.0579227432471727,1.0079227432471727,0.2,1.0,1.0,False,0,1222222,560483,29
+Vallecano,Rayane Belaid,MF,0.8327546751002313,1.1185706814254046,0.9827546751002313,1.0027546751002314,1.0327546751002314,0.9827546751002313,0.2,1.0,1.0,False,0,733333,945500,21
+Vallecano,Álvaro García,FW,1.1378448389311644,1.065931039524962,0.615931039524962,1.075931039524962,1.0159310395249619,0.9959310395249619,0.2,1.0,1.0,False,0,1833333,257062,34
+Vallecano,Jorge de Frutos,FW,1.3385677908158802,1.1560301292515023,0.7060301292515023,1.1660301292515023,1.1060301292515022,1.0860301292515022,0.2,1.0,1.0,False,0,14666666,455181,29
+Vallecano,Giorgi Tsitaishvili,FW,1.2254191562260697,1.106297402767142,0.6562974027671421,1.116297402767142,1.056297402767142,1.0362974027671419,0.2,1.0,1.0,False,0,3666666,419067,26
+Vallecano,Fran Pérez,FW,1.2092229922617828,1.0990991076719034,0.6490991076719034,1.1090991076719035,1.0490991076719034,1.0290991076719034,0.2,1.0,1.0,False,0,3055555,622988,24
+Vallecano,Sergio Camello,FW,1.3323716268515933,1.1538318341562637,0.7038318341562636,1.1638318341562637,1.1038318341562636,1.0838318341562636,0.2,1.0,1.0,False,0,12222222,505674,25
+Vallecano,Alemão,FW,1.2509748068959492,1.1176554697315328,0.667655469731533,1.1276554697315329,1.0676554697315328,1.0476554697315328,0.2,1.0,1.0,False,0,4888888,560417,28
+Getafe,David Soria,GK,0.3405734733691927,0.9405734733691927,1.2405734733691927,0.9605734733691927,1.0405734733691927,1.0905734733691927,1.1690035783960873,1.0,1.0,False,0,3422222,226012,33
+Getafe,Jiri Letacek,GK,0.34028910648935284,0.9402891064893529,1.2402891064893526,0.960289106489353,1.0402891064893527,1.0902891064893527,1.1717559363563677,1.0,1.0,False,0,2444444,339079,27
+Getafe,Zaid Romero,DF,0.5264654709140836,1.0764654709140835,1.335064574099646,1.0764654709140835,1.0964654709140835,1.0964654709140835,0.2,1.0,1.0,False,0,6111111,741142,26
+Getafe,Abdel Abqar,DF,0.5123834745517433,1.062383474551743,1.3104210804655507,1.062383474551743,1.082383474551743,1.082383474551743,0.2,1.0,1.0,False,0,4277777,559979,27
+Getafe,Sebastián Boselli,DF,0.47893103952496197,1.0289310395249618,1.2518793191686834,1.0289310395249618,1.0489310395249618,1.0489310395249618,0.2,1.0,1.0,False,0,1833333,898352,23
+Getafe,Saba Sazonov,DF,0.4541127420646222,1.004112742064622,1.2084472986130887,1.004112742064622,1.024112742064622,1.024112742064622,0.2,1.0,1.0,False,0,977777,655456,24
+Getafe,Jean Ives Valou,DF,0.4327546751002313,0.9827546751002313,1.1685706814254047,0.9827546751002313,1.0027546751002314,1.0027546751002314,0.2,1.0,1.0,False,0,733333,1305564,20
+Getafe,Davinchi,DF,0.48028910648935286,1.030289106489353,1.2517559363563675,1.030289106489353,1.050289106489353,1.050289106489353,0.2,1.0,1.0,False,0,2444444,1268764,19
+Getafe,Johan Mojica,DF,0.46593103952496195,1.0159310395249619,1.2258793191686834,1.0159310395249619,1.035931039524962,1.035931039524962,0.2,1.0,1.0,False,0,1833333,262939,34
+Getafe,Andrés García,DF,0.5397498377939234,1.0897498377939232,1.358312216139366,1.0897498377939232,1.1097498377939232,1.1097498377939232,0.2,1.0,1.0,False,0,8555555,1063329,23
+Getafe,Kiko Femenía,DF,0.4225563800049926,0.9725563800049927,1.149973665008737,0.9725563800049927,0.9925563800049926,0.9925563800049926,0.2,1.0,1.0,False,0,611111,76467,35
+Getafe,Mario Martín,MF,0.9538318341562636,1.3329557097734612,1.1038318341562636,1.1238318341562636,1.1538318341562637,1.1038318341562636,0.2,1.0,1.0,False,0,12222222,948273,22
+Getafe,Nemanja Gudelj,MF,0.8772891064893529,1.1957559363563675,1.0272891064893528,1.0472891064893528,1.0772891064893528,1.0272891064893528,0.2,1.0,1.0,False,0,2444444,74294,35
+Getafe,Ramón Terrats,MF,0.9062974027671421,1.2497704548424986,1.056297402767142,1.076297402767142,1.106297402767142,1.056297402767142,0.2,1.0,1.0,False,0,3666666,783396,26
+Getafe,Francho Serrano,MF,0.9062974027671421,1.2497704548424986,1.056297402767142,1.076297402767142,1.106297402767142,1.056297402767142,0.2,1.0,1.0,False,0,3666666,632930,25
+Getafe,Alberto Risco,MF,0.8441127420646222,1.1384472986130887,0.9941127420646222,1.0141127420646223,1.0441127420646223,0.9941127420646222,0.2,1.0,1.0,False,0,977777,1255616,21
+Getafe,Juanmi,FW,1.1018261723061387,1.0499227432471727,0.5999227432471728,1.0599227432471727,0.9999227432471727,0.9799227432471728,0.2,1.0,1.0,False,0,1222222,126737,33
+Getafe,Martín Satriano,FW,1.3323716268515933,1.1538318341562637,0.7038318341562636,1.1638318341562637,1.1038318341562636,1.0838318341562636,0.2,1.0,1.0,False,0,12222222,640109,25
+Getafe,Iván Azón,FW,1.3068159761817137,1.1424737671918728,0.6924737671918727,1.1524737671918728,1.0924737671918727,1.0724737671918727,0.2,1.0,1.0,False,0,9166666,633306,23
+Getafe,Enes Ünal,FW,1.2906871350363276,1.1347498377939234,0.6847498377939234,1.1447498377939234,1.0847498377939233,1.0647498377939233,0.2,1.0,1.0,False,0,8555555,251106,29
+Getafe,Borja Mayoral,FW,1.2514378228510954,1.1173056990449313,0.6673056990449313,1.1273056990449313,1.0673056990449312,1.0473056990449312,0.2,1.0,1.0,False,0,5500000,298976,29
+Levante,Mathew Ryan,GK,0.3231293346202006,0.9231293346202006,1.2231293346202006,0.9431293346202007,1.0231293346202006,1.0731293346202007,1.138476335585351,1.0,1.0,False,0,2200000,128969,34
+Levante,Pablo Campos,GK,0.32893103952496194,0.928931039524962,1.2289310395249617,0.948931039524962,1.0289310395249618,1.0789310395249618,1.1518793191686836,1.0,1.0,False,0,1833333,617059,24
+Levante,Axel Tape,DF,0.5350218329737131,1.0850218329737131,1.347538207703998,1.0850218329737131,1.1050218329737131,1.1050218329737131,0.2,1.0,1.0,False,0,9777777,1077670,19
+Levante,Adrián Dela,DF,0.5264654709140836,1.0764654709140835,1.335064574099646,1.0764654709140835,1.0964654709140835,1.0964654709140835,0.2,1.0,1.0,False,0,6111111,341263,27
+Levante,Ifeanyi Ndukwe,DF,0.49629740276714207,1.0462974027671421,1.2797704548424986,1.0462974027671421,1.0662974027671421,1.0662974027671421,0.2,1.0,1.0,False,0,3666666,1167696,18
+Levante,Aïssa Mandi,DF,0.44992274324717274,0.9999227432471727,1.1978648006825523,0.9999227432471727,1.0199227432471727,1.0199227432471727,0.2,1.0,1.0,False,0,1222222,80293,35
+Levante,Jorge Cabello,DF,0.4587629713780205,1.0087629713780204,1.2165851999115358,1.0087629713780204,1.0287629713780204,1.0287629713780204,0.2,1.0,1.0,False,0,1100000,1063333,22
+Levante,Marc Santos,DF,0.507655469731533,1.057655469731533,1.2996470720301827,1.057655469731533,1.077655469731533,1.077655469731533,0.2,1.0,1.0,False,0,4888888,1476132,16
+Levante,Nacho Pérez,DF,0.46893103952496196,1.018931039524962,1.2318793191686834,1.018931039524962,1.038931039524962,1.038931039524962,0.2,1.0,1.0,False,0,1833333,1371830,18
+Levante,Enzo Bardeli,MF,0.9336637660093222,1.2976615905163138,1.083663766009322,1.103663766009322,1.133663766009322,1.083663766009322,0.2,1.0,1.0,False,0,7333333,707222,25
+Levante,Hugo Sotelo,MF,0.9264654709140835,1.285064574099646,1.0764654709140835,1.0964654709140835,1.1264654709140836,1.0764654709140835,0.2,1.0,1.0,False,0,6111111,892221,22
+Levante,Jon Ander Olasagasti,MF,0.8990991076719034,1.2371734384258308,1.0490991076719034,1.0690991076719034,1.0990991076719034,1.0490991076719034,0.2,1.0,1.0,False,0,3055555,625660,26
+Levante,Dani Requena,MF,0.878931039524962,1.2018793191686834,1.0289310395249618,1.0489310395249618,1.0789310395249618,1.0289310395249618,0.2,1.0,1.0,False,0,1833333,945709,22
+Levante,Thiago Fernández,FW,1.2614378228510954,1.1223056990449312,0.6723056990449313,1.1323056990449312,1.0723056990449311,1.052305699044931,0.2,1.0,1.0,False,0,5500000,1127730,22
+Levante,Paco Cortés,FW,1.169400489601044,1.080289106489353,0.6302891064893529,1.090289106489353,1.030289106489353,1.0102891064893529,0.2,1.0,1.0,False,0,2444444,1232057,19
+Levante,Víctor García,FW,1.1538448389311644,1.073931039524962,0.623931039524962,1.083931039524962,1.023931039524962,1.0039310395249619,0.2,1.0,1.0,False,0,1833333,590690,29
+Levante,Petar Ratkov,FW,1.3230121401460007,1.1496720622871113,0.6996720622871114,1.1596720622871113,1.0996720622871112,1.0796720622871112,0.2,1.0,1.0,False,0,11000000,846254,23
+Levante,Karl Etta Eyong,FW,1.3230121401460007,1.1496720622871113,0.6996720622871114,1.1596720622871113,1.0996720622871112,1.0796720622871112,0.2,1.0,1.0,False,0,11000000,1038950,23
+Levante,Iván Romero,FW,1.3125491241908545,1.145021832973713,0.6950218329737131,1.155021832973713,1.095021832973713,1.075021832973713,0.2,1.0,1.0,False,0,9777777,628886,25
+Levante,Yanis Musuayi,FW,1.2054191562260697,1.0962974027671422,0.6462974027671421,1.1062974027671422,1.0462974027671421,1.026297402767142,0.2,1.0,1.0,False,0,3666666,1299566,19
+Osasuna,Sergio Herrera,GK,0.3405734733691927,0.9405734733691927,1.2405734733691927,0.9605734733691927,1.0405734733691927,1.0905734733691927,1.1690035783960873,1.0,1.0,False,0,3422222,248738,33
+Osasuna,Aitor Fernández,GK,0.3,0.8637463788224421,1.163746378822442,0.8837463788224421,0.9637463788224421,1.0137463788224421,1.0345561629392737,1.0,1.0,False,0,488888,118997,35
+Osasuna,Enzo Boyomo,DF,0.5698401304340529,1.1198401304340528,1.4109702282595924,1.1198401304340528,1.1398401304340529,1.1398401304340529,0.2,1.0,1.0,False,0,18333333,541555,25
+Osasuna,Jorge Herrando,DF,0.5123834745517433,1.062383474551743,1.3104210804655507,1.062383474551743,1.082383474551743,1.082383474551743,0.2,1.0,1.0,False,0,4277777,555500,25
+Osasuna,Rockson Yeboah,DF,0.5062974027671421,1.056297402767142,1.2997704548424986,1.056297402767142,1.076297402767142,1.076297402767142,0.2,1.0,1.0,False,0,3666666,1149188,22
+Osasuna,Alejandro Catena,DF,0.4956475930627017,1.0456475930627016,1.279883287859728,1.0456475930627016,1.0656475930627016,1.0656475930627016,0.2,1.0,1.0,False,0,3177777,449796,32
+Osasuna,Unai Santos,DF,0.4441127420646222,0.9941127420646222,1.1884472986130887,0.9941127420646222,1.0141127420646223,1.0141127420646223,0.2,1.0,1.0,False,0,977777,1065454,21
+Osasuna,Abel Bretones,DF,0.5123834745517433,1.062383474551743,1.3104210804655507,1.062383474551743,1.082383474551743,1.082383474551743,0.2,1.0,1.0,False,0,4277777,658115,26
+Osasuna,Diego Rico,DF,0.4411127420646222,0.9911127420646222,1.1824472986130887,0.9911127420646222,1.0111127420646222,1.0111127420646222,0.2,1.0,1.0,False,0,977777,249513,33
+Osasuna,Valentin Rosier,DF,0.5012974027671421,1.051297402767142,1.2897704548424986,1.051297402767142,1.071297402767142,1.071297402767142,0.2,1.0,1.0,False,0,3666666,441170,30
+Osasuna,Iñigo Arguibide,DF,0.48909910767190345,1.0390991076719036,1.2671734384258309,1.0390991076719036,1.0590991076719036,1.0590991076719036,0.2,1.0,1.0,False,0,3055555,1065442,21
+Osasuna,Lucas Torró,MF,0.8940991076719034,1.2271734384258308,1.0440991076719035,1.0640991076719035,1.0940991076719035,1.0440991076719035,0.2,1.0,1.0,False,0,3055555,213670,32
+Osasuna,Iker Muñoz,MF,0.8902891064893529,1.2217559363563675,1.0402891064893527,1.0602891064893527,1.0902891064893527,1.0402891064893527,0.2,1.0,1.0,False,0,2444444,710677,24
+Osasuna,Jon Moncayola,MF,0.9397498377939234,1.3083122161393659,1.0897498377939232,1.1097498377939232,1.1397498377939232,1.0897498377939232,0.2,1.0,1.0,False,0,8555555,552425,28
+Osasuna,Asier Osambela,MF,0.8902891064893529,1.2217559363563675,1.0402891064893527,1.0602891064893527,1.0902891064893527,1.0402891064893527,0.2,1.0,1.0,False,0,2444444,1038512,22
+Osasuna,Mauro Echegoyen,MF,0.8049999999999999,1.0699999999999998,0.955,0.975,1.0050000000000001,0.955,0.2,1.0,1.0,False,0,244444,1065440,21
+Osasuna,Aimar Oroz,MF,0.9424737671918727,1.3130790925857772,1.0924737671918727,1.1124737671918727,1.1424737671918728,1.0924737671918727,0.2,1.0,1.0,False,0,9166666,634131,25
+Osasuna,Moi Gómez,MF,0.873931039524962,1.1918793191686834,1.023931039524962,1.043931039524962,1.073931039524962,1.023931039524962,0.2,1.0,1.0,False,0,1833333,175449,32
+Osasuna,Raúl Moro,FW,1.2391128177414223,1.1123834745517431,0.6623834745517433,1.1223834745517431,1.062383474551743,1.042383474551743,0.2,1.0,1.0,False,0,4277777,624942,24
+Osasuna,Romain Del Castillo,FW,1.260797309556688,1.1214654709140837,0.6714654709140835,1.1314654709140837,1.0714654709140836,1.0514654709140836,0.2,1.0,1.0,False,0,6111111,353399,30
+Osasuna,Jonathan Dubasin,FW,1.2509748068959492,1.1176554697315328,0.667655469731533,1.1276554697315329,1.0676554697315328,1.0476554697315328,0.2,1.0,1.0,False,0,4888888,628621,26
+Osasuna,Rubén García,FW,1.1435779869403053,1.0684791053068023,0.6184791053068023,1.0784791053068024,1.0184791053068023,0.9984791053068023,0.2,1.0,1.0,False,0,1955555,213260,33
+Osasuna,Raúl García,FW,1.2254191562260697,1.106297402767142,0.6562974027671421,1.116297402767142,1.056297402767142,1.0362974027671419,0.2,1.0,1.0,False,0,3666666,631002,26
+Osasuna,Ante Budimir,FW,1.1932903150806837,1.0905734733691927,0.6405734733691927,1.1005734733691928,1.0405734733691927,1.0205734733691927,0.2,1.0,1.0,False,0,3422222,46413,35
+Elche,Alejandro Iturbe,GK,0.3262071101270126,0.9262071101270126,1.2262071101270124,0.9462071101270126,1.0262071101270125,1.0762071101270125,1.147112442722272,1.0,1.0,False,0,1711111,618801,23
+Elche,Matías Dituro,GK,0.3,0.852,1.152,0.872,0.952,1.002,1.014,1.0,1.0,False,0,122222,144128,39
+Elche,Kevin Lomónaco,DF,0.5264654709140836,1.0764654709140835,1.335064574099646,1.0764654709140835,1.0964654709140835,1.0964654709140835,0.2,1.0,1.0,False,0,6111111,661136,24
+Elche,Víctor Chust,DF,0.49909910767190346,1.0490991076719034,1.2871734384258309,1.0490991076719034,1.0690991076719034,1.0690991076719034,0.2,1.0,1.0,False,0,3055555,495625,26
+Elche,Matia Barzic,DF,0.46292274324717275,1.0129227432471726,1.2238648006825523,1.0129227432471726,1.0329227432471726,1.0329227432471726,0.2,1.0,1.0,False,0,1222222,1060456,22
+Elche,Bambo Diaby,DF,0.4541127420646222,1.004112742064622,1.2084472986130887,1.004112742064622,1.024112742064622,1.024112742064622,0.2,1.0,1.0,False,0,977777,435493,28
+Elche,Roy Revivo,DF,0.5223056990449313,1.0723056990449311,1.3277849733286298,1.0723056990449311,1.0923056990449311,1.0923056990449311,0.2,1.0,1.0,False,0,5500000,919538,23
+Elche,Buba Sangaré,DF,0.5164654709140836,1.0664654709140837,1.315064574099646,1.0664654709140837,1.0864654709140837,1.0864654709140837,0.2,1.0,1.0,False,0,6111111,962125,19
+Elche,Rubén Sánchez,DF,0.48612933462020064,1.0361293346202005,1.264476335585351,1.0361293346202005,1.0561293346202005,1.0561293346202005,0.2,1.0,1.0,False,0,2200000,705813,25
+Elche,Marc Aguado,MF,0.9123834745517433,1.2604210804655507,1.062383474551743,1.082383474551743,1.1123834745517431,1.062383474551743,0.2,1.0,1.0,False,0,4277777,531404,26
+Elche,Federico Redondo,MF,0.8990991076719034,1.2371734384258308,1.0490991076719034,1.0690991076719034,1.0990991076719034,1.0490991076719034,0.2,1.0,1.0,False,0,3055555,909758,23
+Elche,Martim Neto,MF,0.917655469731533,1.2696470720301827,1.0676554697315328,1.0876554697315328,1.1176554697315328,1.0676554697315328,0.2,1.0,1.0,False,0,4888888,549027,23
+Elche,Javi Morcillo,MF,0.8802891064893529,1.2017559363563675,1.030289106489353,1.050289106489353,1.080289106489353,1.030289106489353,0.2,1.0,1.0,False,0,2444444,1250522,20
+Elche,Gonzalo Villar,MF,0.8861293346202006,1.214476335585351,1.0361293346202005,1.0561293346202005,1.0861293346202006,1.0361293346202005,0.2,1.0,1.0,False,0,2200000,398163,28
+Elche,Facundo Buonanotte,MF,0.9510301292515023,1.3255527261901288,1.1010301292515023,1.1210301292515024,1.1510301292515024,1.1010301292515023,0.2,1.0,1.0,False,0,14666666,983989,21
+Elche,Thomas Lemar,MF,0.8811293346202006,1.204476335585351,1.0311293346202006,1.0511293346202006,1.0811293346202007,1.0311293346202006,0.2,1.0,1.0,False,0,2200000,205562,31
+Elche,Germán Valera,FW,1.286993473520975,1.133663766009322,0.6836637660093222,1.143663766009322,1.083663766009322,1.063663766009322,0.2,1.0,1.0,False,0,7333333,548188,24
+Elche,Lucas Cepeda,FW,1.2092229922617828,1.0990991076719034,0.6490991076719034,1.1090991076719035,1.0490991076719034,1.0290991076719034,0.2,1.0,1.0,False,0,3055555,912392,24
+Elche,Tete Morente,FW,1.1700410028954515,1.0811293346202007,0.6311293346202006,1.0911293346202007,1.0311293346202006,1.0111293346202006,0.2,1.0,1.0,False,0,2200000,339816,30
+Elche,Yago Santiago,FW,1.1278261723061387,1.0629227432471726,0.6129227432471728,1.0729227432471726,1.0129227432471726,0.9929227432471728,0.2,1.0,1.0,False,0,1222222,706947,23
+Elche,Grady Diangana,FW,1.189400489601044,1.0902891064893527,0.6402891064893529,1.1002891064893527,1.0402891064893527,1.0202891064893527,0.2,1.0,1.0,False,0,2444444,342048,28
+Elche,Josan,FW,0.994,1.002,0.5519999999999999,1.012,0.952,0.9319999999999999,0.2,1.0,1.0,False,0,122222,277533,37
+Elche,Adam Boayar,FW,1.0880036696454,1.0441127420646223,0.5941127420646222,1.0541127420646224,0.9941127420646222,0.9741127420646222,0.2,1.0,1.0,False,0,977777,1064506,21
+Elche,Ali Houary,FW,1.0624480189755205,1.0327546751002314,0.5827546751002313,1.0427546751002315,0.9827546751002313,0.9627546751002313,0.2,1.0,1.0,False,0,733333,1064538,21
+Elche,Ezequiel Ponce,FW,1.2409748068959492,1.112655469731533,0.662655469731533,1.122655469731533,1.062655469731533,1.042655469731533,0.2,1.0,1.0,False,0,4888888,296783,29
+Elche,Fer Niño,FW,1.2509748068959492,1.1176554697315328,0.667655469731533,1.1276554697315329,1.0676554697315328,1.0476554697315328,0.2,1.0,1.0,False,0,4888888,627294,26
+Elche,Abiel Osorio,FW,1.1638448389311644,1.0789310395249618,0.628931039524962,1.0889310395249618,1.0289310395249618,1.0089310395249618,0.2,1.0,1.0,False,0,1833333,991773,24
+Deportivo Alavés,Adrián Rodríguez,GK,0.3,0.865,1.1649999999999998,0.885,0.965,1.015,1.04,1.0,1.0,False,0,244444,608382,25
+Deportivo Alavés,Ville Koski,DF,0.517655469731533,1.0676554697315328,1.3196470720301827,1.0676554697315328,1.0876554697315328,1.0876554697315328,0.2,1.0,1.0,False,0,4888888,581326,24
+Deportivo Alavés,Nicolás Valentini,DF,0.5062974027671421,1.056297402767142,1.2997704548424986,1.056297402767142,1.076297402767142,1.076297402767142,0.2,1.0,1.0,False,0,3666666,860992,25
+Deportivo Alavés,Xanet Oláiz,DF,0.42555638000499263,0.9755563800049927,1.155973665008737,0.9755563800049927,0.9955563800049926,0.9955563800049926,0.2,1.0,1.0,False,0,611111,941155,21
+Deportivo Alavés,Youssef Enríquez,DF,0.5164654709140836,1.0664654709140837,1.315064574099646,1.0664654709140837,1.0864654709140837,1.0864654709140837,0.2,1.0,1.0,False,0,6111111,741289,21
+Deportivo Alavés,Nahuel Tenaglia,DF,0.5012974027671421,1.051297402767142,1.2897704548424986,1.051297402767142,1.071297402767142,1.071297402767142,0.2,1.0,1.0,False,0,3666666,533568,30
+Deportivo Alavés,Jonny Otto,DF,0.48905207786737337,1.0390520778673733,1.2683411362679033,1.0390520778673733,1.0590520778673733,1.0590520778673733,0.2,1.0,1.0,False,0,2688888,175446,32
+Deportivo Alavés,Hugo Novoa,DF,0.4541127420646222,1.004112742064622,1.2084472986130887,1.004112742064622,1.024112742064622,1.024112742064622,0.2,1.0,1.0,False,0,977777,668276,23
+Deportivo Alavés,Antonio Blanco,MF,0.9538318341562636,1.3329557097734612,1.1038318341562636,1.1238318341562636,1.1538318341562637,1.1038318341562636,0.2,1.0,1.0,False,0,12222222,495621,26
+Deportivo Alavés,Carlos Protesoni,MF,0.8629227432471728,1.1738648006825523,1.0129227432471726,1.0329227432471726,1.0629227432471726,1.0129227432471726,0.2,1.0,1.0,False,0,1222222,431190,28
+Deportivo Alavés,Pablo Ibáñez,MF,0.917655469731533,1.2696470720301827,1.0676554697315328,1.0876554697315328,1.1176554697315328,1.0676554697315328,0.2,1.0,1.0,False,0,4888888,785353,28
+Deportivo Alavés,Ander Guevara,MF,0.8940991076719034,1.2271734384258308,1.0440991076719035,1.0640991076719035,1.0940991076719035,1.0440991076719035,0.2,1.0,1.0,False,0,3055555,465967,29
+Deportivo Alavés,Carles Aleñá,MF,0.8990991076719034,1.2371734384258308,1.0490991076719034,1.0690991076719034,1.0990991076719034,1.0490991076719034,0.2,1.0,1.0,False,0,3055555,284854,28
+Deportivo Alavés,Selu Diallo,MF,0.8587629713780205,1.1665851999115358,1.0087629713780204,1.0287629713780204,1.0587629713780204,1.0087629713780204,0.2,1.0,1.0,False,0,1100000,1054931,23
+Deportivo Alavés,Denis Suárez,MF,0.8579227432471728,1.1638648006825523,1.0079227432471727,1.0279227432471727,1.0579227432471727,1.0079227432471727,0.2,1.0,1.0,False,0,1222222,165007,32
+Deportivo Alavés,Abde Rebbach,FW,1.2092229922617828,1.0990991076719034,0.6490991076719034,1.1090991076719035,1.0490991076719034,1.0290991076719034,0.2,1.0,1.0,False,0,3055555,718034,28
+Deportivo Alavés,Ángel Pérez,FW,1.270797309556688,1.1264654709140836,0.6764654709140835,1.1364654709140836,1.0764654709140835,1.0564654709140835,0.2,1.0,1.0,False,0,6111111,1124136,24
+Deportivo Alavés,Miguel Rodríguez,FW,1.270797309556688,1.1264654709140836,0.6764654709140835,1.1364654709140836,1.0764654709140835,1.0564654709140835,0.2,1.0,1.0,False,0,6111111,634427,23
+Deportivo Alavés,Toni Martínez,FW,1.2968159761817137,1.1374737671918729,0.6874737671918727,1.1474737671918729,1.0874737671918728,1.0674737671918728,0.2,1.0,1.0,False,0,9166666,302371,29
+Deportivo Alavés,Lucas Boyé,FW,1.260797309556688,1.1214654709140837,0.6714654709140835,1.1314654709140837,1.0714654709140836,1.0514654709140836,0.2,1.0,1.0,False,0,6111111,334222,30
+Deportivo Alavés,Aitor Mañas,FW,1.0824480189755206,1.0427546751002312,0.5927546751002313,1.0527546751002312,0.9927546751002313,0.9727546751002313,0.2,1.0,1.0,False,0,733333,935232,23
+Deportivo Alavés,Mariano Díaz,FW,1.0402518550112334,1.0225563800049926,0.5725563800049926,1.0325563800049926,0.9725563800049927,0.9525563800049927,0.2,1.0,1.0,False,0,611111,225020,33
+Málaga CF,Carlos López,GK,0.3,0.865,1.1649999999999998,0.885,0.965,1.015,1.04,1.0,1.0,False,0,122222,1004298,22
+Málaga CF,Fernando Calero,DF,0.48528910648935286,1.0352891064893528,1.2617559363563675,1.0352891064893528,1.0552891064893528,1.0552891064893528,0.2,1.0,1.0,False,0,2444444,357884,31
+Málaga CF,Diego Murillo,DF,0.47893103952496197,1.0289310395249618,1.2518793191686834,1.0289310395249618,1.0489310395249618,1.0489310395249618,0.2,1.0,1.0,False,0,1833333,635930,25
+Málaga CF,Juan Berrocal,DF,0.47893103952496197,1.0289310395249618,1.2518793191686834,1.0289310395249618,1.0489310395249618,1.0489310395249618,0.2,1.0,1.0,False,0,1833333,461843,27
+Málaga CF,Ángel Recio,DF,0.46292274324717275,1.0129227432471726,1.2238648006825523,1.0129227432471726,1.0329227432471726,1.0329227432471726,0.2,1.0,1.0,False,0,1222222,897521,23
+Málaga CF,Einar Galilea,DF,0.4164743836426524,0.9664743836426524,1.1413301713746415,0.9664743836426524,0.9864743836426524,0.9864743836426524,0.2,1.0,1.0,False,0,427777,251046,32
+Málaga CF,Álex Pastor,DF,0.4153883118580512,0.9653883118580512,1.1406795457515895,0.9653883118580512,0.9853883118580512,0.9853883118580512,0.2,1.0,1.0,False,0,366666,398056,27
+Málaga CF,Adam Aznou,DF,0.5236637660093222,1.0736637660093222,1.3276615905163138,1.0736637660093222,1.0936637660093222,1.0936637660093222,0.2,1.0,1.0,False,0,7333333,938146,20
+Málaga CF,José Salinas,DF,0.49028910648935287,1.0402891064893527,1.2717559363563675,1.0402891064893527,1.0602891064893527,1.0602891064893527,0.2,1.0,1.0,False,0,2444444,819590,26
+Málaga CF,Rafita Garrido,DF,0.47893103952496197,1.0289310395249618,1.2518793191686834,1.0289310395249618,1.0489310395249618,1.0489310395249618,0.2,1.0,1.0,False,0,1833333,1064717,22
+Málaga CF,Carlos Puga,DF,0.46292274324717275,1.0129227432471726,1.2238648006825523,1.0129227432471726,1.0329227432471726,1.0329227432471726,0.2,1.0,1.0,False,0,1222222,776703,26
+Málaga CF,Jens Cajuste,MF,0.9397498377939234,1.3083122161393659,1.0897498377939232,1.1097498377939232,1.1397498377939232,1.0897498377939232,0.2,1.0,1.0,False,0,8555555,468066,27
+Málaga CF,Izan Merino,MF,0.9164654709140835,1.265064574099646,1.0664654709140837,1.0864654709140837,1.1164654709140838,1.0664654709140837,0.2,1.0,1.0,False,0,6111111,1078436,20
+Málaga CF,Pablo Martínez,MF,0.9062974027671421,1.2497704548424986,1.056297402767142,1.076297402767142,1.106297402767142,1.056297402767142,0.2,1.0,1.0,False,0,3666666,568835,28
+Málaga CF,Carlos Dotor,MF,0.8701210383424114,1.1864618170992198,1.0201210383424113,1.0401210383424113,1.0701210383424113,1.0201210383424113,0.2,1.0,1.0,False,0,1466666,623524,25
+Málaga CF,Ramón Enríquez,MF,0.8267463788224421,1.1105561629392735,0.9767463788224421,0.9967463788224421,1.026746378822442,0.9767463788224421,0.2,1.0,1.0,False,0,488888,567222,25
+Málaga CF,Dani Lorenzo,MF,0.8990991076719034,1.2371734384258308,1.0490991076719034,1.0690991076719034,1.0990991076719034,1.0490991076719034,0.2,1.0,1.0,False,0,3055555,960562,23
+Málaga CF,Rafa Rodríguez,MF,0.8629227432471728,1.1738648006825523,1.0129227432471726,1.0329227432471726,1.0629227432471726,1.0129227432471726,0.2,1.0,1.0,False,0,1222222,1057394,23
+Málaga CF,Joaquín Muñoz,FW,1.189400489601044,1.0902891064893527,0.6402891064893529,1.1002891064893527,1.0402891064893527,1.0202891064893527,0.2,1.0,1.0,False,0,2444444,396334,27
+Málaga CF,Juan Cruz,FW,1.1800410028954516,1.0861293346202006,0.6361293346202006,1.0961293346202006,1.0361293346202005,1.0161293346202005,0.2,1.0,1.0,False,0,2200000,585700,26
+Málaga CF,David Larrubia,FW,1.286993473520975,1.133663766009322,0.6836637660093222,1.143663766009322,1.083663766009322,1.063663766009322,0.2,1.0,1.0,False,0,7333333,635939,24
+Málaga CF,Haitam Abaida,FW,1.02,1.015,0.565,1.025,0.965,0.945,0.2,1.0,1.0,False,0,244444,667996,24
+Málaga CF,Chupe,FW,1.3323716268515933,1.1538318341562637,0.7038318341562636,1.1638318341562637,1.1038318341562636,1.0838318341562636,0.2,1.0,1.0,False,0,12222222,780817,22
+Málaga CF,Adrián Niño,FW,1.189400489601044,1.0902891064893527,0.6402891064893529,1.1002891064893527,1.0402891064893527,1.0202891064893527,0.2,1.0,1.0,False,0,2444444,926849,22
+Málaga CF,Eneko Jauregi,FW,1.0861416804908732,1.0438407468848325,0.5938407468848325,1.0538407468848325,0.9938407468848325,0.9738407468848325,0.2,1.0,1.0,False,0,855555,376589,30

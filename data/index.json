@@ -1,28 +1,73 @@
 {
   "leagues": [
     {
+      "id": "austrian_bundesliga_2026_27",
+      "name": "Austrian Bundesliga (2026-27)",
+      "teams": 12,
+      "country": "Austria",
+      "level": 1,
+      "kind": "league",
+      "season": "2026-27",
+      "players": 283,
+      "source": "Transfermarkt (squads/rosters, season 2026/27) + football-data.co.uk (matches where available)"
+    },
+    {
+      "id": "jupiler_pro_league_2026_27",
+      "name": "Belgian Pro League (2026-27)",
+      "teams": 21,
+      "country": "Belgium",
+      "level": 1,
+      "kind": "league",
+      "season": "2026-27",
+      "matches_played": 117,
+      "players": 448,
+      "source": "Transfermarkt (squads/rosters, season 2026/27) + football-data.co.uk (matches where available)"
+    },
+    {
+      "id": "czech_liga_2026_27",
+      "name": "Czech First League (2026-27)",
+      "teams": 16,
+      "country": "Czech Republic",
+      "level": 1,
+      "kind": "league",
+      "season": "2026-27",
+      "players": 430,
+      "source": "Transfermarkt (squads/rosters, season 2026/27) + football-data.co.uk (matches where available)"
+    },
+    {
+      "id": "danish_superliga_2026_27",
+      "name": "Danish Superliga (2026-27)",
+      "teams": 12,
+      "country": "Denmark",
+      "level": 1,
+      "kind": "league",
+      "season": "2026-27",
+      "players": 279,
+      "source": "Transfermarkt (squads/rosters, season 2026/27) + football-data.co.uk (matches where available)"
+    },
+    {
       "id": "epl_2026_27",
-      "name": "Premier League (2026-27, real results + squads)",
-      "teams": 20,
+      "name": "Premier League (2026-27)",
+      "teams": 23,
       "country": "England",
       "level": 1,
       "kind": "league",
       "season": "2026-27",
       "matches_played": 140,
-      "players": 1222,
-      "source": "football-data.co.uk (matches/results) + Fantasy Premier League bootstrap-static (squads) + FootballSquads (squads)"
+      "players": 469,
+      "source": "Transfermarkt (squads/rosters, season 2026/27) + football-data.co.uk (matches where available)"
     },
     {
       "id": "championship_2026_27",
       "name": "EFL Championship (2026-27)",
-      "teams": 24,
+      "teams": 25,
       "country": "England",
       "level": 2,
       "kind": "league",
       "season": "2026-27",
       "matches_played": 228,
-      "players": 861,
-      "source": "football-data.co.uk + FootballSquads (squads)"
+      "players": 604,
+      "source": "Transfermarkt (squads/rosters, season 2026/27) + football-data.co.uk (matches where available)"
     },
     {
       "id": "league_one_2026_27",
@@ -49,88 +94,16 @@
       "source": "football-data.co.uk + FootballSquads (squads)"
     },
     {
-      "id": "laliga_2026_27",
-      "name": "La Liga (2026-27)",
-      "teams": 20,
-      "country": "Spain",
-      "level": 1,
-      "kind": "league",
-      "season": "2026-27",
-      "matches_played": 151,
-      "players": 727,
-      "source": "football-data.co.uk + FootballSquads (squads)"
-    },
-    {
-      "id": "laliga2_2026_27",
-      "name": "LaLiga Hypermotion (2026-27)",
-      "teams": 22,
-      "country": "Spain",
-      "level": 2,
-      "kind": "league",
-      "season": "2026-27",
-      "matches_played": 184,
-      "players": 757,
-      "source": "football-data.co.uk + FootballSquads (squads)"
-    },
-    {
-      "id": "bundesliga_2026_27",
-      "name": "Bundesliga (2026-27)",
-      "teams": 18,
-      "country": "Germany",
-      "level": 1,
-      "kind": "league",
-      "season": "2026-27",
-      "matches_played": 108,
-      "players": 605,
-      "source": "football-data.co.uk + FootballSquads (squads)"
-    },
-    {
-      "id": "bundesliga2_2026_27",
-      "name": "2. Bundesliga (2026-27)",
-      "teams": 18,
-      "country": "Germany",
-      "level": 2,
-      "kind": "league",
-      "season": "2026-27",
-      "matches_played": 126,
-      "players": 562,
-      "source": "football-data.co.uk + FootballSquads (squads)"
-    },
-    {
-      "id": "serie_a_2026_27",
-      "name": "Serie A (2026-27)",
-      "teams": 20,
-      "country": "Italy",
-      "level": 1,
-      "kind": "league",
-      "season": "2026-27",
-      "matches_played": 140,
-      "players": 760,
-      "source": "football-data.co.uk + FootballSquads (squads)"
-    },
-    {
-      "id": "serie_b_2026_27",
-      "name": "Serie B (2026-27)",
-      "teams": 20,
-      "country": "Italy",
-      "level": 2,
-      "kind": "league",
-      "season": "2026-27",
-      "matches_played": 150,
-      "players": 762,
-      "source": "football-data.co.uk + FootballSquads (squads)"
-    },
-    {
       "id": "ligue_1_2026_27",
       "name": "Ligue 1 (2026-27)",
-      "teams": 18,
+      "teams": 20,
       "country": "France",
       "level": 1,
       "kind": "league",
       "season": "2026-27",
       "matches_played": 117,
-      "players": 589,
-      "source": "football-data.co.uk + FootballSquads (squads)"
+      "players": 415,
+      "source": "Transfermarkt (squads/rosters, season 2026/27) + football-data.co.uk (matches where available)"
     },
     {
       "id": "ligue_2_2026_27",
@@ -145,28 +118,99 @@
       "source": "football-data.co.uk + FootballSquads (squads)"
     },
     {
+      "id": "bundesliga_2026_27",
+      "name": "Bundesliga (2026-27)",
+      "teams": 21,
+      "country": "Germany",
+      "level": 1,
+      "kind": "league",
+      "season": "2026-27",
+      "matches_played": 108,
+      "players": 394,
+      "source": "Transfermarkt (squads/rosters, season 2026/27) + football-data.co.uk (matches where available)"
+    },
+    {
+      "id": "bundesliga2_2026_27",
+      "name": "2. Bundesliga (2026-27)",
+      "teams": 18,
+      "country": "Germany",
+      "level": 2,
+      "kind": "league",
+      "season": "2026-27",
+      "matches_played": 126,
+      "players": 562,
+      "source": "football-data.co.uk + FootballSquads (squads)"
+    },
+    {
+      "id": "super_league_greece_2026_27",
+      "name": "Greek Super League (2026-27)",
+      "teams": 18,
+      "country": "Greece",
+      "level": 1,
+      "kind": "league",
+      "season": "2026-27",
+      "matches_played": 89,
+      "players": 368,
+      "source": "Transfermarkt (squads/rosters, season 2026/27) + football-data.co.uk (matches where available)"
+    },
+    {
+      "id": "serie_a_2026_27",
+      "name": "Serie A (2026-27)",
+      "teams": 20,
+      "country": "Italy",
+      "level": 1,
+      "kind": "league",
+      "season": "2026-27",
+      "matches_played": 140,
+      "players": 483,
+      "source": "Transfermarkt (squads/rosters, season 2026/27) + football-data.co.uk (matches where available)"
+    },
+    {
+      "id": "serie_b_2026_27",
+      "name": "Serie B (2026-27)",
+      "teams": 20,
+      "country": "Italy",
+      "level": 2,
+      "kind": "league",
+      "season": "2026-27",
+      "matches_played": 150,
+      "players": 762,
+      "source": "football-data.co.uk + FootballSquads (squads)"
+    },
+    {
       "id": "eredivisie_2026_27",
       "name": "Eredivisie (2026-27)",
-      "teams": 18,
+      "teams": 19,
       "country": "Netherlands",
       "level": 1,
       "kind": "league",
       "season": "2026-27",
       "matches_played": 134,
-      "players": 605,
-      "source": "football-data.co.uk + FootballSquads (squads)"
+      "players": 415,
+      "source": "Transfermarkt (squads/rosters, season 2026/27) + football-data.co.uk (matches where available)"
+    },
+    {
+      "id": "eliteserien_2026_27",
+      "name": "Eliteserien (2026-27)",
+      "teams": 16,
+      "country": "Norway",
+      "level": 1,
+      "kind": "league",
+      "season": "2026-27",
+      "players": 439,
+      "source": "Transfermarkt (squads/rosters, season 2026/27) + football-data.co.uk (matches where available)"
     },
     {
       "id": "primeira_liga_2026_27",
       "name": "Primeira Liga (2026-27)",
-      "teams": 18,
+      "teams": 24,
       "country": "Portugal",
       "level": 1,
       "kind": "league",
       "season": "2026-27",
       "matches_played": 116,
-      "players": 574,
-      "source": "football-data.co.uk + FootballSquads (squads)"
+      "players": 483,
+      "source": "Transfermarkt (squads/rosters, season 2026/27) + football-data.co.uk (matches where available)"
     },
     {
       "id": "spfl_2026_27",
@@ -177,44 +221,66 @@
       "kind": "league",
       "season": "2026-27",
       "matches_played": 101,
-      "players": 447,
-      "source": "football-data.co.uk + FootballSquads (squads)"
+      "players": 287,
+      "source": "Transfermarkt (squads/rosters, season 2026/27) + football-data.co.uk (matches where available)"
     },
     {
-      "id": "jupiler_pro_league_2026_27",
-      "name": "Belgian Pro League (2026-27)",
-      "teams": 18,
-      "country": "Belgium",
+      "id": "laliga_2026_27",
+      "name": "La Liga (2026-27)",
+      "teams": 25,
+      "country": "Spain",
       "level": 1,
       "kind": "league",
       "season": "2026-27",
-      "matches_played": 117,
-      "players": 605,
+      "matches_played": 151,
+      "players": 460,
+      "source": "Transfermarkt (squads/rosters, season 2026/27) + football-data.co.uk (matches where available)"
+    },
+    {
+      "id": "laliga2_2026_27",
+      "name": "LaLiga Hypermotion (2026-27)",
+      "teams": 22,
+      "country": "Spain",
+      "level": 2,
+      "kind": "league",
+      "season": "2026-27",
+      "matches_played": 184,
+      "players": 757,
       "source": "football-data.co.uk + FootballSquads (squads)"
+    },
+    {
+      "id": "allsvenskan_2026_27",
+      "name": "Allsvenskan (2026-27)",
+      "teams": 16,
+      "country": "Sweden",
+      "level": 1,
+      "kind": "league",
+      "season": "2026-27",
+      "players": 329,
+      "source": "Transfermarkt (squads/rosters, season 2026/27) + football-data.co.uk (matches where available)"
+    },
+    {
+      "id": "swiss_super_league_2026_27",
+      "name": "Swiss Super League (2026-27)",
+      "teams": 12,
+      "country": "Switzerland",
+      "level": 1,
+      "kind": "league",
+      "season": "2026-27",
+      "players": 285,
+      "source": "Transfermarkt (squads/rosters, season 2026/27) + football-data.co.uk (matches where available)"
     },
     {
       "id": "super_lig_2026_27",
       "name": "Turkish Super Lig (2026-27)",
-      "teams": 18,
+      "teams": 23,
       "country": "Turkey",
       "level": 1,
       "kind": "league",
       "season": "2026-27",
       "matches_played": 126,
-      "players": 551,
-      "source": "football-data.co.uk + FootballSquads (squads)"
-    },
-    {
-      "id": "super_league_greece_2026_27",
-      "name": "Greek Super League (2026-27)",
-      "teams": 14,
-      "country": "Greece",
-      "level": 1,
-      "kind": "league",
-      "season": "2026-27",
-      "matches_played": 89,
-      "players": 474,
-      "source": "football-data.co.uk + FootballSquads (squads)"
+      "players": 408,
+      "source": "Transfermarkt (squads/rosters, season 2026/27) + football-data.co.uk (matches where available)"
     },
     {
       "id": "epl",
@@ -223,8 +289,7 @@
       "country": "England",
       "level": 1,
       "kind": "league",
-      "season": "2024-25",
-      "source": null
+      "season": "2024-25"
     },
     {
       "id": "championship",
@@ -233,8 +298,7 @@
       "country": "England",
       "level": 2,
       "kind": "league",
-      "season": "2024-25",
-      "source": null
+      "season": "2024-25"
     },
     {
       "id": "league_one",
@@ -243,98 +307,7 @@
       "country": "England",
       "level": 3,
       "kind": "league",
-      "season": "2024-25",
-      "source": null
-    },
-    {
-      "id": "laliga",
-      "name": "La Liga",
-      "teams": 20,
-      "country": "Spain",
-      "level": 1,
-      "kind": "league",
-      "season": "2024-25",
-      "source": null
-    },
-    {
-      "id": "laliga2",
-      "name": "LaLiga Hypermotion",
-      "teams": 22,
-      "country": "Spain",
-      "level": 2,
-      "kind": "league",
-      "season": "2024-25",
-      "source": null
-    },
-    {
-      "id": "primera_federacion",
-      "name": "Primera Federaci\u00f3n (Group teams pool)",
-      "teams": 40,
-      "country": "Spain",
-      "level": 3,
-      "kind": "league",
-      "season": "2024-25",
-      "source": null
-    },
-    {
-      "id": "bundesliga",
-      "name": "Bundesliga",
-      "teams": 18,
-      "country": "Germany",
-      "level": 1,
-      "kind": "league",
-      "season": "2024-25",
-      "source": null
-    },
-    {
-      "id": "bundesliga2",
-      "name": "2. Bundesliga",
-      "teams": 18,
-      "country": "Germany",
-      "level": 2,
-      "kind": "league",
-      "season": "2024-25",
-      "source": null
-    },
-    {
-      "id": "liga3",
-      "name": "3. Liga",
-      "teams": 20,
-      "country": "Germany",
-      "level": 3,
-      "kind": "league",
-      "season": "2024-25",
-      "source": null
-    },
-    {
-      "id": "serie_a",
-      "name": "Serie A",
-      "teams": 20,
-      "country": "Italy",
-      "level": 1,
-      "kind": "league",
-      "season": "2024-25",
-      "source": null
-    },
-    {
-      "id": "serie_b",
-      "name": "Serie B",
-      "teams": 20,
-      "country": "Italy",
-      "level": 2,
-      "kind": "league",
-      "season": "2024-25",
-      "source": null
-    },
-    {
-      "id": "serie_c",
-      "name": "Serie C (Group teams pool)",
-      "teams": 40,
-      "country": "Italy",
-      "level": 3,
-      "kind": "league",
-      "season": "2024-25",
-      "source": null
+      "season": "2024-25"
     },
     {
       "id": "ligue_1",
@@ -343,8 +316,7 @@
       "country": "France",
       "level": 1,
       "kind": "league",
-      "season": "2024-25",
-      "source": null
+      "season": "2024-25"
     },
     {
       "id": "ligue_2",
@@ -353,8 +325,7 @@
       "country": "France",
       "level": 2,
       "kind": "league",
-      "season": "2024-25",
-      "source": null
+      "season": "2024-25"
     },
     {
       "id": "national",
@@ -363,8 +334,61 @@
       "country": "France",
       "level": 3,
       "kind": "league",
-      "season": "2024-25",
-      "source": null
+      "season": "2024-25"
+    },
+    {
+      "id": "bundesliga",
+      "name": "Bundesliga",
+      "teams": 18,
+      "country": "Germany",
+      "level": 1,
+      "kind": "league",
+      "season": "2024-25"
+    },
+    {
+      "id": "bundesliga2",
+      "name": "2. Bundesliga",
+      "teams": 18,
+      "country": "Germany",
+      "level": 2,
+      "kind": "league",
+      "season": "2024-25"
+    },
+    {
+      "id": "liga3",
+      "name": "3. Liga",
+      "teams": 20,
+      "country": "Germany",
+      "level": 3,
+      "kind": "league",
+      "season": "2024-25"
+    },
+    {
+      "id": "serie_a",
+      "name": "Serie A",
+      "teams": 20,
+      "country": "Italy",
+      "level": 1,
+      "kind": "league",
+      "season": "2024-25"
+    },
+    {
+      "id": "serie_b",
+      "name": "Serie B",
+      "teams": 20,
+      "country": "Italy",
+      "level": 2,
+      "kind": "league",
+      "season": "2024-25"
+    },
+    {
+      "id": "serie_c",
+      "name": "Serie C (Group teams pool)",
+      "teams": 40,
+      "country": "Italy",
+      "level": 3,
+      "kind": "league",
+      "season": "2024-25"
     },
     {
       "id": "eredivisie",
@@ -373,8 +397,7 @@
       "country": "Netherlands",
       "level": 1,
       "kind": "league",
-      "season": "2024-25",
-      "source": null
+      "season": "2024-25"
     },
     {
       "id": "eerste_divisie",
@@ -383,8 +406,7 @@
       "country": "Netherlands",
       "level": 2,
       "kind": "league",
-      "season": "2024-25",
-      "source": null
+      "season": "2024-25"
     },
     {
       "id": "primeira_liga",
@@ -393,26 +415,67 @@
       "country": "Portugal",
       "level": 1,
       "kind": "league",
-      "season": "2024-25",
-      "source": null
+      "season": "2024-25"
+    },
+    {
+      "id": "laliga",
+      "name": "La Liga",
+      "teams": 20,
+      "country": "Spain",
+      "level": 1,
+      "kind": "league",
+      "season": "2024-25"
+    },
+    {
+      "id": "laliga2",
+      "name": "LaLiga Hypermotion",
+      "teams": 22,
+      "country": "Spain",
+      "level": 2,
+      "kind": "league",
+      "season": "2024-25"
+    },
+    {
+      "id": "primera_federacion",
+      "name": "Primera Federación (Group teams pool)",
+      "teams": 40,
+      "country": "Spain",
+      "level": 3,
+      "kind": "league",
+      "season": "2024-25"
     }
   ],
   "competitions": [
+    {
+      "id": "ucl_2026_27",
+      "name": "UEFA Champions League (2026-27)",
+      "teams": 36,
+      "country": null,
+      "level": null,
+      "kind": "competition",
+      "season": "2026-27",
+      "players": 837,
+      "source": "Transfermarkt (participants + squads/rosters, season 2026/27)"
+    },
+    {
+      "id": "uel_2026_27",
+      "name": "UEFA Europa League (2026-27)",
+      "teams": 36,
+      "country": null,
+      "level": null,
+      "kind": "competition",
+      "season": "2026-27",
+      "players": 849,
+      "source": "Transfermarkt (participants + squads/rosters, season 2026/27)"
+    },
     {
       "id": "ucl",
       "name": "UEFA Champions League (2024-25 league phase pool)",
       "teams": 36,
       "country": null,
       "level": null,
-      "kind": "competition"
-    },
-    {
-      "id": "uel",
-      "name": "UEFA Europa League (2024-25 league phase pool)",
-      "teams": 36,
-      "country": null,
-      "level": null,
-      "kind": "competition"
+      "kind": "competition",
+      "season": "2024-25"
     },
     {
       "id": "uecl",
@@ -420,7 +483,17 @@
       "teams": 36,
       "country": null,
       "level": null,
-      "kind": "competition"
+      "kind": "competition",
+      "season": "2024-25"
+    },
+    {
+      "id": "uel",
+      "name": "UEFA Europa League (2024-25 league phase pool)",
+      "teams": 36,
+      "country": null,
+      "level": null,
+      "kind": "competition",
+      "season": "2024-25"
     }
   ]
 }

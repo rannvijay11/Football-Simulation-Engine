@@ -1,0 +1,37 @@
+name,attack,defense,elo,tm_id
+Juventus FC,1.45,0.72,1900,506
+Crystal Palace,1.434,0.733,1890,873
+SL Benfica,1.419,0.746,1880,294
+Real Sociedad,1.403,0.759,1870,681
+Olympique Lyon,1.387,0.771,1860,1041
+Stade Rennais FC,1.371,0.784,1850,273
+Olympique Marseille,1.356,0.797,1840,244
+AZ Alkmaar,1.34,0.81,1830,1090
+Celtic FC,1.324,0.823,1820,371
+RSC Anderlecht,1.309,0.836,1810,58
+NEC Nijmegen,1.293,0.849,1800,467
+Levski Sofia,1.277,0.861,1790,156
+Jagiellonia Bialystok,1.261,0.874,1780,2300
+Hapoel Beer Sheva,1.246,0.887,1770,2976
+Lillestrøm SK,1.23,0.9,1760,353
+FC Ararat-Armenia,1.214,0.913,1750,53453
+Bayer 04 Leverkusen,1.199,0.926,1740,15
+TSG 1899 Hoffenheim,1.183,0.939,1730,533
+Olympiacos Piraeus,1.167,0.951,1720,683
+Red Bull Salzburg,1.151,0.964,1710,409
+GNK Dinamo Zagreb,1.136,0.977,1700,419
+FC Viktoria Plzen,1.12,0.99,1690,941
+Ferencvárosi TC,1.104,1.003,1680,279
+Omonia Nicosia,1.089,1.016,1670,829
+AFC Bournemouth,1.073,1.029,1660,989
+AC Milan,1.057,1.041,1650,5
+Sunderland AFC,1.041,1.054,1640,289
+Beşiktaş JK,1.026,1.067,1630,114
+Celta de Vigo,1.01,1.08,1620,940
+Union Saint-Gilloise,0.994,1.093,1610,3948
+AC Sparta Praha,0.979,1.106,1600,197
+SK Sturm Graz,0.963,1.119,1590,122
+Lech Poznań,0.947,1.131,1580,238
+OFI Crete,0.931,1.144,1570,653
+SC União Torreense,0.916,1.157,1560,2432
+NK Celje,0.9,1.17,1550,710

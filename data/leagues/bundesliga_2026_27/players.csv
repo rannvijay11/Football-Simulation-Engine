@@ -1,606 +1,395 @@
-team,name,position,finishing,creativity,defense,pace,stamina,discipline,goalkeeping,form,fitness,injured,minutes
-Augsburg,Finn Dahmen,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Augsburg,Calvin Brackelmann,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Augsburg,Han-Noah Massengo,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Augsburg,Chrislain Matsima,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Augsburg,Jeffrey Gouweleeuw,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Augsburg,Seol Young-Woo,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Augsburg,Sima Suso,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Augsburg,Rodrigo Ribeiro,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Augsburg,Mert Kömür,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Augsburg,Michael Gregoritsch,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Augsburg,Yannik Keitel,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Augsburg,Steve Mounié,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Augsburg,Hennes Behrens,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Augsburg,Tim Breithaupt,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Augsburg,Robin Fellhauer,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Augsburg,Alexis Claude-Maurice,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Augsburg,Arijon Ibrahimović,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Augsburg,Nediljko Labrović,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Augsburg,Faik Sakar,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Augsburg,Marius Wolf,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Augsburg,Anton Kade,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Augsburg,Fabian Rieder,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Augsburg,Juma Bah,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Augsburg,Tim Schnitzer,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Augsburg,Loris Husić,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Augsburg,Uchenna Ogundu,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Augsburg,Noahkai Banks,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Augsburg,Mahmut Kücüksahin,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Augsburg,Tom Wisbereit,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Augsburg,Thomas Kastanaras,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Augsburg,Nathanaël Mbuku,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Augsburg,Kristijan Jakić,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Leverkusen,Mark Flekken,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Leverkusen,Facundo Medina,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Leverkusen,Miguel Gutiérrez,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Leverkusen,Jarell Quansah,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Leverkusen,Loïc Badé,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Leverkusen,Ezequiel Fernández,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Leverkusen,Jonas Hofmann,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Leverkusen,Robert Andrich,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Leverkusen,Afonso Moreira,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Leverkusen,Malik Tillman,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Leverkusen,Martin Terrier,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Leverkusen,Edmond Tapsoba,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Leverkusen,Patrik Schick,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Leverkusen,Tim Oermann,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Leverkusen,Lucas Vázquez,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Leverkusen,Kennet Eichhorn,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Leverkusen,Moussa Diaby,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Leverkusen,Guéla Doué,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Leverkusen,Victor Boniface,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Leverkusen,Nathan Tella,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Leverkusen,Aleix García,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Leverkusen,Janis Blaswich,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Leverkusen,Eliesse Ben Seghir,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Leverkusen,Ibrahim Maza,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Leverkusen,Christian Kofane,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Leverkusen,Niklas Lomb,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Leverkusen,Dustin Buck,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Leverkusen,Kenan Doğanay,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Leverkusen,Montrell Culbreath,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Leverkusen,Ben Hawighorst,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Leverkusen,Gabriel Minutillo,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Leverkusen,Axel Tape,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Leverkusen,Arthur,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Leverkusen,Jeanuël Belocian,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Bayern Munich,Manuel Neuer,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Bayern Munich,Dayot Upamecano,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Bayern Munich,Kim Min-Jae,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Bayern Munich,Jonathan Tah,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Bayern Munich,Joshua Kimmich,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Bayern Munich,Serge Gnabry,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Bayern Munich,Tom Bischof,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Bayern Munich,Harry Kane,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Bayern Munich,Jamal Musiala,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Bayern Munich,Nathaniel Brown,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Bayern Munich,Luis Díaz,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Bayern Munich,Michael Olise,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Bayern Munich,Alphonso Davies,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Bayern Munich,Hiroki Ito,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Bayern Munich,Sacha Boey,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Bayern Munich,Sven Ulreich,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Bayern Munich,Konrad Laimer,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Bayern Munich,Cassiano Kiala,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Bayern Munich,Bastian Assomo,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Bayern Munich,Ismael Saibari,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Bayern Munich,Jannis Bärtl,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Bayern Munich,David Podar-Știube,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Bayern Munich,Bara Sapoko Ndiaye,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Bayern Munich,Jonas Urbig,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Bayern Munich,Lennart Karl,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Bayern Munich,Josip Stanišić,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Bayern Munich,Aleksandar Pavlović,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Bayern Munich,Tim Binder,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Bayern Munich,David Santos Daiber,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Bayern Munich,Maycon Cardozo,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Bayern Munich,Arijon Ibrahimović,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Dortmund,Gregor Kobel,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Dortmund,Waldemar Anton,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Dortmund,Nico Schlotterbeck,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Dortmund,Ramy Bensebaini,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Dortmund,Jobe Bellingham,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Dortmund,Felix Nmecha,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Dortmund,Serhou Guirassy,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Dortmund,Maximilian Beier,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Dortmund,Carney Chukwuemeka,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Dortmund,Ethan Nwaneri,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Dortmund,Konstantinos Karetsas,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Dortmund,Marcel Sabitzer,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Dortmund,Fábio Silva,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Dortmund,Joane Gadou,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Dortmund,Emre Can,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Dortmund,Daniel Svensson,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Dortmund,Joey Veerman,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Dortmund,Julian Ryerson,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Dortmund,Justin Lerma,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Dortmund,Patrick Drewes,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Dortmund,Silas Ostrzinski,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Dortmund,Alexander Meyer,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Dortmund,Kauã Prates,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Dortmund,Filippo Mané,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Dortmund,Samuele Inácio,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Dortmund,Mathis Albert,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Dortmund,Enzo dos Santos,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Dortmund,Giannis Konstantelias,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Dortmund,Mussa Kaba,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Dortmund,Luca Reggiani,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-M'gladbach,Moritz Nicolas,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-M'gladbach,Fabio Chiarodia,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-M'gladbach,Isac Lidberg,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-M'gladbach,Kevin Diks,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-M'gladbach,Jan Leszczyński,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-M'gladbach,Ko Itakura,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-M'gladbach,Kevin Stöger,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-M'gladbach,Enzo Leopold,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-M'gladbach,Franck Honorat,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-M'gladbach,Florian Neuhaus,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-M'gladbach,Tim Kleindienst,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-M'gladbach,Daiki Hashioka,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-M'gladbach,Philipp Sander,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-M'gladbach,Jens Castrop,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-M'gladbach,Shuto Machino,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-M'gladbach,Nicolas Kühn,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-M'gladbach,David Herold,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-M'gladbach,Tobias Sippel,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-M'gladbach,Yukhym Konoplya,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-M'gladbach,Jan Olschowsky,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-M'gladbach,Robin Hack,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-M'gladbach,Lukas Ullrich,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-M'gladbach,Fritz Fleck,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-M'gladbach,Joe Scally,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-M'gladbach,Daniel Batz,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-M'gladbach,Mathieu Nguefack,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-M'gladbach,Josiah Uwakhonye,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-M'gladbach,Wael Mohya,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-M'gladbach,Hugo Bolin,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-M'gladbach,Iaia Manco Danfa,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-M'gladbach,Maximilian Neutgens,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-M'gladbach,Zento Uno,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-M'gladbach,Lion Schweers,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-M'gladbach,Tomáš Čvančara,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Ein Frankfurt,Noah Atubolu,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Ein Frankfurt,Elias Baum,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Ein Frankfurt,Lilian Brassier,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Ein Frankfurt,Robin Koch,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Ein Frankfurt,Otávio,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Ein Frankfurt,Oscar Højlund,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Ein Frankfurt,Ansgar Knauff,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Ein Frankfurt,Farès Chaïbi,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Ein Frankfurt,Jonathan Burkardt,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Ein Frankfurt,Younes Ebnoutalib,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Ein Frankfurt,Noël Aséko Nkili,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Ein Frankfurt,Ritsu Doan,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Ein Frankfurt,Timmy Chandler,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Ein Frankfurt,Niko Iličević,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Ein Frankfurt,Raphael Onyedika,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Ein Frankfurt,Keita Kosugi,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Ein Frankfurt,Mario Götze,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Ein Frankfurt,Ayoube Amaimouni-Echghouyab,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Ein Frankfurt,Love Arrhov,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Ein Frankfurt,Jens Grahl,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Ein Frankfurt,Nnamdi Collins,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Ein Frankfurt,Malik Pimpong,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Ein Frankfurt,Jeremiah Maluze,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Ein Frankfurt,Amil Siljević,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Ein Frankfurt,Kauã Santos,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Ein Frankfurt,Can Uzun,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Ein Frankfurt,Jessic Ngankam,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Ein Frankfurt,Julian Etse,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Ein Frankfurt,Michael Zetterer,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Ein Frankfurt,Arthur Theate,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Ein Frankfurt,Hugo Larsson,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Ein Frankfurt,Jean-Mattéo Bahoya,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Ein Frankfurt,Niels Nkounkou,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Elversberg,Frank Lehmann,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Elversberg,Nicholas Mickelson,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Elversberg,Florian Le Joncour,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Elversberg,Luis Seifert,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Elversberg,Amara Condé,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Elversberg,Maurice Krattenmacher,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Elversberg,Łukasz Poręba,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Elversberg,Noel Futkeu,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Elversberg,Noah Darvich,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Elversberg,Elias Etringer,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Elversberg,Raif Adam,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Elversberg,Luca Pfeiffer,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Elversberg,Frederik Schmahl,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Elversberg,Lukas Pinckert,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Elversberg,Nicolas Kristof,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Elversberg,Lasse Günther,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Elversberg,Luca Schnellbacher,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Elversberg,Lukas Petkov,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Elversberg,Luca Sirch,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Elversberg,Tim Boss,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Elversberg,Tom Zimmerschied,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Elversberg,Jan Gyamerah,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Elversberg,Maximilian Rohr,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Elversberg,Cole Campbell,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Elversberg,Francis Onyeka,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Elversberg,David Mokwa,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Elversberg,Felix Keidel,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Elversberg,Filimon Gerezgiher,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Elversberg,Jason Çeka,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Freiburg,Mio Backhaus,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Freiburg,Philipp Lienhart,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Freiburg,Anthony Jung,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Freiburg,Patrick Osterhage,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Freiburg,Derry Scherhant,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Freiburg,Maximilian Eggestein,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Freiburg,Lucas Höler,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Freiburg,Yuito Suzuki,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Freiburg,Yannik Engelhardt,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Freiburg,Lukas Kübler,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Freiburg,Jan-Niklas Beste,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Freiburg,Rihito Yamamoto,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Freiburg,Florian Müller,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Freiburg,Cyriaque Irié,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Freiburg,Florent Muslija,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Freiburg,Jannik Huth,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Freiburg,Berkay Yılmaz,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Freiburg,Matthias Ginter,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Freiburg,Philipp Treu,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Freiburg,Christian Günter,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Freiburg,Igor Matanović,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Freiburg,Vincenzo Grifo,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Freiburg,Jordy Makengo,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Freiburg,Max Rosenfelder,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Freiburg,Rouven Tarnutzer,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Freiburg,Mateo Zelić,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Freiburg,Keisuke Goto,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Freiburg,Bruno Ogbus,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Freiburg,Karl Steinmann,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Hamburg,Daniel Heuer Fernandes,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Hamburg,David Møller Wolfe,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Hamburg,Bilal Nadir,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Hamburg,Martin Adeline,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Hamburg,Albert Sambi Lokonga,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Hamburg,Zakaria El Ouahdi,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Hamburg,Terem Moffi,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Hamburg,Immanuel Pherai,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Hamburg,Albert Grønbæk Erlykke,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Hamburg,Sander Tangvik,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Hamburg,Yussuf Poulsen,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Hamburg,Warmed Omari,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Hamburg,Bakery Jatta,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Hamburg,Otto Stange,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Hamburg,Fábio Vieira,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Hamburg,Nicolai Remberg,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Hamburg,Kofi Amoako,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Hamburg,Jordan Torunarigha,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Hamburg,Nicolás Capaldo,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Hamburg,Patson Daka,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Hamburg,Miro Muheim,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Hamburg,Sebastiaan Bornauw,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Hamburg,Louis Lemke,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Hamburg,Alexander Røssing-Lelesiit,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Hamburg,Joel Agyekum,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Hamburg,Elias Lahti,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Hamburg,Fernando Dickes,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Hamburg,Shafiq Nandja,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Hamburg,Mario Vušković,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Hamburg,Kelvin Ojo,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Hamburg,Jason Bissi-Mouelle,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Hamburg,Rayan Philippe,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Hamburg,Emir Sahiti,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Hamburg,Daniel Elfadli,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Hoffenheim,Oliver Baumann,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Hoffenheim,Robin Hranáč,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Hoffenheim,Sean Dulić,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Hoffenheim,Ozan Kabak,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Hoffenheim,Leon Avdullahu,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Hoffenheim,Patrick Wimmer,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Hoffenheim,Max Moerstedt,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Hoffenheim,Adam Hložek,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Hoffenheim,Fisnik Asllani,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Hoffenheim,Bernardo,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Hoffenheim,Adam Daghim,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Hoffenheim,Valentin Gendrey,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Hoffenheim,Luis Engelns,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Hoffenheim,Nathan De Cat,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Hoffenheim,Wouter Burger,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Hoffenheim,Tim Lemperle,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Hoffenheim,Bambasé Conté,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Hoffenheim,Albian Hajdari,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Hoffenheim,Alexander Prass,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Hoffenheim,Andrej Kramarić,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Hoffenheim,Koki Machida,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Hoffenheim,Natnael Abraha,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Hoffenheim,Cajetan Lenz,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Hoffenheim,Vladimír Coufal,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Hoffenheim,Lúkas Petersson,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Hoffenheim,Luca Philipp,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Hoffenheim,Mats Rots,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Hoffenheim,Tristan Spranger,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Hoffenheim,Oskar Hencke,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Hoffenheim,Tiago Poller,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Hoffenheim,Jykese Fields,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Hoffenheim,Valentin Lässig,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Hoffenheim,Lion Wagenbach,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Hoffenheim,Klaus Gjasula,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Hoffenheim,Yasin Zor,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Hoffenheim,Alessandro Vogt,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Hoffenheim,Arthur Chaves,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-FC Koln,Marvin Schwäbe,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-FC Koln,Joël Schmied,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-FC Koln,Borna Sosa,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-FC Koln,Timo Hübers,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-FC Koln,Tom Krauß,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-FC Koln,Ellyes Skhiri,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-FC Koln,Luca Waldschmift,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-FC Koln,Ísak Jóhannesson,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-FC Koln,Ragnar Ache,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-FC Koln,Said El Mala,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-FC Koln,Reigan Heskey,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-FC Koln,Gideon Mensah,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-FC Koln,Imad Rondić,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-FC Koln,Alessio Castro-Montes,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-FC Koln,Malek El Mala,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-FC Koln,Ron-Robert Zieler,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-FC Koln,Martin James,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-FC Koln,Jahmai Simpson-Pusey,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-FC Koln,Paul Okon-Engstler,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-FC Koln,Luka Lochoshvili,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-FC Koln,Thijs Dallinga,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-FC Koln,Sebastian Sebulonsen,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-FC Koln,Jan Thielmann,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-FC Koln,Marius Bülter,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-FC Koln,Gil Neves,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-FC Koln,Rav van den Berg,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-FC Koln,Fayssal Harchaoui,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-FC Koln,Linton Maina,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-FC Koln,Jonathan Friemel,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-FC Koln,Matthias Köbbing,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-FC Koln,Assad Kotya Fofana,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-FC Koln,Mikey Moore,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-FC Koln,Elias Bakatukanda,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-FC Koln,Julian Pauli,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-RB Leipzig,Ørjan Nyland,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-RB Leipzig,Abdoul Koné,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-RB Leipzig,Maxime Estève,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-RB Leipzig,Willi Orbán,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-RB Leipzig,Ezechiel Banzuzi,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-RB Leipzig,Antonio Nusa,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-RB Leipzig,Assan Ouédraogo,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-RB Leipzig,Marc Guiu,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-RB Leipzig,Brajan Gruda,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-RB Leipzig,Johan Bakayoko,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-RB Leipzig,Nicolas Seiwald,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-RB Leipzig,Christoph Baumgartner,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-RB Leipzig,Lukas Klostermann,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-RB Leipzig,Ridle Baku,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-RB Leipzig,Rocco Reitz,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-RB Leipzig,Neil El Aynaoui,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-RB Leipzig,David Raum,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-RB Leipzig,Castello Lukeba,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-RB Leipzig,Leopold Zingerle,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-RB Leipzig,Maarten Vandevoordt,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-RB Leipzig,Tidiam Gomis,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-RB Leipzig,Christopher Nkunku,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-RB Leipzig,Andrija Maksimović,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-RB Leipzig,Max Finkgräfe,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-RB Leipzig,Benno Kaltefleiter,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-RB Leipzig,Benjamin Henrichs,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-RB Leipzig,Rômulo,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-RB Leipzig,Samba Konaté,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-RB Leipzig,Viggo Gebel,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-RB Leipzig,Conrad Harder,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-RB Leipzig,Ayodele Thomas,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-RB Leipzig,Joyeux Masanka Bungi,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-RB Leipzig,El Chadaille Bitshiabu,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-RB Leipzig,Arthur Vermeeren,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-RB Leipzig,Suleman Sani,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Mainz,Alexander Schwolow,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Mainz,Phillipp Mwene,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Mainz,Fabio Gruber,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Mainz,Stefan Posch,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Mainz,Eric Martel,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Mainz,Kaishu Sano,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Mainz,Lee Jae-Song,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Mainz,Paul Nebel,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Mainz,Phillip Tietz,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Mainz,Nadiem Amiri,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Mainz,Ransford Königsdörffer,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Mainz,Lennard Maloney,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Mainz,Stefan Bell,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Mainz,Benedict Hollerbach,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Mainz,Anthony Caci,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Mainz,Otto Ruoppi,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Mainz,Danny da Costa,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Mainz,Sheraldo Becker,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Mainz,Sota Kawasaki,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Mainz,Silas Katompa Mvumpa,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Mainz,Robin Zentner,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Mainz,Silvan Widmer,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Mainz,Dominik Kohr,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Mainz,Alynho Haidara,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Mainz,Maximilian Kinzig,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Mainz,Rael Nakuzola,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Mainz,Kacper Potulski,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Mainz,William Bøving,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Mainz,Andreas Hanche-Olsen,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Mainz,Marco Richter,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Mainz,Hong Hyun-Seok,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Paderborn,Markus Schubert,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Paderborn,Ruben Müller,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Paderborn,Jonah Sticker,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Paderborn,Nyamekye Awortwie-Grant,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Paderborn,Santiago Castañeda,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Paderborn,Tom Baack,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Paderborn,Oliver Batista Meier,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Paderborn,Luka Djurić,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Paderborn,Rayan Philippe,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Paderborn,Sven Michel,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Paderborn,Nahuel Noll,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Paderborn,Laurin Curda,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Paderborn,Marvin Pieringer,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Paderborn,Albert Millgramm,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Paderborn,Felix Götze,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Paderborn,Jano ter Horst,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Paderborn,Mattes Hansen,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Paderborn,Raphael Obermair,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Paderborn,Niklas Mohr,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Paderborn,Tjark Scheller,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Paderborn,Sebastian Klaas,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Paderborn,Steffen Tigges,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Paderborn,Laurin Ulrich,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Paderborn,Clemens Lippmann,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Paderborn,Stefano Marino,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Paderborn,Florian Pruhs,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Paderborn,Lasse Eickel,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Paderborn,Marcel Hoffmeier,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Paderborn,Deniz Zeitler,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Paderborn,Gabriel Vidović,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Paderborn,Timur Gayret,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Paderborn,Tristan Zobel,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Paderborn,Viqo Wernet,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Paderborn,Nick Bätzner,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Paderborn,Kennedy Okpala,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Schalke 04,Loris Karius,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Schalke 04,Hasan Kuruçay,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Schalke 04,Timo Becker,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Schalke 04,Ron Schallenberg,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Schalke 04,Hwang Hee-Chan,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Schalke 04,Robin Gosens,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Schalke 04,Moussa Sylla,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Schalke 04,Edin Džeko,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Schalke 04,Bryan Lasme,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Schalke 04,Satoshi Tanaka,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Schalke 04,Janik Bachmann,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Schalke 04,Emil Højlund,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Schalke 04,Adrian Gantenbein,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Schalke 04,Kenan Karaman,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Schalke 04,Junior Adamu,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Schalke 04,Dejan Ljubičić,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Schalke 04,Kevin Müller,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Schalke 04,Soufiane El-Faouzi,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Schalke 04,Adil Aouchiche,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Schalke 04,Nikola Katić,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Schalke 04,Tomáš Kalas,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Schalke 04,Finn Porath,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Schalke 04,Junior Dina Ebimbe,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Schalke 04,Anton Donkor,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Schalke 04,Vitalie Becker,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Schalke 04,Jean Paul Ndiaye,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Schalke 04,Johannes Siebeking,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Schalke 04,Max Grüger,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Schalke 04,Luca Vozar,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Schalke 04,Max Wöber,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Schalke 04,Edion Gashi,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Schalke 04,Mertcan Ayhan,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Schalke 04,Zaid Tchibara,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Schalke 04,Dylan Leonard,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Schalke 04,Christian Gomis,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Stuttgart,Fabian Bredlow,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Stuttgart,Ameen Al-Dakhil,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Stuttgart,Ramon Hendriks,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Stuttgart,Josha Vagnoman,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Stuttgart,Angelo Stiller,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Stuttgart,Maximilian Mittelstädt,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Stuttgart,Tiago Tomás,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Stuttgart,Ermedin Demirović,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Stuttgart,Chris Führich,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Stuttgart,Bilal El Khannouss,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Stuttgart,Luca Jaquez,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Stuttgart,Atakan Karazor,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Stuttgart,Dženan Pejčinović,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Stuttgart,Jamie Leweling,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Stuttgart,Leonidas Stergiou,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Stuttgart,Grischa Prömel,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Stuttgart,Lorenz Assignon,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Stuttgart,Dan-Axel Zagadou,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Stuttgart,Jeff Chabot,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Stuttgart,Deniz Undav,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Stuttgart,Nikolas Nartey,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Stuttgart,Finn Jeltsch,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Stuttgart,Justin Diehl,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Stuttgart,Marius Funk,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Stuttgart,Maximilian Herwerth,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Stuttgart,Ertuğrul Yiğit,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Stuttgart,Dennis Seimen,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Stuttgart,Jarzinho Malanga,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Stuttgart,Leo Sauer,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Stuttgart,Stefan Drljača,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Stuttgart,Yanik Spalt,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Stuttgart,Alexander Groiß,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Stuttgart,Dominik Nothnagel,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Stuttgart,Chema Andrés,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Stuttgart,Mirza Ćatović,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Stuttgart,Lazar Jovanović,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Stuttgart,Badredine Bouanani,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Stuttgart,Jeremy Arévalo,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Union Berlin,Frederik Rønnow,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Union Berlin,Felix Uduokhai,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Union Berlin,Andrik Markgraf,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Union Berlin,Zeno Van Den Bosch,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Union Berlin,Marvin Friedrich,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Union Berlin,Aljoscha Kemlein,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Union Berlin,Oliver Burke,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Union Berlin,Rani Khedira,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Union Berlin,Livan Burcu,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Union Berlin,Jeong Woo-Yeong,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Union Berlin,András Schäfer,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Union Berlin,Leopold Querfeld,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Union Berlin,Tom Rothe,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Union Berlin,Derrick Köhn,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Union Berlin,Josip Juranović,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Union Berlin,Janik Haberer,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Union Berlin,Michel Aebischer,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Union Berlin,Tim Skarke,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Union Berlin,Andrej Ilić,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Union Berlin,Robert Skov,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Union Berlin,Carl Klaus,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Union Berlin,Marin Ljubičić,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Union Berlin,Christopher Trimmel,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Union Berlin,Emmanuel Latte Lath,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Union Berlin,Kastriot Imeri,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Union Berlin,Matheo Raab,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Union Berlin,Mekhi Gray,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Union Berlin,Stanley Nsoki,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Union Berlin,Julien Friedrich,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Union Berlin,Duje Slišković,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Union Berlin,Fritz Gagzow,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Union Berlin,Linus Güther,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Union Berlin,Ilyas Ansah,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Union Berlin,Oluwaseun Ogbemudia,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Werder Bremen,Karl Hein,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Werder Bremen,Olivier Deman,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Werder Bremen,Oskar Wójcik,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Werder Bremen,Niklas Stark,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Werder Bremen,Amos Pieper,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Werder Bremen,Jens Stage,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Werder Bremen,Mitchell Weiser,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Werder Bremen,Keke Topp,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Werder Bremen,Niclas Füllkrug,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Werder Bremen,Justin Njinmah,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Werder Bremen,Arthur,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Werder Bremen,Senne Lynen,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Werder Bremen,Ludovit Reis,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Werder Bremen,Moussa N'Diaye,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Werder Bremen,Marco Grüll,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Werder Bremen,Eren Dinkçi,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Werder Bremen,Kenny Quetant,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Werder Bremen,Chuki,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Werder Bremen,Dariusz Stalmach,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Werder Bremen,Markus Kolke,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Werder Bremen,Cedric Itten,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Werder Bremen,Felix Agu,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Werder Bremen,Skelly Alvero,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Werder Bremen,Salim Musah,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Werder Bremen,Alexander Schlager,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Werder Bremen,Marco Friedl,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Werder Bremen,Mick Schmetgens,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Werder Bremen,Darwin Soylu,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Werder Bremen,Luca Höcker,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Werder Bremen,Mats Heitmann,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Werder Bremen,Stefan Smarkalev,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Werder Bremen,Paul Erevbenagie,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Werder Bremen,Ramiz Hamouda,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Werder Bremen,Karlo Šimić,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Werder Bremen,Arian Römers,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Werder Bremen,Youri Regeer,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Werder Bremen,Samuel Mbangula,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Werder Bremen,Patrice Čović,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Werder Bremen,Julián Malatini,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Werder Bremen,Dawid Kownacki,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+team,name,position,finishing,creativity,defense,pace,stamina,discipline,goalkeeping,form,fitness,injured,minutes,market_value_eur,tm_id,age
+Bayern Munich,Jonas Urbig,GK,0.4270384255292915,1.0270384255292915,1.3270384255292913,1.0470384255292915,1.1270384255292913,1.1770384255292914,1.32356724467626,1.0,1.0,False,0,22000000,607720,23
+Bayern Munich,Sven Ulreich,GK,0.3,0.8725563800049927,1.1725563800049925,0.8925563800049927,0.9725563800049927,1.0225563800049926,1.0499736650087372,1.0,1.0,False,0,611111,40680,38
+Bayern Munich,Dayot Upamecano,DF,0.6333828581009636,1.1833828581009636,1.5221700016766864,1.1833828581009636,1.2033828581009636,1.2033828581009636,0.2,1.0,1.0,False,0,91666666,344695,28
+Bayern Munich,Jonathan Tah,DF,0.5894825642782836,1.1394825642782835,1.4440944874869963,1.1394825642782835,1.1594825642782836,1.1594825642782836,0.2,1.0,1.0,False,0,34222222,196357,30
+Bayern Munich,Min-jae Kim,DF,0.5761981973984438,1.1261981973984438,1.4208468454472765,1.1261981973984438,1.1461981973984439,1.1461981973984439,0.2,1.0,1.0,False,0,24444444,503482,30
+Bayern Munich,Hiroki Ito,DF,0.5770384255292915,1.1270384255292913,1.4235672446762602,1.1270384255292913,1.1470384255292914,1.1470384255292914,0.2,1.0,1.0,False,0,22000000,353892,27
+Bayern Munich,Nathaniel Brown,DF,0.6173745618231744,1.1673745618231743,1.4941554831905552,1.1673745618231743,1.1873745618231744,1.1873745618231744,0.2,1.0,1.0,False,0,61111111,691892,23
+Bayern Munich,Alphonso Davies,DF,0.6132147899540222,1.1632147899540222,1.4868758824195387,1.1632147899540222,1.1832147899540222,1.1832147899540222,0.2,1.0,1.0,False,0,55000000,424204,26
+Bayern Munich,Josip Stanišić,DF,0.6085645606406239,1.1585645606406239,1.4787379811210917,1.1585645606406239,1.1785645606406239,1.1785645606406239,0.2,1.0,1.0,False,0,48888888,483046,26
+Bayern Munich,Sacha Boey,DF,0.5397498377939234,1.0897498377939232,1.358312216139366,1.0897498377939232,1.1097498377939232,1.1097498377939232,0.2,1.0,1.0,False,0,8555555,475413,26
+Bayern Munich,Aleksandar Pavlović,MF,1.0405811531962021,1.4847670180933539,1.1905811531962023,1.2105811531962023,1.2405811531962023,1.1905811531962023,0.2,1.0,1.0,False,0,110000000,792380,22
+Bayern Munich,David Santos Daiber,MF,0.8962974027671421,1.2297704548424986,1.0462974027671421,1.0662974027671421,1.0962974027671422,1.0462974027671421,0.2,1.0,1.0,False,0,3666666,1118495,19
+Bayern Munich,Tom Bischof,MF,1.0032147899540222,1.4168758824195387,1.1532147899540224,1.1732147899540224,1.2032147899540224,1.1532147899540224,0.2,1.0,1.0,False,0,55000000,822959,21
+Bayern Munich,Bara Sapoko Ndiaye,MF,0.9350218329737131,1.2975382077039979,1.0850218329737131,1.1050218329737131,1.1350218329737132,1.0850218329737131,0.2,1.0,1.0,False,0,9777777,1497653,18
+Bayern Munich,Lennart Karl,MF,1.0145728569184131,1.4367524996072227,1.1645728569184133,1.1845728569184133,1.2145728569184133,1.1645728569184133,0.2,1.0,1.0,False,0,73333333,1075147,18
+Bayern Munich,Luis Díaz,FW,1.4952325895817822,1.2256589287030144,0.7756589287030142,1.2356589287030144,1.1756589287030144,1.1556589287030143,0.2,1.0,1.0,False,0,85555555,480692,29
+Bayern Munich,Michael Olise,FW,1.5891319119863605,1.2679475164383824,0.8179475164383824,1.2779475164383824,1.2179475164383824,1.1979475164383824,0.2,1.0,1.0,False,0,220000000,566723,24
+Bayern Munich,Tim Binder,FW,1.1438448389311644,1.068931039524962,0.618931039524962,1.078931039524962,1.018931039524962,0.9989310395249619,0.2,1.0,1.0,False,0,1833333,1070018,19
+Bayern Munich,Noah Codjo-Evora,FW,1.0,1.0050000000000001,0.5549999999999999,1.0150000000000001,0.955,0.9349999999999999,0.2,1.0,1.0,False,0,244444,1261029,19
+Dortmund,Gregor Kobel,GK,0.4535645606406239,1.0535645606406239,1.353564560640624,1.0735645606406239,1.153564560640624,1.203564560640624,1.3687379811210918,1.0,1.0,False,0,48888888,257814,29
+Dortmund,Alexander Meyer,GK,0.3,0.8725563800049927,1.1725563800049925,0.8925563800049927,0.9725563800049927,1.0225563800049926,1.0499736650087372,1.0,1.0,False,0,611111,76158,35
+Dortmund,Patrick Drewes,GK,0.3,0.8523883118580512,1.1523883118580511,0.8723883118580512,0.9523883118580512,1.0023883118580512,1.0146795457515896,1.0,1.0,False,0,366666,94192,33
+Dortmund,Silas Ostrzinski,GK,0.3,0.865,1.1649999999999998,0.885,0.965,1.015,1.04,1.0,1.0,False,0,244444,684116,23
+Dortmund,Nico Schlotterbeck,DF,0.6211375332011949,1.1711375332011948,1.500740683102091,1.1711375332011948,1.1911375332011949,1.1911375332011949,0.2,1.0,1.0,False,0,67222222,388198,27
+Dortmund,Joane Gadou,DF,0.5844825642782836,1.1344825642782836,1.4340944874869963,1.1344825642782836,1.1544825642782837,1.1544825642782837,0.2,1.0,1.0,False,0,34222222,1075577,19
+Dortmund,Ramy Bensebaini,DF,0.5347498377939234,1.0847498377939233,1.348312216139366,1.0847498377939233,1.1047498377939233,1.1047498377939233,0.2,1.0,1.0,False,0,8555555,284732,31
+Dortmund,Filippo Mané,DF,0.5164654709140836,1.0664654709140837,1.315064574099646,1.0664654709140837,1.0864654709140837,1.0864654709140837,0.2,1.0,1.0,False,0,6111111,883007,21
+Dortmund,Kauã Prates,DF,0.5438318341562637,1.0938318341562638,1.3629557097734613,1.0938318341562638,1.1138318341562639,1.1138318341562639,0.2,1.0,1.0,False,0,12222222,1275068,18
+Dortmund,Julian Ryerson,DF,0.5850081985809943,1.1350081985809943,1.43626434751674,1.1350081985809943,1.1550081985809943,1.1550081985809943,0.2,1.0,1.0,False,0,30555555,370789,29
+Dortmund,Felix Nmecha,MF,1.0277330483965232,1.4622828346939156,1.1777330483965232,1.1977330483965232,1.2277330483965232,1.1777330483965232,0.2,1.0,1.0,False,0,79444444,406640,26
+Dortmund,Jobe Bellingham,MF,0.9985645606406238,1.4087379811210916,1.148564560640624,1.168564560640624,1.198564560640624,1.148564560640624,0.2,1.0,1.0,False,0,48888888,796297,21
+Dortmund,Joey Veerman,MF,0.9900081985809943,1.39626434751674,1.1400081985809942,1.1600081985809942,1.1900081985809943,1.1400081985809942,0.2,1.0,1.0,False,0,30555555,408574,28
+Dortmund,Carney Chukwuemeka,MF,0.9747817360997431,1.3696180381745504,1.124781736099743,1.144781736099743,1.174781736099743,1.124781736099743,0.2,1.0,1.0,False,0,20777777,659459,23
+Dortmund,Marcel Sabitzer,MF,0.9286637660093222,1.2876615905163138,1.0786637660093221,1.0986637660093221,1.1286637660093222,1.0786637660093221,0.2,1.0,1.0,False,0,7333333,106987,32
+Dortmund,Enzo dos Santos,MF,0.868931039524962,1.1818793191686834,1.018931039524962,1.038931039524962,1.068931039524962,1.018931039524962,0.2,1.0,1.0,False,0,1833333,1311594,17
+Dortmund,Ethan Nwaneri,MF,0.9932925654608341,1.3995119895564596,1.1432925654608344,1.1632925654608344,1.1932925654608344,1.1432925654608344,0.2,1.0,1.0,False,0,42777777,890719,19
+Dortmund,Mathis Albert,FW,1.250797309556688,1.1164654709140838,0.6664654709140835,1.1264654709140838,1.0664654709140837,1.0464654709140837,0.2,1.0,1.0,False,0,6111111,1193849,17
+Dortmund,Maximilian Beier,FW,1.443658272286877,1.2032925654608342,0.7532925654608341,1.2132925654608342,1.1532925654608341,1.1332925654608341,0.2,1.0,1.0,False,0,42777777,578392,24
+Dortmund,Serhou Guirassy,FW,1.425697758780665,1.1947545594580733,0.7447545594580733,1.2047545594580733,1.1447545594580733,1.1247545594580732,0.2,1.0,1.0,False,0,39111111,270541,30
+Dortmund,Fábio Silva,FW,1.4024126297470447,1.1849611687764643,0.7349611687764642,1.194961168776464,1.134961168776464,1.114961168776464,0.2,1.0,1.0,False,0,26888888,505653,24
+Leverkusen,Mark Flekken,GK,0.37066376600932216,0.9706637660093222,1.270663766009322,0.9906637660093223,1.0706637660093221,1.1206637660093222,1.221661590516314,1.0,1.0,False,0,7333333,125714,33
+Leverkusen,Janis Blaswich,GK,0.3,0.8858407468848325,1.1858407468848324,0.9058407468848325,0.9858407468848325,1.0358407468848325,1.0732213070484569,1.0,1.0,False,0,855555,81173,35
+Leverkusen,Niklas Lomb,GK,0.3,0.852,1.152,0.872,0.952,1.002,1.014,1.0,1.0,False,0,305555,85543,33
+Leverkusen,Jarell Quansah,DF,0.6173745618231744,1.1673745618231743,1.4941554831905552,1.1673745618231743,1.1873745618231744,1.1873745618231744,0.2,1.0,1.0,False,0,61111111,632349,23
+Leverkusen,Loïc Badé,DF,0.5811981973984438,1.1311981973984437,1.4308468454472765,1.1311981973984437,1.1511981973984438,1.1511981973984438,0.2,1.0,1.0,False,0,24444444,730581,26
+Leverkusen,Miguel Gutiérrez,DF,0.5930467218070806,1.1430467218070806,1.451581763162391,1.1430467218070806,1.1630467218070806,1.1630467218070806,0.2,1.0,1.0,False,0,33000000,525299,25
+Leverkusen,Guéla Doué,DF,0.597206493676233,1.147206493676233,1.4588613639334076,1.147206493676233,1.167206493676233,1.167206493676233,0.2,1.0,1.0,False,0,36666666,711980,24
+Leverkusen,Lucas Vázquez,DF,0.46593103952496195,1.0159310395249619,1.2258793191686834,1.0159310395249619,1.035931039524962,1.035931039524962,0.2,1.0,1.0,False,0,1833333,221316,35
+Leverkusen,Equi Fernández,MF,0.9811981973984437,1.3808468454472764,1.1311981973984437,1.1511981973984438,1.1811981973984438,1.1311981973984437,0.2,1.0,1.0,False,0,24444444,664708,24
+Leverkusen,Aleix García,MF,0.9761981973984437,1.3708468454472764,1.1261981973984438,1.1461981973984439,1.176198197398444,1.1261981973984438,0.2,1.0,1.0,False,0,24444444,261504,29
+Leverkusen,Ibrahim Maza,MF,1.0073745618231746,1.4241554831905552,1.1573745618231746,1.1773745618231746,1.2073745618231746,1.1573745618231746,0.2,1.0,1.0,False,0,61111111,905011,21
+Leverkusen,Malik Tillman,MF,0.9972064936762329,1.4088613639334076,1.147206493676233,1.167206493676233,1.197206493676233,1.147206493676233,0.2,1.0,1.0,False,0,36666666,467437,24
+Leverkusen,Jonas Hofmann,MF,0.865931039524962,1.1758793191686834,1.0159310395249619,1.035931039524962,1.065931039524962,1.0159310395249619,0.2,1.0,1.0,False,0,1833333,7161,34
+Leverkusen,Afonso Moreira,FW,1.4099646107715242,1.1872064936762332,0.7372064936762329,1.1972064936762332,1.1372064936762332,1.1172064936762331,0.2,1.0,1.0,False,0,36666666,952282,21
+Leverkusen,Eliesse Ben Seghir,FW,1.3739459441464985,1.171198197398444,0.7211981973984437,1.181198197398444,1.121198197398444,1.101198197398444,0.2,1.0,1.0,False,0,24444444,810895,21
+Leverkusen,Moussa Diaby,FW,1.4137684468072373,1.1900081985809943,0.7400081985809943,1.2000081985809943,1.1400081985809942,1.1200081985809942,0.2,1.0,1.0,False,0,30555555,395516,27
+Leverkusen,Nathan Tella,FW,1.368390293476619,1.1698401304340529,0.7198401304340528,1.179840130434053,1.1198401304340528,1.0998401304340528,0.2,1.0,1.0,False,0,18333333,340322,27
+Leverkusen,Christian Kofane,FW,1.4355202614414038,1.198564560640624,0.7485645606406238,1.2085645606406241,1.148564560640624,1.128564560640624,0.2,1.0,1.0,False,0,48888888,1364454,20
+Leverkusen,Patrik Schick,FW,1.374586457440906,1.1720384255292915,0.7220384255292915,1.1820384255292915,1.1220384255292914,1.1020384255292914,0.2,1.0,1.0,False,0,22000000,242086,30
+Leverkusen,Ndjicoura Bomba,FW,1.1438448389311644,1.068931039524962,0.618931039524962,1.078931039524962,1.018931039524962,0.9989310395249619,0.2,1.0,1.0,False,0,1833333,1392804,18
+RB Leipzig,Maarten Vandevoordt,GK,0.4198401304340529,1.0198401304340527,1.3198401304340528,1.0398401304340528,1.1198401304340528,1.1698401304340529,1.3109702282595925,1.0,1.0,False,0,18333333,486046,24
+RB Leipzig,Ørjan Nyland,GK,0.3,0.8911127420646222,1.1911127420646221,0.9111127420646222,0.9911127420646222,1.0411127420646222,1.0824472986130889,1.0,1.0,False,0,977777,73517,36
+RB Leipzig,Castello Lukeba,DF,0.6173745618231744,1.1673745618231743,1.4941554831905552,1.1673745618231743,1.1873745618231744,1.1873745618231744,0.2,1.0,1.0,False,0,61111111,618472,23
+RB Leipzig,Abdoul Koné,DF,0.5598401304340529,1.109840130434053,1.3909702282595924,1.109840130434053,1.129840130434053,1.129840130434053,0.2,1.0,1.0,False,0,18333333,1130445,21
+RB Leipzig,Willi Orbán,DF,0.5134654709140836,1.0634654709140836,1.309064574099646,1.0634654709140836,1.0834654709140836,1.0834654709140836,0.2,1.0,1.0,False,0,6111111,93740,34
+RB Leipzig,Lukas Klostermann,DF,0.5073834745517433,1.0573834745517432,1.3004210804655507,1.0573834745517432,1.0773834745517432,1.0773834745517432,0.2,1.0,1.0,False,0,4277777,215599,30
+RB Leipzig,Max Finkgräfe,DF,0.5264654709140836,1.0764654709140835,1.335064574099646,1.0764654709140835,1.0964654709140835,1.0964654709140835,0.2,1.0,1.0,False,0,6111111,810649,22
+RB Leipzig,Ridle Baku,DF,0.5610301292515023,1.1110301292515021,1.395552726190129,1.1110301292515021,1.1310301292515021,1.1310301292515021,0.2,1.0,1.0,False,0,14666666,327251,28
+RB Leipzig,Benjamin Henrichs,DF,0.5347498377939234,1.0847498377939233,1.348312216139366,1.0847498377939233,1.1047498377939233,1.1047498377939233,0.2,1.0,1.0,False,0,8555555,202591,29
+RB Leipzig,Neil El Aynaoui,MF,0.9972064936762329,1.4088613639334076,1.147206493676233,1.167206493676233,1.197206493676233,1.147206493676233,0.2,1.0,1.0,False,0,36666666,901019,25
+RB Leipzig,Ezechiel Banzuzi,MF,0.9749611687764642,1.3674320453588122,1.1249611687764642,1.1449611687764643,1.1749611687764645,1.1249611687764642,0.2,1.0,1.0,False,0,26888888,865682,21
+RB Leipzig,Rocco Reitz,MF,0.9811981973984437,1.3808468454472764,1.1311981973984437,1.1511981973984438,1.1811981973984438,1.1311981973984437,0.2,1.0,1.0,False,0,24444444,467434,24
+RB Leipzig,Christoph Baumgartner,MF,1.0085645606406237,1.4287379811210916,1.1585645606406239,1.1785645606406239,1.208564560640624,1.1585645606406239,0.2,1.0,1.0,False,0,48888888,324278,27
+RB Leipzig,Andrija Maksimovic,MF,0.9396720622871114,1.305676109002445,1.0896720622871114,1.1096720622871115,1.1396720622871115,1.0896720622871114,0.2,1.0,1.0,False,0,11000000,952779,19
+RB Leipzig,Viggo Gebel,MF,0.8114743836426523,1.0813301713746415,0.9614743836426524,0.9814743836426524,1.0114743836426525,0.9614743836426524,0.2,1.0,1.0,False,0,427777,1074526,19
+RB Leipzig,Antonio Nusa,FW,1.44598327739655,1.2032147899540224,0.7532147899540221,1.2132147899540224,1.1532147899540224,1.1332147899540224,0.2,1.0,1.0,False,0,55000000,894914,21
+RB Leipzig,Tidiam Gomis,FW,1.348390293476619,1.159840130434053,0.7098401304340528,1.169840130434053,1.109840130434053,1.089840130434053,0.2,1.0,1.0,False,0,18333333,955448,20
+RB Leipzig,Johan Bakayoko,FW,1.3939459441464985,1.1811981973984438,0.7311981973984437,1.1911981973984438,1.1311981973984437,1.1111981973984437,0.2,1.0,1.0,False,0,24444444,565424,23
+RB Leipzig,Rômulo,FW,1.4299646107715243,1.197206493676233,0.7472064936762329,1.207206493676233,1.147206493676233,1.127206493676233,0.2,1.0,1.0,False,0,36666666,957874,24
+RB Leipzig,Christopher Nkunku,FW,1.4037684468072373,1.1850081985809944,0.7350081985809943,1.1950081985809944,1.1350081985809943,1.1150081985809943,0.2,1.0,1.0,False,0,30555555,344381,29
+Stuttgart,Dennis Seimen,GK,0.39383183415626366,0.9938318341562636,1.2938318341562638,1.0138318341562638,1.0938318341562638,1.1438318341562639,1.2629557097734614,1.0,1.0,False,0,12222222,800946,21
+Stuttgart,Fabian Bredlow,GK,0.3079227432471727,0.9079227432471728,1.2079227432471726,0.9279227432471728,1.0079227432471727,1.0579227432471727,1.1138648006825524,1.0,1.0,False,0,1222222,187624,31
+Stuttgart,Marius Funk,GK,0.3,0.8603883118580512,1.1603883118580511,0.8803883118580512,0.9603883118580512,1.0103883118580512,1.0306795457515896,1.0,1.0,False,0,366666,170517,30
+Stuttgart,Ramon Hendriks,DF,0.5900081985809943,1.1400081985809942,1.44626434751674,1.1400081985809942,1.1600081985809942,1.1600081985809942,0.2,1.0,1.0,False,0,30555555,436064,25
+Stuttgart,Luca Jaquez,DF,0.5538318341562637,1.1038318341562636,1.3829557097734613,1.1038318341562636,1.1238318341562636,1.1238318341562636,0.2,1.0,1.0,False,0,12222222,539798,23
+Stuttgart,Ameen Al-Dakhil,DF,0.5062974027671421,1.056297402767142,1.2997704548424986,1.056297402767142,1.076297402767142,1.076297402767142,0.2,1.0,1.0,False,0,3666666,620598,24
+Stuttgart,Josha Vagnoman,DF,0.5610301292515023,1.1110301292515021,1.395552726190129,1.1110301292515021,1.1310301292515021,1.1310301292515021,0.2,1.0,1.0,False,0,14666666,448258,25
+Stuttgart,Lorenz Assignon,DF,0.5496720622871114,1.0996720622871112,1.375676109002445,1.0996720622871112,1.1196720622871112,1.1196720622871112,0.2,1.0,1.0,False,0,11000000,711969,26
+Stuttgart,Angelo Stiller,MF,1.013214789954022,1.4368758824195387,1.1632147899540222,1.1832147899540222,1.2132147899540222,1.1632147899540222,0.2,1.0,1.0,False,0,55000000,443710,25
+Stuttgart,Atakan Karazor,MF,0.9214654709140835,1.275064574099646,1.0714654709140836,1.0914654709140836,1.1214654709140837,1.0714654709140836,0.2,1.0,1.0,False,0,6111111,232320,30
+Stuttgart,Nikolas Nartey,MF,0.9538318341562636,1.3329557097734612,1.1038318341562636,1.1238318341562636,1.1538318341562637,1.1038318341562636,0.2,1.0,1.0,False,0,12222222,400546,26
+Stuttgart,Grischa Prömel,MF,0.9073834745517433,1.2504210804655507,1.0573834745517432,1.0773834745517432,1.1073834745517432,1.0573834745517432,0.2,1.0,1.0,False,0,4277777,234029,31
+Stuttgart,Ertugrul Yigit,MF,0.8415646762827819,1.1339881834948682,0.9915646762827819,1.011564676282782,1.041564676282782,0.9915646762827819,0.2,1.0,1.0,False,0,916666,1297520,17
+Stuttgart,Bilal El Khannouss,MF,1.003292565460834,1.4195119895564596,1.1532925654608341,1.1732925654608342,1.2032925654608342,1.1532925654608341,0.2,1.0,1.0,False,0,42777777,654982,22
+Stuttgart,Jarzinho Malanga,MF,0.8662071101270126,1.177112442722272,1.0162071101270127,1.0362071101270127,1.0662071101270127,1.0162071101270127,0.2,1.0,1.0,False,0,1711111,1031774,20
+Stuttgart,Leo Sauer,FW,1.348390293476619,1.159840130434053,0.7098401304340528,1.169840130434053,1.109840130434053,1.089840130434053,0.2,1.0,1.0,False,0,18333333,710886,20
+Stuttgart,Chris Führich,FW,1.3485677908158802,1.1610301292515022,0.7110301292515023,1.1710301292515022,1.1110301292515021,1.0910301292515021,0.2,1.0,1.0,False,0,14666666,272278,28
+Stuttgart,Jamie Leweling,FW,1.4555202614414038,1.208564560640624,0.7585645606406238,1.218564560640624,1.1585645606406239,1.1385645606406238,0.2,1.0,1.0,False,0,48888888,518505,25
+Stuttgart,Tiago Tomás,FW,1.368390293476619,1.1698401304340529,0.7198401304340528,1.179840130434053,1.1198401304340528,1.0998401304340528,0.2,1.0,1.0,False,0,18333333,616344,24
+Stuttgart,Dzenan Pejcinovic,FW,1.3937684468072373,1.1800081985809945,0.7300081985809943,1.1900081985809945,1.1300081985809944,1.1100081985809944,0.2,1.0,1.0,False,0,30555555,819636,21
+Stuttgart,Ermedin Demirovic,FW,1.4024126297470447,1.1849611687764643,0.7349611687764642,1.194961168776464,1.134961168776464,1.114961168776464,0.2,1.0,1.0,False,0,26888888,335457,28
+Eintracht Frankfurt,Noah Atubolu,GK,0.4270384255292915,1.0270384255292915,1.3270384255292913,1.0470384255292915,1.1270384255292913,1.1770384255292914,1.32356724467626,1.0,1.0,False,0,22000000,526845,24
+Eintracht Frankfurt,Kauã Santos,GK,0.35629740276714206,0.9562974027671421,1.2562974027671419,0.9762974027671422,1.056297402767142,1.106297402767142,1.1997704548424988,1.0,1.0,False,0,3666666,997861,23
+Eintracht Frankfurt,Amil Siljevic,GK,0.3,0.8667463788224421,1.1667463788224421,0.8867463788224421,0.9667463788224421,1.0167463788224422,1.0405561629392737,1.0,1.0,False,0,488888,1079622,19
+Eintracht Frankfurt,Jens Grahl,GK,0.3,0.852,1.152,0.872,0.952,1.002,1.014,1.0,1.0,False,0,244444,40034,38
+Eintracht Frankfurt,Nnamdi Collins,DF,0.5811981973984438,1.1311981973984437,1.4308468454472765,1.1311981973984437,1.1511981973984438,1.1511981973984438,0.2,1.0,1.0,False,0,24444444,684315,22
+Eintracht Frankfurt,Lilian Brassier,DF,0.5538318341562637,1.1038318341562636,1.3829557097734613,1.1038318341562636,1.1238318341562636,1.1238318341562636,0.2,1.0,1.0,False,0,12222222,485960,27
+Eintracht Frankfurt,Otávio,DF,0.49629740276714207,1.0462974027671421,1.2797704548424986,1.0462974027671421,1.0662974027671421,1.0662974027671421,0.2,1.0,1.0,False,0,3666666,1094885,21
+Eintracht Frankfurt,Jeremiaha Maluze,DF,0.49909910767190346,1.0490991076719034,1.2871734384258309,1.0490991076719034,1.0690991076719034,1.0690991076719034,0.2,1.0,1.0,False,0,3055555,1022523,22
+Eintracht Frankfurt,Keita Kosugi,DF,0.5297498377939234,1.0797498377939234,1.338312216139366,1.0797498377939234,1.0997498377939234,1.0997498377939234,0.2,1.0,1.0,False,0,8555555,1146988,20
+Eintracht Frankfurt,Elias Baum,DF,0.5297498377939234,1.0797498377939234,1.338312216139366,1.0797498377939234,1.0997498377939234,1.0997498377939234,0.2,1.0,1.0,False,0,8555555,744857,21
+Eintracht Frankfurt,Timothy Chandler,DF,0.40847438364265237,0.9584743836426524,1.1253301713746415,0.9584743836426524,0.9784743836426524,0.9784743836426524,0.2,1.0,1.0,False,0,427777,49723,36
+Eintracht Frankfurt,Raphael Onyedika,MF,0.9747817360997431,1.3696180381745504,1.124781736099743,1.144781736099743,1.174781736099743,1.124781736099743,0.2,1.0,1.0,False,0,20777777,699783,25
+Eintracht Frankfurt,Noël Aséko,MF,0.9510301292515023,1.3255527261901288,1.1010301292515023,1.1210301292515024,1.1510301292515024,1.1010301292515023,0.2,1.0,1.0,False,0,14666666,904974,21
+Eintracht Frankfurt,Can Uzun,MF,1.0032147899540222,1.4168758824195387,1.1532147899540224,1.1732147899540224,1.2032147899540224,1.1532147899540224,0.2,1.0,1.0,False,0,55000000,816585,21
+Eintracht Frankfurt,Farès Chaïbi,MF,0.9698401304340528,1.3609702282595924,1.1198401304340528,1.1398401304340529,1.1698401304340529,1.1198401304340528,0.2,1.0,1.0,False,0,18333333,855015,24
+Eintracht Frankfurt,Niko Ilicevic,MF,0.9164654709140835,1.265064574099646,1.0664654709140837,1.0864654709140837,1.1164654709140838,1.0664654709140837,0.2,1.0,1.0,False,0,6111111,1318933,16
+Eintracht Frankfurt,Love Arrhov,MF,0.9164654709140835,1.265064574099646,1.0664654709140837,1.0864654709140837,1.1164654709140838,1.0664654709140837,0.2,1.0,1.0,False,0,6111111,1184986,18
+Eintracht Frankfurt,Mario Götze,MF,0.8932974027671421,1.2237704548424986,1.043297402767142,1.063297402767142,1.093297402767142,1.043297402767142,0.2,1.0,1.0,False,0,3666666,74842,34
+Eintracht Frankfurt,Ansgar Knauff,FW,1.368390293476619,1.1698401304340529,0.7198401304340528,1.179840130434053,1.1198401304340528,1.0998401304340528,0.2,1.0,1.0,False,0,18333333,429874,24
+Eintracht Frankfurt,Ayoube Amaimouni-Echghouyab,FW,1.3323716268515933,1.1538318341562637,0.7038318341562636,1.1638318341562637,1.1038318341562636,1.0838318341562636,0.2,1.0,1.0,False,0,12222222,799993,22
+Eintracht Frankfurt,Jonathan Burkardt,FW,1.4299646107715243,1.197206493676233,0.7472064936762329,1.207206493676233,1.147206493676233,1.127206493676233,0.2,1.0,1.0,False,0,36666666,333647,26
+Eintracht Frankfurt,Younes Ebnoutalib,FW,1.384586457440906,1.1770384255292914,0.7270384255292915,1.1870384255292914,1.1270384255292913,1.1070384255292913,0.2,1.0,1.0,False,0,22000000,692368,23
+Eintracht Frankfurt,Malik Pimpong,FW,1.2309748068959492,1.107655469731533,0.657655469731533,1.117655469731533,1.057655469731533,1.037655469731533,0.2,1.0,1.0,False,0,4888888,1259986,18
+Eintracht Frankfurt,Jessic Ngankam,FW,1.0961416804908732,1.0488407468848324,0.5988407468848325,1.0588407468848324,0.9988407468848325,0.9788407468848325,0.2,1.0,1.0,False,0,855555,448177,26
+Hoffenheim,Luca Philipp,GK,0.30156467628278183,0.9015646762827819,1.2015646762827816,0.9215646762827819,1.001564676282782,1.0515646762827817,1.1039881834948684,1.0,1.0,False,0,916666,432671,26
+Hoffenheim,Lúkas Petersson,GK,0.3,0.8927546751002313,1.1927546751002311,0.9127546751002313,0.9927546751002313,1.0427546751002312,1.0885706814254048,1.0,1.0,False,0,733333,718460,22
+Hoffenheim,Koki Machida,DF,0.5286637660093222,1.0786637660093221,1.3376615905163138,1.0786637660093221,1.0986637660093221,1.0986637660093221,0.2,1.0,1.0,False,0,7333333,415035,29
+Hoffenheim,Sean Dulic,DF,0.4601210383424114,1.0101210383424115,1.2164618170992199,1.0101210383424115,1.0301210383424115,1.0301210383424115,0.2,1.0,1.0,False,0,1466666,907277,21
+Hoffenheim,Mats Rots,DF,0.5623881962158932,1.1123881962158932,1.395429343377813,1.1123881962158932,1.1323881962158933,1.1323881962158933,0.2,1.0,1.0,False,0,19555555,983677,20
+Hoffenheim,Bernardo,DF,0.512655469731533,1.062655469731533,1.3096470720301827,1.062655469731533,1.082655469731533,1.082655469731533,0.2,1.0,1.0,False,0,4888888,364258,31
+Hoffenheim,Vladimír Coufal,DF,0.48609910767190345,1.0360991076719035,1.2611734384258309,1.0360991076719035,1.0560991076719035,1.0560991076719035,0.2,1.0,1.0,False,0,3055555,157672,34
+Hoffenheim,Natnael Abraha,DF,0.45292274324717274,1.0029227432471728,1.2038648006825523,1.0029227432471728,1.0229227432471728,1.0229227432471728,0.2,1.0,1.0,False,0,1222222,1075143,18
+Hoffenheim,Leon Avdullahu,MF,0.9972064936762329,1.4088613639334076,1.147206493676233,1.167206493676233,1.197206493676233,1.147206493676233,0.2,1.0,1.0,False,0,36666666,667457,22
+Hoffenheim,Cajetan Lenz,MF,0.9438318341562636,1.3129557097734612,1.0938318341562638,1.1138318341562639,1.1438318341562639,1.0938318341562638,0.2,1.0,1.0,False,0,12222222,1047136,20
+Hoffenheim,Alexander Prass,MF,0.9496720622871114,1.325676109002445,1.0996720622871112,1.1196720622871112,1.1496720622871113,1.0996720622871112,0.2,1.0,1.0,False,0,11000000,434116,25
+Hoffenheim,Bambasé Conté,MF,0.9397498377939234,1.3083122161393659,1.0897498377939232,1.1097498377939232,1.1397498377939232,1.0897498377939232,0.2,1.0,1.0,False,0,8555555,574193,23
+Hoffenheim,Adam Daghim,FW,1.335678221641628,1.1541903207296127,0.7041903207296124,1.1641903207296127,1.1041903207296127,1.0841903207296126,0.2,1.0,1.0,False,0,15888888,881297,21
+Hoffenheim,Patrick Wimmer,FW,1.3485677908158802,1.1610301292515022,0.7110301292515023,1.1710301292515022,1.1110301292515021,1.0910301292515021,0.2,1.0,1.0,False,0,14666666,533295,25
+Hoffenheim,Andrej Kramarić,FW,1.1832229922617827,1.0860991076719035,0.6360991076719034,1.0960991076719035,1.0360991076719035,1.0160991076719035,0.2,1.0,1.0,False,0,3055555,46580,35
+Hoffenheim,Fisnik Asllani,FW,1.4299646107715243,1.197206493676233,0.7472064936762329,1.207206493676233,1.147206493676233,1.127206493676233,0.2,1.0,1.0,False,0,36666666,524290,24
+Hoffenheim,Tim Lemperle,FW,1.3795089062244221,1.174781736099743,0.7247817360997431,1.184781736099743,1.124781736099743,1.104781736099743,0.2,1.0,1.0,False,0,20777777,553285,24
+Hoffenheim,Adam Hlozek,FW,1.3323716268515933,1.1538318341562637,0.7038318341562636,1.1638318341562637,1.1038318341562636,1.0838318341562636,0.2,1.0,1.0,False,0,12222222,552057,24
+Hoffenheim,Max Moerstedt,FW,1.2806871350363276,1.1297498377939235,0.6797498377939234,1.1397498377939235,1.0797498377939234,1.0597498377939234,0.2,1.0,1.0,False,0,8555555,923595,20
+Freiburg,Mio Backhaus,GK,0.4198401304340529,1.0198401304340527,1.3198401304340528,1.0398401304340528,1.1198401304340528,1.1698401304340529,1.3109702282595925,1.0,1.0,False,0,18333333,620295,22
+Freiburg,Florian Müller,GK,0.3151210383424114,0.9151210383424114,1.2151210383424114,0.9351210383424114,1.0151210383424114,1.0651210383424115,1.12646181709922,1.0,1.0,False,0,1466666,284769,29
+Freiburg,Jannik Huth,GK,0.3,0.8717463788224421,1.171746378822442,0.8917463788224421,0.9717463788224421,1.0217463788224421,1.0505561629392737,1.0,1.0,False,0,488888,160954,32
+Freiburg,Bruno Ogbus,DF,0.5510301292515023,1.1010301292515023,1.375552726190129,1.1010301292515023,1.1210301292515024,1.1210301292515024,0.2,1.0,1.0,False,0,14666666,863759,20
+Freiburg,Philipp Lienhart,DF,0.5488318341562637,1.0988318341562637,1.3729557097734613,1.0988318341562637,1.1188318341562637,1.1188318341562637,0.2,1.0,1.0,False,0,12222222,225657,30
+Freiburg,Max Rosenfelder,DF,0.5450218329737131,1.095021832973713,1.367538207703998,1.095021832973713,1.115021832973713,1.115021832973713,0.2,1.0,1.0,False,0,9777777,599419,23
+Freiburg,Matthias Ginter,DF,0.5214654709140836,1.0714654709140836,1.325064574099646,1.0714654709140836,1.0914654709140836,1.0914654709140836,0.2,1.0,1.0,False,0,6111111,124502,32
+Freiburg,Anthony Jung,DF,0.4297546751002313,0.9797546751002313,1.1625706814254047,0.9797546751002313,0.9997546751002313,0.9997546751002313,0.2,1.0,1.0,False,0,733333,58995,35
+Freiburg,Jordy Makengo,DF,0.5538318341562637,1.1038318341562636,1.3829557097734613,1.1038318341562636,1.1238318341562636,1.1238318341562636,0.2,1.0,1.0,False,0,12222222,815078,25
+Freiburg,Berkay Yılmaz,DF,0.5297498377939234,1.0797498377939234,1.338312216139366,1.0797498377939234,1.0997498377939234,1.0997498377939234,0.2,1.0,1.0,False,0,8555555,907087,21
+Freiburg,Philipp Treu,DF,0.5770384255292915,1.1270384255292913,1.4235672446762602,1.1270384255292913,1.1470384255292914,1.1470384255292914,0.2,1.0,1.0,False,0,22000000,335993,26
+Freiburg,Lukas Kübler,DF,0.46593103952496195,1.0159310395249619,1.2258793191686834,1.0159310395249619,1.035931039524962,1.035931039524962,0.2,1.0,1.0,False,0,1833333,93604,34
+Freiburg,Yannik Engelhardt,MF,0.9610301292515023,1.3455527261901288,1.1110301292515021,1.1310301292515021,1.1610301292515022,1.1110301292515021,0.2,1.0,1.0,False,0,14666666,405670,25
+Freiburg,Patrick Osterhage,MF,0.9538318341562636,1.3329557097734612,1.1038318341562636,1.1238318341562636,1.1538318341562637,1.1038318341562636,0.2,1.0,1.0,False,0,12222222,443331,26
+Freiburg,Rihito Yamamoto,MF,0.9397498377939234,1.3083122161393659,1.0897498377939232,1.1097498377939232,1.1397498377939232,1.0897498377939232,0.2,1.0,1.0,False,0,8555555,432403,24
+Freiburg,Maximilian Eggestein,MF,0.9488318341562636,1.3229557097734612,1.0988318341562637,1.1188318341562637,1.1488318341562638,1.0988318341562637,0.2,1.0,1.0,False,0,12222222,190284,30
+Freiburg,Rouven Tarnutzer,MF,0.8255563800049927,1.105973665008737,0.9755563800049927,0.9955563800049926,1.0255563800049927,0.9755563800049927,0.2,1.0,1.0,False,0,611111,1159439,19
+Freiburg,Vincenzo Grifo,FW,1.2249748068959492,1.104655469731533,0.654655469731533,1.114655469731533,1.054655469731533,1.0346554697315329,0.2,1.0,1.0,False,0,4888888,185077,33
+Freiburg,Cyriaque Irié,FW,1.2925491241908544,1.1350218329737132,0.6850218329737131,1.1450218329737132,1.0850218329737131,1.0650218329737131,0.2,1.0,1.0,False,0,9777777,1145064,21
+Freiburg,Yuito Suzuki,FW,1.4238357696261381,1.1944825642782835,0.7444825642782836,1.2044825642782835,1.1444825642782834,1.1244825642782834,0.2,1.0,1.0,False,0,34222222,668606,25
+Freiburg,Igor Matanovic,FW,1.4299646107715243,1.197206493676233,0.7472064936762329,1.207206493676233,1.147206493676233,1.127206493676233,0.2,1.0,1.0,False,0,36666666,605268,23
+Freiburg,Keisuke Goto,FW,1.3123716268515933,1.1438318341562639,0.6938318341562636,1.153831834156264,1.0938318341562638,1.0738318341562638,0.2,1.0,1.0,False,0,12222222,916623,21
+Freiburg,Lucas Höler,FW,1.2154191562260697,1.101297402767142,0.6512974027671421,1.111297402767142,1.051297402767142,1.031297402767142,0.2,1.0,1.0,False,0,3666666,248999,32
+Augsburg,Finn Dahmen,GK,0.4110301292515023,1.0110301292515023,1.311030129251502,1.0310301292515023,1.1110301292515021,1.1610301292515022,1.295552726190129,1.0,1.0,False,0,14666666,251299,28
+Augsburg,Nediljko Labrović,GK,0.34028910648935284,0.9402891064893529,1.2402891064893526,0.960289106489353,1.0402891064893527,1.0902891064893527,1.1717559363563677,1.0,1.0,False,0,2444444,610190,27
+Augsburg,Tom Wisbereit,GK,0.3,0.855,1.155,0.875,0.955,1.0050000000000001,1.02,1.0,1.0,False,0,244444,954082,19
+Augsburg,Juma Bah,DF,0.5438318341562637,1.0938318341562638,1.3629557097734613,1.0938318341562638,1.1138318341562639,1.1138318341562639,0.2,1.0,1.0,False,0,12222222,1121298,20
+Augsburg,Calvin Brackelmann,DF,0.517655469731533,1.0676554697315328,1.3196470720301827,1.0676554697315328,1.0876554697315328,1.0876554697315328,0.2,1.0,1.0,False,0,4888888,358766,27
+Augsburg,Hennes Behrens,DF,0.5350218329737131,1.0850218329737131,1.347538207703998,1.0850218329737131,1.1050218329737131,1.1050218329737131,0.2,1.0,1.0,False,0,9777777,829838,21
+Augsburg,Young-woo Seol,DF,0.5368239574874324,1.0868239574874323,1.3531919256030065,1.0868239574874323,1.1068239574874323,1.1068239574874323,0.2,1.0,1.0,False,0,7944444,639414,28
+Augsburg,Marius Wolf,DF,0.49409910767190346,1.0440991076719035,1.2771734384258309,1.0440991076719035,1.0640991076719035,1.0640991076719035,0.2,1.0,1.0,False,0,3055555,193900,31
+Augsburg,Yannik Keitel,MF,0.8902891064893529,1.2217559363563675,1.0402891064893527,1.0602891064893527,1.0902891064893527,1.0402891064893527,0.2,1.0,1.0,False,0,2444444,342039,26
+Augsburg,Tim Breithaupt,MF,0.8541127420646222,1.1584472986130887,1.004112742064622,1.024112742064622,1.0541127420646221,1.004112742064622,0.2,1.0,1.0,False,0,977777,569457,24
+Augsburg,Tim Schnitzer,MF,0.8255563800049927,1.105973665008737,0.9755563800049927,0.9955563800049926,1.0255563800049927,0.9755563800049927,0.2,1.0,1.0,False,0,611111,1162968,18
+Augsburg,Fabian Rieder,MF,0.9698401304340528,1.3609702282595924,1.1198401304340528,1.1398401304340529,1.1698401304340529,1.1198401304340528,0.2,1.0,1.0,False,0,18333333,507341,24
+Augsburg,Han-Noah Massengo,MF,0.9538318341562636,1.3329557097734612,1.1038318341562636,1.1238318341562636,1.1538318341562637,1.1038318341562636,0.2,1.0,1.0,False,0,12222222,536508,25
+Augsburg,Sima Suso,MF,0.8935734733691927,1.225003578396087,1.0435734733691928,1.0635734733691928,1.0935734733691929,1.0435734733691928,0.2,1.0,1.0,False,0,3422222,928265,21
+Augsburg,Loris Husic,MF,0.8049999999999999,1.0699999999999998,0.955,0.975,1.0050000000000001,0.955,0.2,1.0,1.0,False,0,244444,1121026,18
+Augsburg,Robin Fellhauer,MF,0.917655469731533,1.2696470720301827,1.0676554697315328,1.0876554697315328,1.1176554697315328,1.0676554697315328,0.2,1.0,1.0,False,0,4888888,264960,28
+Augsburg,Anton Kade,MF,0.9698401304340528,1.3609702282595924,1.1198401304340528,1.1398401304340529,1.1698401304340529,1.1198401304340528,0.2,1.0,1.0,False,0,18333333,654234,22
+Augsburg,Mert Kömür,MF,0.9510301292515023,1.3255527261901288,1.1010301292515023,1.1210301292515024,1.1510301292515024,1.1010301292515023,0.2,1.0,1.0,False,0,14666666,777005,21
+Augsburg,Alexis Claude-Maurice,MF,0.9610301292515023,1.3455527261901288,1.1110301292515021,1.1310301292515021,1.1610301292515022,1.1110301292515021,0.2,1.0,1.0,False,0,14666666,384593,28
+Augsburg,Arijon Ibrahimovic,MF,0.9438318341562636,1.3129557097734612,1.0938318341562638,1.1138318341562639,1.1438318341562639,1.0938318341562638,0.2,1.0,1.0,False,0,12222222,744728,20
+Augsburg,Faik Sakar,FW,1.0,1.0050000000000001,0.5549999999999999,1.0150000000000001,0.955,0.9349999999999999,0.2,1.0,1.0,False,0,244444,1132292,18
+Augsburg,Rodrigo Ribeiro,FW,1.250797309556688,1.1164654709140838,0.6664654709140835,1.1264654709140838,1.0664654709140837,1.0464654709140837,0.2,1.0,1.0,False,0,6111111,726701,21
+Augsburg,Uchenna Ogundu,FW,1.2309748068959492,1.107655469731533,0.657655469731533,1.117655469731533,1.057655469731533,1.037655469731533,0.2,1.0,1.0,False,0,4888888,1309324,20
+Augsburg,Michael Gregoritsch,FW,1.1538448389311644,1.073931039524962,0.623931039524962,1.083931039524962,1.023931039524962,1.0039310395249619,0.2,1.0,1.0,False,0,1833333,120205,32
+Mainz,Robin Zentner,GK,0.34409910767190344,0.9440991076719034,1.2440991076719035,0.9640991076719034,1.0440991076719035,1.0940991076719035,1.177173438425831,1.0,1.0,False,0,3055555,160963,32
+Mainz,Alexander Schwolow,GK,0.3,0.8683966081358404,1.1683966081358403,0.8883966081358404,0.9683966081358404,1.0183966081358404,1.0426940642377207,1.0,1.0,False,0,550000,93763,34
+Mainz,Maximilian Kinzig,GK,0.3,0.865,1.1649999999999998,0.885,0.965,1.015,1.04,1.0,1.0,False,0,183333,817521,23
+Mainz,Stefan Posch,DF,0.5286637660093222,1.0786637660093221,1.3376615905163138,1.0786637660093221,1.0986637660093221,1.0986637660093221,0.2,1.0,1.0,False,0,7333333,223974,29
+Mainz,Fabio Gruber,DF,0.5264654709140836,1.0764654709140835,1.335064574099646,1.0764654709140835,1.0964654709140835,1.0964654709140835,0.2,1.0,1.0,False,0,6111111,594731,24
+Mainz,Danny da Costa,DF,0.4571210383424114,1.0071210383424114,1.2104618170992199,1.0071210383424114,1.0271210383424114,1.0271210383424114,0.2,1.0,1.0,False,0,1466666,85906,33
+Mainz,Stefan Bell,DF,0.4297546751002313,0.9797546751002313,1.1625706814254047,0.9797546751002313,0.9997546751002313,0.9997546751002313,0.2,1.0,1.0,False,0,733333,82350,35
+Mainz,Phillipp Mwene,DF,0.47393103952496196,1.023931039524962,1.2418793191686834,1.023931039524962,1.043931039524962,1.043931039524962,0.2,1.0,1.0,False,0,1833333,127573,32
+Mainz,Rael Nakuzola,DF,0.42555638000499263,0.9755563800049927,1.155973665008737,0.9755563800049927,0.9955563800049926,0.9955563800049926,0.2,1.0,1.0,False,0,611111,1112952,19
+Mainz,Anthony Caci,DF,0.5347498377939234,1.0847498377939233,1.348312216139366,1.0847498377939233,1.1047498377939233,1.1047498377939233,0.2,1.0,1.0,False,0,8555555,453016,29
+Mainz,Kaishu Sano,MF,1.0085645606406237,1.4287379811210916,1.1585645606406239,1.1785645606406239,1.208564560640624,1.1585645606406239,0.2,1.0,1.0,False,0,48888888,643574,25
+Mainz,Eric Martel,MF,0.9450218329737131,1.3175382077039979,1.095021832973713,1.115021832973713,1.145021832973713,1.095021832973713,0.2,1.0,1.0,False,0,9777777,597000,24
+Mainz,Lennard Maloney,MF,0.8990991076719034,1.2371734384258308,1.0490991076719034,1.0690991076719034,1.0990991076719034,1.0490991076719034,0.2,1.0,1.0,False,0,3055555,392710,27
+Mainz,Sota Kawasaki,MF,0.8902891064893529,1.2217559363563675,1.0402891064893527,1.0602891064893527,1.0902891064893527,1.0402891064893527,0.2,1.0,1.0,False,0,2444444,733371,25
+Mainz,Paul Nebel,MF,0.9770384255292915,1.37356724467626,1.1270384255292913,1.1470384255292914,1.1770384255292914,1.1270384255292913,0.2,1.0,1.0,False,0,22000000,503160,24
+Mainz,Nadiem Amiri,MF,0.969781736099743,1.3596180381745504,1.119781736099743,1.139781736099743,1.1697817360997431,1.119781736099743,0.2,1.0,1.0,False,0,20777777,232454,30
+Mainz,Jae-sung Lee,MF,0.8772891064893529,1.1957559363563675,1.0272891064893528,1.0472891064893528,1.0772891064893528,1.0272891064893528,0.2,1.0,1.0,False,0,2444444,314398,34
+Mainz,Otto Ruoppi,MF,0.8802891064893529,1.2017559363563675,1.030289106489353,1.050289106489353,1.080289106489353,1.030289106489353,0.2,1.0,1.0,False,0,2444444,901877,20
+Mainz,Sheraldo Becker,FW,1.179400489601044,1.0852891064893528,0.6352891064893529,1.0952891064893528,1.0352891064893528,1.0152891064893528,0.2,1.0,1.0,False,0,2444444,188888,31
+Mainz,Benedict Hollerbach,FW,1.3125491241908545,1.145021832973713,0.6950218329737131,1.155021832973713,1.095021832973713,1.075021832973713,0.2,1.0,1.0,False,0,9777777,453870,25
+Mainz,Phillip Tietz,FW,1.260797309556688,1.1214654709140837,0.6714654709140835,1.1314654709140837,1.0714654709140836,1.0514654709140836,0.2,1.0,1.0,False,0,6111111,288340,29
+Mainz,Ransford Königsdörffer,FW,1.270797309556688,1.1264654709140836,0.6764654709140835,1.1364654709140836,1.0764654709140835,1.0564654709140835,0.2,1.0,1.0,False,0,6111111,470038,25
+Mainz,Alynho Haidara,FW,1.0462518550112334,1.0255563800049927,0.5755563800049927,1.0355563800049927,0.9755563800049927,0.9555563800049927,0.2,1.0,1.0,False,0,611111,1392952,18
+1.FC Köln,Ron-Robert Zieler,GK,0.3,0.8725563800049927,1.1725563800049925,0.8925563800049927,0.9725563800049927,1.0225563800049926,1.0499736650087372,1.0,1.0,False,0,611111,21327,37
+1.FC Köln,Martin James,GK,0.3,0.8667463788224421,1.1667463788224421,0.8867463788224421,0.9667463788224421,1.0167463788224422,1.0405561629392737,1.0,1.0,False,0,488888,1077676,18
+1.FC Köln,Matthias Köbbing,GK,0.3,0.86,1.16,0.88,0.96,1.01,1.03,1.0,1.0,False,0,122222,227089,29
+1.FC Köln,Jahmai Simpson-Pusey,DF,0.5396720622871114,1.0896720622871114,1.355676109002445,1.0896720622871114,1.1096720622871115,1.1096720622871115,0.2,1.0,1.0,False,0,11000000,942497,21
+1.FC Köln,Luka Lochoshvili,DF,0.5223056990449313,1.0723056990449311,1.3277849733286298,1.0723056990449311,1.0923056990449311,1.0923056990449311,0.2,1.0,1.0,False,0,5500000,345189,28
+1.FC Köln,Gideon Mensah,DF,0.517655469731533,1.0676554697315328,1.3196470720301827,1.0676554697315328,1.0876554697315328,1.0876554697315328,0.2,1.0,1.0,False,0,4888888,397171,28
+1.FC Köln,Borna Sosa,DF,0.5062974027671421,1.056297402767142,1.2997704548424986,1.056297402767142,1.076297402767142,1.076297402767142,0.2,1.0,1.0,False,0,3666666,293194,28
+1.FC Köln,Sebastian Sebulonsen,DF,0.5302284422921041,1.0802284422921038,1.341649774011182,1.0802284422921038,1.1002284422921038,1.1002284422921038,0.2,1.0,1.0,False,0,6722222,592387,26
+1.FC Köln,Tom Krauß,MF,0.9223056990449313,1.2777849733286297,1.0723056990449311,1.0923056990449311,1.1223056990449312,1.0723056990449311,0.2,1.0,1.0,False,0,5500000,405687,25
+1.FC Köln,Paul Okon-Engstler,MF,0.8802891064893529,1.2017559363563675,1.030289106489353,1.050289106489353,1.080289106489353,1.030289106489353,0.2,1.0,1.0,False,0,2444444,1064377,21
+1.FC Köln,Isak Jóhannesson,MF,0.9450218329737131,1.3175382077039979,1.095021832973713,1.115021832973713,1.145021832973713,1.095021832973713,0.2,1.0,1.0,False,0,9777777,579565,23
+1.FC Köln,Gil Neves,MF,0.816746378822442,1.0905561629392735,0.9667463788224421,0.9867463788224421,1.0167463788224422,0.9667463788224421,0.2,1.0,1.0,False,0,488888,1073474,18
+1.FC Köln,Said El Mala,FW,1.4553427641021426,1.2073745618231746,0.7573745618231744,1.2173745618231746,1.1573745618231746,1.1373745618231745,0.2,1.0,1.0,False,0,61111111,1168219,20
+1.FC Köln,Reigan Heskey,FW,1.169400489601044,1.080289106489353,0.6302891064893529,1.090289106489353,1.030289106489353,1.0102891064893529,0.2,1.0,1.0,False,0,2444444,1056437,18
+1.FC Köln,Marius Bülter,FW,1.1540410028954515,1.0731293346202007,0.6231293346202006,1.0831293346202007,1.0231293346202006,1.0031293346202006,0.2,1.0,1.0,False,0,2200000,116088,33
+1.FC Köln,Mikey Moore,FW,1.364586457440906,1.1670384255292916,0.7170384255292915,1.1770384255292916,1.1170384255292916,1.0970384255292915,0.2,1.0,1.0,False,0,22000000,1011147,19
+1.FC Köln,Jan Thielmann,FW,1.2254191562260697,1.106297402767142,0.6562974027671421,1.116297402767142,1.056297402767142,1.0362974027671419,0.2,1.0,1.0,False,0,3666666,472249,24
+1.FC Köln,Linton Maina,FW,1.2254191562260697,1.106297402767142,0.6562974027671421,1.116297402767142,1.056297402767142,1.0362974027671419,0.2,1.0,1.0,False,0,3666666,335103,27
+1.FC Köln,Ragnar Ache,FW,1.3230121401460007,1.1496720622871113,0.6996720622871114,1.1596720622871113,1.0996720622871112,1.0796720622871112,0.2,1.0,1.0,False,0,11000000,416380,28
+1.FC Köln,Luca Waldschmidt,FW,1.179400489601044,1.0852891064893528,0.6352891064893529,1.0952891064893528,1.0352891064893528,1.0152891064893528,0.2,1.0,1.0,False,0,2444444,196095,30
+1.FC Köln,Malek El Mala,FW,1.0,1.0050000000000001,0.5549999999999999,1.0150000000000001,0.955,0.9349999999999999,0.2,1.0,1.0,False,0,305555,1168222,21
+Hamburg,Sander Tangvik,GK,0.34909910767190344,0.9490991076719034,1.2490991076719034,0.9690991076719034,1.0490991076719034,1.0990991076719034,1.187173438425831,1.0,1.0,False,0,3055555,549378,24
+Hamburg,Daniel Heuer Fernandes,GK,0.3071210383424114,0.9071210383424114,1.2071210383424114,0.9271210383424114,1.0071210383424114,1.0571210383424114,1.11046181709922,1.0,1.0,False,0,1466666,84993,34
+Hamburg,Fernando Dickes,GK,0.3,0.8553883118580512,1.1553883118580512,0.8753883118580512,0.9553883118580512,1.0053883118580513,1.0206795457515896,1.0,1.0,False,0,366666,1048715,19
+Hamburg,Elias Lahti,GK,0.3,0.895,1.195,0.915,0.995,1.0450000000000002,1.09,1.0,1.0,False,0,,1303450,17
+Hamburg,Nicolás Capaldo,DF,0.5450218329737131,1.095021832973713,1.367538207703998,1.095021832973713,1.115021832973713,1.115021832973713,0.2,1.0,1.0,False,0,9777777,649672,28
+Hamburg,Sebastiaan Bornauw,DF,0.5336637660093222,1.083663766009322,1.3476615905163138,1.083663766009322,1.103663766009322,1.103663766009322,0.2,1.0,1.0,False,0,7333333,338629,27
+Hamburg,Warmed Omari,DF,0.517655469731533,1.0676554697315328,1.3196470720301827,1.0676554697315328,1.0876554697315328,1.0876554697315328,0.2,1.0,1.0,False,0,4888888,711996,26
+Hamburg,Jordan Torunarigha,DF,0.512655469731533,1.062655469731533,1.3096470720301827,1.062655469731533,1.082655469731533,1.082655469731533,0.2,1.0,1.0,False,0,4888888,227110,29
+Hamburg,Shafiq Nandja,DF,0.46893103952496196,1.018931039524962,1.2318793191686834,1.018931039524962,1.038931039524962,1.038931039524962,0.2,1.0,1.0,False,0,1833333,1125079,19
+Hamburg,Mario Vušković,DF,0.43555638000499264,0.9855563800049927,1.1759736650087371,0.9855563800049927,1.0055563800049925,1.0055563800049925,0.2,1.0,1.0,False,0,611111,432757,25
+Hamburg,Jason Bissi-Mouelle,DF,0.4053883118580512,0.9553883118580512,1.1206795457515895,0.9553883118580512,0.9753883118580512,0.9753883118580512,0.2,1.0,1.0,False,0,366666,1281391,18
+Hamburg,David Møller Wolfe,DF,0.5610301292515023,1.1110301292515021,1.395552726190129,1.1110301292515021,1.1310301292515021,1.1310301292515021,0.2,1.0,1.0,False,0,14666666,661427,24
+Hamburg,Louis Lemke,DF,0.5164654709140836,1.0664654709140837,1.315064574099646,1.0664654709140837,1.0864654709140837,1.0864654709140837,0.2,1.0,1.0,False,0,6111111,1294853,17
+Hamburg,Zakaria El Ouahdi,DF,0.5610301292515023,1.1110301292515021,1.395552726190129,1.1110301292515021,1.1310301292515021,1.1310301292515021,0.2,1.0,1.0,False,0,14666666,820474,24
+Hamburg,Bakery Jatta,MF,0.8629227432471728,1.1738648006825523,1.0129227432471726,1.0329227432471726,1.0629227432471726,1.0129227432471726,0.2,1.0,1.0,False,0,1222222,415194,28
+Hamburg,Fábio Vieira,MF,0.9698401304340528,1.3609702282595924,1.1198401304340528,1.1398401304340529,1.1698401304340529,1.1198401304340528,0.2,1.0,1.0,False,0,18333333,537598,26
+Hamburg,Martin Adeline,MF,0.9450218329737131,1.3175382077039979,1.095021832973713,1.115021832973713,1.145021832973713,1.095021832973713,0.2,1.0,1.0,False,0,9777777,814976,23
+Hamburg,Albert Grønbæk,MF,0.9397498377939234,1.3083122161393659,1.0897498377939232,1.1097498377939232,1.1397498377939232,1.0897498377939232,0.2,1.0,1.0,False,0,8555555,503866,25
+Hamburg,Immanuel Pherai,MF,0.8701210383424114,1.1864618170992198,1.0201210383424113,1.0401210383424113,1.0701210383424113,1.0201210383424113,0.2,1.0,1.0,False,0,1466666,412935,25
+Hamburg,Alexander Røssing-Lelesiit,FW,1.250797309556688,1.1164654709140838,0.6664654709140835,1.1264654709140838,1.0664654709140837,1.0464654709140837,0.2,1.0,1.0,False,0,6111111,1213681,19
+Hamburg,Terem Moffi,FW,1.270797309556688,1.1264654709140836,0.6764654709140835,1.1364654709140836,1.0764654709140835,1.0564654709140835,0.2,1.0,1.0,False,0,6111111,538874,27
+Hamburg,Otto Stange,FW,1.250797309556688,1.1164654709140838,0.6664654709140835,1.1264654709140838,1.0664654709140837,1.0464654709140837,0.2,1.0,1.0,False,0,6111111,1058520,19
+Hamburg,Patson Daka,FW,1.2254191562260697,1.106297402767142,0.6562974027671421,1.116297402767142,1.056297402767142,1.0362974027671419,0.2,1.0,1.0,False,0,3666666,365172,28
+Borussia Mönchengladbach,Moritz Nicolas,GK,0.39002183297371307,0.9900218329737132,1.290021832973713,1.0100218329737132,1.090021832973713,1.140021832973713,1.257538207703998,1.0,1.0,False,0,9777777,284270,29
+Borussia Mönchengladbach,Jan Olschowsky,GK,0.3,0.8813966081358404,1.1813966081358402,0.9013966081358404,0.9813966081358404,1.0313966081358403,1.0686940642377207,1.0,1.0,False,0,550000,455922,25
+Borussia Mönchengladbach,Daniel Batz,GK,0.3,0.8584743836426524,1.1584743836426523,0.8784743836426524,0.9584743836426524,1.0084743836426524,1.0253301713746417,1.0,1.0,False,0,427777,90317,35
+Borussia Mönchengladbach,Tobias Sippel,GK,0.3,0.8523883118580512,1.1523883118580511,0.8723883118580512,0.9523883118580512,1.0023883118580512,1.0146795457515896,1.0,1.0,False,0,366666,31653,38
+Borussia Mönchengladbach,Kevin Diks,DF,0.5214654709140836,1.0714654709140836,1.325064574099646,1.0714654709140836,1.0914654709140836,1.0914654709140836,0.2,1.0,1.0,False,0,6111111,335209,30
+Borussia Mönchengladbach,Ko Itakura,DF,0.512655469731533,1.062655469731533,1.3096470720301827,1.062655469731533,1.082655469731533,1.082655469731533,0.2,1.0,1.0,False,0,4888888,355816,29
+Borussia Mönchengladbach,Fabio Chiarodia,DF,0.49629740276714207,1.0462974027671421,1.2797704548424986,1.0462974027671421,1.0662974027671421,1.0662974027671421,0.2,1.0,1.0,False,0,3666666,724104,21
+Borussia Mönchengladbach,David Herold,DF,0.517655469731533,1.0676554697315328,1.3196470720301827,1.0676554697315328,1.0876554697315328,1.0876554697315328,0.2,1.0,1.0,False,0,4888888,604358,23
+Borussia Mönchengladbach,Yukhym Konoplya,DF,0.5264654709140836,1.0764654709140835,1.335064574099646,1.0764654709140835,1.0964654709140835,1.0964654709140835,0.2,1.0,1.0,False,0,6111111,467250,27
+Borussia Mönchengladbach,Joe Scally,DF,0.5264654709140836,1.0764654709140835,1.335064574099646,1.0764654709140835,1.0964654709140835,1.0964654709140835,0.2,1.0,1.0,False,0,6111111,504153,23
+Borussia Mönchengladbach,Zento Uno,MF,0.8629227432471728,1.1738648006825523,1.0129227432471726,1.0329227432471726,1.0629227432471726,1.0129227432471726,0.2,1.0,1.0,False,0,1222222,957526,23
+Borussia Mönchengladbach,Jens Castrop,MF,0.9538318341562636,1.3329557097734612,1.1038318341562636,1.1238318341562636,1.1538318341562637,1.1038318341562636,0.2,1.0,1.0,False,0,12222222,613192,23
+Borussia Mönchengladbach,Mathieu Nguefack,MF,0.8962974027671421,1.2297704548424986,1.0462974027671421,1.0662974027671421,1.0962974027671422,1.0462974027671421,0.2,1.0,1.0,False,0,3666666,1070980,18
+Borussia Mönchengladbach,Florian Neuhaus,MF,0.8940991076719034,1.2271734384258308,1.0440991076719035,1.0640991076719035,1.0940991076719035,1.0440991076719035,0.2,1.0,1.0,False,0,3055555,278332,29
+Borussia Mönchengladbach,Wael Mohya,MF,0.964781736099743,1.3496180381745504,1.1147817360997432,1.1347817360997432,1.1647817360997432,1.1147817360997432,0.2,1.0,1.0,False,0,20777777,1070979,17
+Borussia Mönchengladbach,Kevin Stöger,MF,0.8731293346202006,1.188476335585351,1.0231293346202006,1.0431293346202006,1.0731293346202007,1.0231293346202006,0.2,1.0,1.0,False,0,2200000,106872,33
+Borussia Mönchengladbach,Hugo Bolin,FW,1.3068159761817137,1.1424737671918728,0.6924737671918727,1.1524737671918728,1.0924737671918727,1.0724737671918727,0.2,1.0,1.0,False,0,9166666,667251,23
+Borussia Mönchengladbach,Nicolas Kühn,FW,1.3323716268515933,1.1538318341562637,0.7038318341562636,1.1638318341562637,1.1038318341562636,1.0838318341562636,0.2,1.0,1.0,False,0,12222222,336012,26
+Borussia Mönchengladbach,Franck Honorat,FW,1.2906871350363276,1.1347498377939234,0.6847498377939234,1.1447498377939234,1.0847498377939233,1.0647498377939233,0.2,1.0,1.0,False,0,8555555,229006,30
+Borussia Mönchengladbach,Isac Lidberg,FW,1.270797309556688,1.1264654709140836,0.6764654709140835,1.1364654709140836,1.0764654709140835,1.0564654709140835,0.2,1.0,1.0,False,0,6111111,322073,28
+Borussia Mönchengladbach,Shuto Machino,FW,1.2254191562260697,1.106297402767142,0.6562974027671421,1.116297402767142,1.056297402767142,1.0362974027671419,0.2,1.0,1.0,False,0,3666666,550580,27
+Borussia Mönchengladbach,Iaia Manco Danfa,FW,1.0,1.0050000000000001,0.5549999999999999,1.0150000000000001,0.955,0.9349999999999999,0.2,1.0,1.0,False,0,305555,1211929,19
+Werder Bremen,Karl Hein,GK,0.36765546973153296,0.967655469731533,1.2676554697315328,0.9876554697315331,1.0676554697315328,1.1176554697315328,1.2196470720301829,1.0,1.0,False,0,4888888,493513,24
+Werder Bremen,Alexander Schlager,GK,0.32393103952496194,0.923931039524962,1.2239310395249619,0.943931039524962,1.023931039524962,1.073931039524962,1.1418793191686836,1.0,1.0,False,0,1833333,186374,30
+Werder Bremen,Markus Kolke,GK,0.3,0.8523883118580512,1.1523883118580511,0.8723883118580512,0.9523883118580512,1.0023883118580512,1.0146795457515896,1.0,1.0,False,0,366666,99451,36
+Werder Bremen,Stefan Smarkalev,GK,0.3,0.855,1.155,0.875,0.955,1.0050000000000001,1.02,1.0,1.0,False,0,183333,1025989,19
+Werder Bremen,Oskar Wójcik,DF,0.5264654709140836,1.0764654709140835,1.335064574099646,1.0764654709140835,1.0964654709140835,1.0964654709140835,0.2,1.0,1.0,False,0,6111111,821350,23
+Werder Bremen,Amos Pieper,DF,0.517655469731533,1.0676554697315328,1.3196470720301827,1.0676554697315328,1.0876554697315328,1.0876554697315328,0.2,1.0,1.0,False,0,4888888,334221,28
+Werder Bremen,Mick Schmetgens,DF,0.49629740276714207,1.0462974027671421,1.2797704548424986,1.0462974027671421,1.0662974027671421,1.0662974027671421,0.2,1.0,1.0,False,0,3666666,1045986,19
+Werder Bremen,Olivier Deman,DF,0.5264654709140836,1.0764654709140835,1.335064574099646,1.0764654709140835,1.0964654709140835,1.0964654709140835,0.2,1.0,1.0,False,0,6111111,621802,26
+Werder Bremen,Senne Lynen,MF,0.9450218329737131,1.3175382077039979,1.095021832973713,1.115021832973713,1.145021832973713,1.095021832973713,0.2,1.0,1.0,False,0,9777777,338668,27
+Werder Bremen,Youri Regeer,MF,0.9264654709140835,1.285064574099646,1.0764654709140835,1.0964654709140835,1.1264654709140836,1.0764654709140835,0.2,1.0,1.0,False,0,6111111,559324,23
+Werder Bremen,Dariusz Stalmach,MF,0.8890991076719034,1.2171734384258308,1.0390991076719036,1.0590991076719036,1.0890991076719037,1.0390991076719036,0.2,1.0,1.0,False,0,3055555,826795,21
+Werder Bremen,Skelly Alvero,MF,0.8629227432471728,1.1738648006825523,1.0129227432471726,1.0329227432471726,1.0629227432471726,1.0129227432471726,0.2,1.0,1.0,False,0,1222222,855134,24
+Werder Bremen,Ludovit Reis,MF,0.9062974027671421,1.2497704548424986,1.056297402767142,1.076297402767142,1.106297402767142,1.056297402767142,0.2,1.0,1.0,False,0,3666666,490884,26
+Werder Bremen,Chuki,MF,0.9538318341562636,1.3329557097734612,1.1038318341562636,1.1238318341562636,1.1538318341562637,1.1038318341562636,0.2,1.0,1.0,False,0,12222222,926763,22
+Werder Bremen,Darwin Soylu,MF,0.8255563800049927,1.105973665008737,0.9755563800049927,0.9955563800049926,1.0255563800049927,0.9755563800049927,0.2,1.0,1.0,False,0,611111,1071244,19
+Werder Bremen,Marco Grüll,FW,1.270797309556688,1.1264654709140836,0.6764654709140835,1.1364654709140836,1.0764654709140835,1.0564654709140835,0.2,1.0,1.0,False,0,6111111,391766,28
+Werder Bremen,Eren Dinkçi,FW,1.286993473520975,1.133663766009322,0.6836637660093222,1.143663766009322,1.083663766009322,1.063663766009322,0.2,1.0,1.0,False,0,7333333,645774,24
+Werder Bremen,Paul Erevbenagie,FW,1.1438448389311644,1.068931039524962,0.618931039524962,1.078931039524962,1.018931039524962,0.9989310395249619,0.2,1.0,1.0,False,0,1833333,1080555,19
+Werder Bremen,Niclas Füllkrug,FW,1.2131128177414223,1.0993834745517432,0.6493834745517433,1.1093834745517432,1.0493834745517432,1.0293834745517432,0.2,1.0,1.0,False,0,4277777,75489,33
+Werder Bremen,Kenny Quetant,FW,1.2054191562260697,1.0962974027671422,0.6462974027671421,1.1062974027671422,1.0462974027671421,1.026297402767142,0.2,1.0,1.0,False,0,3666666,1178695,20
+Werder Bremen,Cedric Itten,FW,1.1700410028954515,1.0811293346202007,0.6311293346202006,1.0911293346202007,1.0311293346202006,1.0111293346202006,0.2,1.0,1.0,False,0,2200000,243856,29
+Union Berlin,Frederik Rönnow,GK,0.32728910648935283,0.9272891064893529,1.2272891064893527,0.9472891064893529,1.0272891064893528,1.0772891064893528,1.1457559363563676,1.0,1.0,False,0,2444444,107775,34
+Union Berlin,Matheo Raab,GK,0.3041127420646222,0.9041127420646222,1.204112742064622,0.9241127420646222,1.004112742064622,1.0541127420646221,1.1084472986130889,1.0,1.0,False,0,977777,386685,27
+Union Berlin,Carl Klaus,GK,0.3,0.8664743836426524,1.1664743836426523,0.8864743836426524,0.9664743836426524,1.0164743836426524,1.0413301713746417,1.0,1.0,False,0,427777,161057,32
+Union Berlin,Leopold Querfeld,DF,0.5747817360997431,1.124781736099743,1.4196180381745505,1.124781736099743,1.144781736099743,1.144781736099743,0.2,1.0,1.0,False,0,20777777,597432,22
+Union Berlin,Zeno Van Den Bosch,DF,0.5336637660093222,1.083663766009322,1.3476615905163138,1.083663766009322,1.103663766009322,1.103663766009322,0.2,1.0,1.0,False,0,7333333,738774,23
+Union Berlin,Marvin Friedrich,DF,0.48112933462020063,1.0311293346202006,1.254476335585351,1.0311293346202006,1.0511293346202006,1.0511293346202006,0.2,1.0,1.0,False,0,2200000,196231,30
+Union Berlin,Tom Rothe,DF,0.5538318341562637,1.1038318341562636,1.3829557097734613,1.1038318341562636,1.1238318341562636,1.1238318341562636,0.2,1.0,1.0,False,0,12222222,798043,22
+Union Berlin,Derrick Köhn,DF,0.517655469731533,1.0676554697315328,1.3196470720301827,1.0676554697315328,1.0876554697315328,1.0876554697315328,0.2,1.0,1.0,False,0,4888888,391780,27
+Union Berlin,Aljoscha Kemlein,MF,0.9610301292515023,1.3455527261901288,1.1110301292515021,1.1310301292515021,1.1610301292515022,1.1110301292515021,0.2,1.0,1.0,False,0,14666666,692737,22
+Union Berlin,András Schäfer,MF,0.9223056990449313,1.2777849733286297,1.0723056990449311,1.0923056990449311,1.1223056990449312,1.0723056990449311,0.2,1.0,1.0,False,0,5500000,454863,27
+Union Berlin,Michel Aebischer,MF,0.912655469731533,1.2596470720301827,1.062655469731533,1.082655469731533,1.112655469731533,1.062655469731533,0.2,1.0,1.0,False,0,4888888,237658,29
+Union Berlin,Janik Haberer,MF,0.8852891064893529,1.2117559363563675,1.0352891064893528,1.0552891064893528,1.0852891064893528,1.0352891064893528,0.2,1.0,1.0,False,0,2444444,177779,32
+Union Berlin,Kastriot Imeri,MF,0.8902891064893529,1.2217559363563675,1.0402891064893527,1.0602891064893527,1.0902891064893527,1.0402891064893527,0.2,1.0,1.0,False,0,2444444,469957,26
+Union Berlin,Woo-yeong Jeong,MF,0.9123834745517433,1.2604210804655507,1.062383474551743,1.082383474551743,1.1123834745517431,1.062383474551743,0.2,1.0,1.0,False,0,4277777,297583,27
+Union Berlin,Livan Burcu,FW,1.2509748068959492,1.1176554697315328,0.667655469731533,1.1276554697315329,1.0676554697315328,1.0476554697315328,0.2,1.0,1.0,False,0,4888888,519872,22
+Union Berlin,Linus Güther,FW,1.1078261723061387,1.0529227432471728,0.6029227432471728,1.0629227432471728,1.0029227432471728,0.9829227432471728,0.2,1.0,1.0,False,0,1222222,1378338,16
+Union Berlin,Julien Friedrich,FW,1.0,1.0050000000000001,0.5549999999999999,1.0150000000000001,0.955,0.9349999999999999,0.2,1.0,1.0,False,0,153333,1033581,20
+Union Berlin,Emmanuel Latte Lath,FW,1.3323716268515933,1.1538318341562637,0.7038318341562636,1.1638318341562637,1.1038318341562636,1.0838318341562636,0.2,1.0,1.0,False,0,12222222,392964,27
+Union Berlin,Andrej Ilic,FW,1.3230121401460007,1.1496720622871113,0.6996720622871114,1.1596720622871113,1.0996720622871112,1.0796720622871112,0.2,1.0,1.0,False,0,11000000,583699,26
+Union Berlin,Oliver Burke,FW,1.2154191562260697,1.101297402767142,0.6512974027671421,1.111297402767142,1.051297402767142,1.031297402767142,0.2,1.0,1.0,False,0,3666666,341317,29
+Union Berlin,Marin Ljubičić,FW,1.189400489601044,1.0902891064893527,0.6402891064893529,1.1002891064893527,1.0402891064893527,1.0202891064893527,0.2,1.0,1.0,False,0,2444444,838236,24
+Union Berlin,Tim Skarke,FW,1.1538448389311644,1.073931039524962,0.623931039524962,1.083931039524962,1.023931039524962,1.0039310395249619,0.2,1.0,1.0,False,0,1833333,287920,30
+Union Berlin,Mekhi Gray,FW,1.0462518550112334,1.0255563800049927,0.5755563800049927,1.0355563800049927,0.9755563800049927,0.9555563800049927,0.2,1.0,1.0,False,0,611111,1162925,19
+Schalke 04,Loris Karius,GK,0.3071210383424114,0.9071210383424114,1.2071210383424114,0.9271210383424114,1.0071210383424114,1.0571210383424114,1.11046181709922,1.0,1.0,False,0,1466666,85864,33
+Schalke 04,Kevin Müller,GK,0.3,0.8523883118580512,1.1523883118580511,0.8723883118580512,0.9523883118580512,1.0023883118580512,1.0146795457515896,1.0,1.0,False,0,366666,43824,35
+Schalke 04,Johannes Siebeking,GK,0.3,0.855,1.155,0.875,0.955,1.0050000000000001,1.02,1.0,1.0,False,0,153333,1047294,20
+Schalke 04,Mertcan Ayhan,DF,0.5350218329737131,1.0850218329737131,1.347538207703998,1.0850218329737131,1.1050218329737131,1.1050218329737131,0.2,1.0,1.0,False,0,9777777,969376,20
+Schalke 04,Hasan Kuruçay,DF,0.49409910767190346,1.0440991076719035,1.2771734384258309,1.0440991076719035,1.0640991076719035,1.0640991076719035,0.2,1.0,1.0,False,0,3055555,292812,29
+Schalke 04,Nikola Katic,DF,0.48528910648935286,1.0352891064893528,1.2617559363563675,1.0352891064893528,1.0552891064893528,1.0552891064893528,0.2,1.0,1.0,False,0,2444444,422051,30
+Schalke 04,Timo Becker,DF,0.47393103952496196,1.023931039524962,1.2418793191686834,1.023931039524962,1.043931039524962,1.043931039524962,0.2,1.0,1.0,False,0,1833333,282349,29
+Schalke 04,Robin Gosens,DF,0.512655469731533,1.062655469731533,1.3096470720301827,1.062655469731533,1.082655469731533,1.082655469731533,0.2,1.0,1.0,False,0,4888888,273132,32
+Schalke 04,Vitalie Becker,DF,0.49629740276714207,1.0462974027671421,1.2797704548424986,1.0462974027671421,1.0662974027671421,1.0662974027671421,0.2,1.0,1.0,False,0,3666666,919703,21
+Schalke 04,Adrian Gantenbein,DF,0.4587629713780205,1.0087629713780204,1.2165851999115358,1.0087629713780204,1.0287629713780204,1.0287629713780204,0.2,1.0,1.0,False,0,1100000,410870,25
+Schalke 04,Dejan Ljubicic,MF,0.9012974027671421,1.2397704548424986,1.051297402767142,1.071297402767142,1.101297402767142,1.051297402767142,0.2,1.0,1.0,False,0,3666666,287188,29
+Schalke 04,Soufiane El-Faouzi,MF,0.9610301292515023,1.3455527261901288,1.1110301292515021,1.1310301292515021,1.1610301292515022,1.1110301292515021,0.2,1.0,1.0,False,0,14666666,697740,24
+Schalke 04,Janik Bachmann,MF,0.8305563800049927,1.115973665008737,0.9805563800049927,1.0005563800049926,1.0305563800049926,0.9805563800049927,0.2,1.0,1.0,False,0,611111,327862,30
+Schalke 04,Adil Aouchiche,MF,0.9397498377939234,1.3083122161393659,1.0897498377939232,1.1097498377939232,1.1397498377939232,1.0897498377939232,0.2,1.0,1.0,False,0,8555555,569385,24
+Schalke 04,Finn Porath,MF,0.8491127420646222,1.1484472986130887,0.9991127420646222,1.0191127420646222,1.0491127420646222,0.9991127420646222,0.2,1.0,1.0,False,0,977777,241307,29
+Schalke 04,Moussa Sylla,FW,1.270797309556688,1.1264654709140836,0.6764654709140835,1.1364654709140836,1.0764654709140835,1.0564654709140835,0.2,1.0,1.0,False,0,6111111,460655,27
+Schalke 04,Hee-chan Hwang,FW,1.2154191562260697,1.101297402767142,0.6512974027671421,1.111297402767142,1.051297402767142,1.031297402767142,0.2,1.0,1.0,False,0,3666666,292246,30
+Schalke 04,Junior Adamu,FW,1.189400489601044,1.0902891064893527,0.6402891064893529,1.1002891064893527,1.0402891064893527,1.0202891064893527,0.2,1.0,1.0,False,0,2444444,452477,25
+Schalke 04,Edin Džeko,FW,1.1018261723061387,1.0499227432471727,0.5999227432471728,1.0599227432471727,0.9999227432471727,0.9799227432471728,0.2,1.0,1.0,False,0,1222222,28396,40
+Schalke 04,Bryan Lasme,FW,1.0824480189755206,1.0427546751002312,0.5927546751002313,1.0527546751002312,0.9927546751002313,0.9727546751002313,0.2,1.0,1.0,False,0,733333,477109,28
+Elversberg,Nicolas Kristof,GK,0.34909910767190344,0.9490991076719034,1.2490991076719034,0.9690991076719034,1.0490991076719034,1.0990991076719034,1.187173438425831,1.0,1.0,False,0,3055555,349465,26
+Elversberg,Tim Boss,GK,0.3,0.852,1.152,0.872,0.952,1.002,1.014,1.0,1.0,False,0,244444,85534,33
+Elversberg,Frank Lehmann,GK,0.3,0.852,1.152,0.872,0.952,1.002,1.014,1.0,1.0,False,0,122222,44536,37
+Elversberg,Elias Etringer,GK,0.3,0.895,1.195,0.915,0.995,1.0450000000000002,1.09,1.0,1.0,False,0,,1159486,19
+Elversberg,Luca Sirch,DF,0.4940520778673734,1.0440520778673732,1.2783411362679034,1.0440520778673732,1.0640520778673732,1.0640520778673732,0.2,1.0,1.0,False,0,2688888,521928,27
+Elversberg,Maximilian Rohr,DF,0.45792274324717275,1.0079227432471727,1.2138648006825523,1.0079227432471727,1.0279227432471727,1.0279227432471727,0.2,1.0,1.0,False,0,1222222,440386,31
+Elversberg,Florian Le Joncour,DF,0.43055638000499263,0.9805563800049927,1.1659736650087371,0.9805563800049927,1.0005563800049926,1.0005563800049926,0.2,1.0,1.0,False,0,611111,352332,31
+Elversberg,Luis Seifert,DF,0.41500000000000004,0.965,1.14,0.965,0.985,0.985,0.2,1.0,1.0,False,0,244444,806007,22
+Elversberg,Lasse Günther,DF,0.517655469731533,1.0676554697315328,1.3196470720301827,1.0676554697315328,1.0876554697315328,1.0876554697315328,0.2,1.0,1.0,False,0,4888888,522245,23
+Elversberg,Nicholas Mickelson,DF,0.46292274324717275,1.0129227432471726,1.2238648006825523,1.0129227432471726,1.0329227432471726,1.0329227432471726,0.2,1.0,1.0,False,0,1222222,430034,27
+Elversberg,Felix Keidel,MF,0.9264654709140835,1.285064574099646,1.0764654709140835,1.0964654709140835,1.1264654709140836,1.0764654709140835,0.2,1.0,1.0,False,0,6111111,815322,23
+Elversberg,Lukasz Poreba,MF,0.917655469731533,1.2696470720301827,1.0676554697315328,1.0876554697315328,1.1176554697315328,1.0676554697315328,0.2,1.0,1.0,False,0,4888888,532169,26
+Elversberg,Amara Condé,MF,0.8537629713780205,1.1565851999115357,1.0037629713780205,1.0237629713780205,1.0537629713780206,1.0037629713780205,0.2,1.0,1.0,False,0,1100000,207580,29
+Elversberg,Frederik Schmahl,MF,0.8515646762827819,1.1539881834948682,1.001564676282782,1.0215646762827817,1.0515646762827817,1.001564676282782,0.2,1.0,1.0,False,0,916666,604756,23
+Elversberg,Francis Onyeka,MF,0.9510301292515023,1.3255527261901288,1.1010301292515023,1.1210301292515024,1.1510301292515024,1.1010301292515023,0.2,1.0,1.0,False,0,14666666,929943,19
+Elversberg,Noah Darvich,MF,0.9164654709140835,1.265064574099646,1.0664654709140837,1.0864654709140837,1.1164654709140838,1.0664654709140837,0.2,1.0,1.0,False,0,6111111,897480,20
+Elversberg,Maurice Krattenmacher,FW,1.250797309556688,1.1164654709140838,0.6664654709140835,1.1264654709140838,1.0664654709140837,1.0464654709140837,0.2,1.0,1.0,False,0,6111111,829316,21
+Elversberg,Tom Zimmerschied,FW,1.1638448389311644,1.0789310395249618,0.628931039524962,1.0889310395249618,1.0289310395249618,1.0089310395249618,0.2,1.0,1.0,False,0,1833333,337097,28
+Elversberg,Lukas Petkov,FW,1.2614378228510954,1.1223056990449312,0.6723056990449313,1.1323056990449312,1.0723056990449311,1.052305699044931,0.2,1.0,1.0,False,0,5500000,401639,26
+Elversberg,Raif Adam,FW,1.0462518550112334,1.0255563800049927,0.5755563800049927,1.0355563800049927,0.9755563800049927,0.9555563800049927,0.2,1.0,1.0,False,0,611111,910538,21
+Elversberg,David Mokwa,FW,1.3006871350363276,1.1397498377939232,0.6897498377939234,1.1497498377939233,1.0897498377939232,1.0697498377939232,0.2,1.0,1.0,False,0,8555555,974894,22
+Elversberg,Noel Futkeu,FW,1.286993473520975,1.133663766009322,0.6836637660093222,1.143663766009322,1.083663766009322,1.063663766009322,0.2,1.0,1.0,False,0,7333333,675535,24
+Elversberg,Luca Pfeiffer,FW,1.0562518550112334,1.0305563800049926,0.5805563800049927,1.0405563800049926,0.9805563800049927,0.9605563800049927,0.2,1.0,1.0,False,0,611111,232463,30
+Elversberg,Luca Schnellbacher,FW,1.0562518550112334,1.0305563800049926,0.5805563800049927,1.0405563800049926,0.9805563800049927,0.9605563800049927,0.2,1.0,1.0,False,0,611111,229991,32
+Paderborn,Nahuel Noll,GK,0.34909910767190344,0.9490991076719034,1.2490991076719034,0.9690991076719034,1.0490991076719034,1.0990991076719034,1.187173438425831,1.0,1.0,False,0,3055555,600942,23
+Paderborn,Markus Schubert,GK,0.3,0.8855563800049927,1.1855563800049924,0.9055563800049927,0.9855563800049927,1.0355563800049925,1.0759736650087373,1.0,1.0,False,0,611111,296741,28
+Paderborn,Florian Pruhs,GK,0.3,0.855,1.155,0.875,0.955,1.0050000000000001,1.02,1.0,1.0,False,0,183333,930013,20
+Paderborn,Mattes Hansen,DF,0.49909910767190346,1.0490991076719034,1.2871734384258309,1.0490991076719034,1.0690991076719034,1.0690991076719034,0.2,1.0,1.0,False,0,3055555,694132,22
+Paderborn,Tjark Scheller,DF,0.49909910767190346,1.0490991076719034,1.2871734384258309,1.0490991076719034,1.0690991076719034,1.0690991076719034,0.2,1.0,1.0,False,0,3055555,509650,24
+Paderborn,Marcel Hoffmeier,DF,0.4541127420646222,1.004112742064622,1.2084472986130887,1.004112742064622,1.024112742064622,1.024112742064622,0.2,1.0,1.0,False,0,977777,570152,27
+Paderborn,Jonah Sticker,DF,0.45156467628278185,1.001564676282782,1.2039881834948682,1.001564676282782,1.0215646762827817,1.0215646762827817,0.2,1.0,1.0,False,0,916666,698843,22
+Paderborn,Nyamekye Awortwie-Grant,DF,0.4267463788224421,0.9767463788224421,1.1605561629392736,0.9767463788224421,0.9967463788224421,0.9967463788224421,0.2,1.0,1.0,False,0,488888,521331,26
+Paderborn,Tristan Zobel,DF,0.41500000000000004,0.965,1.14,0.965,0.985,0.985,0.2,1.0,1.0,False,0,275555,798091,23
+Paderborn,Santiago Castañeda,MF,0.9336637660093222,1.2976615905163138,1.083663766009322,1.103663766009322,1.133663766009322,1.083663766009322,0.2,1.0,1.0,False,0,7333333,1005509,22
+Paderborn,Tom Baack,MF,0.8427546751002313,1.1385706814254046,0.9927546751002313,1.0127546751002312,1.0427546751002312,0.9927546751002313,0.2,1.0,1.0,False,0,733333,331637,27
+Paderborn,Laurin Ulrich,MF,0.907655469731533,1.2496470720301827,1.057655469731533,1.077655469731533,1.107655469731533,1.057655469731533,0.2,1.0,1.0,False,0,4888888,717465,21
+Paderborn,Sebastian Klaas,MF,0.8587629713780205,1.1665851999115358,1.0087629713780204,1.0287629713780204,1.0587629713780204,1.0087629713780204,0.2,1.0,1.0,False,0,1100000,378424,28
+Paderborn,Luka Duric,MF,0.8541127420646222,1.1584472986130887,1.004112742064622,1.024112742064622,1.0541127420646221,1.004112742064622,0.2,1.0,1.0,False,0,977777,685484,23
+Paderborn,Ruben Müller,MF,0.8529227432471728,1.1538648006825523,1.0029227432471728,1.0229227432471728,1.0529227432471728,1.0029227432471728,0.2,1.0,1.0,False,0,1222222,907085,21
+Paderborn,Clemens Lippmann,MF,0.8529227432471728,1.1538648006825523,1.0029227432471728,1.0229227432471728,1.0529227432471728,1.0029227432471728,0.2,1.0,1.0,False,0,1222222,1148887,20
+Paderborn,Niklas Mohr,MF,0.8355563800049927,1.125973665008737,0.9855563800049927,1.0055563800049925,1.0355563800049925,0.9855563800049927,0.2,1.0,1.0,False,0,611111,949389,22
+Paderborn,Deniz Zeitler,FW,1.2309748068959492,1.107655469731533,0.657655469731533,1.117655469731533,1.057655469731533,1.037655469731533,0.2,1.0,1.0,False,0,4888888,1108022,19
+Paderborn,Oliver Batista Meier,FW,1.1638448389311644,1.0789310395249618,0.628931039524962,1.0889310395249618,1.0289310395249618,1.0089310395249618,0.2,1.0,1.0,False,0,1833333,406614,25
+Paderborn,Albert Millgramm,FW,1.02,1.015,0.565,1.025,0.965,0.945,0.2,1.0,1.0,False,0,183333,814986,22
+Paderborn,Rayan Philippe,FW,1.2509748068959492,1.1176554697315328,0.667655469731533,1.1276554697315329,1.0676554697315328,1.0476554697315328,0.2,1.0,1.0,False,0,4888888,694507,26
+Paderborn,Sven Michel,FW,0.9948737016806153,1.0023883118580512,0.5523883118580512,1.0123883118580512,0.9523883118580512,0.9323883118580512,0.2,1.0,1.0,False,0,366666,186988,36
+Paderborn,Marvin Pieringer,FW,1.2254191562260697,1.106297402767142,0.6562974027671421,1.116297402767142,1.056297402767142,1.0362974027671419,0.2,1.0,1.0,False,0,3666666,471055,27
+Paderborn,Stefano Marino,FW,1.1638448389311644,1.0789310395249618,0.628931039524962,1.0889310395249618,1.0289310395249618,1.0089310395249618,0.2,1.0,1.0,False,0,1833333,829267,22
+Paderborn,Steffen Tigges,FW,1.0961416804908732,1.0488407468848324,0.5988407468848325,1.0588407468848324,0.9988407468848325,0.9788407468848325,0.2,1.0,1.0,False,0,855555,296879,28
+Paderborn,Lasse Eickel,FW,1.0,1.0050000000000001,0.5549999999999999,1.0150000000000001,0.955,0.9349999999999999,0.2,1.0,1.0,False,0,183333,1299403,18

@@ -1,475 +1,369 @@
-team,name,position,finishing,creativity,defense,pace,stamina,discipline,goalkeeping,form,fitness,injured,minutes
-AEK,Thomas Strakosha,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-AEK,Harold Moukoudi,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-AEK,Stavros Pilios,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-AEK,Christos Alexiou,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-AEK,Kaan Kairinen,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-AEK,Dereck Kutesa,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-AEK,Mijat Gačinović,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-AEK,Luka Jović,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-AEK,Oleksandr Zubkov,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-AEK,Aboubakary Koita,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-AEK,Lazaros Rota,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-AEK,Lovro Majer,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-AEK,Martin Georgiev,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-AEK,Kervin Arriaga,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-AEK,Dimitris Kaloskamis,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-AEK,Răzvan Marin,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-AEK,Barnabás Varga,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-AEK,Petros Mandalos,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-AEK,Domagoj Vida,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-AEK,Charalampos Lykogiannis,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-AEK,João Mário,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-AEK,Milán Vitális,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-AEK,Giorgos Sarakasidis,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-AEK,Stavros Psiropoulos,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-AEK,Zois Karargyris,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-AEK,Marios Balamotis,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-AEK,Filipe Relvas,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-AEK,Pavlos Tsaramanidis,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-AEK,Spyros Christakopoulos,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-AEK,Argyris Argyriou,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-AEK,Hakim Sahabo,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-AEK,Antonio Zini,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-AEK,Alberto Brignoli,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Aris,Sokratis Dioudis,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Aris,Jeremy Petris,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Aris,Omar Richards,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Aris,Fabiano,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Aris,Manu García,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Aris,Kostas Galanopoulos,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Aris,Benjamín Garré,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Aris,Christian Kouamé,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Aris,Tinotenda Kadewere,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Aris,Uroš Račić,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Aris,Diallo Sanoussi,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Aris,Rafa Mir,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Aris,Martin Hongla,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Aris,Migouel Alfarela,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Aris,Tom Dele-Bashiru,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Aris,Lovro Majkić,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Aris,Michalis Voriazidis,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Aris,Apostolos Barbopoulos,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Aris,Mamadou Gning,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Aris,Noah Fadiga,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Aris,Sarafianos Papasarafianos,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Aris,Christos Kamtsis,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Aris,Ricardo Velho,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Aris,Sebastián Palacios,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Aris,Konstantinos Charoupas,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Aris,Boško Šutalo,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Aris,Matar Thiam,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Aris,Othmane Boussaid,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Aris,Giannis Gianniotas,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Aris,Bruma,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Aris,Loren Morón,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Aris,Fredrik Jensen,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Aris,Tafsir Diop,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Aris,Anastasios Donis,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Aris,Marko Kerkez,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Asteras Tripolis,Nikos Papadopoulos,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Asteras Tripolis,Nikola Šipčić,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Asteras Tripolis,Issiaga Sylla,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Asteras Tripolis,Yauhen Yablonski,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Asteras Tripolis,Konstantinos Chrysopoulos,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Asteras Tripolis,Julián Bartolo,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Asteras Tripolis,Giannis Bouzoukis,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Asteras Tripolis,Federico Macheda,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Asteras Tripolis,Eder González,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Asteras Tripolis,Kalvin Ketu,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Asteras Tripolis,Julián Chicco,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Asteras Tripolis,Franz Brorsson,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Asteras Tripolis,Alexandros Tereziou,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Asteras Tripolis,Franco Orozco,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Asteras Tripolis,Nikos Kaltsas,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Asteras Tripolis,Dimitrios Kourbelis,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Asteras Tripolis,Chrysanthos Gezos,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Asteras Tripolis,Adrián Riera,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Asteras Tripolis,Giannis Kotsiras,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Asteras Tripolis,Álex Méndez,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Asteras Tripolis,Jordan Silva,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Asteras Tripolis,Giannis Gitersos,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Asteras Tripolis,Ricardinho,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Asteras Tripolis,Antonis Papakanellos,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Asteras Tripolis,Giannis Kriaras,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Asteras Tripolis,Vasilis Chatziemmanouil,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Asteras Tripolis,Panagiotis Deligiannidis,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Asteras Tripolis,Spyros Angelidis,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Asteras Tripolis,Dimitrios Laskaris,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Asteras Tripolis,Benji Kimpioka,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Asteras Tripolis,Bruno Pérez,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Asteras Tripolis,Theofilos Kakadiaris,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Atromitos,Lefteris Choutesiotis,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Atromitos,Lefteris Lyratzis,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Atromitos,Dimitris Stavropoulos,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Atromitos,Charis Tsiggaras,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Atromitos,Athanasios Karamanis,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Atromitos,Steven Zuber,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Atromitos,Samuel Moutoussamy,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Atromitos,Juan José Perea,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Atromitos,Stavros Pnevmonidis,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Atromitos,Cristopher Núñez,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Atromitos,Mattheos Mountes,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Atromitos,Dani García,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Atromitos,Giorgos Papadopoulos,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Atromitos,Elton Hoxha,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Atromitos,Panagiotis Tsantilas,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Atromitos,Spyros Ampartzidis,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Atromitos,Jere Uronen,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Atromitos,Sotiris Tsiloulis,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Atromitos,Gerasimos Mitoglou,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Atromitos,Petros Tsagdis,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Atromitos,Anastasios Kotsis,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Atromitos,Vasilis Athanasiou,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Atromitos,Hörður Magnússon,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Atromitos,Konstantinos Batos,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Atromitos,Evangelos Paliouras,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Atromitos,Dimitrios Tsakmakis,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Atromitos,Serginho,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Atromitos,Seny Dieng,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Atromitos,Kelvin Ofori,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Atromitos,Georgios Tzovaras,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Iraklis,Giorgos Karakasidis,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Iraklis,Praxitelis Vouros,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Iraklis,Vitor Meer,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Iraklis,Sofian Chakla,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Iraklis,Orestis Tsintonis,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Iraklis,Carlos Rodríguez,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Iraklis,Elvir Koljić,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Iraklis,Nemanja Radoja,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Iraklis,Kristian Kushta,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Iraklis,Yoel Bárcenas,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Iraklis,Ivi,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Iraklis,Xande Silva,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Iraklis,Jakub Hromada,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Iraklis,Panagiotis Tsintotas,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Iraklis,Nikos Anastasiadis,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Iraklis,Rob Nizet,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Iraklis,Panagiotis Panagiotidis,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Iraklis,Iñigo Piña,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Iraklis,Kylian Kaïboué,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Iraklis,Dani Muñoz,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Iraklis,Marco Krainz,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Iraklis,Carles Soria,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Iraklis,Nanú,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Iraklis,Giorgos Athanasiadis,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Iraklis,Pedro Marques,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Iraklis,Rasmus Lauritsen,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Iraklis,Yohan Roche,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Iraklis,Vasilios Sourlis,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Iraklis,Georgios Giannoutsos,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Iraklis,Adam Žulevič,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Iraklis,Ilias Moysidis,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Iraklis,Georgios Konstantakopoulos,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Kalamata,Ioannis Gelios,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Kalamata,Álex Pérez,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Kalamata,Stefanos Stroungis,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Kalamata,Aarón Martin,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Kalamata,Djibril Diarra,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Kalamata,Juan Cataldi,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Kalamata,Argyrios Liatsikouras,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Kalamata,Jovanny Bolívar,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Kalamata,Arnór Sigurðsson,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Kalamata,Josete Miranda,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Kalamata,Ilias Chatzitheodoridis,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Kalamata,Ben Zidane,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Kalamata,Eugene Frimpong,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Kalamata,Julio Alonso,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Kalamata,Panagiotis Panagiotou,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Kalamata,Junior Bakayoko,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Kalamata,Ahmad Mendes Moreira,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Kalamata,Marcelino Carreazo,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Kalamata,Petros Kaloutsikidis,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Kalamata,Gonzalo Piñeiro,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Kalamata,Erik Hamza,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Kalamata,Panagiotis Ginis,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Kalamata,Uroš Ignjatović,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Kalamata,Julian Bonetto,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Kalamata,Nikola Vasiljević,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Kalamata,Dimitrios Naoumis,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Kalamata,Axel Guessand,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Kalamata,Savas Mouzaiks,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Kalamata,Pavlos Varelas,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Kalamata,Kenneth Vargas,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Kalamata,Dawid Kurminowski,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Kalamata,Rodrigues,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Kalamata,Stavros Angelis,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Kifisia,Filippos Roberts,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Kifisia,Kostas Apostolakis,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Kifisia,Jon de Luis,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Kifisia,Giannis Doiranlis,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Kifisia,Aleks Petkov,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Kifisia,Jorge Pombo,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Kifisia,Jeremy Antonisse,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Kifisia,Bernardo Martins,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Kifisia,Dimitrios Theodoridis,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Kifisia,Gerson Sousa,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Kifisia,Jordi Mboula,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Kifisia,Alexandros Anagnostopoulos,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Kifisia,Alexandros Pothas,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Kifisia,Kostas Roukounakis,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Kifisia,Georgios Kyriopoulos,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Kifisia,Imam Jagne,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Kifisia,Michalis Patiras,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Kifisia,Nektarios Kaloskamis,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Kifisia,Leroy Abanda Mfomo,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Kifisia,Roshon van Eijma,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Kifisia,Konstantinos Polykratis,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Kifisia,Giorgos Zygouras,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Kifisia,Angelo Sagal,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Kifisia,Ioannis Kousoulos,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Kifisia,Hugo Sousa,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Kifisia,Clément Jolibois,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Kifisia,Pavlos Mavroudis,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Kifisia,Vangelis Manganas,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Kifisia,Lefteris Klimathianos,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Kifisia,Tiago Manso,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Kifisia,Apostolos Christopoulos,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Kifisia,Konstantinos Lampsias,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Kifisia,Loukas Stamellos,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Kifisia,Moisés Ramírez,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Kifisia,Timipere Johnson Eboh,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Kifisia,Christos Ligdas,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Kifisia,Fotis Chachoulis,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Levadeiakos,Alexandru Pantea,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Levadeiakos,Marios Vichos,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Levadeiakos,Jonathan Panzo,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Levadeiakos,Norbert Gyömbér,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Levadeiakos,Mohamed Elneny,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Levadeiakos,Juan Bauza,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Levadeiakos,Giorgos Nikas,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Levadeiakos,Ognjen Ožegović,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Levadeiakos,Agustín Urzi,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Levadeiakos,Stelios-Rafail Vallindras,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Levadeiakos,Giorgos Manthatis,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Levadeiakos,Adrian Șut,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Levadeiakos,Dimitrios Emmanouilidis,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Levadeiakos,Giannis Kosti,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Levadeiakos,Lamarana Jallow,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Levadeiakos,Konstantinos Goumas,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Levadeiakos,Mahamadou Balde,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Levadeiakos,Taxiarchis Filon,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Levadeiakos,Giorgos Kornezos,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Levadeiakos,Panagiotis Liagas,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Levadeiakos,Aliou Badji,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Levadeiakos,Gregorio Rodríguez,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Levadeiakos,Octavian Popescu,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Levadeiakos,Panagiotis Symelidis,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Levadeiakos,Lucas Anacker,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Levadeiakos,Giannis Tsivelekidis,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Levadeiakos,Niv Eliasi,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Levadeiakos,Mohamed Ndiaye,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Levadeiakos,Christos Papadopoulos,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Levadeiakos,Georgios Vrakas,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Levadeiakos,Nikos Tsaras,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Levadeiakos,Moses Cobnan,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-OFI Crete,Klidman Lilo,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-OFI Crete,Krešimir Krizmanić,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-OFI Crete,Nikos Athanasiou,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-OFI Crete,Nikos Marinakis,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-OFI Crete,Konstantinos Kostoulas,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-OFI Crete,Zissis Karahalios,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-OFI Crete,Tasos Chatzigiovanis,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-OFI Crete,Giorgos Kanellopoulos,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-OFI Crete,Aaron Leya Iseka,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-OFI Crete,Aitor Cantalapiedra,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-OFI Crete,Taxiarchis Fountas,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-OFI Crete,Panagiotis Katsikas,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-OFI Crete,Thanasis Androutsos,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-OFI Crete,Achilleas Pouggouras,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-OFI Crete,Christos Sielis,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-OFI Crete,Borja González,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-OFI Crete,Thiago Nuss,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-OFI Crete,Kenan Kodro,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-OFI Crete,Giannis Apostolakis,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-OFI Crete,Manouel Kalafatis,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-OFI Crete,Lorenzo Dickmann,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-OFI Crete,Thiago Romano,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-OFI Crete,Nikos Christogeorgos,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-OFI Crete,Andreas Bouhalakis,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-OFI Crete,Dimitris Nikolaou,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-OFI Crete,Lefteris Kontekas,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-OFI Crete,Giannis Theodosoulakis,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-OFI Crete,Thanos Asmarianakis,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-OFI Crete,Konstantinos Lagoudakis,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-OFI Crete,Athanasios Sitmalidis,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-OFI Crete,Charalampos Antonakakis,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-OFI Crete,Konstantinos Papadakis,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-OFI Crete,Fotis Koutsoupias,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-OFI Crete,Christos Tsalpatouros,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-OFI Crete,Pavlos Kenourgiakis,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-OFI Crete,Manos Chnaris,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Olympiakos,Stefan Ortega,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Olympiakos,Manolis Saliakas,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Olympiakos,Zinedin Smajlović,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Olympiakos,Lorenzo Pirola,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Olympiakos,David Carmo,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Olympiakos,Kostas Fortounis,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Olympiakos,Gustavo Sá,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Olympiakos,Ayoub El Kaabi,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Olympiakos,Gelson Martins,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Olympiakos,Roman Yaremchuk,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Olympiakos,Gustavo Puerta,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Olympiakos,Lorenzo Scipioni,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Olympiakos,Leon Bailey,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Olympiakos,Remo Freuler,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Olympiakos,Jota Silva,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Olympiakos,Theofanis Bakoulas,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Olympiakos,Chiquinho,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Olympiakos,Marcus Holmgren Pedersen,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Olympiakos,Balša Popović,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Olympiakos,Santiago Hezze,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Olympiakos,Armando González,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Olympiakos,Panagiotis Retsos,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Olympiakos,Bruno Onyemaechi,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Olympiakos,Nayair Tiknizyan,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Olympiakos,Joel Roca,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Olympiakos,Alexandros Tsompanidis,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Olympiakos,Christos Filis,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Olympiakos,Clayton,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Olympiakos,Dimitrios Stournaras,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Olympiakos,Yusuf Yazıcı,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Olympiakos,Marius Mouandilmadji,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Olympiakos,Isidoros Koutsidis,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Olympiakos,Christos Mouzakitis,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Olympiakos,Rodinei,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Olympiakos,Dani García,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Panathinaikos,Iñaki Peña,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Panathinaikos,Davide Calabria,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Panathinaikos,Giorgos Katris,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Panathinaikos,Pedro Chirivella,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Panathinaikos,Anass Salah-Eddine,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Panathinaikos,Stefan de Vrij,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Panathinaikos,Andrews Tetteh,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Panathinaikos,Adriano Jagušić,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Panathinaikos,Cyriel Dessers,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Panathinaikos,Santino Andino,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Panathinaikos,Lucas Chaves,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Panathinaikos,Erik Palmer-Brown,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Panathinaikos,Sverrir Ingi Ingason,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Panathinaikos,Pavlos Pantelidis,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Panathinaikos,Sotiris Kontouris,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Panathinaikos,Triantafyllos Tsapras,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Panathinaikos,Vicente Taborda,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Panathinaikos,Azzedine Ounahi,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Panathinaikos,Etienne Camara,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Panathinaikos,Imrân Louza,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Panathinaikos,Facundo Pellistri,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Panathinaikos,Moussa Sissoko,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Panathinaikos,Victor Kristiansen,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Panathinaikos,Giannis Gavriil Bokos,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Panathinaikos,Kings Kangwa,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Panathinaikos,Panagiotis Biniaris,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Panathinaikos,Iason Nebis,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Panathinaikos,Rick van Drongelen,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Panathinaikos,Vasilios Lavdas,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Panathinaikos,Konstantinos Kotsaris,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Panathinaikos,Christos Gitonas,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Panathinaikos,Elmin Rastoder,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Panathinaikos,Georgios Kyriakopoulos,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Panathinaikos,Levi García,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Panathinaikos,Ahmed Touba,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Panathinaikos,Adam Gnezda Čerin,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Panathinaikos,Anass Zaroury,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Panathinaikos,Anastasios Bakasetas,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Panathinaikos,Miloš Pantović,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Panathinaikos,Georgios Kyriopoulos,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Panetolikos,Michalis Pardalos,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Panetolikos,Gustav Granath,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Panetolikos,Elias Olsson,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Panetolikos,Athanasios Prodromitis,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Panetolikos,Marvelous Nakamba,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Panetolikos,Lampros Smyrlis,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Panetolikos,Konstantinos Thymianis,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Panetolikos,Mateo Mejía,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Panetolikos,Amine Bassi,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Panetolikos,Salifou Soumah,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Panetolikos,Moussa Djénépo,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Panetolikos,Kosta Aleksić,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Panetolikos,Christian Manrique,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Panetolikos,Giannis Satsias,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Panetolikos,Adriano Bregou,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Panetolikos,Youssouph Badji,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Panetolikos,Efthimios Papazois,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Panetolikos,Diego Esteban,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Panetolikos,Vassilis Xenopoulos,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Panetolikos,Endri Goxhaj,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Panetolikos,Aris Albanis,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Panetolikos,Lazar Kojić,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Panetolikos,Charalambos Mavrias,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Panetolikos,Novica Eraković,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Panetolikos,David Galiatsos,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Panetolikos,Nikola Stajić,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Panetolikos,Apostolos Apostolopoulos,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Panetolikos,Vangelis Nikolaou,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Panetolikos,Kwadwo Opoku,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Panetolikos,Yevhen Kucherenko,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Panetolikos,Deivid Hoxha,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Panetolikos,Christos Eskentzis,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-PAOK,Jiří Pavlenka,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-PAOK,Mady Camara,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-PAOK,Jonjoe Kenny,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-PAOK,Pantelis Hatzidiakos,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-PAOK,Giannis Michailidis,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-PAOK,Aritz Elustondo,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-PAOK,Baptiste Santamaria,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-PAOK,Soualiho Meïté,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-PAOK,Fyodor Chalov,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-PAOK,Dimitris Pelkas,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-PAOK,Taison,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-PAOK,Dimitris Giannoulis,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-PAOK,Andrija Živković,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-PAOK,Ognjen Ugresić,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-PAOK,Kristijan Jakić,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-PAOK,Diego Costa,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-PAOK,Christos Zafeiris,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-PAOK,Baba Rahman,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-PAOK,Taha Ali,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-PAOK,Tom Louchet,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-PAOK,Simon Banza,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-PAOK,Cherif Ndiaye,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-PAOK,Greg Taylor,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-PAOK,Dimitrios Tsopouroglou,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-PAOK,Dimitrios Berdos,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-PAOK,Dimitrios Monastirlis,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-PAOK,Shola Shoretire,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-PAOK,Dimitrios Chatsidis,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-PAOK,Konstantinos Balomenos,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-PAOK,Anestis Mythou,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-PAOK,Kiril Despodov,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-PAOK,Giorgos Kosidis,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-PAOK,Dimitrios Bataoulas,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-PAOK,Antonis Tsiftsis,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-PAOK,Jonathan Gómez,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-PAOK,Konstantinos Thymianis,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Volos NFC,Marios Siabanis,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Volos NFC,Giannis Kargas,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Volos NFC,Rémy Cabella,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Volos NFC,Tasos Tsokanis,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Volos NFC,Lazaros Lambrou,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Volos NFC,Maximiliano Comba,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Volos NFC,Jan Hurtado,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Volos NFC,Joca,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Volos NFC,Gustavo Furtado,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Volos NFC,Yuri Lodigin,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Volos NFC,Quentin Lecoeuche,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Volos NFC,Hatim Es-Saouabi,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Volos NFC,Vasilios Grosdis,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Volos NFC,Ronaël Pierre-Gabriel,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Volos NFC,Francesc Regis,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Volos NFC,Matías González,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Volos NFC,Giorgos Migas,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Volos NFC,Konstantinos Lykourinos,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Volos NFC,Dženis Burnić,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Volos NFC,Stefanos Katsikas,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Volos NFC,Alexandros Garavelas,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Volos NFC,Klearchos Vainopoulos,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Volos NFC,Hamza Mendyl,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Volos NFC,Georgios Charalampoglou,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Volos NFC,Alexei Koșelev,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Volos NFC,Lefteris Tasiouras,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Volos NFC,Athanasios Papathanasiou-Gerofokas,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Volos NFC,Keidi Bare,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Volos NFC,Fabio Refatllari,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Volos NFC,Yvan Neyou,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Volos NFC,Derek Agyakwa,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+team,name,position,finishing,creativity,defense,pace,stamina,discipline,goalkeeping,form,fitness,injured,minutes,market_value_eur,tm_id,age
+Olympiacos Piraeus,Stefan Ortega,GK,0.34938347455174323,0.9493834745517433,1.2493834745517431,0.9693834745517433,1.0493834745517432,1.0993834745517432,1.1844210804655508,1.0,1.0,False,0,4277777,85941,34
+Olympiacos Piraeus,Dimitrios Stournaras,GK,0.3,0.8653883118580512,1.165388311858051,0.8853883118580512,0.9653883118580512,1.0153883118580511,1.0406795457515896,1.0,1.0,False,0,366666,616296,25
+Olympiacos Piraeus,Lorenzo Pirola,DF,0.5575948055342842,1.107594805534284,1.389540909684997,1.107594805534284,1.127594805534284,1.127594805534284,0.2,1.0,1.0,False,0,13444444,487834,24
+Olympiacos Piraeus,David Carmo,DF,0.5450218329737131,1.095021832973713,1.367538207703998,1.095021832973713,1.115021832973713,1.115021832973713,0.2,1.0,1.0,False,0,9777777,498237,27
+Olympiacos Piraeus,Zinedin Smajlović,DF,0.5264654709140836,1.0764654709140835,1.335064574099646,1.0764654709140835,1.0964654709140835,1.0964654709140835,0.2,1.0,1.0,False,0,6111111,958649,22
+Olympiacos Piraeus,Nair Tiknizyan,DF,0.5397498377939234,1.0897498377939232,1.358312216139366,1.0897498377939232,1.1097498377939232,1.1097498377939232,0.2,1.0,1.0,False,0,8555555,461701,27
+Olympiacos Piraeus,Bruno Onyemaechi,DF,0.49909910767190346,1.0490991076719034,1.2871734384258309,1.0490991076719034,1.0690991076719034,1.0690991076719034,0.2,1.0,1.0,False,0,3055555,701325,27
+Olympiacos Piraeus,Marcus Pedersen,DF,0.5264654709140836,1.0764654709140835,1.335064574099646,1.0764654709140835,1.0964654709140835,1.0964654709140835,0.2,1.0,1.0,False,0,6111111,583404,26
+Olympiacos Piraeus,Manolis Saliakas,DF,0.48112933462020063,1.0311293346202006,1.254476335585351,1.0311293346202006,1.0511293346202006,1.0511293346202006,0.2,1.0,1.0,False,0,2200000,242661,30
+Olympiacos Piraeus,Theofanis Bakoulas,MF,0.8487629713780205,1.1465851999115357,0.9987629713780205,1.0187629713780206,1.0487629713780207,0.9987629713780205,0.2,1.0,1.0,False,0,1100000,1060252,21
+Olympiacos Piraeus,Christos Filis,MF,0.8049999999999999,1.0699999999999998,0.955,0.975,1.0050000000000001,0.955,0.2,1.0,1.0,False,0,183333,1077564,19
+Olympiacos Piraeus,Remo Freuler,MF,0.8860991076719034,1.2111734384258308,1.0360991076719035,1.0560991076719035,1.0860991076719035,1.0360991076719035,0.2,1.0,1.0,False,0,3055555,148252,34
+Olympiacos Piraeus,Gustavo Sá,MF,0.9849611687764642,1.3874320453588123,1.134961168776464,1.154961168776464,1.1849611687764643,1.134961168776464,0.2,1.0,1.0,False,0,26888888,982575,22
+Olympiacos Piraeus,Konstantinos Fortounis,MF,0.865931039524962,1.1758793191686834,1.0159310395249619,1.035931039524962,1.065931039524962,1.0159310395249619,0.2,1.0,1.0,False,0,1833333,157539,34
+Olympiacos Piraeus,Jota Silva,FW,1.3230121401460007,1.1496720622871113,0.6996720622871114,1.1596720622871113,1.0996720622871112,1.0796720622871112,0.2,1.0,1.0,False,0,11000000,663244,27
+Olympiacos Piraeus,Gelson Martins,FW,1.1992229922617827,1.0940991076719035,0.6440991076719034,1.1040991076719036,1.0440991076719035,1.0240991076719035,0.2,1.0,1.0,False,0,3055555,257448,31
+Olympiacos Piraeus,Armando González,FW,1.368390293476619,1.1698401304340529,0.7198401304340528,1.179840130434053,1.1198401304340528,1.0998401304340528,0.2,1.0,1.0,False,0,18333333,837619,23
+Olympiacos Piraeus,Roman Yaremchuk,FW,1.2291128177414223,1.1073834745517432,0.6573834745517433,1.1173834745517432,1.0573834745517432,1.0373834745517432,0.2,1.0,1.0,False,0,4277777,221958,31
+Panathinaikos,Iñaki Peña,GK,0.36765546973153296,0.967655469731533,1.2676554697315328,0.9876554697315331,1.0676554697315328,1.1176554697315328,1.2196470720301829,1.0,1.0,False,0,4888888,283170,27
+Panathinaikos,Konstantinos Kotsaris,GK,0.3,0.8763966081358404,1.1763966081358403,0.8963966081358404,0.9763966081358404,1.0263966081358404,1.0586940642377207,1.0,1.0,False,0,550000,242637,30
+Panathinaikos,Christos Gitonas,GK,0.3,0.895,1.195,0.915,0.995,1.0450000000000002,1.09,1.0,1.0,False,0,,1405490,17
+Panathinaikos,Rick van Drongelen,DF,0.5336637660093222,1.083663766009322,1.3476615905163138,1.083663766009322,1.103663766009322,1.103663766009322,0.2,1.0,1.0,False,0,7333333,354340,27
+Panathinaikos,Erik Palmer-Brown,DF,0.47393103952496196,1.023931039524962,1.2418793191686834,1.023931039524962,1.043931039524962,1.043931039524962,0.2,1.0,1.0,False,0,1833333,282199,29
+Panathinaikos,Georgios Katris,DF,0.45292274324717274,1.0029227432471728,1.2038648006825523,1.0029227432471728,1.0229227432471728,1.0229227432471728,0.2,1.0,1.0,False,0,1222222,1047109,21
+Panathinaikos,Vasilios Lavdas,DF,0.445,0.995,1.19,0.995,1.0150000000000001,1.0150000000000001,0.2,1.0,1.0,False,0,,1329907,17
+Panathinaikos,Victor Kristiansen,DF,0.5397498377939234,1.0897498377939232,1.358312216139366,1.0897498377939232,1.1097498377939232,1.1097498377939232,0.2,1.0,1.0,False,0,8555555,564529,23
+Panathinaikos,Davide Calabria,DF,0.5173056990449313,1.0673056990449312,1.3177849733286298,1.0673056990449312,1.0873056990449312,1.0873056990449312,0.2,1.0,1.0,False,0,5500000,262523,30
+Panathinaikos,Triantafyllos Tsapras,DF,0.49909910767190346,1.0490991076719034,1.2871734384258309,1.0490991076719034,1.0690991076719034,1.0690991076719034,0.2,1.0,1.0,False,0,3055555,623561,25
+Panathinaikos,Pedro Chirivella,MF,0.9214654709140835,1.275064574099646,1.0714654709140836,1.0914654709140836,1.1214654709140837,1.0714654709140836,0.2,1.0,1.0,False,0,6111111,242273,29
+Panathinaikos,Étienne Camara,MF,0.917655469731533,1.2696470720301827,1.0676554697315328,1.0876554697315328,1.1176554697315328,1.0676554697315328,0.2,1.0,1.0,False,0,4888888,854325,23
+Panathinaikos,Imrân Louza,MF,0.9538318341562636,1.3329557097734612,1.1038318341562636,1.1238318341562636,1.1538318341562637,1.1038318341562636,0.2,1.0,1.0,False,0,12222222,635336,27
+Panathinaikos,Kings Kangwa,MF,0.91563034293961,1.2661031001443175,1.06563034293961,1.08563034293961,1.11563034293961,1.06563034293961,0.2,1.0,1.0,False,0,4644444,684998,27
+Panathinaikos,Panagiotis Biniaris,MF,0.8049999999999999,1.0699999999999998,0.955,0.975,1.0050000000000001,0.955,0.2,1.0,1.0,False,0,244444,1487539,17
+Panathinaikos,Adriano Jagusic,MF,0.9164654709140835,1.265064574099646,1.0664654709140837,1.0864654709140837,1.1164654709140838,1.0664654709140837,0.2,1.0,1.0,False,0,6111111,1024285,21
+Panathinaikos,Vicente Taborda,MF,0.9264654709140835,1.285064574099646,1.0764654709140835,1.0964654709140835,1.1264654709140836,1.0764654709140835,0.2,1.0,1.0,False,0,6111111,906748,25
+Panathinaikos,Facundo Pellistri,FW,1.270797309556688,1.1264654709140836,0.6764654709140835,1.1364654709140836,1.0764654709140835,1.0564654709140835,0.2,1.0,1.0,False,0,6111111,676318,24
+Panathinaikos,Giannis Bokos,FW,1.0008737016806153,1.0053883118580513,0.5553883118580512,1.0153883118580513,0.9553883118580512,0.9353883118580512,0.2,1.0,1.0,False,0,366666,1077461,19
+Panathinaikos,Levi García,FW,1.2906871350363276,1.1347498377939234,0.6847498377939234,1.1447498377939234,1.0847498377939233,1.0647498377939233,0.2,1.0,1.0,False,0,8555555,354587,29
+Panathinaikos,Andreas Tetteh,FW,1.286993473520975,1.133663766009322,0.6836637660093222,1.143663766009322,1.083663766009322,1.063663766009322,0.2,1.0,1.0,False,0,7333333,905184,25
+Panathinaikos,Elmin Rastoder,FW,1.2391128177414223,1.1123834745517431,0.6623834745517433,1.1223834745517431,1.062383474551743,1.042383474551743,0.2,1.0,1.0,False,0,4277777,543513,25
+Panathinaikos,Cyriel Dessers,FW,1.2154191562260697,1.101297402767142,0.6512974027671421,1.111297402767142,1.051297402767142,1.031297402767142,0.2,1.0,1.0,False,0,3666666,317806,32
+Panathinaikos,Iason Nebis,FW,1.09,1.0450000000000002,0.595,1.0550000000000002,0.995,0.975,0.2,1.0,1.0,False,0,,1340846,17
+PAOK,Antonis Tsiftsis,GK,0.3201210383424114,0.9201210383424114,1.2201210383424113,0.9401210383424115,1.0201210383424113,1.0701210383424113,1.13646181709922,1.0,1.0,False,0,1466666,390539,27
+PAOK,Konstantinos Balomenos,GK,0.3,0.8653883118580512,1.165388311858051,0.8853883118580512,0.9653883118580512,1.0153883118580511,1.0406795457515896,1.0,1.0,False,0,366666,567492,24
+PAOK,Dimitrios Monastirlis,GK,0.3,0.865,1.1649999999999998,0.885,0.965,1.015,1.04,1.0,1.0,False,0,305555,733581,22
+PAOK,Diego Costa,DF,0.5538318341562637,1.1038318341562636,1.3829557097734613,1.1038318341562636,1.1238318341562636,1.1238318341562636,0.2,1.0,1.0,False,0,12222222,546212,27
+PAOK,Giannis Michailidis,DF,0.517655469731533,1.0676554697315328,1.3196470720301827,1.0676554697315328,1.0876554697315328,1.0876554697315328,0.2,1.0,1.0,False,0,4888888,464528,26
+PAOK,Pantelis Hatzidiakos,DF,0.49409910767190346,1.0440991076719035,1.2771734384258309,1.0440991076719035,1.0640991076719035,1.0640991076719035,0.2,1.0,1.0,False,0,3055555,144244,29
+PAOK,Aritz Elustondo,DF,0.47393103952496196,1.023931039524962,1.2418793191686834,1.023931039524962,1.043931039524962,1.043931039524962,0.2,1.0,1.0,False,0,1833333,229804,32
+PAOK,Dimitrios Bataoulas,DF,0.4167463788224421,0.9667463788224421,1.1405561629392735,0.9667463788224421,0.9867463788224421,0.9867463788224421,0.2,1.0,1.0,False,0,488888,1076199,19
+PAOK,Greg Taylor,DF,0.512655469731533,1.062655469731533,1.3096470720301827,1.062655469731533,1.082655469731533,1.082655469731533,0.2,1.0,1.0,False,0,4888888,362562,29
+PAOK,Dimitrios Giannoulis,DF,0.5073834745517433,1.0573834745517432,1.3004210804655507,1.0573834745517432,1.0773834745517432,1.0773834745517432,0.2,1.0,1.0,False,0,4277777,295630,31
+PAOK,Abdul Rahman Baba,DF,0.48528910648935286,1.0352891064893528,1.2617559363563675,1.0352891064893528,1.0552891064893528,1.0552891064893528,0.2,1.0,1.0,False,0,2444444,224884,32
+PAOK,Georgios Kosidis,DF,0.405,0.955,1.1199999999999999,0.955,0.975,0.975,0.2,1.0,1.0,False,0,244444,1076195,19
+PAOK,Baptiste Santamaria,MF,0.8940991076719034,1.2271734384258308,1.0440991076719035,1.0640991076719035,1.0940991076719035,1.0440991076719035,0.2,1.0,1.0,False,0,3055555,285323,31
+PAOK,Christos Zafeiris,MF,0.9575948055342841,1.339540909684997,1.107594805534284,1.127594805534284,1.1575948055342842,1.107594805534284,0.2,1.0,1.0,False,0,13444444,580978,23
+PAOK,Ognjen Ugresic,MF,0.9438318341562636,1.3129557097734612,1.0938318341562638,1.1138318341562639,1.1438318341562639,1.0938318341562638,0.2,1.0,1.0,False,0,12222222,895606,20
+PAOK,Tom Louchet,MF,0.9336637660093222,1.2976615905163138,1.083663766009322,1.103663766009322,1.133663766009322,1.083663766009322,0.2,1.0,1.0,False,0,7333333,750904,23
+PAOK,Mady Camara,MF,0.9214654709140835,1.275064574099646,1.0714654709140836,1.0914654709140836,1.1214654709140837,1.0714654709140836,0.2,1.0,1.0,False,0,6111111,481173,29
+PAOK,Dimitrios Tsopouroglou,MF,0.8313966081358404,1.1186940642377206,0.9813966081358404,1.0013966081358403,1.0313966081358403,0.9813966081358404,0.2,1.0,1.0,False,0,550000,591797,24
+PAOK,Dimitrios Berdos,FW,1.0008737016806153,1.0053883118580513,0.5553883118580512,1.0153883118580513,0.9553883118580512,0.9353883118580512,0.2,1.0,1.0,False,0,366666,1143479,18
+PAOK,Taison,FW,0.994,1.002,0.5519999999999999,1.012,0.952,0.9319999999999999,0.2,1.0,1.0,False,0,305555,76028,38
+PAOK,Kiril Despodov,FW,1.260797309556688,1.1214654709140837,0.6714654709140835,1.1314654709140837,1.0714654709140836,1.0514654709140836,0.2,1.0,1.0,False,0,6111111,221540,30
+PAOK,Shola Shoretire,FW,1.189400489601044,1.0902891064893527,0.6402891064893529,1.1002891064893527,1.0402891064893527,1.0202891064893527,0.2,1.0,1.0,False,0,2444444,640026,22
+PAOK,Dimitrios Chatsidis,FW,1.1438448389311644,1.068931039524962,0.618931039524962,1.078931039524962,1.018931039524962,0.9989310395249619,0.2,1.0,1.0,False,0,1833333,1075793,20
+PAOK,Simon Banza,FW,1.3025491241908544,1.140021832973713,0.6900218329737131,1.150021832973713,1.090021832973713,1.070021832973713,0.2,1.0,1.0,False,0,9777777,344869,30
+PAOK,Cherif Ndiaye,FW,1.260797309556688,1.1214654709140837,0.6714654709140835,1.1314654709140837,1.0714654709140836,1.0514654709140836,0.2,1.0,1.0,False,0,6111111,480705,30
+PAOK,Anestis Mythou,FW,1.1892229922617827,1.0890991076719037,0.6390991076719034,1.0990991076719037,1.0390991076719036,1.0190991076719036,0.2,1.0,1.0,False,0,3055555,1076214,19
+AEK,Thomas Strakosha,GK,0.35129740276714205,0.9512974027671421,1.251297402767142,0.9712974027671422,1.051297402767142,1.101297402767142,1.1897704548424988,1.0,1.0,False,0,3666666,222209,31
+AEK,Alberto Brignoli,GK,0.3,0.8858407468848325,1.1858407468848324,0.9058407468848325,0.9858407468848325,1.0358407468848325,1.0732213070484569,1.0,1.0,False,0,855555,146799,35
+AEK,Marios Balamotis,GK,0.3,0.855,1.155,0.875,0.955,1.0050000000000001,1.02,1.0,1.0,False,0,183333,990258,21
+AEK,Harold Moukoudi,DF,0.5286637660093222,1.0786637660093221,1.3376615905163138,1.0786637660093221,1.0986637660093221,1.0986637660093221,0.2,1.0,1.0,False,0,7333333,272636,29
+AEK,Filipe Relvas,DF,0.5223056990449313,1.0723056990449311,1.3277849733286298,1.0723056990449311,1.0923056990449311,1.0923056990449311,0.2,1.0,1.0,False,0,5500000,567497,27
+AEK,Domagoj Vida,DF,0.4225563800049926,0.9725563800049927,1.149973665008737,0.9725563800049927,0.9925563800049926,0.9925563800049926,0.2,1.0,1.0,False,0,611111,46083,37
+AEK,Stavro Pilo,DF,0.49909910767190346,1.0490991076719034,1.2871734384258309,1.0490991076719034,1.0690991076719034,1.0690991076719034,0.2,1.0,1.0,False,0,3055555,572879,25
+AEK,Charalampos Lykogiannis,DF,0.44992274324717274,0.9999227432471727,1.1978648006825523,0.9999227432471727,1.0199227432471727,1.0199227432471727,0.2,1.0,1.0,False,0,1222222,136514,33
+AEK,Lazaros Rota,DF,0.5173056990449313,1.0673056990449312,1.3177849733286298,1.0673056990449312,1.0873056990449312,1.0873056990449312,0.2,1.0,1.0,False,0,5500000,483916,29
+AEK,Spyros Christakopoulos,DF,0.405,0.955,1.1199999999999999,0.955,0.975,0.975,0.2,1.0,1.0,False,0,122222,1177734,20
+AEK,Kaan Kairinen,MF,0.9336637660093222,1.2976615905163138,1.083663766009322,1.103663766009322,1.133663766009322,1.083663766009322,0.2,1.0,1.0,False,0,7333333,322989,27
+AEK,Răzvan Marin,MF,0.912655469731533,1.2596470720301827,1.062655469731533,1.082655469731533,1.112655469731533,1.062655469731533,0.2,1.0,1.0,False,0,4888888,295183,30
+AEK,Milán Vitális,MF,0.8990991076719034,1.2371734384258308,1.0490991076719034,1.0690991076719034,1.0990991076719034,1.0490991076719034,0.2,1.0,1.0,False,0,3055555,640994,24
+AEK,Lovro Majer,MF,0.9450218329737131,1.3175382077039979,1.095021832973713,1.115021832973713,1.145021832973713,1.095021832973713,0.2,1.0,1.0,False,0,9777777,387106,28
+AEK,Dimitrios Kaloskamis,MF,0.8761293346202006,1.194476335585351,1.0261293346202007,1.0461293346202007,1.0761293346202008,1.0261293346202007,0.2,1.0,1.0,False,0,2200000,895905,21
+AEK,Mijat Gacinovic,MF,0.873931039524962,1.1918793191686834,1.023931039524962,1.043931039524962,1.073931039524962,1.023931039524962,0.2,1.0,1.0,False,0,1833333,215864,31
+AEK,João Mário,MF,0.8571210383424114,1.1604618170992198,1.0071210383424114,1.0271210383424114,1.0571210383424114,1.0071210383424114,0.2,1.0,1.0,False,0,1466666,149729,33
+AEK,Luka Jović,FW,1.3230121401460007,1.1496720622871113,0.6996720622871114,1.1596720622871113,1.0996720622871112,1.0796720622871112,0.2,1.0,1.0,False,0,11000000,257462,28
+AEK,Barnabás Varga,FW,1.2409748068959492,1.112655469731533,0.662655469731533,1.122655469731533,1.062655469731533,1.042655469731533,0.2,1.0,1.0,False,0,4888888,328573,32
+AEK,Zini,FW,1.2254191562260697,1.106297402767142,0.6562974027671421,1.116297402767142,1.056297402767142,1.0362974027671419,0.2,1.0,1.0,False,0,3666666,718115,24
+AEK,Zois Karargyris,FW,1.09,1.0450000000000002,0.595,1.0550000000000002,0.995,0.975,0.2,1.0,1.0,False,0,,1173952,19
+Aris,Ricardo Velho,GK,0.36238347455174325,0.9623834745517433,1.262383474551743,0.9823834745517434,1.062383474551743,1.1123834745517431,1.2104210804655509,1.0,1.0,False,0,4277777,527026,28
+Aris,Lovro Majkic,GK,0.3,0.8855563800049927,1.1855563800049924,0.9055563800049927,0.9855563800049927,1.0355563800049925,1.0759736650087373,1.0,1.0,False,0,611111,494847,27
+Aris,Sokratis Dioudis,GK,0.3,0.852,1.152,0.872,0.952,1.002,1.014,1.0,1.0,False,0,244444,187798,33
+Aris,Apostolos Barbopoulos,GK,0.305,0.905,1.2049999999999998,0.925,1.005,1.055,1.11,1.0,1.0,False,0,,973754,25
+Aris,Bosko Sutalo,DF,0.48612933462020064,1.0361293346202005,1.264476335585351,1.0361293346202005,1.0561293346202005,1.0561293346202005,0.2,1.0,1.0,False,0,2200000,431698,26
+Aris,Christos Kamtsis,DF,0.445,0.995,1.19,0.995,1.0150000000000001,1.0150000000000001,0.2,1.0,1.0,False,0,,1077335,19
+Aris,Omar Richards,DF,0.49028910648935287,1.0402891064893527,1.2717559363563675,1.0402891064893527,1.0602891064893527,1.0602891064893527,0.2,1.0,1.0,False,0,2444444,424881,28
+Aris,Jérémy Petris,DF,0.4701210383424114,1.0201210383424113,1.2364618170992199,1.0201210383424113,1.0401210383424113,1.0401210383424113,0.2,1.0,1.0,False,0,1466666,532858,28
+Aris,Martin Hongla,MF,0.8701210383424114,1.1864618170992198,1.0201210383424113,1.0401210383424113,1.0701210383424113,1.0201210383424113,0.2,1.0,1.0,False,0,1466666,398808,28
+Aris,Konstantinos Galanopoulos,MF,0.8587629713780205,1.1665851999115358,1.0087629713780204,1.0287629713780204,1.0587629713780204,1.0087629713780204,0.2,1.0,1.0,False,0,1100000,370885,28
+Aris,Michalis Voriazidis,MF,0.8267463788224421,1.1105561629392735,0.9767463788224421,0.9967463788224421,1.026746378822442,0.9767463788224421,0.2,1.0,1.0,False,0,488888,878416,22
+Aris,Sarafianos Papasarafianos,MF,0.8049999999999999,1.0699999999999998,0.955,0.975,1.0050000000000001,0.955,0.2,1.0,1.0,False,0,0,1405457,17
+Aris,Diallo Sanoussi,MF,0.845,1.14,0.995,1.0150000000000001,1.0450000000000002,0.995,0.2,1.0,1.0,False,0,,1309504,20
+Aris,Manu García,MF,0.917655469731533,1.2696470720301827,1.0676554697315328,1.0876554697315328,1.1176554697315328,1.0676554697315328,0.2,1.0,1.0,False,0,4888888,277118,28
+Aris,Fredrik Jensen,MF,0.8852891064893529,1.2117559363563675,1.0352891064893528,1.0552891064893528,1.0852891064893528,1.0352891064893528,0.2,1.0,1.0,False,0,2444444,249157,29
+Aris,Konstantinos Charoupas,MF,0.8049999999999999,1.0699999999999998,0.955,0.975,1.0050000000000001,0.955,0.2,1.0,1.0,False,0,183333,1076130,19
+Aris,Mamadou Gning,MF,0.8049999999999999,1.0699999999999998,0.955,0.975,1.0050000000000001,0.955,0.2,1.0,1.0,False,0,122222,1111051,19
+Aris,Bruma,FW,1.1992229922617827,1.0940991076719035,0.6440991076719034,1.1040991076719036,1.0440991076719035,1.0240991076719035,0.2,1.0,1.0,False,0,3055555,139396,32
+Aris,Othmane Boussaid,FW,1.1440223362704258,1.0701210383424113,0.6201210383424114,1.0801210383424114,1.0201210383424113,1.0001210383424113,0.2,1.0,1.0,False,0,1466666,481117,26
+Aris,Sebastián Palacios,FW,1.0701416804908732,1.0358407468848325,0.5858407468848325,1.0458407468848325,0.9858407468848325,0.9658407468848325,0.2,1.0,1.0,False,0,855555,262861,34
+Aris,Giannis Gianniotas,FW,0.994,1.002,0.5519999999999999,1.012,0.952,0.9319999999999999,0.2,1.0,1.0,False,0,244444,136643,33
+Aris,Rafa Mir,FW,1.2409748068959492,1.112655469731533,0.662655469731533,1.122655469731533,1.062655469731533,1.042655469731533,0.2,1.0,1.0,False,0,4888888,361254,29
+Aris,Loren Morón,FW,1.179400489601044,1.0852891064893528,0.6352891064893529,1.0952891064893528,1.0352891064893528,1.0152891064893528,0.2,1.0,1.0,False,0,2444444,354741,32
+Aris,Christian Kouamé,FW,1.1700410028954515,1.0811293346202007,0.6311293346202006,1.0911293346202007,1.0311293346202006,1.0111293346202006,0.2,1.0,1.0,False,0,2200000,337725,29
+Aris,Tino Kadewere,FW,1.1538448389311644,1.073931039524962,0.623931039524962,1.083931039524962,1.023931039524962,1.0039310395249619,0.2,1.0,1.0,False,0,1833333,384060,30
+Aris,Migouel Alfarela,FW,1.0724480189755206,1.0377546751002313,0.5877546751002313,1.0477546751002313,0.9877546751002313,0.9677546751002313,0.2,1.0,1.0,False,0,733333,590841,29
+OFI Crete,Nikolaos Christogeorgos,GK,0.32893103952496194,0.928931039524962,1.2289310395249617,0.948931039524962,1.0289310395249618,1.0789310395249618,1.1518793191686836,1.0,1.0,False,0,1833333,567668,26
+OFI Crete,Klidman Lilo,GK,0.3,0.8855563800049927,1.1855563800049924,0.9055563800049927,0.9855563800049927,1.0355563800049925,1.0759736650087373,1.0,1.0,False,0,611111,808866,23
+OFI Crete,Panagiotis Katsikas,GK,0.3,0.865,1.1649999999999998,0.885,0.965,1.015,1.04,1.0,1.0,False,0,244444,530131,27
+OFI Crete,Manuel Kalafatis,GK,0.3,0.895,1.195,0.915,0.995,1.0450000000000002,1.09,1.0,1.0,False,0,,1066827,21
+OFI Crete,Kresimir Krizmanic,DF,0.4701210383424114,1.0201210383424113,1.2364618170992199,1.0201210383424113,1.0401210383424113,1.0401210383424113,0.2,1.0,1.0,False,0,1466666,585858,26
+OFI Crete,Konstantinos Kostoulas,DF,0.4601210383424114,1.0101210383424115,1.2164618170992199,1.0101210383424115,1.0301210383424115,1.0301210383424115,0.2,1.0,1.0,False,0,1466666,898807,21
+OFI Crete,Christos Sielis,DF,0.4488407468848325,0.9988407468848325,1.1992213070484568,0.9988407468848325,1.0188407468848324,1.0188407468848324,0.2,1.0,1.0,False,0,855555,470240,26
+OFI Crete,Dimitrios Nikolaou,DF,0.4488407468848325,0.9988407468848325,1.1992213070484568,0.9988407468848325,1.0188407468848324,1.0188407468848324,0.2,1.0,1.0,False,0,855555,292772,28
+OFI Crete,Konstantinos Lagoudakis,DF,0.445,0.995,1.19,0.995,1.0150000000000001,1.0150000000000001,0.2,1.0,1.0,False,0,,1101914,18
+OFI Crete,Nikolaos Athanasiou,DF,0.47893103952496197,1.0289310395249618,1.2518793191686834,1.0289310395249618,1.0489310395249618,1.0489310395249618,0.2,1.0,1.0,False,0,1833333,623072,25
+OFI Crete,Pavlos Kenourgiakis,DF,0.405,0.955,1.1199999999999999,0.955,0.975,0.975,0.2,1.0,1.0,False,0,122222,1118088,18
+OFI Crete,Fotis Koutsoupias,DF,0.445,0.995,1.19,0.995,1.0150000000000001,1.0150000000000001,0.2,1.0,1.0,False,0,,1035199,20
+OFI Crete,Zisis Karachalios,MF,0.8377546751002313,1.1285706814254046,0.9877546751002313,1.0077546751002313,1.0377546751002313,0.9877546751002313,0.2,1.0,1.0,False,0,733333,295744,30
+OFI Crete,Georgios Kanellopoulos,MF,0.8313966081358404,1.1186940642377206,0.9813966081358404,1.0013966081358403,1.0313966081358403,0.9813966081358404,0.2,1.0,1.0,False,0,550000,534675,26
+OFI Crete,Andreas Bouchalakis,MF,0.8023883118580512,1.0646795457515894,0.9523883118580512,0.9723883118580512,1.0023883118580512,0.9523883118580512,0.2,1.0,1.0,False,0,366666,157535,33
+OFI Crete,Emmanouil Chnaris,MF,0.845,1.14,0.995,1.0150000000000001,1.0450000000000002,0.995,0.2,1.0,1.0,False,0,,1177817,18
+OFI Crete,Taxiarchis Fountas,FW,1.1700410028954515,1.0811293346202007,0.6311293346202006,1.0911293346202007,1.0311293346202006,1.0111293346202006,0.2,1.0,1.0,False,0,2200000,192409,31
+OFI Crete,Thiago Nuss,FW,1.1800410028954516,1.0861293346202006,0.6361293346202006,1.0961293346202006,1.0361293346202005,1.0161293346202005,0.2,1.0,1.0,False,0,2200000,840101,25
+OFI Crete,Athanasios Sitmalidis,FW,1.0,1.0050000000000001,0.5549999999999999,1.0150000000000001,0.955,0.9349999999999999,0.2,1.0,1.0,False,0,0,1413814,18
+OFI Crete,Aitor Cantalapiedra,FW,1.1700410028954515,1.0811293346202007,0.6311293346202006,1.0911293346202007,1.0311293346202006,1.0111293346202006,0.2,1.0,1.0,False,0,2200000,323740,30
+OFI Crete,Thiago Romano,FW,1.0,1.0050000000000001,0.5549999999999999,1.0150000000000001,0.955,0.9349999999999999,0.2,1.0,1.0,False,0,244444,1077465,20
+OFI Crete,Giannis Theodosoulakis,FW,1.1278261723061387,1.0629227432471726,0.6129227432471728,1.0729227432471726,1.0129227432471726,0.9929227432471728,0.2,1.0,1.0,False,0,1222222,895547,22
+OFI Crete,Aaron Leya Iseka,FW,1.0364293523504948,1.0217463788224421,0.5717463788224421,1.0317463788224421,0.9717463788224421,0.9517463788224421,0.2,1.0,1.0,False,0,488888,289587,29
+Levadiakos,Niv Eliasi,GK,0.3041127420646222,0.9041127420646222,1.204112742064622,0.9241127420646222,1.004112742064622,1.0541127420646221,1.1084472986130889,1.0,1.0,False,0,977777,912586,24
+Levadiakos,Lucas Anacker,GK,0.3,0.8603883118580512,1.1603883118580511,0.8803883118580512,0.9603883118580512,1.0103883118580512,1.0306795457515896,1.0,1.0,False,0,366666,510388,30
+Levadiakos,Apostolos Tsilingiris,GK,0.3,0.865,1.1649999999999998,0.885,0.965,1.015,1.04,1.0,1.0,False,0,183333,621910,26
+Levadiakos,Stelios Vallindras,GK,0.3,0.895,1.195,0.915,0.995,1.0450000000000002,1.09,1.0,1.0,False,0,,741359,21
+Levadiakos,Jonathan Panzo,DF,0.47893103952496197,1.0289310395249618,1.2518793191686834,1.0289310395249618,1.0489310395249618,1.0489310395249618,0.2,1.0,1.0,False,0,1833333,392777,26
+Levadiakos,Panagiotis Liagas,DF,0.46292274324717275,1.0129227432471726,1.2238648006825523,1.0129227432471726,1.0329227432471726,1.0329227432471726,0.2,1.0,1.0,False,0,1222222,586744,27
+Levadiakos,Norbert Gyömbér,DF,0.4225563800049926,0.9725563800049927,1.149973665008737,0.9725563800049927,0.9925563800049926,0.9925563800049926,0.2,1.0,1.0,False,0,611111,205054,34
+Levadiakos,Taxiarchis Filon,DF,0.4167463788224421,0.9667463788224421,1.1405561629392735,0.9667463788224421,0.9867463788224421,0.9867463788224421,0.2,1.0,1.0,False,0,488888,990262,21
+Levadiakos,Giannis Tsivelekidis,DF,0.4214743836426524,0.9714743836426524,1.1513301713746416,0.9714743836426524,0.9914743836426524,0.9914743836426524,0.2,1.0,1.0,False,0,427777,584490,27
+Levadiakos,Georgios Kornezos,DF,0.41500000000000004,0.965,1.14,0.965,0.985,0.985,0.2,1.0,1.0,False,0,244444,462141,28
+Levadiakos,Nikolaos Tsaras,DF,0.445,0.995,1.19,0.995,1.0150000000000001,1.0150000000000001,0.2,1.0,1.0,False,0,,1072067,20
+Levadiakos,Marios Vichos,DF,0.46292274324717275,1.0129227432471726,1.2238648006825523,1.0129227432471726,1.0329227432471726,1.0329227432471726,0.2,1.0,1.0,False,0,1222222,586746,26
+Levadiakos,Alexandru Pantea,DF,0.4488407468848325,0.9988407468848325,1.1992213070484568,0.9988407468848325,1.0188407468848324,1.0188407468848324,0.2,1.0,1.0,False,0,855555,670828,23
+Levadiakos,Georgios Manthatis,DF,0.4164743836426524,0.9664743836426524,1.1413301713746415,0.9664743836426524,0.9864743836426524,0.9864743836426524,0.2,1.0,1.0,False,0,427777,292357,29
+Levadiakos,Adrian Șut,MF,0.8990991076719034,1.2371734384258308,1.0490991076719034,1.0690991076719034,1.0990991076719034,1.0490991076719034,0.2,1.0,1.0,False,0,3055555,433979,27
+Levadiakos,Mohamed Elneny,MF,0.8411127420646222,1.1324472986130887,0.9911127420646222,1.0111127420646222,1.0411127420646222,0.9911127420646222,0.2,1.0,1.0,False,0,977777,160438,34
+Levadiakos,Mohamed Ndiaye,MF,0.845,1.14,0.995,1.0150000000000001,1.0450000000000002,0.995,0.2,1.0,1.0,False,0,,1577858,19
+Levadiakos,Giannis Kosti,MF,0.8701210383424114,1.1864618170992198,1.0201210383424113,1.0401210383424113,1.0701210383424113,1.0201210383424113,0.2,1.0,1.0,False,0,1466666,435288,26
+Levadiakos,Georgios Nikas,MF,0.8313966081358404,1.1186940642377206,0.9813966081358404,1.0013966081358403,1.0313966081358403,0.9813966081358404,0.2,1.0,1.0,False,0,550000,532390,27
+Levadiakos,Lamarana Jallow,MF,0.8153883118580512,1.0906795457515894,0.9653883118580512,0.9853883118580512,1.0153883118580511,0.9653883118580512,0.2,1.0,1.0,False,0,366666,863831,24
+Levadiakos,Konstantinos Goumas,MF,0.8255563800049927,1.105973665008737,0.9755563800049927,0.9955563800049926,1.0255563800049927,0.9755563800049927,0.2,1.0,1.0,False,0,611111,875294,21
+Levadiakos,Juan Bauzá,MF,0.8217463788224421,1.1005561629392735,0.9717463788224421,0.9917463788224421,1.0217463788224421,0.9717463788224421,0.2,1.0,1.0,False,0,488888,470324,30
+Levadiakos,Georgios Vrakas,MF,0.8214743836426524,1.1013301713746415,0.9714743836426524,0.9914743836426524,1.0214743836426523,0.9714743836426524,0.2,1.0,1.0,False,0,427777,481692,25
+Levadiakos,Agustín Urzi,FW,1.1080036696454,1.0541127420646221,0.6041127420646222,1.0641127420646221,1.004112742064622,0.9841127420646222,0.2,1.0,1.0,False,0,977777,636441,26
+Levadiakos,Octavian Popescu,FW,1.0824480189755206,1.0427546751002312,0.5927546751002313,1.0527546751002312,0.9927546751002313,0.9727546751002313,0.2,1.0,1.0,False,0,733333,797100,23
+Levadiakos,Dimitrios Emmanouilidis,FW,1.0662518550112334,1.0355563800049925,0.5855563800049927,1.0455563800049925,0.9855563800049927,0.9655563800049927,0.2,1.0,1.0,False,0,611111,468036,26
+Levadiakos,Mahamadou Balde,FW,1.0264293523504948,1.0167463788224422,0.566746378822442,1.0267463788224422,0.9667463788224421,0.9467463788224421,0.2,1.0,1.0,False,0,488888,1227246,19
+Levadiakos,Panagiotis Symelidis,FW,0.994,1.002,0.5519999999999999,1.012,0.952,0.9319999999999999,0.2,1.0,1.0,False,0,153333,342776,34
+Levadiakos,Moses  Cobnan,FW,1.1080036696454,1.0541127420646221,0.6041127420646222,1.0641127420646221,1.004112742064622,0.9841127420646222,0.2,1.0,1.0,False,0,977777,911232,24
+Levadiakos,Gregorio Rodríguez,FW,1.0961416804908732,1.0488407468848324,0.5988407468848325,1.0588407468848324,0.9988407468848325,0.9788407468848325,0.2,1.0,1.0,False,0,855555,908300,26
+Levadiakos,Aliou Badji,FW,1.0562518550112334,1.0305563800049926,0.5805563800049927,1.0405563800049926,0.9805563800049927,0.9605563800049927,0.2,1.0,1.0,False,0,611111,479589,29
+Levadiakos,Ognjen Ozegovic,FW,1.046892368305641,1.0263966081358404,0.5763966081358404,1.0363966081358404,0.9763966081358404,0.9563966081358404,0.2,1.0,1.0,False,0,550000,144304,32
+Atromitos,Seny Dieng,GK,0.3,0.8991127420646222,1.1991127420646222,0.9191127420646222,0.9991127420646222,1.0491127420646222,1.0984472986130889,1.0,1.0,False,0,977777,250870,32
+Atromitos,Vasilios Athanasiou,GK,0.3,0.865,1.1649999999999998,0.885,0.965,1.015,1.04,1.0,1.0,False,0,244444,457620,27
+Atromitos,Gerasimos Mitoglou,DF,0.4427546751002313,0.9927546751002313,1.1885706814254047,0.9927546751002313,1.0127546751002312,1.0127546751002312,0.2,1.0,1.0,False,0,733333,684519,27
+Atromitos,Hördur Magnússon,DF,0.4183966081358404,0.9683966081358404,1.1426940642377206,0.9683966081358404,0.9883966081358404,0.9883966081358404,0.2,1.0,1.0,False,0,550000,130353,33
+Atromitos,Dimitrios Tsakmakis,DF,0.4153883118580512,0.9653883118580512,1.1406795457515895,0.9653883118580512,0.9853883118580512,0.9853883118580512,0.2,1.0,1.0,False,0,366666,598153,27
+Atromitos,Petros Tsagdis,DF,0.445,0.995,1.19,0.995,1.0150000000000001,1.0150000000000001,0.2,1.0,1.0,False,0,,1113379,18
+Atromitos,Jere Uronen,DF,0.4438407468848325,0.9938407468848325,1.1892213070484567,0.9938407468848325,1.0138407468848325,1.0138407468848325,0.2,1.0,1.0,False,0,855555,131827,32
+Atromitos,Georgios Papadopoulos,DF,0.41500000000000004,0.965,1.14,0.965,0.985,0.985,0.2,1.0,1.0,False,0,305555,672024,24
+Atromitos,Lefteris Lyratzis,DF,0.4541127420646222,1.004112742064622,1.2084472986130887,1.004112742064622,1.024112742064622,1.024112742064622,0.2,1.0,1.0,False,0,977777,390125,26
+Atromitos,Mattheos Mountes,DF,0.4427546751002313,0.9927546751002313,1.1885706814254047,0.9927546751002313,1.0127546751002312,1.0127546751002312,0.2,1.0,1.0,False,0,733333,815007,23
+Atromitos,Dani García,MF,0.8297546751002313,1.1125706814254046,0.9797546751002313,0.9997546751002313,1.0297546751002313,0.9797546751002313,0.2,1.0,1.0,False,0,733333,178425,36
+Atromitos,Samuel Moutoussamy,MF,0.8651210383424114,1.1764618170992198,1.0151210383424114,1.0351210383424114,1.0651210383424115,1.0151210383424114,0.2,1.0,1.0,False,0,1466666,353403,30
+Atromitos,Theocharis Tsingaras,MF,0.8587629713780205,1.1665851999115358,1.0087629713780204,1.0287629713780204,1.0587629713780204,1.0087629713780204,0.2,1.0,1.0,False,0,1100000,464530,26
+Atromitos,Athanasios Karamanis,MF,0.8214743836426524,1.1013301713746415,0.9714743836426524,0.9914743836426524,1.0214743836426523,0.9714743836426524,0.2,1.0,1.0,False,0,427777,724034,23
+Atromitos,Anastasios Kotsis,MF,0.8049999999999999,1.0699999999999998,0.955,0.975,1.0050000000000001,0.955,0.2,1.0,1.0,False,0,122222,1075990,19
+Atromitos,Stavros Pnevmonidis,MF,0.868931039524962,1.1818793191686834,1.018931039524962,1.038931039524962,1.068931039524962,1.018931039524962,0.2,1.0,1.0,False,0,1833333,1077560,20
+Atromitos,Cristopher Núñez,MF,0.8377546751002313,1.1285706814254046,0.9877546751002313,1.0077546751002313,1.0377546751002313,0.9877546751002313,0.2,1.0,1.0,False,0,733333,435605,29
+Atromitos,Spyros Abartzidis,MF,0.8049999999999999,1.0699999999999998,0.955,0.975,1.0050000000000001,0.955,0.2,1.0,1.0,False,0,0,933897,21
+Atromitos,Elton Hoxha,MF,0.845,1.14,0.995,1.0150000000000001,1.0450000000000002,0.995,0.2,1.0,1.0,False,0,,1076005,20
+Atromitos,Serginho,FW,1.0724480189755206,1.0377546751002313,0.5877546751002313,1.0477546751002313,0.9877546751002313,0.9677546751002313,0.2,1.0,1.0,False,0,733333,456449,31
+Atromitos,Steven Zuber,FW,1.0402518550112334,1.0225563800049926,0.5725563800049926,1.0325563800049926,0.9725563800049927,0.9525563800049927,0.2,1.0,1.0,False,0,611111,68033,35
+Atromitos,Georgios Tzovaras,FW,1.02,1.015,0.565,1.025,0.965,0.945,0.2,1.0,1.0,False,0,305555,369111,27
+Atromitos,Konstantinos Batos,FW,1.0,1.0050000000000001,0.5549999999999999,1.0150000000000001,0.955,0.9349999999999999,0.2,1.0,1.0,False,0,0,1031565,20
+Atromitos,Kelvin Ofori,FW,1.0662518550112334,1.0355563800049925,0.5855563800049927,1.0455563800049925,0.9855563800049927,0.9655563800049927,0.2,1.0,1.0,False,0,611111,687035,25
+Atromitos,Sotiris Tsiloulis,FW,1.0108737016806153,1.0103883118580512,0.5603883118580512,1.0203883118580512,0.9603883118580512,0.9403883118580512,0.2,1.0,1.0,False,0,366666,237923,31
+Atromitos,Juan José Perea,FW,1.0961416804908732,1.0488407468848324,0.5988407468848325,1.0588407468848324,0.9988407468848325,0.9788407468848325,0.2,1.0,1.0,False,0,855555,496767,26
+Atromitos,Panagiotis Tsantilas,FW,1.0662518550112334,1.0355563800049925,0.5855563800049927,1.0455563800049925,0.9855563800049927,0.9655563800049927,0.2,1.0,1.0,False,0,611111,938388,22
+Atromitos,Vangelis Paliouras,FW,1.09,1.0450000000000002,0.595,1.0550000000000002,0.995,0.975,0.2,1.0,1.0,False,0,,1405465,17
+Volos FC,Marios Siabanis,GK,0.3,0.8988407468848325,1.1988407468848323,0.9188407468848325,0.9988407468848325,1.0488407468848324,1.0992213070484569,1.0,1.0,False,0,855555,324352,27
+Volos FC,Alexei Koselev,GK,0.3,0.852,1.152,0.872,0.952,1.002,1.014,1.0,1.0,False,0,305555,136109,33
+Volos FC,Athanasios Papathanasiou-Gerofokas,GK,0.3,0.855,1.155,0.875,0.955,1.0050000000000001,1.02,1.0,1.0,False,0,0,1308212,20
+Volos FC,Hatim Es-Saoubi,DF,0.4541127420646222,1.004112742064622,1.2084472986130887,1.004112742064622,1.024112742064622,1.024112742064622,0.2,1.0,1.0,False,0,977777,800364,25
+Volos FC,Derek Agyakwa,DF,0.4313966081358404,0.9813966081358404,1.1686940642377206,0.9813966081358404,1.0013966081358403,1.0013966081358403,0.2,1.0,1.0,False,0,550000,591360,24
+Volos FC,Giannis Kargas,DF,0.41000000000000003,0.96,1.13,0.96,0.98,0.98,0.2,1.0,1.0,False,0,305555,242758,31
+Volos FC,Hamza Mendyl,DF,0.4491127420646222,0.9991127420646222,1.1984472986130887,0.9991127420646222,1.0191127420646222,1.0191127420646222,0.2,1.0,1.0,False,0,977777,447221,29
+Volos FC,Quentin Lecoeuche,DF,0.4103883118580512,0.9603883118580512,1.1306795457515895,0.9603883118580512,0.9803883118580512,0.9803883118580512,0.2,1.0,1.0,False,0,366666,332142,32
+Volos FC,Ronaël Pierre-Gabriel,DF,0.4587629713780205,1.0087629713780204,1.2165851999115358,1.0087629713780204,1.0287629713780204,1.0287629713780204,0.2,1.0,1.0,False,0,1100000,410185,28
+Volos FC,Stefanos Katsikas,DF,0.4153883118580512,0.9653883118580512,1.1406795457515895,0.9653883118580512,0.9853883118580512,0.9853883118580512,0.2,1.0,1.0,False,0,366666,554402,24
+Volos FC,Georgios Mygas,DF,0.41000000000000003,0.96,1.13,0.96,0.98,0.98,0.2,1.0,1.0,False,0,305555,238856,32
+Volos FC,Lefteris Tasiouras,DF,0.41500000000000004,0.965,1.14,0.965,0.985,0.985,0.2,1.0,1.0,False,0,244444,735366,22
+Volos FC,Yvan Neyou,MF,0.873931039524962,1.1918793191686834,1.023931039524962,1.043931039524962,1.073931039524962,1.023931039524962,0.2,1.0,1.0,False,0,1833333,469669,29
+Volos FC,Dzenis Burnic,MF,0.8629227432471728,1.1738648006825523,1.0129227432471726,1.0329227432471726,1.0629227432471726,1.0129227432471726,0.2,1.0,1.0,False,0,1222222,251295,28
+Volos FC,Fabio Refatllari,MF,0.8049999999999999,1.0699999999999998,0.955,0.975,1.0050000000000001,0.955,0.2,1.0,1.0,False,0,122222,1546790,17
+Volos FC,Keidi Bare,MF,0.8438407468848325,1.1392213070484567,0.9938407468848325,1.0138407468848325,1.0438407468848325,0.9938407468848325,0.2,1.0,1.0,False,0,855555,295622,29
+Volos FC,Vasilios Grosdis,MF,0.8153883118580512,1.0906795457515894,0.9653883118580512,0.9853883118580512,1.0153883118580511,0.9653883118580512,0.2,1.0,1.0,False,0,366666,451672,24
+Volos FC,Rémy Cabella,MF,0.8411127420646222,1.1324472986130887,0.9911127420646222,1.0111127420646222,1.0411127420646222,0.9911127420646222,0.2,1.0,1.0,False,0,977777,113707,36
+Volos FC,Matías González,MF,0.8267463788224421,1.1105561629392735,0.9767463788224421,0.9967463788224421,1.026746378822442,0.9767463788224421,0.2,1.0,1.0,False,0,488888,831492,24
+Volos FC,Alexandros Garavelas,MF,0.845,1.14,0.995,1.0150000000000001,1.0450000000000002,0.995,0.2,1.0,1.0,False,0,,1149666,18
+Volos FC,Lazaros Labrou,FW,1.1080036696454,1.0541127420646221,0.6041127420646222,1.0641127420646221,1.004112742064622,0.9841127420646222,0.2,1.0,1.0,False,0,977777,292356,28
+Volos FC,Gustavo Furtado,FW,1.0824480189755206,1.0427546751002312,0.5927546751002313,1.0527546751002312,0.9927546751002313,0.9727546751002313,0.2,1.0,1.0,False,0,733333,549012,25
+Volos FC,Xesc Regis,FW,1.0724480189755206,1.0377546751002313,0.5877546751002313,1.0477546751002313,0.9877546751002313,0.9677546751002313,0.2,1.0,1.0,False,0,733333,391332,30
+Volos FC,Maximiliano Comba,FW,1.0108737016806153,1.0103883118580512,0.5603883118580512,1.0203883118580512,0.9603883118580512,0.9403883118580512,0.2,1.0,1.0,False,0,366666,615182,32
+Volos FC,Jan Hurtado,FW,1.0464293523504948,1.026746378822442,0.5767463788224421,1.036746378822442,0.9767463788224421,0.9567463788224421,0.2,1.0,1.0,False,0,488888,459115,26
+Volos FC,Georgios Charalaboglou,FW,1.034567363195968,1.0214743836426523,0.5714743836426524,1.0314743836426523,0.9714743836426524,0.9514743836426524,0.2,1.0,1.0,False,0,427777,858886,22
+Panetolikos,Yevgeniy Kucherenko,GK,0.3,0.8767463788224421,1.176746378822442,0.8967463788224421,0.9767463788224421,1.026746378822442,1.0605561629392737,1.0,1.0,False,0,488888,537841,27
+Panetolikos,Vasilios Xenopoulos,GK,0.3,0.8653883118580512,1.165388311858051,0.8853883118580512,0.9653883118580512,1.0153883118580511,1.0406795457515896,1.0,1.0,False,0,366666,450427,28
+Panetolikos,Michalis Pardalos,GK,0.3,0.865,1.1649999999999998,0.885,0.965,1.015,1.04,1.0,1.0,False,0,0,624163,25
+Panetolikos,Efthymios Papazois,GK,0.3,0.895,1.195,0.915,0.995,1.0450000000000002,1.09,1.0,1.0,False,0,,1075718,19
+Panetolikos,Nikola Stajic,DF,0.4313966081358404,0.9813966081358404,1.1686940642377206,0.9813966081358404,1.0013966081358403,1.0013966081358403,0.2,1.0,1.0,False,0,550000,615300,25
+Panetolikos,Gustav Granath,DF,0.4217463788224421,0.9717463788224421,1.1505561629392735,0.9717463788224421,0.9917463788224421,0.9917463788224421,0.2,1.0,1.0,False,0,488888,501569,29
+Panetolikos,Elias Olsson,DF,0.41500000000000004,0.965,1.14,0.965,0.985,0.985,0.2,1.0,1.0,False,0,305555,673067,23
+Panetolikos,Athanasios Prodromitis,DF,0.41500000000000004,0.965,1.14,0.965,0.985,0.985,0.2,1.0,1.0,False,0,305555,735342,22
+Panetolikos,David Galiatsos,DF,0.405,0.955,1.1199999999999999,0.955,0.975,0.975,0.2,1.0,1.0,False,0,244444,1076039,20
+Panetolikos,Christian Manrique,DF,0.4313966081358404,0.9813966081358404,1.1686940642377206,0.9813966081358404,1.0013966081358403,1.0013966081358403,0.2,1.0,1.0,False,0,550000,454626,28
+Panetolikos,Apostolos Apostolopoulos,DF,0.4313966081358404,0.9813966081358404,1.1686940642377206,0.9813966081358404,1.0013966081358403,1.0013966081358403,0.2,1.0,1.0,False,0,550000,672314,23
+Panetolikos,Charalampos Mavrias,DF,0.4103883118580512,0.9603883118580512,1.1306795457515895,0.9603883118580512,0.9803883118580512,0.9803883118580512,0.2,1.0,1.0,False,0,366666,136647,32
+Panetolikos,Marvelous Nakamba,MF,0.8438407468848325,1.1392213070484567,0.9938407468848325,1.0138407468848325,1.0438407468848325,0.9938407468848325,0.2,1.0,1.0,False,0,855555,324882,32
+Panetolikos,Endri Goxhaj,MF,0.845,1.14,0.995,1.0150000000000001,1.0450000000000002,0.995,0.2,1.0,1.0,False,0,,1466750,17
+Panetolikos,Giannis Satsias,MF,0.8427546751002313,1.1385706814254046,0.9927546751002313,1.0127546751002312,1.0427546751002312,0.9927546751002313,0.2,1.0,1.0,False,0,733333,537439,23
+Panetolikos,Lazar Kojic,MF,0.8313966081358404,1.1186940642377206,0.9813966081358404,1.0013966081358403,1.0313966081358403,0.9813966081358404,0.2,1.0,1.0,False,0,550000,477922,26
+Panetolikos,Novica Erakovic,MF,0.8313966081358404,1.1186940642377206,0.9813966081358404,1.0013966081358403,1.0313966081358403,0.9813966081358404,0.2,1.0,1.0,False,0,550000,542824,27
+Panetolikos,Amine Bassi,MF,0.8852891064893529,1.2117559363563675,1.0352891064893528,1.0552891064893528,1.0852891064893528,1.0352891064893528,0.2,1.0,1.0,False,0,2444444,506009,29
+Panetolikos,Adriano Bregou,MF,0.8255563800049927,1.105973665008737,0.9755563800049927,0.9955563800049926,1.0255563800049927,0.9755563800049927,0.2,1.0,1.0,False,0,611111,1008755,20
+Panetolikos,Vangelis Nikolaou,MF,0.8153883118580512,1.0906795457515894,0.9653883118580512,0.9853883118580512,1.0153883118580511,0.9653883118580512,0.2,1.0,1.0,False,0,366666,668683,22
+Panetolikos,Moussa Djenepo,FW,1.1184666856005463,1.0587629713780204,0.6087629713780205,1.0687629713780205,1.0087629713780204,0.9887629713780205,0.2,1.0,1.0,False,0,1100000,485424,28
+Panetolikos,Diego Esteban,FW,1.056892368305641,1.0313966081358403,0.5813966081358404,1.0413966081358403,0.9813966081358404,0.9613966081358404,0.2,1.0,1.0,False,0,550000,549014,26
+Panetolikos,Lampros Smyrlis,FW,1.02,1.015,0.565,1.025,0.965,0.945,0.2,1.0,1.0,False,0,305555,735339,22
+Panetolikos,Youssouph Badji,FW,1.1080036696454,1.0541127420646221,0.6041127420646222,1.0641127420646221,1.004112742064622,0.9841127420646222,0.2,1.0,1.0,False,0,977777,649035,24
+Panetolikos,Kosta Aleksic,FW,1.056892368305641,1.0313966081358403,0.5813966081358404,1.0413966081358403,0.9813966081358404,0.9613966081358404,0.2,1.0,1.0,False,0,550000,586925,28
+Panetolikos,Aristidis Albanis,FW,1.09,1.0450000000000002,0.595,1.0550000000000002,0.995,0.975,0.2,1.0,1.0,False,0,,1311080,19
+Asteras Aktor,Vasilios Chatziemmanouil,GK,0.3,0.8714743836426524,1.1714743836426522,0.8914743836426524,0.9714743836426524,1.0214743836426523,1.0513301713746417,1.0,1.0,False,0,427777,420921,27
+Asteras Aktor,Spyros Angelidis,GK,0.3,0.855,1.155,0.875,0.955,1.0050000000000001,1.02,1.0,1.0,False,0,183333,914853,21
+Asteras Aktor,Nikolaos Papadopoulos,GK,0.3,0.852,1.152,0.872,0.952,1.002,1.014,1.0,1.0,False,0,153333,169687,36
+Asteras Aktor,Theofilos Kakadiaris,GK,0.3,0.855,1.155,0.875,0.955,1.0050000000000001,1.02,1.0,1.0,False,0,153333,938412,19
+Asteras Aktor,Franz Brorsson,DF,0.4491127420646222,0.9991127420646222,1.1984472986130887,0.9991127420646222,1.0191127420646222,1.0191127420646222,0.2,1.0,1.0,False,0,977777,271773,30
+Asteras Aktor,Konstantinos Chrysopoulos,DF,0.43555638000499264,0.9855563800049927,1.1759736650087371,0.9855563800049927,1.0055563800049925,1.0055563800049925,0.2,1.0,1.0,False,0,611111,932259,23
+Asteras Aktor,Nikola Sipcic,DF,0.4217463788224421,0.9717463788224421,1.1505561629392735,0.9717463788224421,0.9917463788224421,0.9917463788224421,0.2,1.0,1.0,False,0,488888,311146,31
+Asteras Aktor,Jordan Silva,DF,0.4217463788224421,0.9717463788224421,1.1505561629392735,0.9717463788224421,0.9917463788224421,0.9917463788224421,0.2,1.0,1.0,False,0,488888,334538,32
+Asteras Aktor,Dimitrios Laskaris,DF,0.4053883118580512,0.9553883118580512,1.1206795457515895,0.9553883118580512,0.9753883118580512,0.9753883118580512,0.2,1.0,1.0,False,0,366666,895906,21
+Asteras Aktor,Alex Mendez,DF,0.4214743836426524,0.9714743836426524,1.1513301713746416,0.9714743836426524,0.9914743836426524,0.9914743836426524,0.2,1.0,1.0,False,0,427777,745366,25
+Asteras Aktor,Alexandros Tereziou,DF,0.41500000000000004,0.965,1.14,0.965,0.985,0.985,0.2,1.0,1.0,False,0,305555,609651,26
+Asteras Aktor,Chrysanthos Gezos,DF,0.405,0.955,1.1199999999999999,0.955,0.975,0.975,0.2,1.0,1.0,False,0,183333,1177743,21
+Asteras Aktor,Giannis Kotsiras,DF,0.4183966081358404,0.9683966081358404,1.1426940642377206,0.9683966081358404,0.9883966081358404,0.9883966081358404,0.2,1.0,1.0,False,0,550000,436916,33
+Asteras Aktor,Panagiotis Deligiannidis,DF,0.4263966081358404,0.9763966081358404,1.1586940642377206,0.9763966081358404,0.9963966081358404,0.9963966081358404,0.2,1.0,1.0,False,0,550000,234733,30
+Asteras Aktor,Eder González,MF,0.8438407468848325,1.1392213070484567,0.9938407468848325,1.0138407468848325,1.0438407468848325,0.9938407468848325,0.2,1.0,1.0,False,0,855555,456523,29
+Asteras Aktor,Evgeniy Yablonskiy,MF,0.8263966081358404,1.1086940642377205,0.9763966081358404,0.9963966081358404,1.0263966081358404,0.9763966081358404,0.2,1.0,1.0,False,0,550000,293771,31
+Asteras Aktor,Julián Chicco,MF,0.8313966081358404,1.1186940642377206,0.9813966081358404,1.0013966081358403,1.0313966081358403,0.9813966081358404,0.2,1.0,1.0,False,0,550000,401583,28
+Asteras Aktor,Matias Zogu,MF,0.8049999999999999,1.0699999999999998,0.955,0.975,1.0050000000000001,0.955,0.2,1.0,1.0,False,0,0,1307557,17
+Asteras Aktor,Antonis Papakanellos,MF,0.8327546751002313,1.1185706814254046,0.9827546751002313,1.0027546751002314,1.0327546751002314,0.9827546751002313,0.2,1.0,1.0,False,0,733333,933884,21
+Asteras Aktor,Giannis Bouzoukis,MF,0.8313966081358404,1.1186940642377206,0.9813966081358404,1.0013966081358403,1.0313966081358403,0.9813966081358404,0.2,1.0,1.0,False,0,550000,355761,28
+Asteras Aktor,Bruno Pérez,MF,0.8153883118580512,1.0906795457515894,0.9653883118580512,0.9853883118580512,1.0153883118580511,0.9653883118580512,0.2,1.0,1.0,False,0,366666,953172,24
+Asteras Aktor,Adrián Riera,MF,0.8099999999999999,1.0799999999999998,0.96,0.98,1.01,0.96,0.2,1.0,1.0,False,0,305555,381206,30
+Asteras Aktor,Benjamin Kimpioka,FW,1.0464293523504948,1.026746378822442,0.5767463788224421,1.036746378822442,0.9767463788224421,0.9567463788224421,0.2,1.0,1.0,False,0,488888,433652,26
+Asteras Aktor,Franco Orozco,FW,1.0824480189755206,1.0427546751002312,0.5927546751002313,1.0527546751002312,0.9927546751002313,0.9727546751002313,0.2,1.0,1.0,False,0,733333,661140,24
+Asteras Aktor,Kalvin Ketu,FW,1.046892368305641,1.0263966081358404,0.5763966081358404,1.0363966081358404,0.9763966081358404,0.9563966081358404,0.2,1.0,1.0,False,0,550000,490763,29
+Asteras Aktor,Ricardinho,FW,1.0662518550112334,1.0355563800049925,0.5855563800049927,1.0455563800049925,0.9855563800049927,0.9655563800049927,0.2,1.0,1.0,False,0,611111,868887,25
+Asteras Aktor,Giannis Gitersos,FW,1.014567363195968,1.0114743836426525,0.5614743836426523,1.0214743836426525,0.9614743836426524,0.9414743836426523,0.2,1.0,1.0,False,0,427777,929205,21
+Asteras Aktor,Federico Macheda,FW,0.994,1.002,0.5519999999999999,1.012,0.952,0.9319999999999999,0.2,1.0,1.0,False,0,183333,61887,35
+Kalamata,Nikola Vasiljevic,GK,0.3,0.8664743836426524,1.1664743836426523,0.8864743836426524,0.9664743836426524,1.0164743836426524,1.0413301713746417,1.0,1.0,False,0,427777,262105,30
+Kalamata,Panagiotis Ginis,GK,0.3,0.865,1.1649999999999998,0.885,0.965,1.015,1.04,1.0,1.0,False,0,305555,584493,27
+Kalamata,Giannis Gelios,GK,0.3,0.852,1.152,0.872,0.952,1.002,1.014,1.0,1.0,False,0,214444,156676,34
+Kalamata,Pavlos Varelas,GK,0.3,0.895,1.195,0.915,0.995,1.0450000000000002,1.09,1.0,1.0,False,0,,1509208,18
+Kalamata,Rodrigues,DF,0.4438407468848325,0.9938407468848325,1.1892213070484567,0.9938407468848325,1.0138407468848325,1.0138407468848325,0.2,1.0,1.0,False,0,855555,445101,29
+Kalamata,Stefanos Stroungis,DF,0.4164743836426524,0.9664743836426524,1.1413301713746415,0.9664743836426524,0.9864743836426524,0.9864743836426524,0.2,1.0,1.0,False,0,427777,348298,29
+Kalamata,Panagiotis Panagiotou,DF,0.4153883118580512,0.9653883118580512,1.1406795457515895,0.9653883118580512,0.9853883118580512,0.9853883118580512,0.2,1.0,1.0,False,0,366666,554394,24
+Kalamata,Axel Guessand,DF,0.4153883118580512,0.9653883118580512,1.1406795457515895,0.9653883118580512,0.9853883118580512,0.9853883118580512,0.2,1.0,1.0,False,0,366666,925584,22
+Kalamata,Junior Bakayoko,DF,0.41000000000000003,0.96,1.13,0.96,0.98,0.98,0.2,1.0,1.0,False,0,122222,691355,32
+Kalamata,Álex Pérez,DF,0.405,0.955,1.1199999999999999,0.955,0.975,0.975,0.2,1.0,1.0,False,0,0,1223254,20
+Kalamata,Julio Alonso,DF,0.4427546751002313,0.9927546751002313,1.1885706814254047,0.9927546751002313,1.0127546751002312,1.0127546751002312,0.2,1.0,1.0,False,0,733333,521455,27
+Kalamata,Ilias Chatzitheodoridis,DF,0.43055638000499263,0.9805563800049927,1.1659736650087371,0.9805563800049927,1.0005563800049926,1.0005563800049926,0.2,1.0,1.0,False,0,611111,340308,29
+Kalamata,Uros Ignjatovic,DF,0.4427546751002313,0.9927546751002313,1.1885706814254047,0.9927546751002313,1.0127546751002312,1.0127546751002312,0.2,1.0,1.0,False,0,733333,629879,25
+Kalamata,Petros Kaloutsikidis,DF,0.4313966081358404,0.9813966081358404,1.1686940642377206,0.9813966081358404,1.0013966081358403,1.0013966081358403,0.2,1.0,1.0,False,0,550000,613704,25
+Kalamata,Marcelino Carreazo,MF,0.8541127420646222,1.1584472986130887,1.004112742064622,1.024112742064622,1.0541127420646221,1.004112742064622,0.2,1.0,1.0,False,0,977777,572043,26
+Kalamata,Argyrios Liatsikouras,MF,0.816746378822442,1.0905561629392735,0.9667463788224421,0.9867463788224421,1.0167463788224422,0.9667463788224421,0.2,1.0,1.0,False,0,488888,1077556,19
+Kalamata,Gonzalo Piñeiro,MF,0.815,1.0899999999999999,0.965,0.985,1.015,0.965,0.2,1.0,1.0,False,0,275555,1011262,26
+Kalamata,Aarón Martin,MF,0.8388407468848325,1.1292213070484567,0.9888407468848325,1.0088407468848326,1.0388407468848326,0.9888407468848325,0.2,1.0,1.0,False,0,855555,1270449,20
+Kalamata,Juan Cataldi,MF,0.8153883118580512,1.0906795457515894,0.9653883118580512,0.9853883118580512,1.0153883118580511,0.9653883118580512,0.2,1.0,1.0,False,0,366666,608432,27
+Kalamata,Djibril Diarra,MF,0.815,1.0899999999999999,0.965,0.985,1.015,0.965,0.2,1.0,1.0,False,0,305555,1099728,22
+Kalamata,Eugene Frimpong,MF,0.815,1.0899999999999999,0.965,0.985,1.015,0.965,0.2,1.0,1.0,False,0,183333,960948,23
+Kalamata,Ben Zidane,MF,0.8049999999999999,1.0699999999999998,0.955,0.975,1.0050000000000001,0.955,0.2,1.0,1.0,False,0,122222,1278607,21
+Kalamata,Erik Hamza,MF,0.8255563800049927,1.105973665008737,0.9755563800049927,0.9955563800049926,1.0255563800049927,0.9755563800049927,0.2,1.0,1.0,False,0,611111,1383946,19
+Kalamata,Arnór Sigurdsson,FW,1.1440223362704258,1.0701210383424113,0.6201210383424114,1.0801210383424114,1.0201210383424113,1.0001210383424113,0.2,1.0,1.0,False,0,1466666,377665,27
+Kalamata,Josete Miranda,FW,1.034567363195968,1.0214743836426523,0.5714743836426524,1.0314743836426523,0.9714743836426524,0.9514743836426524,0.2,1.0,1.0,False,0,427777,355336,28
+Kalamata,Ahmad Mendes Moreira,FW,1.024567363195968,1.0164743836426524,0.5664743836426523,1.0264743836426524,0.9664743836426524,0.9464743836426524,0.2,1.0,1.0,False,0,427777,332973,31
+Kalamata,Julián Bonetto,FW,1.01,1.01,0.5599999999999999,1.02,0.96,0.94,0.2,1.0,1.0,False,0,244444,697407,32
+Kalamata,Jovanny Bolívar,FW,1.0961416804908732,1.0488407468848324,0.5988407468848325,1.0588407468848324,0.9988407468848325,0.9788407468848325,0.2,1.0,1.0,False,0,855555,648076,24
+Kalamata,Dawid Kurminowski,FW,1.02,1.015,0.565,1.025,0.965,0.945,0.2,1.0,1.0,False,0,305555,346549,27
+Kalamata,Savvas Mouzakis,FW,1.02,1.015,0.565,1.025,0.965,0.945,0.2,1.0,1.0,False,0,0,1040122,22
+Kalamata,Stavros Angelis,FW,1.02,1.015,0.565,1.025,0.965,0.945,0.2,1.0,1.0,False,0,0,1539256,26
+Iraklis,Georgios Athanasiadis,GK,0.3,0.8725563800049927,1.1725563800049925,0.8925563800049927,0.9725563800049927,1.0225563800049926,1.0499736650087372,1.0,1.0,False,0,611111,234888,33
+Iraklis,Panagiotis Tsintotas,GK,0.3,0.852,1.152,0.872,0.952,1.002,1.014,1.0,1.0,False,0,244444,164729,33
+Iraklis,Georgios Karakasidis,GK,0.3,0.855,1.155,0.875,0.955,1.0050000000000001,1.02,1.0,1.0,False,0,0,1033404,21
+Iraklis,Rasmus Lauritsen,DF,0.4491127420646222,0.9991127420646222,1.1984472986130887,0.9991127420646222,1.0191127420646222,1.0191127420646222,0.2,1.0,1.0,False,0,977777,325994,30
+Iraklis,Yohan Roche,DF,0.43055638000499263,0.9805563800049927,1.1659736650087371,0.9805563800049927,1.0005563800049926,1.0005563800049926,0.2,1.0,1.0,False,0,611111,524988,29
+Iraklis,Soufiane Chakla,DF,0.4137463788224421,0.9637463788224421,1.1345561629392735,0.9637463788224421,0.9837463788224421,0.9837463788224421,0.2,1.0,1.0,False,0,488888,236956,33
+Iraklis,Praxitelis Vouros,DF,0.41924614020155243,0.9692461402015524,1.1461807453527166,0.9692461402015524,0.9892461402015524,0.9892461402015524,0.2,1.0,1.0,False,0,458888,136645,31
+Iraklis,Piña,DF,0.4103883118580512,0.9603883118580512,1.1306795457515895,0.9603883118580512,0.9803883118580512,0.9803883118580512,0.2,1.0,1.0,False,0,366666,277500,32
+Iraklis,Georgios Giannoutsos,DF,0.41500000000000004,0.965,1.14,0.965,0.985,0.985,0.2,1.0,1.0,False,0,305555,342172,28
+Iraklis,Vitor Meer,DF,0.4153883118580512,0.9653883118580512,1.1406795457515895,0.9653883118580512,0.9853883118580512,0.9853883118580512,0.2,1.0,1.0,False,0,366666,970339,22
+Iraklis,Rob Nizet,DF,0.4153883118580512,0.9653883118580512,1.1406795457515895,0.9653883118580512,0.9853883118580512,0.9853883118580512,0.2,1.0,1.0,False,0,366666,496871,24
+Iraklis,Dani Muñoz,DF,0.405,0.955,1.1199999999999999,0.955,0.975,0.975,0.2,1.0,1.0,False,0,0,937949,20
+Iraklis,Carles Soria,DF,0.4263966081358404,0.9763966081358404,1.1586940642377206,0.9763966081358404,0.9963966081358404,0.9963966081358404,0.2,1.0,1.0,False,0,550000,376484,30
+Iraklis,Nanu,DF,0.4103883118580512,0.9603883118580512,1.1306795457515895,0.9603883118580512,0.9803883118580512,0.9803883118580512,0.2,1.0,1.0,False,0,366666,291399,32
+Iraklis,Kylian Kaïboue,MF,0.8541127420646222,1.1584472986130887,1.004112742064622,1.024112742064622,1.0541127420646221,1.004112742064622,0.2,1.0,1.0,False,0,977777,612143,28
+Iraklis,Jakub Hromada,MF,0.8305563800049927,1.115973665008737,0.9805563800049927,1.0005563800049926,1.0305563800049926,0.9805563800049927,0.2,1.0,1.0,False,0,611111,186380,30
+Iraklis,Panagiotis Panagiotidis,MF,0.8214743836426524,1.1013301713746415,0.9714743836426524,0.9914743836426524,1.0214743836426523,0.9714743836426524,0.2,1.0,1.0,False,0,427777,403089,28
+Iraklis,Nemanja Radoja,MF,0.8023883118580512,1.0646795457515894,0.9523883118580512,0.9723883118580512,1.0023883118580512,0.9523883118580512,0.2,1.0,1.0,False,0,366666,168959,33
+Iraklis,Nikolaos Anastasiadis,MF,0.855,1.16,1.005,1.025,1.055,1.005,0.2,1.0,1.0,False,0,,938058,23
+Iraklis,Vasilios Sourlis,MF,0.8313966081358404,1.1186940642377206,0.9813966081358404,1.0013966081358403,1.0313966081358403,0.9813966081358404,0.2,1.0,1.0,False,0,550000,554398,24
+Iraklis,Marco Krainz,MF,0.8192461402015524,1.0961807453527166,0.9692461402015524,0.9892461402015524,1.0192461402015525,0.9692461402015524,0.2,1.0,1.0,False,0,458888,223965,29
+Iraklis,Carlos Rodríguez,MF,0.815,1.0899999999999999,0.965,0.985,1.015,0.965,0.2,1.0,1.0,False,0,0,941868,22
+Iraklis,Ivi López,MF,0.8377546751002313,1.1285706814254046,0.9877546751002313,1.0077546751002313,1.0377546751002313,0.9877546751002313,0.2,1.0,1.0,False,0,733333,282371,32
+Iraklis,Orestis Tsintonis,MF,0.815,1.0899999999999999,0.965,0.985,1.015,0.965,0.2,1.0,1.0,False,0,305555,583628,27
+Iraklis,Xande Silva,FW,1.0724480189755206,1.0377546751002313,0.5877546751002313,1.0477546751002313,0.9877546751002313,0.9677546751002313,0.2,1.0,1.0,False,0,733333,258011,29
+Iraklis,Yoel Bárcenas,FW,1.0635584498012682,1.0329148665783414,0.5829148665783415,1.0429148665783414,0.9829148665783415,0.9629148665783415,0.2,1.0,1.0,False,0,794444,283473,33
+Iraklis,Pedro Marques,FW,1.1080036696454,1.0541127420646221,0.6041127420646222,1.0641127420646221,1.004112742064622,0.9841127420646222,0.2,1.0,1.0,False,0,977777,404383,28
+Iraklis,Elvir Koljic,FW,1.0795584498012682,1.0409148665783414,0.5909148665783415,1.0509148665783414,0.9909148665783415,0.9709148665783415,0.2,1.0,1.0,False,0,794444,296695,31
+Iraklis,Adam Zulevic,FW,1.0008737016806153,1.0053883118580513,0.5553883118580512,1.0153883118580513,0.9553883118580512,0.9353883118580512,0.2,1.0,1.0,False,0,366666,1153661,19
+Iraklis,Kristjan Kushta,FW,1.02,1.015,0.565,1.025,0.965,0.945,0.2,1.0,1.0,False,0,305555,295663,28
+Kifisia,Moisés Ramírez,GK,0.3041127420646222,0.9041127420646222,1.204112742064622,0.9241127420646222,1.004112742064622,1.0541127420646221,1.1084472986130889,1.0,1.0,False,0,977777,450233,26
+Kifisia,Alexandros Anagnostopoulos,GK,0.3,0.86,1.16,0.88,0.96,1.01,1.03,1.0,1.0,False,0,275555,279829,32
+Kifisia,Filippos Roberts,GK,0.3,0.895,1.195,0.915,0.995,1.0450000000000002,1.09,1.0,1.0,False,0,,1177793,21
+Kifisia,Loukas Stamellos,GK,0.3,0.895,1.195,0.915,0.995,1.0450000000000002,1.09,1.0,1.0,False,0,,1123980,18
+Kifisia,Georgios Zygouras,DF,0.445,0.995,1.19,0.995,1.0150000000000001,1.0150000000000001,0.2,1.0,1.0,False,0,,1432506,19
+Kifisia,Alex Petkov,DF,0.4427546751002313,0.9927546751002313,1.1885706814254047,0.9927546751002313,1.0127546751002312,1.0127546751002312,0.2,1.0,1.0,False,0,733333,441383,27
+Kifisia,Clément Jolibois,DF,0.4217463788224421,0.9717463788224421,1.1505561629392735,0.9717463788224421,0.9917463788224421,0.9917463788224421,0.2,1.0,1.0,False,0,488888,770418,29
+Kifisia,Roshon van Eijma,DF,0.42424614020155244,0.9742461402015524,1.1561807453527166,0.9742461402015524,0.9942461402015524,0.9942461402015524,0.2,1.0,1.0,False,0,458888,401029,28
+Kifisia,Hugo Sousa,DF,0.402,0.952,1.1139999999999999,0.952,0.972,0.972,0.2,1.0,1.0,False,0,183333,187908,34
+Kifisia,Nektarios Kaloskamis,DF,0.405,0.955,1.1199999999999999,0.955,0.975,0.975,0.2,1.0,1.0,False,0,0,1077519,19
+Kifisia,Leroy Abanda,DF,0.4313966081358404,0.9813966081358404,1.1686940642377206,0.9813966081358404,1.0013966081358403,1.0013966081358403,0.2,1.0,1.0,False,0,550000,418652,26
+Kifisia,Konstantinos Polykratis,DF,0.405,0.955,1.1199999999999999,0.955,0.975,0.975,0.2,1.0,1.0,False,0,305555,1008763,20
+Kifisia,Tiago Manso,DF,0.4587629713780205,1.0087629713780204,1.2165851999115358,1.0087629713780204,1.0287629713780204,1.0287629713780204,0.2,1.0,1.0,False,0,1100000,592498,26
+Kifisia,Konstantinos Apostolakis,DF,0.41500000000000004,0.965,1.14,0.965,0.985,0.985,0.2,1.0,1.0,False,0,153333,353271,27
+Kifisia,Konstantinos Lampsias,DF,0.41500000000000004,0.965,1.14,0.965,0.985,0.985,0.2,1.0,1.0,False,0,0,668684,24
+Kifisia,Konstantinos Roukounakis,MF,0.8153883118580512,1.0906795457515894,0.9653883118580512,0.9853883118580512,1.0153883118580511,0.9653883118580512,0.2,1.0,1.0,False,0,366666,623718,25
+Kifisia,Pavlos Mavroudis,MF,0.815,1.0899999999999999,0.965,0.985,1.015,0.965,0.2,1.0,1.0,False,0,0,481682,25
+Kifisia,Imam Jagne,MF,0.8313966081358404,1.1186940642377206,0.9813966081358404,1.0013966081358403,1.0313966081358403,0.9813966081358404,0.2,1.0,1.0,False,0,550000,692609,23
+Kifisia,Giannis Doiranlis,MF,0.8267463788224421,1.1105561629392735,0.9767463788224421,0.9967463788224421,1.026746378822442,0.9767463788224421,0.2,1.0,1.0,False,0,488888,934991,24
+Kifisia,Alexandros Pothas,MF,0.8049999999999999,1.0699999999999998,0.955,0.975,1.0050000000000001,0.955,0.2,1.0,1.0,False,0,0,1077463,19
+Kifisia,Vangelis Manganas,MF,0.815,1.0899999999999999,0.965,0.985,1.015,0.965,0.2,1.0,1.0,False,0,0,1479362,23
+Kifisia,Benny,MF,0.8491127420646222,1.1484472986130887,0.9991127420646222,1.0191127420646222,1.0491127420646222,0.9991127420646222,0.2,1.0,1.0,False,0,977777,450790,29
+Kifisia,Jorge Pombo,MF,0.8099999999999999,1.0799999999999998,0.96,0.98,1.01,0.96,0.2,1.0,1.0,False,0,336666,336747,32
+Kifisia,Ángelo Sagal,FW,1.008567363195968,1.0084743836426524,0.5584743836426523,1.0184743836426524,0.9584743836426524,0.9384743836426523,0.2,1.0,1.0,False,0,427777,190941,33
+Kifisia,Jordi Mboula,FW,1.0662518550112334,1.0355563800049925,0.5855563800049927,1.0455563800049925,0.9855563800049927,0.9655563800049927,0.2,1.0,1.0,False,0,611111,331498,27
+Kifisia,Georgios Kyriopoulos,FW,1.0208737016806153,1.0153883118580511,0.5653883118580512,1.0253883118580511,0.9653883118580512,0.9453883118580512,0.2,1.0,1.0,False,0,366666,898021,22
+Kifisia,Michalis Patiras,FW,1.02,1.015,0.565,1.025,0.965,0.945,0.2,1.0,1.0,False,0,183333,733904,22
+Kifisia,Dimitrios Theodoridis,FW,1.0464293523504948,1.026746378822442,0.5767463788224421,1.036746378822442,0.9767463788224421,0.9567463788224421,0.2,1.0,1.0,False,0,488888,604864,24
+Kifisia,Apostolos Christopoulos,FW,1.0208737016806153,1.0153883118580511,0.5653883118580512,1.0253883118580511,0.9653883118580512,0.9453883118580512,0.2,1.0,1.0,False,0,366666,724036,23

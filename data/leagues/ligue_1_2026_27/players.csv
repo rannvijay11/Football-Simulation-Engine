@@ -1,590 +1,416 @@
-team,name,position,finishing,creativity,defense,pace,stamina,discipline,goalkeeping,form,fitness,injured,minutes
-Angers,Anthony Lopes,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Angers,Carlens Arcus,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Angers,Ousmane Camara,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Angers,Louis Mouton,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Angers,Usman Simbakoli,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Angers,Branco van den Boomen,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Angers,Prosper Peter,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Angers,Amine Sbaï,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Angers,Harouna Djibirin,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Angers,Yassin Belkhdim,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Angers,Melvin Zinga,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Angers,Joseph Kalulu,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Angers,Jim Allevinah,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Angers,Amine El Ouazzani,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Angers,Marius Louër,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Angers,Jordan Lefort,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Angers,Emmanuel Biumla,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Angers,Anthony Bermont,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Angers,Lilian Raolisoa,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Angers,Maël Gernigon,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Angers,Mamadou Diallo,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Angers,Bané Diatta,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Angers,Jules Bouffandeau,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Angers,Oumar Pona,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Angers,Haris Belkebla,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Angers,Jacques Ekomié,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Auxerre,Paul Nardi,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Auxerre,Rémy Labeau Lascary,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Auxerre,Axel Tuanzebe,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Auxerre,Kévin Danois,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Auxerre,Assane Dioussé,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Auxerre,Naouirou Ahamada,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Auxerre,Cameron Archer,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Auxerre,Danny Namaso,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Auxerre,Telli Siwe,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Auxerre,Christ Makosso,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Auxerre,Pierre Ekwah,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Auxerre,Sinaly Diomandé,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Auxerre,Romain Faivre,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Auxerre,Fredrik Oppegård,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Auxerre,Mamadou Diop,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Auxerre,Bryan Okoh,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Auxerre,Lamine Sy,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Auxerre,Marvin Senaya,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Auxerre,Ryan Rodin,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Auxerre,Rayan Mandengue,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Auxerre,Lamfia Dioubaté,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Auxerre,Elikya Legros,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Auxerre,Tidiane Devernois,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Auxerre,Louis Mezerette,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Auxerre,Alvin Petit Dol,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Auxerre,Yvan Zaddy,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Auxerre,Mohamed Coulibaly,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Auxerre,Mamoudou Cissokho,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Auxerre,Salimou Danfakha,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Auxerre,Arthur Piedfort,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Auxerre,Youssef Khoudda,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Auxerre,Wei Xiangxin,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Auxerre,Aristide Zossou,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Auxerre,Clément Akpa,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Auxerre,Sékou Fofana,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Auxerre,Theo Bair,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Auxerre,Eros Maddy,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Auxerre,Lasso Coulibaly,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Auxerre,Francisco Sierralta,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Auxerre,Josué Casimir,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Brest,Egil Selvik,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Brest,Bradley Locko,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Brest,Gautier Lloris,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Brest,Brendan Chardonnet,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Brest,Mamady Diambou,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Brest,Joseph Nonge,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Brest,Hugo Magnetti,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Brest,Pathé Mboup,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Brest,Giovani Versini,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Brest,Noah Edjouma,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Brest,Joris Chotard,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Brest,Noé Poillion,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Brest,Mama Baldé,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Brest,Justin Bourgault,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Brest,Ludovic Ajorque,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Brest,Luck Zogbé,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Brest,Ibrahim Kanté,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Brest,Kamory Doumbia,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Brest,Samba Diop,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Brest,Lucas Tousart,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Brest,Mathieu Patouillet,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Brest,Mathis Lainé,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Brest,Enzo Monchatre,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Brest,Evan Mailly,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Brest,Djylian N'Guessan,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Brest,Romain Cagnon,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Brest,Kenny Lala,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Brest,Raphaël Le Guen,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Brest,Romain Del Castillo,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Brest,Hamidou Makalou,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Brest,Axel Camblan,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Le Havre,Ahmed Touba,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Le Havre,Junior Mwanga,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Le Havre,Amir Richardson,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Le Havre,Josh Maja,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Le Havre,Felix Mambimbi,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Le Havre,Elias Jelert,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Le Havre,Rassoul Ndiaye,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Le Havre,Ayumu Seko,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Le Havre,Arnaud Bodart,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Le Havre,Kaito Mizuta,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Le Havre,Joan Tincres,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Le Havre,Djibril Ouziad,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Le Havre,Mathéo Bodmer,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Le Havre,Vincent Sasso,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Le Havre,Guy Noël Zohouri,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Le Havre,Mbwana Samatta,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Le Havre,Simon Ebonog,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Le Havre,Enzo Koffi,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Le Havre,Stephan Zagadou,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Le Havre,Sota Nakamura,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Le Havre,Timothée Pembele,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Le Havre,Hakim Dongopandji,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Le Havre,Thomas Rousseau,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Le Havre,Rayan Fofana,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Le Havre,Alex Teixeira,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Le Havre,Ismail Bouneb,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Le Havre,Lionel Mpasi,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Le Havre,Daren Mosengo,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Le Havre,Gauthier Gallon,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Le Havre,Lamine N'Diaye,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Le Havre,Mory Diaw,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Le Havre,Mokrane Bentoumi,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Le Havre,Yanis Zouaoui,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Le Havre,Godson Kyeremeh,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Le Havre,Fodé Doucouré,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Le Havre,Paul Argney,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Le Mans,Ewan Hatfout,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Le Mans,Harold Voyer,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Le Mans,Edwin Quarshie,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Le Mans,Billal Brahimi,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Le Mans,Alexandre Lauray,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Le Mans,Antoine Rabillard,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Le Mans,Jean Vercruysse,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Le Mans,Adil Bourabaa,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Le Mans,João Almeida,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Le Mans,Habib Diallo,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Le Mans,Louis Mafouta,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Le Mans,Noa Boissé,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Le Mans,Raúl Torrente,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Le Mans,Samuel Yohou,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Le Mans,Lucas Buades,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Le Mans,Djibril Sidibé,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Le Mans,William Harhouz,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Le Mans,Théo Eyoum,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Le Mans,Lucas Calodat,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Le Mans,Daouda Traoré,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Le Mans,Dame Gueye,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Le Mans,Rayan Bamba,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Le Mans,Martin Rossignol,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Le Mans,Erwan Colas,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Le Mans,Lucas Bretelle,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Le Mans,Lenny Videira,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Le Mans,Adnane Kharroubi,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Le Mans,Augustin Delbecque,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Le Mans,Yasser Larouci,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Le Mans,Nicolas Kocik,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Le Mans,Enzo Vagner,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Le Mans,Milan Robin,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Lens,Régis Gurtner,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Lens,Ruben Aguilar,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Lens,Maik Nawrocki,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Lens,Nidal Čelik,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Lens,Andrija Bulatović,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Lens,Samson Baidoo,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Lens,Florian Sotoca,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Lens,Yacine Titraoui,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Lens,Thorgan Hazard,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Lens,Florian Thauvin,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Lens,Odsonne Édouard,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Lens,Matthieu Udol,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Lens,Mathieu Gorgelin,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Lens,Abdallah Sima,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Lens,Jean-Clair Todibo,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Lens,Amadou Haidara,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Lens,Michał Skóraś,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Lens,Saud Abdulhamid,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Lens,Jonathan Gradit,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Lens,Ismaëlo Ganiou,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Lens,Michaël Cuisance,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Lens,Junior Kadile,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Lens,Franjo Ivanović,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Lens,Souleymane Sagnan,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Lens,Kyllian Antonio,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Lens,Moussa Diarra,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Lens,Mezian Mesloub,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Lens,Robin Risser,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Lens,Ilan Jourdren,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Lens,Rayan Fofana,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Lille,Berke Özer,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Lille,Loun Srdanovic,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Lille,Nathan Ngoy,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Lille,Alexsandro,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Lille,Nabil Bentaleb,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Lille,Dilane Bakwa,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Lille,Ethan Mbappé,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Lille,Olivier Giroud,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Lille,Hákon Arnar Haraldsson,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Lille,Osame Sahraoui,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Lille,Orlando Gill,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Lille,Maurits Kjærgaard,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Lille,Romain Perraud,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Lille,Ngal'ayel Mukau,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Lille,Ayase Ueda,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Lille,Başar Önal,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Lille,Benjamin André,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Lille,Tiago Santos,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Lille,Tanguy Nianzou,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Lille,Calvin Verdonk,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Lille,Isaac Cossier,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Lille,Gaëtan Perrin,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Lille,Hamza Igamane,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Lille,Angel Yondjo,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Lille,Soriba Diaoune,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Lille,Maxima Goffi,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Lille,Zadig Lanssade,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Lille,Yéli Traoré,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Lille,Thomas Sajous,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Lille,Ayyoub Bouaddi,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Lille,Matias Fernandez-Pardo,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Lille,Noah Edjouma,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Lille,Félix Correia,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Lille,Arnaud Bodart,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Lorient,Benjamin Leroy,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Lorient,Alec Georgen,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Lorient,Montassar Talbi,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Lorient,Formose Mendy,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Lorient,Bandiougou Fadiga,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Lorient,Noah Cadiou,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Lorient,Mohamed Bamba,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Lorient,Isak Jensen,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Lorient,Théo Le Bris,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Lorient,Tosin Aiyegun,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Lorient,Jean-Victor Makengo,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Lorient,Ibrahima Baldé,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Lorient,Souleymane Faye,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Lorient,Dembo Sylla,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Lorient,Bingourou Kamara,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Lorient,Daniel Semedo,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Lorient,Srdjan Kuzmić,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Lorient,Samir Haribou,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Lorient,Nathaniel Adjei,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Lorient,Gabin Bernardeau,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Lorient,Yvon Mvogo,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Lorient,Mamadou Koné,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Lorient,Arsène Kouassi,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Lorient,Nosa Edward Obaretin,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Lorient,Arthur Avom,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Lorient,Noah Mbamba,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Lorient,Panos Katseris,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Lorient,Isaak Touré,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Lorient,Enzo Genton,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Lorient,Jérémy Hatchi,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Lyon,Dominik Greif,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Lyon,Mads Bidstrup,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Lyon,Nicolás Tagliafico,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Lyon,Tanner Tessmann,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Lyon,Ernest Nuamah,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Lyon,Corentin Tolisso,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Lyon,Pavel Šulc,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Lyon,Keito Nakamura,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Lyon,Zachary Athekame,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Lyon,Abner,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Lyon,Loïs Openda,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Lyon,Khalis Merah,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Lyon,Moussa Niakhaté,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Lyon,Felix Bacher,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Lyon,Ruben Kluivert,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Lyon,Clinton Mata,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Lyon,Tyler Morton,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Lyon,Julien Duranville,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Lyon,Justin Bengui João,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Lyon,Kaïl Boudache,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Lyon,Yvann Konan,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Lyon,Alejandro Rodríguez,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Lyon,Cluver Sambi Mbungu,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Lyon,Steeve Kango,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Lyon,Angel García,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Lyon,Rémy Descamps,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Lyon,Adil Hamdani,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Lyon,Rémi Himbert,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Lyon,Tiago Gonçalves,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Lyon,Lassine Diarra,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Lyon,Mohamed Ouédraogo,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Lyon,Noham Kamara,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Lyon,Noah Nartey,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Lyon,Orel Mangala,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Lyon,Malick Fofana,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Lyon,Ainsley Maitland-Niles,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Lyon,Mathys De Carvalho,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Marseille,Jeffrey de Lange,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Marseille,CJ Egan-Riley,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Marseille,Tochukwu Nnadi,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Marseille,Angel Gomes,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Marseille,Himad Abdelli,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Marseille,Amine Gouiri,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Marseille,Neal Maupay,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Marseille,Derek Cornelius,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Marseille,Igor Paixão,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Marseille,Bamo Meïté,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Marseille,Geoffrey Kondogbia,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Marseille,Nayef Aguerd,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Marseille,Timothy Weah,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Marseille,Pierre-Emile Højbjerg,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Marseille,Ulisses Garcia,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Marseille,Faris Moumbagna,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Marseille,Emerson Palmieri,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Marseille,Jelle Van Neck,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Marseille,Ibrahim Gomis,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Marseille,Nouhoum Kamissoko,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Marseille,Tadjidine Mmadi,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Marseille,Antoine Valero,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Marseille,Alexi Koum,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Marseille,Keyliane Abdallah,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Marseille,Kelyann Bezahaf,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Marseille,Amine Harit,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Marseille,Théo Vermot,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Marseille,Leonardo Balerdi,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Marseille,Quinten Timber,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Monaco,Lukáš Hrádecký,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Monaco,Vanderson,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Monaco,Jordan Teze,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Monaco,Denis Zakaria,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Monaco,Mathys Detourbet,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Monaco,Lamine Camara,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Monaco,Folarin Balogun,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Monaco,Aleksandr Golovin,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Monaco,Matthis Abline,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Monaco,Christian Mawissa,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Monaco,Mika Biereth,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Monaco,Eric Dier,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Monaco,Philipp Köhn,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Monaco,Stanis Idumbo Muzambo,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Monaco,Takumi Minamino,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Monaco,Pape Cabral,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Monaco,Flávio Nazinho,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Monaco,Mohammed Salisu,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Monaco,Mamadou Coulibaly,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Monaco,Paris Brunner,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Monaco,Ansu Fati,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Monaco,Edan Diop,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Monaco,Jules Stawiecki,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Monaco,Aymen Assab,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Monaco,Samuel Nibombé,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Monaco,Anis Soubeir,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Monaco,Safouane Benzahra,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Monaco,Ilane Touré,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Monaco,Sadibou Sané,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Monaco,Thilo Kehrer,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Monaco,Yann Liénard,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Monaco,Oumar Konaté,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Nice,Ali Abdi,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Nice,Mohamed Abdelmonem,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Nice,Hicham Boudaoui,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Nice,Gauthier Hein,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Nice,Morgan Sanson,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Nice,Mohammed Amoura,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Nice,Sofiane Diop,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Nice,Elye Wahi,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Nice,Laurent Abergel,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Nice,Isak Jansson,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Nice,Issiaga Camara,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Nice,Yehvann Diouf,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Nice,Niels Nkounkou,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Nice,Axel Witsel,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Nice,Nathan Ngoumou,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Nice,Antoine Mendy,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Nice,Nassim Laarej,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Nice,Junior Mandza,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Nice,Alidu Seidu,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Nice,Aboulaye Camara,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Nice,Djibril Coulibaly,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Nice,Djelan Morana,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Nice,Zoumana Diallo,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Nice,Youssouf Ndayishimiye,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Nice,Martin Ponsot,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Nice,Moïse Bombito,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Nice,Teddy Boulhendi,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Nice,Hamza Koutoune,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Nice,Everton,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Nice,Jonathan Clauss,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Nice,Salis Abdul Samed,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Nice,Terem Moffi,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Nice,Mohamed-Ali Cho,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Nice,Kojo Peprah Oppong,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Nice,Melvin Bard,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Nice,Brad Mantsounga,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Nice,Victor Orakpo,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Paris FC,Kevin Trapp,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Paris FC,Emmanuel Mbemba,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Paris FC,Vincent Marchetti,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Paris FC,Moustapha Mbow,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Paris FC,Otávio,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Paris FC,Pablo Pagis,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Paris FC,Patrick Zabi,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Paris FC,Lassine Sinayoko,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Paris FC,Ilan Kebbal,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Paris FC,Jean-Philippe Krasso,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Paris FC,Hamary Traoré,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Paris FC,Luca Koleosho,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Paris FC,Obed Nkambadio,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Paris FC,Adama Camara,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Paris FC,Omar Sissoko,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Paris FC,Nhoa Sangui,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Paris FC,Maxime López,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Paris FC,Rudy Matondo,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Paris FC,Yoan Koré,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Paris FC,Moses Simon,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Paris FC,Thibault De Smet,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Paris FC,Samir Chergui,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Paris FC,Pierre Lees-Melou,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Paris FC,Diego Coppola,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Paris FC,Ibrahim Meïté,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Paris FC,Jonathan Ikoné,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Paris FC,Tuomas Ollila,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Paris SG,Achraf Hakimi,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Paris SG,Lucas Beraldo,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Paris SG,Marquinhos,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Paris SG,Illya Zabarnyi,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Paris SG,Khvicha Kvaratskhelia,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Paris SG,Fabián Ruiz,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Paris SG,Ferrán Torres,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Paris SG,Ousmane Dembélé,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Paris SG,Maghnes Akliouche,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Paris SG,Lucas Digne,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Paris SG,Désiré Doué,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Paris SG,Alessandro Longoni,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Paris SG,Vitinha,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Paris SG,Lucas Hernández,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Paris SG,Mika Godts,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Paris SG,Senny Mayulu,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Paris SG,Nuno Mendes,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Paris SG,Dro Fernández,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Paris SG,Lucas Chevalier,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Paris SG,Warren Zaire-Emery,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Paris SG,Matvey Safonov,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Paris SG,David Boly,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Paris SG,Younes Idder,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Paris SG,Quentin Ndjantou,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Paris SG,William Pacho,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Paris SG,Adam Mouak,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Paris SG,João Neves,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Paris SG,Arthur Bar,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Paris SG,Bradley Barcola,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Paris SG,Ibrahim Mbaye,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Rennes,Charlie Cresswell,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Rennes,Gonçalo Oliveira,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Rennes,Djaoui Cissé,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Rennes,Esteban Lepaul,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Rennes,Ludovic Blas,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Rennes,Musa Al-Taamari,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Rennes,Eliezer Mayenda,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Rennes,Bryan Reynolds,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Rennes,Nicolas Lemaître,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Rennes,Sebastian Szymanski,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Rennes,Mahamadou Nagida,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Rennes,Valentin Rongier,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Rennes,Boulaye Dia,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Rennes,Anthony Rouault,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Rennes,Quentin Merlin,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Rennes,Adrien Thomasson,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Rennes,Brice Samba,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Rennes,Elías Legendre Quiñónez,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Rennes,Mahdi Camara,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Rennes,Abdelhamid Ait Boudlal,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Rennes,Kilian Belazzoug,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Rennes,Henrick Do Marcolino,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Rennes,Arnaud Nordin,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Rennes,Issa Soumaré,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Rennes,Przemysław Frankowski,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Rennes,Breel Embolo,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Rennes,Seko Fofana,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Rennes,Lilian Brassier,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Rennes,Alidu Seidu,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Strasbourg,Filip Jörgensen,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Strasbourg,Jeyland Mitchell,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Strasbourg,Ismaël Doukouré,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Strasbourg,Samuel Amo-Ameyaw,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Strasbourg,Maxi Oyedele,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Strasbourg,Joaquín Panichelli,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Strasbourg,Giovanni Reyna,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Strasbourg,Sebastian Nanasi,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Strasbourg,Miłosz Piekutowski,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Strasbourg,Dário Essugo,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Strasbourg,Mateo Del Blanco,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Strasbourg,Genesis Antwi,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Strasbourg,Deivid Washington,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Strasbourg,Sékou Mara,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Strasbourg,Fabio Baldé,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Strasbourg,Martial Godo,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Strasbourg,Pape Demba Diop,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Strasbourg,Diogo Sousa,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Strasbourg,Lucas Høgsberg,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Strasbourg,Omari Kellyman,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Strasbourg,Tyrese Noubissie,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Strasbourg,Samir El Mourabet,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Strasbourg,Jacobo Ortega,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Strasbourg,Karim Coulibaly,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Strasbourg,Kingsley Olufade,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Strasbourg,Yaya Diémé,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Strasbourg,Oso,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Strasbourg,Ghianny Kodia,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Strasbourg,Jean-Baptiste Bosey,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Strasbourg,Conrad Harder,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Strasbourg,Yoann Becker,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Strasbourg,Benjamin Brantlind,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Strasbourg,Gabriel Kerckaert,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Strasbourg,Gessime Yassine,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Strasbourg,Idrissa Sabaly,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Strasbourg,Pape Diong,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Strasbourg,Miloš Luković,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Strasbourg,Ben Chilwell,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Strasbourg,Mathis Amougou,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Strasbourg,Guéla Doué,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Strasbourg,Soumaïla Coulibaly,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Strasbourg,Andrew Omobamidele,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Strasbourg,Abakar Sylla,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Toulouse,Théo Collin,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Toulouse,Rasmus Nicolaisen,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Toulouse,Mark McKenzie,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Toulouse,Seny Koumbassa,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Toulouse,Alexis Vossah,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Toulouse,Julián Vignolo,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Toulouse,Thomas Jørgensen,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Toulouse,Santiago Hidalgo,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Toulouse,Sion Oppong,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Toulouse,Christ Tapé,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Toulouse,Jacen Russell-Rowe,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Toulouse,Niko Sigur,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Toulouse,Aron Dønnum,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Toulouse,Guillaume Restes,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Toulouse,Abu Francis,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Toulouse,Mathis Amougou,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Toulouse,David Odogu,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Toulouse,Casper Tengstedt,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Toulouse,Rafik Messali,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Toulouse,Cristian Cásseres Jr,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Toulouse,Frédéric Efuele Ngoyala,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Toulouse,Naime Said Mchindra,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Toulouse,Niklas Schmidt,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Toulouse,Ilyas Azizi,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Toulouse,Adam El Ouali,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Toulouse,Thibaud Garondo,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Toulouse,Gaëtan Bakhouche,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Toulouse,Wassim Dardake,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Toulouse,Aymen Amaaouch,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Toulouse,Mathys Niflore,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Toulouse,Darris Zema,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Toulouse,Ismail Diallo,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Toulouse,Ylies Aradj,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Toulouse,Mário Sauer,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Toulouse,Enzo Faty,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Toulouse,Mathis Saka,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Toulouse,Yann Gboho,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Troyes,Zacharie Boucher,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Troyes,Lucas Maronnier,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Troyes,Anis Ouzenadji,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Troyes,Junior Diaz,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Troyes,Paolo Gozzi,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Troyes,Adrien Monfray,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Troyes,Kandet Diawara,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Troyes,Mouhamed Diop,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Troyes,Jérémy Le Douaron,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Troyes,Merwan Ifnaoui,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Troyes,Iron Gomis,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Troyes,Ismaël Boura,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Troyes,Antoine Mille,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Troyes,Ibrahim Traoré,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Troyes,Renaud Ripart,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Troyes,Hugo Picard,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Troyes,Timothé Nkada,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Troyes,Alexandre Phliponeau,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Troyes,Dermane Karim,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Troyes,Noah Donkor,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Troyes,Patrick Beach,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Troyes,Lassana Simakha,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Troyes,Roman Murcy,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Troyes,Idrissa Soukouna,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
-Troyes,Christ Batola,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Troyes,Yacouba Koné,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
-Troyes,Hillel Konaté,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
-Troyes,Enisio Carneiro,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
-Troyes,Yvann Titi,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+team,name,position,finishing,creativity,defense,pace,stamina,discipline,goalkeeping,form,fitness,injured,minutes,market_value_eur,tm_id,age
+Paris Saint-Germain,Matvey Safonov,GK,0.4532925654608342,1.053292565460834,1.353292565460834,1.073292565460834,1.1532925654608341,1.2032925654608342,1.3695119895564598,1.0,1.0,False,0,42777777,318470,27
+Paris Saint-Germain,Lucas Chevalier,GK,0.4270384255292915,1.0270384255292915,1.3270384255292913,1.0470384255292915,1.1270384255292913,1.1770384255292914,1.32356724467626,1.0,1.0,False,0,22000000,463600,25
+Paris Saint-Germain,Alessandro Longoni,GK,0.3,0.8553883118580512,1.1553883118580512,0.8753883118580512,0.9553883118580512,1.0053883118580513,1.0206795457515896,1.0,1.0,False,0,366666,1074986,18
+Paris Saint-Germain,Willian Pacho,DF,0.635930923882804,1.185930923882804,1.5266291167949069,1.185930923882804,1.205930923882804,1.205930923882804,0.2,1.0,1.0,False,0,97777777,661171,25
+Paris Saint-Germain,Ilya Zabarnyi,DF,0.6132147899540222,1.1632147899540222,1.4868758824195387,1.1632147899540222,1.1832147899540222,1.1832147899540222,0.2,1.0,1.0,False,0,55000000,659089,24
+Paris Saint-Germain,Lucas Beraldo,DF,0.5811981973984438,1.1311981973984437,1.4308468454472765,1.1311981973984437,1.1511981973984438,1.1511981973984438,0.2,1.0,1.0,False,0,24444444,872171,23
+Paris Saint-Germain,Nuno Mendes,DF,0.635930923882804,1.185930923882804,1.5266291167949069,1.185930923882804,1.205930923882804,1.205930923882804,0.2,1.0,1.0,False,0,97777777,616341,24
+Paris Saint-Germain,Lucas Hernández,DF,0.5673881962158932,1.1173881962158931,1.4054293433778131,1.1173881962158931,1.1373881962158932,1.1373881962158932,0.2,1.0,1.0,False,0,19555555,281963,30
+Paris Saint-Germain,Lucas Digne,DF,0.5134654709140836,1.0634654709140836,1.309064574099646,1.0634654709140836,1.0834654709140836,1.0834654709140836,0.2,1.0,1.0,False,0,6111111,126664,33
+Paris Saint-Germain,Achraf Hakimi,DF,0.635930923882804,1.185930923882804,1.5266291167949069,1.185930923882804,1.205930923882804,1.205930923882804,0.2,1.0,1.0,False,0,97777777,398073,28
+Paris Saint-Germain,David Boly,DF,0.5164654709140836,1.0664654709140837,1.315064574099646,1.0664654709140837,1.0864654709140837,1.0864654709140837,0.2,1.0,1.0,False,0,6111111,1193405,17
+Paris Saint-Germain,Vitinha,MF,1.0580252919451942,1.51529426090409,1.2080252919451944,1.2280252919451944,1.2580252919451944,1.2080252919451944,0.2,1.0,1.0,False,0,171111111,487469,26
+Paris Saint-Germain,João Neves,MF,1.0580252919451942,1.51529426090409,1.2080252919451944,1.2280252919451944,1.2580252919451944,1.2080252919451944,0.2,1.0,1.0,False,0,171111111,670681,22
+Paris Saint-Germain,Warren Zaïre-Emery,MF,1.025930923882804,1.4566291167949068,1.1759309238828042,1.1959309238828042,1.2259309238828042,1.1759309238828042,0.2,1.0,1.0,False,0,97777777,810092,20
+Paris Saint-Germain,Senny Mayulu,MF,1.0145728569184131,1.4367524996072227,1.1645728569184133,1.1845728569184133,1.2145728569184133,1.1645728569184133,0.2,1.0,1.0,False,0,73333333,903693,20
+Paris Saint-Germain,Dro Fernández,MF,0.9670384255292915,1.3535672446762599,1.1170384255292916,1.1370384255292916,1.1670384255292916,1.1170384255292916,0.2,1.0,1.0,False,0,22000000,1071596,18
+Paris Saint-Germain,Mika Godts,FW,1.4355202614414038,1.198564560640624,0.7485645606406238,1.2085645606406241,1.148564560640624,1.128564560640624,0.2,1.0,1.0,False,0,48888888,748804,21
+Paris Saint-Germain,Quentin Ndjantou,FW,1.266993473520975,1.1236637660093223,0.6736637660093222,1.1336637660093223,1.0736637660093222,1.0536637660093222,0.2,1.0,1.0,False,0,7333333,1053208,19
+Paris Saint-Germain,Maghnes Akliouche,FW,1.4915389280664295,1.224572856918413,0.774572856918413,1.2345728569184131,1.174572856918413,1.154572856918413,0.2,1.0,1.0,False,0,73333333,745200,24
+Paris Saint-Germain,Ousmane Dembélé,FW,1.5175575946914552,1.2355811531962024,0.7855811531962023,1.2455811531962024,1.1855811531962024,1.1655811531962024,0.2,1.0,1.0,False,0,110000000,288230,29
+Paris Saint-Germain,Ferran Torres,FW,1.4838094497026886,1.221137533201195,0.7711375332011949,1.231137533201195,1.1711375332011948,1.1511375332011948,0.2,1.0,1.0,False,0,67222222,398184,26
+Monaco,Lukas Hradecky,GK,0.3071210383424114,0.9071210383424114,1.2071210383424114,0.9271210383424114,1.0071210383424114,1.0571210383424114,1.11046181709922,1.0,1.0,False,0,1466666,48015,37
+Monaco,Jules Stawiecki,GK,0.3,0.855,1.155,0.875,0.955,1.0050000000000001,1.02,1.0,1.0,False,0,183333,1075582,19
+Monaco,Sadibou Sané,DF,0.5811981973984438,1.1311981973984437,1.4308468454472765,1.1311981973984437,1.1511981973984438,1.1511981973984438,0.2,1.0,1.0,False,0,24444444,1111777,22
+Monaco,Christian Mawissa,DF,0.5510301292515023,1.1010301292515023,1.375552726190129,1.1010301292515023,1.1210301292515024,1.1210301292515024,0.2,1.0,1.0,False,0,14666666,1005240,21
+Monaco,Mohammed Salisu,DF,0.5496720622871114,1.0996720622871112,1.375676109002445,1.0996720622871112,1.1196720622871112,1.1196720622871112,0.2,1.0,1.0,False,0,11000000,563963,27
+Monaco,Eric Dier,DF,0.5012974027671421,1.051297402767142,1.2897704548424986,1.051297402767142,1.071297402767142,1.071297402767142,0.2,1.0,1.0,False,0,3666666,175722,32
+Monaco,Samuel Nibombe,DF,0.4441127420646222,0.9941127420646222,1.1884472986130887,0.9941127420646222,1.0141127420646223,1.0141127420646223,0.2,1.0,1.0,False,0,977777,981700,19
+Monaco,Nazinho,DF,0.5698401304340529,1.1198401304340528,1.4109702282595924,1.1198401304340528,1.1398401304340529,1.1398401304340529,0.2,1.0,1.0,False,0,18333333,668587,23
+Monaco,Vanderson,DF,0.5811981973984438,1.1311981973984437,1.4308468454472765,1.1311981973984437,1.1511981973984438,1.1511981973984438,0.2,1.0,1.0,False,0,24444444,789082,25
+Monaco,Jordan Teze,DF,0.5538318341562637,1.1038318341562636,1.3829557097734613,1.1038318341562636,1.1238318341562636,1.1238318341562636,0.2,1.0,1.0,False,0,12222222,364245,27
+Monaco,Lamine Camara,MF,1.0211375332011947,1.450740683102091,1.1711375332011948,1.1911375332011949,1.221137533201195,1.1711375332011948,0.2,1.0,1.0,False,0,67222222,918969,22
+Monaco,Mamadou Coulibaly,MF,0.9900081985809943,1.39626434751674,1.1400081985809942,1.1600081985809942,1.1900081985809943,1.1400081985809942,0.2,1.0,1.0,False,0,30555555,745173,22
+Monaco,Edan Diop,MF,0.9450218329737131,1.3175382077039979,1.095021832973713,1.115021832973713,1.145021832973713,1.095021832973713,0.2,1.0,1.0,False,0,9777777,745178,22
+Monaco,Pape Cabral,MF,0.8962974027671421,1.2297704548424986,1.0462974027671421,1.0662974027671421,1.0962974027671422,1.0462974027671421,0.2,1.0,1.0,False,0,3666666,1075588,19
+Monaco,Anis Soubeir,MF,0.8962974027671421,1.2297704548424986,1.0462974027671421,1.0662974027671421,1.0962974027671422,1.0462974027671421,0.2,1.0,1.0,False,0,3666666,1307000,19
+Monaco,Aleksandr Golovin,MF,0.9648401304340528,1.3509702282595923,1.114840130434053,1.134840130434053,1.164840130434053,1.114840130434053,0.2,1.0,1.0,False,0,18333333,263918,30
+Monaco,Stanis Idumbo,MF,0.9438318341562636,1.3129557097734612,1.0938318341562638,1.1138318341562639,1.1438318341562639,1.0938318341562638,0.2,1.0,1.0,False,0,12222222,743387,21
+Monaco,Mathys Detourbet,FW,1.3739459441464985,1.171198197398444,0.7211981973984437,1.181198197398444,1.121198197398444,1.101198197398444,0.2,1.0,1.0,False,0,24444444,1171981,19
+Monaco,Takumi Minamino,FW,1.3130121401460007,1.1446720622871114,0.6946720622871114,1.1546720622871114,1.0946720622871113,1.0746720622871113,0.2,1.0,1.0,False,0,11000000,165793,31
+Monaco,Folarin Balogun,FW,1.4555202614414038,1.208564560640624,0.7585645606406238,1.218564560640624,1.1585645606406239,1.1385645606406238,0.2,1.0,1.0,False,0,48888888,503770,25
+Monaco,Matthis Abline,FW,1.4137684468072373,1.1900081985809943,0.7400081985809943,1.2000081985809943,1.1400081985809942,1.1200081985809942,0.2,1.0,1.0,False,0,30555555,659543,23
+Monaco,Mika Biereth,FW,1.3323716268515933,1.1538318341562637,0.7038318341562636,1.1638318341562637,1.1038318341562636,1.0838318341562636,0.2,1.0,1.0,False,0,12222222,565821,23
+Strasbourg,Filip Jørgensen,GK,0.4198401304340529,1.0198401304340527,1.3198401304340528,1.0398401304340528,1.1198401304340528,1.1698401304340529,1.3109702282595925,1.0,1.0,False,0,18333333,585323,24
+Strasbourg,Milosz Piekutowski,GK,0.3,0.8755563800049927,1.1755563800049926,0.8955563800049927,0.9755563800049927,1.0255563800049927,1.0559736650087372,1.0,1.0,False,0,611111,965043,20
+Strasbourg,Karim Coulibaly,DF,0.5711981973984438,1.121198197398444,1.4108468454472765,1.121198197398444,1.141198197398444,1.141198197398444,0.2,1.0,1.0,False,0,24444444,1084638,19
+Strasbourg,Lucas Høgsberg,DF,0.5598401304340529,1.109840130434053,1.3909702282595924,1.109840130434053,1.129840130434053,1.129840130434053,0.2,1.0,1.0,False,0,18333333,926978,20
+Strasbourg,Jeyland Mitchell,DF,0.5450218329737131,1.095021832973713,1.367538207703998,1.095021832973713,1.115021832973713,1.115021832973713,0.2,1.0,1.0,False,0,9777777,856068,22
+Strasbourg,Hermann Malonga,DF,0.445,0.995,1.19,0.995,1.0150000000000001,1.0150000000000001,0.2,1.0,1.0,False,0,,1185890,18
+Strasbourg,Mateo Del Blanco,DF,0.517655469731533,1.0676554697315328,1.3196470720301827,1.0676554697315328,1.0876554697315328,1.0876554697315328,0.2,1.0,1.0,False,0,4888888,984529,23
+Strasbourg,Diogo Sousa,MF,0.9510301292515023,1.3255527261901288,1.1010301292515023,1.1210301292515024,1.1510301292515024,1.1010301292515023,0.2,1.0,1.0,False,0,14666666,937729,20
+Strasbourg,Maxi Oyedele,MF,0.917655469731533,1.2696470720301827,1.0676554697315328,1.0876554697315328,1.1176554697315328,1.0676554697315328,0.2,1.0,1.0,False,0,4888888,863204,22
+Strasbourg,Samir El Mourabet,MF,0.9711981973984437,1.3608468454472764,1.121198197398444,1.141198197398444,1.171198197398444,1.121198197398444,0.2,1.0,1.0,False,0,24444444,1130514,21
+Strasbourg,Pape Demba Diop,MF,0.9496720622871114,1.325676109002445,1.0996720622871112,1.1196720622871112,1.1496720622871113,1.0996720622871112,0.2,1.0,1.0,False,0,11000000,949113,23
+Strasbourg,Tyrese Noubissie,MF,0.8802891064893529,1.2017559363563675,1.030289106489353,1.050289106489353,1.080289106489353,1.030289106489353,0.2,1.0,1.0,False,0,2444444,1170718,17
+Strasbourg,Giovanni Reyna,MF,0.9538318341562636,1.3329557097734612,1.1038318341562636,1.1238318341562636,1.1538318341562637,1.1038318341562636,0.2,1.0,1.0,False,0,12222222,504215,24
+Strasbourg,Omari Kellyman,MF,0.8962974027671421,1.2297704548424986,1.0462974027671421,1.0662974027671421,1.0962974027671422,1.0462974027671421,0.2,1.0,1.0,False,0,3666666,926135,21
+Strasbourg,Benjamin Brantlind,MF,0.8802891064893529,1.2017559363563675,1.030289106489353,1.050289106489353,1.080289106489353,1.030289106489353,0.2,1.0,1.0,False,0,2444444,1172441,18
+Strasbourg,Martial Godo,FW,1.4024126297470447,1.1849611687764643,0.7349611687764642,1.194961168776464,1.134961168776464,1.114961168776464,0.2,1.0,1.0,False,0,26888888,992686,23
+Strasbourg,Sebastian Nanasi,FW,1.368390293476619,1.1698401304340529,0.7198401304340528,1.179840130434053,1.1198401304340528,1.0998401304340528,0.2,1.0,1.0,False,0,18333333,579928,24
+Strasbourg,Gessime Yassine,FW,1.4099646107715242,1.1872064936762332,0.7372064936762329,1.1972064936762332,1.1372064936762332,1.1172064936762331,0.2,1.0,1.0,False,0,36666666,1151929,21
+Strasbourg,Samuel Amo-Ameyaw,FW,1.266993473520975,1.1236637660093223,0.6736637660093222,1.1336637660093223,1.0736637660093222,1.0536637660093222,0.2,1.0,1.0,False,0,7333333,933900,20
+Strasbourg,Yaya Diémé,FW,1.1078261723061387,1.0529227432471728,0.6029227432471728,1.0629227432471728,1.0029227432471728,0.9829227432471728,0.2,1.0,1.0,False,0,1222222,1133733,19
+Strasbourg,Conrad Harder,FW,1.348390293476619,1.159840130434053,0.7098401304340528,1.169840130434053,1.109840130434053,1.089840130434053,0.2,1.0,1.0,False,0,18333333,807386,21
+Strasbourg,Jacobo Ortega,FW,1.266993473520975,1.1236637660093223,0.6736637660093222,1.1336637660093223,1.0736637660093222,1.0536637660093222,0.2,1.0,1.0,False,0,7333333,1186237,20
+Strasbourg,Deivid Washington,FW,1.2309748068959492,1.107655469731533,0.657655469731533,1.117655469731533,1.057655469731533,1.037655469731533,0.2,1.0,1.0,False,0,4888888,1082850,21
+Strasbourg,Sékou Mara,FW,1.2254191562260697,1.106297402767142,0.6562974027671421,1.116297402767142,1.056297402767142,1.0362974027671419,0.2,1.0,1.0,False,0,3666666,557612,24
+Lyon,Dominik Greif,GK,0.39883183415626366,0.9988318341562636,1.2988318341562637,1.0188318341562637,1.0988318341562637,1.1488318341562638,1.2729557097734614,1.0,1.0,False,0,12222222,316884,29
+Lyon,Rémy Descamps,GK,0.32393103952496194,0.923931039524962,1.2239310395249619,0.943931039524962,1.023931039524962,1.073931039524962,1.1418793191686836,1.0,1.0,False,0,1833333,282028,30
+Lyon,Justin Bengui,GK,0.3,0.855,1.155,0.875,0.955,1.0050000000000001,1.02,1.0,1.0,False,0,244444,802986,21
+Lyon,Lassine Diarra,GK,0.305,0.905,1.2049999999999998,0.925,1.005,1.055,1.11,1.0,1.0,False,0,,1071430,24
+Lyon,Moussa Niakhaté,DF,0.5621162010361035,1.1121162010361034,1.3962033518131811,1.1121162010361034,1.1321162010361034,1.1321162010361034,0.2,1.0,1.0,False,0,17111111,291200,30
+Lyon,Felix Bacher,DF,0.5538318341562637,1.1038318341562636,1.3829557097734613,1.1038318341562636,1.1238318341562636,1.1238318341562636,0.2,1.0,1.0,False,0,12222222,394134,26
+Lyon,Ruben Kluivert,DF,0.5538318341562637,1.1038318341562636,1.3829557097734613,1.1038318341562636,1.1238318341562636,1.1238318341562636,0.2,1.0,1.0,False,0,12222222,578421,25
+Lyon,Noham Kamara,DF,0.48909910767190345,1.0390991076719036,1.2671734384258309,1.0390991076719036,1.0590991076719036,1.0590991076719036,0.2,1.0,1.0,False,0,3055555,1275040,19
+Lyon,Abner,DF,0.5610301292515023,1.1110301292515021,1.395552726190129,1.1110301292515021,1.1310301292515021,1.1310301292515021,0.2,1.0,1.0,False,0,14666666,646402,26
+Lyon,Nicolás Tagliafico,DF,0.49329740276714207,1.043297402767142,1.2737704548424986,1.043297402767142,1.063297402767142,1.063297402767142,0.2,1.0,1.0,False,0,3666666,131225,34
+Lyon,Zachary Athekame,DF,0.5711981973984438,1.121198197398444,1.4108468454472765,1.121198197398444,1.141198197398444,1.141198197398444,0.2,1.0,1.0,False,0,24444444,990637,21
+Lyon,Steeve Kango,DF,0.45292274324717274,1.0029227432471728,1.2038648006825523,1.0029227432471728,1.0229227432471728,1.0229227432471728,0.2,1.0,1.0,False,0,1222222,1119391,19
+Lyon,Tanner Tessmann,MF,0.9610301292515023,1.3455527261901288,1.1110301292515021,1.1310301292515021,1.1610301292515022,1.1110301292515021,0.2,1.0,1.0,False,0,14666666,670096,25
+Lyon,Paul Akouokou,MF,0.8153883118580512,1.0906795457515894,0.9653883118580512,0.9853883118580512,1.0153883118580511,0.9653883118580512,0.2,1.0,1.0,False,0,366666,429901,28
+Lyon,Khalis Merah,MF,0.9598401304340528,1.3409702282595923,1.109840130434053,1.129840130434053,1.159840130434053,1.109840130434053,0.2,1.0,1.0,False,0,18333333,1187942,19
+Lyon,Noah Nartey,MF,0.9510301292515023,1.3255527261901288,1.1010301292515023,1.1210301292515024,1.1510301292515024,1.1010301292515023,0.2,1.0,1.0,False,0,14666666,802515,21
+Lyon,Keito Nakamura,FW,1.3485677908158802,1.1610301292515022,0.7110301292515023,1.1710301292515022,1.1110301292515021,1.0910301292515021,0.2,1.0,1.0,False,0,14666666,405397,26
+Lyon,Julien Duranville,FW,1.266993473520975,1.1236637660093223,0.6736637660093222,1.1336637660093223,1.0736637660093222,1.0536637660093222,0.2,1.0,1.0,False,0,7333333,819215,20
+Lyon,Rémi Himbert,FW,1.266993473520975,1.1236637660093223,0.6736637660093222,1.1336637660093223,1.0736637660093222,1.0536637660093222,0.2,1.0,1.0,False,0,7333333,1200423,18
+Lyon,Ernest Nuamah,FW,1.384586457440906,1.1770384255292914,0.7270384255292915,1.1870384255292914,1.1270384255292913,1.1070384255292913,0.2,1.0,1.0,False,0,22000000,955070,23
+Lyon,Kaïl Boudache,FW,1.2925491241908544,1.1350218329737132,0.6850218329737131,1.1450218329737132,1.0850218329737131,1.0650218329737131,0.2,1.0,1.0,False,0,9777777,1097113,20
+Lyon,Loïs Openda,FW,1.4137684468072373,1.1900081985809943,0.7400081985809943,1.2000081985809943,1.1400081985809942,1.1200081985809942,0.2,1.0,1.0,False,0,30555555,368887,26
+Lyon,Alejandro Gomes Rodríguez,FW,1.1438448389311644,1.068931039524962,0.618931039524962,1.078931039524962,1.018931039524962,0.9989310395249619,0.2,1.0,1.0,False,0,1833333,1108478,18
+Lille,Berke Özer,GK,0.4198401304340529,1.0198401304340527,1.3198401304340528,1.0398401304340528,1.1198401304340528,1.1698401304340529,1.3109702282595925,1.0,1.0,False,0,18333333,361256,26
+Lille,Orlando Gill,GK,0.38366376600932217,0.9836637660093223,1.283663766009322,1.0036637660093222,1.083663766009322,1.133663766009322,1.247661590516314,1.0,1.0,False,0,7333333,643259,26
+Lille,Nathan Ngoy,DF,0.6085645606406239,1.1585645606406239,1.4787379811210917,1.1585645606406239,1.1785645606406239,1.1785645606406239,0.2,1.0,1.0,False,0,48888888,548254,23
+Lille,Alexsandro,DF,0.5698401304340529,1.1198401304340528,1.4109702282595924,1.1198401304340528,1.1398401304340529,1.1398401304340529,0.2,1.0,1.0,False,0,18333333,648020,27
+Lille,Isaac Cossier,DF,0.49629740276714207,1.0462974027671421,1.2797704548424986,1.0462974027671421,1.0662974027671421,1.0662974027671421,0.2,1.0,1.0,False,0,3666666,1160753,20
+Lille,Romain Perraud,DF,0.5347498377939234,1.0847498377939233,1.348312216139366,1.0847498377939233,1.1047498377939233,1.1047498377939233,0.2,1.0,1.0,False,0,8555555,318523,29
+Lille,Calvin Verdonk,DF,0.5012974027671421,1.051297402767142,1.2897704548424986,1.051297402767142,1.071297402767142,1.071297402767142,0.2,1.0,1.0,False,0,3666666,258364,29
+Lille,Maxima Goffi,DF,0.5164654709140836,1.0664654709140837,1.315064574099646,1.0664654709140837,1.0864654709140837,1.0864654709140837,0.2,1.0,1.0,False,0,6111111,1306455,18
+Lille,Loun Srdanovic,DF,0.48909910767190345,1.0390991076719036,1.2671734384258309,1.0390991076719036,1.0590991076719036,1.0590991076719036,0.2,1.0,1.0,False,0,3055555,999886,20
+Lille,Ngal'ayel Mukau,MF,0.9770384255292915,1.37356724467626,1.1270384255292913,1.1470384255292914,1.1770384255292914,1.1270384255292913,0.2,1.0,1.0,False,0,22000000,1016015,22
+Lille,Nabil Bentaleb,MF,0.912655469731533,1.2596470720301827,1.062655469731533,1.082655469731533,1.112655469731533,1.062655469731533,0.2,1.0,1.0,False,0,4888888,245537,32
+Lille,Maurits Kjærgaard,MF,0.9450218329737131,1.3175382077039979,1.095021832973713,1.115021832973713,1.145021832973713,1.095021832973713,0.2,1.0,1.0,False,0,9777777,610405,23
+Lille,Hákon Arnar Haraldsson,MF,0.9972064936762329,1.4088613639334076,1.147206493676233,1.167206493676233,1.197206493676233,1.147206493676233,0.2,1.0,1.0,False,0,36666666,652275,23
+Lille,Soriba Diaoune,FW,1.348390293476619,1.159840130434053,0.7098401304340528,1.169840130434053,1.109840130434053,1.089840130434053,0.2,1.0,1.0,False,0,18333333,1184007,19
+Lille,Başar Önal,FW,1.3006871350363276,1.1397498377939232,0.6897498377939234,1.1497498377939233,1.0897498377939232,1.0697498377939232,0.2,1.0,1.0,False,0,8555555,864112,22
+Lille,Osame Sahraoui,FW,1.270797309556688,1.1264654709140836,0.6764654709140835,1.1364654709140836,1.0764654709140835,1.0564654709140835,0.2,1.0,1.0,False,0,6111111,580657,25
+Lille,Tiago Morais,FW,1.1184666856005463,1.0587629713780204,0.6087629713780205,1.0687629713780205,1.0087629713780204,0.9887629713780205,0.2,1.0,1.0,False,0,1100000,815652,23
+Lille,Dilane Bakwa,FW,1.4024126297470447,1.1849611687764643,0.7349611687764642,1.194961168776464,1.134961168776464,1.114961168776464,0.2,1.0,1.0,False,0,26888888,540664,24
+Lille,Ethan Mbappé,FW,1.348390293476619,1.159840130434053,0.7098401304340528,1.169840130434053,1.109840130434053,1.089840130434053,0.2,1.0,1.0,False,0,18333333,903666,19
+Lille,Gaëtan Perrin,FW,1.2409748068959492,1.112655469731533,0.662655469731533,1.122655469731533,1.062655469731533,1.042655469731533,0.2,1.0,1.0,False,0,4888888,353404,30
+Lille,Ayase Ueda,FW,1.3939459441464985,1.1811981973984438,0.7311981973984437,1.1911981973984438,1.1311981973984437,1.1111981973984437,0.2,1.0,1.0,False,0,24444444,589128,28
+Lille,Olivier Giroud,FW,1.0820036696454,1.0411127420646222,0.5911127420646222,1.0511127420646222,0.9911127420646222,0.9711127420646222,0.2,1.0,1.0,False,0,977777,82442,40
+Stade Rennais FC,Kilian Belazzoug,GK,0.3029227432471727,0.9029227432471728,1.2029227432471727,0.9229227432471728,1.0029227432471728,1.0529227432471728,1.1038648006825524,1.0,1.0,False,0,1222222,1169721,20
+Stade Rennais FC,Nicolas Lemaître,GK,0.3,0.8805563800049927,1.1805563800049925,0.9005563800049927,0.9805563800049927,1.0305563800049926,1.0659736650087372,1.0,1.0,False,0,611111,373939,29
+Stade Rennais FC,Charlie Cresswell,DF,0.5900081985809943,1.1400081985809942,1.44626434751674,1.1400081985809942,1.1600081985809942,1.1600081985809942,0.2,1.0,1.0,False,0,30555555,597659,24
+Stade Rennais FC,Abdelhamid Ait Boudlal,DF,0.5711981973984438,1.121198197398444,1.4108468454472765,1.121198197398444,1.141198197398444,1.141198197398444,0.2,1.0,1.0,False,0,24444444,1134251,20
+Stade Rennais FC,Anthony Rouault,DF,0.5610301292515023,1.1110301292515021,1.395552726190129,1.1110301292515021,1.1310301292515021,1.1310301292515021,0.2,1.0,1.0,False,0,14666666,690799,25
+Stade Rennais FC,Gonçalo Oliveira,DF,0.5164654709140836,1.0664654709140837,1.315064574099646,1.0664654709140837,1.0864654709140837,1.0864654709140837,0.2,1.0,1.0,False,0,6111111,1078918,20
+Stade Rennais FC,Mahamadou Nagida,DF,0.5670384255292915,1.1170384255292916,1.4035672446762602,1.1170384255292916,1.1370384255292916,1.1370384255292916,0.2,1.0,1.0,False,0,22000000,1176345,21
+Stade Rennais FC,Quentin Merlin,DF,0.5538318341562637,1.1038318341562636,1.3829557097734613,1.1038318341562636,1.1238318341562636,1.1238318341562636,0.2,1.0,1.0,False,0,12222222,557613,24
+Stade Rennais FC,Bryan Reynolds,DF,0.5397498377939234,1.0897498377939232,1.358312216139366,1.0897498377939232,1.1097498377939232,1.1097498377939232,0.2,1.0,1.0,False,0,8555555,475208,25
+Stade Rennais FC,Przemyslaw Frankowski,DF,0.5214654709140836,1.0714654709140836,1.325064574099646,1.0714654709140836,1.0914654709140836,1.0914654709140836,0.2,1.0,1.0,False,0,6111111,239743,31
+Stade Rennais FC,Djaoui Cissé,MF,0.9450218329737131,1.3175382077039979,1.095021832973713,1.115021832973713,1.145021832973713,1.095021832973713,0.2,1.0,1.0,False,0,9777777,931160,22
+Stade Rennais FC,Adrien Thomasson,MF,0.912655469731533,1.2596470720301827,1.062655469731533,1.082655469731533,1.112655469731533,1.062655469731533,0.2,1.0,1.0,False,0,4888888,215977,32
+Stade Rennais FC,Ludovic Blas,MF,0.9496720622871114,1.325676109002445,1.0996720622871112,1.1196720622871112,1.1496720622871113,1.0996720622871112,0.2,1.0,1.0,False,0,11000000,288225,28
+Stade Rennais FC,Sebastian Szymański,MF,0.9698401304340528,1.3609702282595924,1.1198401304340528,1.1398401304340529,1.1698401304340529,1.1198401304340528,0.2,1.0,1.0,False,0,18333333,320748,27
+Stade Rennais FC,Henrick Do Marcolino,MF,0.8441127420646222,1.1384472986130887,0.9941127420646222,1.0141127420646223,1.0441127420646223,0.9941127420646222,0.2,1.0,1.0,False,0,977777,1170001,20
+Stade Rennais FC,Issa Soumaré,FW,1.286993473520975,1.133663766009322,0.6836637660093222,1.143663766009322,1.083663766009322,1.063663766009322,0.2,1.0,1.0,False,0,7333333,568698,26
+Stade Rennais FC,Mousa Al-Tamari,FW,1.3223716268515933,1.1488318341562638,0.6988318341562636,1.1588318341562638,1.0988318341562637,1.0788318341562637,0.2,1.0,1.0,False,0,12222222,551505,29
+Stade Rennais FC,Arnaud Nordin,FW,1.2254191562260697,1.106297402767142,0.6562974027671421,1.116297402767142,1.056297402767142,1.0362974027671419,0.2,1.0,1.0,False,0,3666666,324811,28
+Stade Rennais FC,Elías Legendre Quiñónez,FW,1.0880036696454,1.0441127420646223,0.5941127420646222,1.0541127420646224,0.9941127420646222,0.9741127420646222,0.2,1.0,1.0,False,0,977777,1227106,18
+Stade Rennais FC,Estéban Lepaul,FW,1.46598327739655,1.2132147899540222,0.7632147899540221,1.2232147899540222,1.1632147899540222,1.1432147899540221,0.2,1.0,1.0,False,0,55000000,461607,26
+Stade Rennais FC,Eliezer Mayenda,FW,1.348390293476619,1.159840130434053,0.7098401304340528,1.169840130434053,1.109840130434053,1.089840130434053,0.2,1.0,1.0,False,0,18333333,967346,21
+Stade Rennais FC,Boulaye Dia,FW,1.276993473520975,1.1286637660093222,0.6786637660093222,1.1386637660093222,1.0786637660093221,1.058663766009322,0.2,1.0,1.0,False,0,7333333,626913,30
+Lens,Robin Risser,GK,0.447206493676233,1.0472064936762329,1.347206493676233,1.0672064936762329,1.147206493676233,1.197206493676233,1.3588613639334077,1.0,1.0,False,0,36666666,743515,22
+Lens,Mathieu Gorgelin,GK,0.3,0.852,1.152,0.872,0.952,1.002,1.014,1.0,1.0,False,0,244444,60543,36
+Lens,Régis Gurtner,GK,0.3,0.852,1.152,0.872,0.952,1.002,1.014,1.0,1.0,False,0,122222,39918,40
+Lens,Ilan Jourdren,GK,0.3,0.895,1.195,0.915,0.995,1.0450000000000002,1.09,1.0,1.0,False,0,,1200424,18
+Lens,Ismaëlo Ganiou,DF,0.587206493676233,1.1372064936762332,1.4388613639334076,1.1372064936762332,1.1572064936762332,1.1572064936762332,0.2,1.0,1.0,False,0,36666666,1020191,21
+Lens,Samson Baidoo,DF,0.5811981973984438,1.1311981973984437,1.4308468454472765,1.1311981973984437,1.1511981973984438,1.1511981973984438,0.2,1.0,1.0,False,0,24444444,655217,22
+Lens,Jean-Clair Todibo,DF,0.5811981973984438,1.1311981973984437,1.4308468454472765,1.1311981973984437,1.1511981973984438,1.1511981973984438,0.2,1.0,1.0,False,0,24444444,605184,26
+Lens,Kyllian Antonio,DF,0.5510301292515023,1.1010301292515023,1.375552726190129,1.1010301292515023,1.1210301292515024,1.1210301292515024,0.2,1.0,1.0,False,0,14666666,1186789,18
+Lens,Nidal Celik,DF,0.49629740276714207,1.0462974027671421,1.2797704548424986,1.0462974027671421,1.0662974027671421,1.0662974027671421,0.2,1.0,1.0,False,0,3666666,819566,20
+Lens,Souleymane Sagnan,DF,0.48909910767190345,1.0390991076719036,1.2671734384258309,1.0390991076719036,1.0590991076719036,1.0590991076719036,0.2,1.0,1.0,False,0,3055555,1160378,21
+Lens,Jonathan Gradit,DF,0.47728910648935285,1.0272891064893528,1.2457559363563675,1.0272891064893528,1.0472891064893528,1.0472891064893528,0.2,1.0,1.0,False,0,2444444,126557,34
+Lens,Matthieu Udol,DF,0.5400218329737131,1.090021832973713,1.357538207703998,1.090021832973713,1.110021832973713,1.110021832973713,0.2,1.0,1.0,False,0,9777777,344886,30
+Lens,Saud Abdulhamid,DF,0.5496720622871114,1.0996720622871112,1.375676109002445,1.0996720622871112,1.1196720622871112,1.1196720622871112,0.2,1.0,1.0,False,0,11000000,631927,27
+Lens,Yacine Titraoui,MF,0.9538318341562636,1.3329557097734612,1.1038318341562636,1.1238318341562636,1.1538318341562637,1.1038318341562636,0.2,1.0,1.0,False,0,12222222,748445,23
+Lens,Andrija Bulatovic,MF,0.9350218329737131,1.2975382077039979,1.0850218329737131,1.1050218329737131,1.1350218329737132,1.0850218329737131,0.2,1.0,1.0,False,0,9777777,986291,19
+Lens,Michaël Cuisance,MF,0.9397498377939234,1.3083122161393659,1.0897498377939232,1.1097498377939232,1.1397498377939232,1.0897498377939232,0.2,1.0,1.0,False,0,8555555,344600,27
+Lens,Amadou Haidara,MF,0.9264654709140835,1.285064574099646,1.0764654709140835,1.0964654709140835,1.1264654709140836,1.0764654709140835,0.2,1.0,1.0,False,0,6111111,402008,28
+Lens,Mezian Mesloub,MF,0.9711981973984437,1.3608468454472764,1.121198197398444,1.141198197398444,1.171198197398444,1.121198197398444,0.2,1.0,1.0,False,0,24444444,1297674,17
+Lens,Thorgan Hazard,MF,0.8731293346202006,1.188476335585351,1.0231293346202006,1.0431293346202006,1.0731293346202007,1.0231293346202006,0.2,1.0,1.0,False,0,2200000,102226,33
+Lens,Abdallah Sima,FW,1.3125491241908545,1.145021832973713,0.6950218329737131,1.155021832973713,1.095021832973713,1.075021832973713,0.2,1.0,1.0,False,0,9777777,776798,25
+Lens,Michał Skóraś,FW,1.2614378228510954,1.1223056990449312,0.6723056990449313,1.1323056990449312,1.0723056990449311,1.052305699044931,0.2,1.0,1.0,False,0,5500000,393565,26
+Lens,Junior Kadile,FW,1.2509748068959492,1.1176554697315328,0.667655469731533,1.1276554697315329,1.0676554697315328,1.0476554697315328,0.2,1.0,1.0,False,0,4888888,585958,23
+Lens,Franjo Ivanović,FW,1.3485677908158802,1.1610301292515022,0.7110301292515023,1.1710301292515022,1.1110301292515021,1.0910301292515021,0.2,1.0,1.0,False,0,14666666,548028,23
+Lens,Florian Sotoca,FW,1.1018261723061387,1.0499227432471727,0.5999227432471728,1.0599227432471727,0.9999227432471727,0.9799227432471728,0.2,1.0,1.0,False,0,1222222,354726,36
+Paris FC,Obed Nkambadio,GK,0.36765546973153296,0.967655469731533,1.2676554697315328,0.9876554697315331,1.0676554697315328,1.1176554697315328,1.2196470720301829,1.0,1.0,False,0,4888888,750878,23
+Paris FC,Kevin Trapp,GK,0.31593103952496193,0.915931039524962,1.2159310395249618,0.935931039524962,1.0159310395249619,1.065931039524962,1.1258793191686836,1.0,1.0,False,0,1833333,45672,36
+Paris FC,Diego Coppola,DF,0.597206493676233,1.147206493676233,1.4588613639334076,1.147206493676233,1.167206493676233,1.167206493676233,0.2,1.0,1.0,False,0,36666666,660860,22
+Paris FC,Otávio,DF,0.5610301292515023,1.1110301292515021,1.395552726190129,1.1110301292515021,1.1310301292515021,1.1310301292515021,0.2,1.0,1.0,False,0,14666666,818495,24
+Paris FC,Moustapha Mbow,DF,0.5450218329737131,1.095021832973713,1.367538207703998,1.095021832973713,1.115021832973713,1.115021832973713,0.2,1.0,1.0,False,0,9777777,649026,26
+Paris FC,Samir Chergui,DF,0.5397498377939234,1.0897498377939232,1.358312216139366,1.0897498377939232,1.1097498377939232,1.1097498377939232,0.2,1.0,1.0,False,0,8555555,668167,27
+Paris FC,Yoan Koré,DF,0.43555638000499264,0.9855563800049927,1.1759736650087371,0.9855563800049927,1.0055563800049925,1.0055563800049925,0.2,1.0,1.0,False,0,611111,914539,22
+Paris FC,Emmanuel Mbemba,DF,0.48028910648935286,1.030289106489353,1.2517559363563675,1.030289106489353,1.050289106489353,1.050289106489353,0.2,1.0,1.0,False,0,2444444,1185941,18
+Paris FC,Thibault De Smet,DF,0.46292274324717275,1.0129227432471726,1.2238648006825523,1.0129227432471726,1.0329227432471726,1.0329227432471726,0.2,1.0,1.0,False,0,1222222,340177,28
+Paris FC,Adama Camara,DF,0.5286637660093222,1.0786637660093221,1.3376615905163138,1.0786637660093221,1.0986637660093221,1.0986637660093221,0.2,1.0,1.0,False,0,7333333,973949,30
+Paris FC,Hamari Traoré,DF,0.4571210383424114,1.0071210383424114,1.2104618170992199,1.0071210383424114,1.0271210383424114,1.0271210383424114,0.2,1.0,1.0,False,0,1466666,297070,34
+Paris FC,Maxime Lopez,MF,0.9400218329737131,1.3075382077039979,1.090021832973713,1.110021832973713,1.140021832973713,1.090021832973713,0.2,1.0,1.0,False,0,9777777,290862,29
+Paris FC,Pierre Lees-Melou,MF,0.904655469731533,1.2436470720301827,1.054655469731533,1.074655469731533,1.104655469731533,1.054655469731533,0.2,1.0,1.0,False,0,4888888,377393,33
+Paris FC,Patrick Zabi,MF,0.9711981973984437,1.3608468454472764,1.121198197398444,1.141198197398444,1.171198197398444,1.121198197398444,0.2,1.0,1.0,False,0,24444444,1363293,20
+Paris FC,Rudy Matondo,MF,0.9711981973984437,1.3608468454472764,1.121198197398444,1.141198197398444,1.171198197398444,1.121198197398444,0.2,1.0,1.0,False,0,24444444,1241211,18
+Paris FC,Vincent Marchetti,MF,0.8651210383424114,1.1764618170992198,1.0151210383424114,1.0351210383424114,1.0651210383424115,1.0151210383424114,0.2,1.0,1.0,False,0,1466666,374040,29
+Paris FC,Pablo Pagis,MF,0.9944825642782836,1.404094487486996,1.1444825642782834,1.1644825642782834,1.1944825642782835,1.1444825642782834,0.2,1.0,1.0,False,0,34222222,810411,23
+Paris FC,Luca Koleosho,FW,1.368390293476619,1.1698401304340529,0.7198401304340528,1.179840130434053,1.1198401304340528,1.0998401304340528,0.2,1.0,1.0,False,0,18333333,745461,22
+Paris FC,Moses Simon,FW,1.260797309556688,1.1214654709140837,0.6714654709140835,1.1314654709140837,1.0714654709140836,1.0514654709140836,0.2,1.0,1.0,False,0,6111111,274862,31
+Paris FC,Ilan Kebbal,FW,1.3485677908158802,1.1610301292515022,0.7110301292515023,1.1710301292515022,1.1110301292515021,1.0910301292515021,0.2,1.0,1.0,False,0,14666666,739769,28
+Paris FC,Jonathan Ikoné,FW,1.2254191562260697,1.106297402767142,0.6562974027671421,1.116297402767142,1.056297402767142,1.0362974027671419,0.2,1.0,1.0,False,0,3666666,324690,28
+Paris FC,Lassine Sinayoko,FW,1.4299646107715243,1.197206493676233,0.7472064936762329,1.207206493676233,1.147206493676233,1.127206493676233,0.2,1.0,1.0,False,0,36666666,569140,27
+Paris FC,Jean-Philippe Krasso,FW,1.2154191562260697,1.101297402767142,0.6512974027671421,1.111297402767142,1.051297402767142,1.031297402767142,0.2,1.0,1.0,False,0,3666666,358515,29
+Paris FC,Omar Sissoko,FW,1.1078261723061387,1.0529227432471728,0.6029227432471728,1.0629227432471728,1.0029227432471728,0.9829227432471728,0.2,1.0,1.0,False,0,1222222,1132426,20
+Marseille,Jeffrey de Lange,GK,0.36765546973153296,0.967655469731533,1.2676554697315328,0.9876554697315331,1.0676554697315328,1.1176554697315328,1.2196470720301829,1.0,1.0,False,0,4888888,315253,28
+Marseille,Théo Vermot,GK,0.3,0.86,1.16,0.88,0.96,1.01,1.03,1.0,1.0,False,0,244444,620912,29
+Marseille,Ibrahim Gomis,GK,0.3,0.855,1.155,0.875,0.955,1.0050000000000001,1.02,1.0,1.0,False,0,0,1133430,21
+Marseille,Jelle Van Neck,GK,0.305,0.905,1.2049999999999998,0.925,1.005,1.055,1.11,1.0,1.0,False,0,,727086,22
+Marseille,Nayef Aguerd,DF,0.5621162010361035,1.1121162010361034,1.3962033518131811,1.1121162010361034,1.1321162010361034,1.1321162010361034,0.2,1.0,1.0,False,0,17111111,361914,30
+Marseille,CJ Egan-Riley,DF,0.5610301292515023,1.1110301292515021,1.395552726190129,1.1110301292515021,1.1310301292515021,1.1310301292515021,0.2,1.0,1.0,False,0,14666666,581669,23
+Marseille,Bamo Meïté,DF,0.5336637660093222,1.083663766009322,1.3476615905163138,1.083663766009322,1.103663766009322,1.103663766009322,0.2,1.0,1.0,False,0,7333333,807165,25
+Marseille,Ulisses Garcia,DF,0.5012974027671421,1.051297402767142,1.2897704548424986,1.051297402767142,1.071297402767142,1.071297402767142,0.2,1.0,1.0,False,0,3666666,192616,30
+Marseille,Kelyann Bezahaf,DF,0.48028910648935286,1.030289106489353,1.2517559363563675,1.030289106489353,1.050289106489353,1.050289106489353,0.2,1.0,1.0,False,0,2444444,1183715,20
+Marseille,Pierre-Emile Højbjerg,MF,0.9621162010361035,1.3462033518131808,1.1121162010361034,1.1321162010361034,1.1621162010361035,1.1121162010361034,0.2,1.0,1.0,False,0,17111111,167799,31
+Marseille,Tochukwu Nnadi,MF,0.9336637660093222,1.2976615905163138,1.083663766009322,1.103663766009322,1.133663766009322,1.083663766009322,0.2,1.0,1.0,False,0,7333333,920470,23
+Marseille,Geoffrey Kondogbia,MF,0.8772891064893529,1.1957559363563675,1.0272891064893528,1.0472891064893528,1.0772891064893528,1.0272891064893528,0.2,1.0,1.0,False,0,2444444,127189,33
+Marseille,Nouhoum Kamissoko,MF,0.8529227432471728,1.1538648006825523,1.0029227432471728,1.0229227432471728,1.0529227432471728,1.0029227432471728,0.2,1.0,1.0,False,0,1222222,1164662,21
+Marseille,Angel Gomes,MF,0.9538318341562636,1.3329557097734612,1.1038318341562636,1.1238318341562636,1.1538318341562637,1.1038318341562636,0.2,1.0,1.0,False,0,12222222,392770,26
+Marseille,Himad Abdelli,MF,0.9450218329737131,1.3175382077039979,1.095021832973713,1.115021832973713,1.145021832973713,1.095021832973713,0.2,1.0,1.0,False,0,9777777,592979,27
+Marseille,Igor Paixão,FW,1.443658272286877,1.2032925654608342,0.7532925654608341,1.2132925654608342,1.1532925654608341,1.1332925654608341,0.2,1.0,1.0,False,0,42777777,653610,26
+Marseille,Tadjidine Mmadi,FW,1.1078261723061387,1.0529227432471728,0.6029227432471728,1.0629227432471728,1.0029227432471728,0.9829227432471728,0.2,1.0,1.0,False,0,1222222,1206824,19
+Marseille,Keyliane Abdallah,FW,1.266993473520975,1.1236637660093223,0.6736637660093222,1.1336637660093223,1.0736637660093222,1.0536637660093222,0.2,1.0,1.0,False,0,7333333,1183719,20
+Marseille,Amine Harit,FW,1.276993473520975,1.1286637660093222,0.6786637660093222,1.1386637660093222,1.0786637660093221,1.058663766009322,0.2,1.0,1.0,False,0,7333333,372711,29
+Marseille,Amine Gouiri,FW,1.4555202614414038,1.208564560640624,0.7585645606406238,1.218564560640624,1.1585645606406239,1.1385645606406238,0.2,1.0,1.0,False,0,48888888,418659,26
+Marseille,Neal Maupay,FW,1.2154191562260697,1.101297402767142,0.6512974027671421,1.111297402767142,1.051297402767142,1.031297402767142,0.2,1.0,1.0,False,0,3666666,217115,30
+Marseille,Faris Moumbagna,FW,1.2092229922617828,1.0990991076719034,0.6490991076719034,1.1090991076719035,1.0490991076719034,1.0290991076719034,0.2,1.0,1.0,False,0,3055555,599663,26
+Nice,Yehvann Diouf,GK,0.39502183297371307,0.9950218329737132,1.2950218329737129,1.015021832973713,1.095021832973713,1.145021832973713,1.267538207703998,1.0,1.0,False,0,9777777,448632,27
+Nice,Teddy Boulhendi,GK,0.3,0.8653883118580512,1.165388311858051,0.8853883118580512,0.9653883118580512,1.0153883118580511,1.0406795457515896,1.0,1.0,False,0,366666,789419,25
+Nice,Martin Ponsot,GK,0.3,0.895,1.195,0.915,0.995,1.0450000000000002,1.09,1.0,1.0,False,0,,1297633,17
+Nice,Xavier Mandza,DF,0.5711981973984438,1.121198197398444,1.4108468454472765,1.121198197398444,1.141198197398444,1.141198197398444,0.2,1.0,1.0,False,0,24444444,1297638,17
+Nice,Youssouf Ndayishimiye,DF,0.5397498377939234,1.0897498377939232,1.358312216139366,1.0897498377939232,1.1097498377939232,1.1097498377939232,0.2,1.0,1.0,False,0,8555555,674612,28
+Nice,Mohamed Abdelmonem,DF,0.5264654709140836,1.0764654709140835,1.335064574099646,1.0764654709140835,1.0964654709140835,1.0964654709140835,0.2,1.0,1.0,False,0,6111111,566025,27
+Nice,Alidu Seidu,DF,0.5264654709140836,1.0764654709140835,1.335064574099646,1.0764654709140835,1.0964654709140835,1.0964654709140835,0.2,1.0,1.0,False,0,6111111,798404,26
+Nice,Niels Nkounkou,DF,0.517655469731533,1.0676554697315328,1.3196470720301827,1.0676554697315328,1.0876554697315328,1.0876554697315328,0.2,1.0,1.0,False,0,4888888,591193,26
+Nice,Ali Abdi,DF,0.47393103952496196,1.023931039524962,1.2418793191686834,1.023931039524962,1.043931039524962,1.043931039524962,0.2,1.0,1.0,False,0,1833333,211474,32
+Nice,Jonathan Clauss,DF,0.49938347455174326,1.0493834745517432,1.2844210804655507,1.0493834745517432,1.0693834745517432,1.0693834745517432,0.2,1.0,1.0,False,0,4277777,175639,34
+Nice,Hamza Koutoune,DF,0.4327546751002313,0.9827546751002313,1.1685706814254047,0.9827546751002313,1.0027546751002314,1.0027546751002314,0.2,1.0,1.0,False,0,733333,1134250,20
+Nice,Djibril Coulibaly,MF,0.9598401304340528,1.3409702282595923,1.109840130434053,1.129840130434053,1.159840130434053,1.109840130434053,0.2,1.0,1.0,False,0,18333333,1208968,18
+Nice,Salis Abdul Samed,MF,0.9062974027671421,1.2497704548424986,1.056297402767142,1.076297402767142,1.106297402767142,1.056297402767142,0.2,1.0,1.0,False,0,3666666,688707,26
+Nice,Everton,MF,0.8802891064893529,1.2017559363563675,1.030289106489353,1.050289106489353,1.080289106489353,1.030289106489353,0.2,1.0,1.0,False,0,2444444,1191473,19
+Nice,Axel Witsel,MF,0.8499227432471728,1.1478648006825523,0.9999227432471727,1.0199227432471727,1.0499227432471727,0.9999227432471727,0.2,1.0,1.0,False,0,1222222,35047,37
+Nice,Hicham Boudaoui,MF,0.9610301292515023,1.3455527261901288,1.1110301292515021,1.1310301292515021,1.1610301292515022,1.1110301292515021,0.2,1.0,1.0,False,0,14666666,560593,27
+Nice,Morgan Sanson,MF,0.8940991076719034,1.2271734384258308,1.0440991076719035,1.0640991076719035,1.0940991076719035,1.0440991076719035,0.2,1.0,1.0,False,0,3055555,174094,32
+Nice,Issiaga Camara,MF,0.8049999999999999,1.0699999999999998,0.955,0.975,1.0050000000000001,0.955,0.2,1.0,1.0,False,0,244444,1180835,21
+Nice,Mohamed Amoura,FW,1.3939459441464985,1.1811981973984438,0.7311981973984437,1.1911981973984438,1.1311981973984437,1.1111981973984437,0.2,1.0,1.0,False,0,24444444,746910,26
+Nice,Isak Jansson,FW,1.2092229922617828,1.0990991076719034,0.6490991076719034,1.1090991076719035,1.0490991076719034,1.0290991076719034,0.2,1.0,1.0,False,0,3055555,535820,24
+Nice,Gauthier Hein,FW,1.260797309556688,1.1214654709140837,0.6714654709140835,1.1314654709140837,1.0714654709140836,1.0514654709140836,0.2,1.0,1.0,False,0,6111111,344892,30
+Nice,Nathan Ngoumou,FW,1.2254191562260697,1.106297402767142,0.6562974027671421,1.116297402767142,1.056297402767142,1.0362974027671419,0.2,1.0,1.0,False,0,3666666,629588,26
+Nice,Elye Wahi,FW,1.4137684468072373,1.1900081985809943,0.7400081985809943,1.2000081985809943,1.1400081985809942,1.1200081985809942,0.2,1.0,1.0,False,0,30555555,659542,23
+Nice,Zoumana Diallo,FW,1.0761416804908732,1.0388407468848326,0.5888407468848325,1.0488407468848326,0.9888407468848325,0.9688407468848325,0.2,1.0,1.0,False,0,855555,1004479,21
+Toulouse,Guillaume Restes,GK,0.4211981973984438,1.0211981973984439,1.321198197398444,1.0411981973984439,1.121198197398444,1.171198197398444,1.3108468454472766,1.0,1.0,False,0,24444444,912902,21
+Toulouse,Mathys Niflore,GK,0.33028910648935284,0.9302891064893529,1.2302891064893529,0.9502891064893529,1.030289106489353,1.080289106489353,1.1517559363563676,1.0,1.0,False,0,2444444,1075580,19
+Toulouse,Mark McKenzie,DF,0.5397498377939234,1.0897498377939232,1.358312216139366,1.0897498377939232,1.1097498377939232,1.1097498377939232,0.2,1.0,1.0,False,0,8555555,429259,27
+Toulouse,Seny Koumbassa,DF,0.5236637660093222,1.0736637660093222,1.3276615905163138,1.0736637660093222,1.0936637660093222,1.0936637660093222,0.2,1.0,1.0,False,0,7333333,1075583,19
+Toulouse,David Odogu,DF,0.507655469731533,1.057655469731533,1.2996470720301827,1.057655469731533,1.077655469731533,1.077655469731533,0.2,1.0,1.0,False,0,4888888,897423,20
+Toulouse,Christ Tapé,DF,0.5236637660093222,1.0736637660093222,1.3276615905163138,1.0736637660093222,1.0936637660093222,1.0936637660093222,0.2,1.0,1.0,False,0,7333333,1270796,20
+Toulouse,Ismaïl Diallo,DF,0.47893103952496197,1.0289310395249618,1.2518793191686834,1.0289310395249618,1.0489310395249618,1.0489310395249618,0.2,1.0,1.0,False,0,1833333,1177290,23
+Toulouse,Niko Sigur,MF,0.9264654709140835,1.285064574099646,1.0764654709140835,1.0964654709140835,1.1264654709140836,1.0764654709140835,0.2,1.0,1.0,False,0,6111111,1045375,23
+Toulouse,Cristian Cásseres Jr.,MF,0.9770384255292915,1.37356724467626,1.1270384255292913,1.1470384255292914,1.1770384255292914,1.1270384255292913,0.2,1.0,1.0,False,0,22000000,467632,26
+Toulouse,Thomas Jørgensen,MF,0.9598401304340528,1.3409702282595923,1.109840130434053,1.129840130434053,1.159840130434053,1.109840130434053,0.2,1.0,1.0,False,0,18333333,953004,21
+Toulouse,Mathis Amougou,MF,0.9236637660093222,1.2776615905163138,1.0736637660093222,1.0936637660093222,1.1236637660093223,1.0736637660093222,0.2,1.0,1.0,False,0,7333333,1010854,20
+Toulouse,Abu Francis,MF,0.8861293346202006,1.214476335585351,1.0361293346202005,1.0561293346202005,1.0861293346202006,1.0361293346202005,0.2,1.0,1.0,False,0,2200000,658533,25
+Toulouse,Niklas Schmidt,MF,0.878931039524962,1.2018793191686834,1.0289310395249618,1.0489310395249618,1.0789310395249618,1.0289310395249618,0.2,1.0,1.0,False,0,1833333,275249,28
+Toulouse,Aron Dønnum,MF,0.9264654709140835,1.285064574099646,1.0764654709140835,1.0964654709140835,1.1264654709140836,1.0764654709140835,0.2,1.0,1.0,False,0,6111111,476836,28
+Toulouse,Sion Oppong,FW,1.250797309556688,1.1164654709140838,0.6664654709140835,1.1264654709140838,1.0664654709140837,1.0464654709140837,0.2,1.0,1.0,False,0,6111111,1368526,19
+Toulouse,Ilyas Azizi,FW,1.2054191562260697,1.0962974027671422,0.6462974027671421,1.1062974027671422,1.0462974027671421,1.026297402767142,0.2,1.0,1.0,False,0,3666666,1200417,18
+Toulouse,Casper Tengstedt,FW,1.3125491241908545,1.145021832973713,0.6950218329737131,1.155021832973713,1.095021832973713,1.075021832973713,0.2,1.0,1.0,False,0,9777777,464598,26
+Toulouse,Santiago Hidalgo,FW,1.266993473520975,1.1236637660093223,0.6736637660093222,1.1336637660093223,1.0736637660093222,1.0536637660093222,0.2,1.0,1.0,False,0,7333333,989574,21
+Toulouse,Jacen Russell-Rowe,FW,1.286993473520975,1.133663766009322,0.6836637660093222,1.143663766009322,1.083663766009322,1.063663766009322,0.2,1.0,1.0,False,0,7333333,683625,24
+Toulouse,Julián Vignolo,FW,1.1438448389311644,1.068931039524962,0.618931039524962,1.078931039524962,1.018931039524962,0.9989310395249619,0.2,1.0,1.0,False,0,1833333,1234988,20
+Lorient,Yvon Mvogo,GK,0.34409910767190344,0.9440991076719034,1.2440991076719035,0.9640991076719034,1.0440991076719035,1.0940991076719035,1.177173438425831,1.0,1.0,False,0,3055555,147051,32
+Lorient,Bingourou Kamara,GK,0.3,0.8805563800049927,1.1805563800049925,0.9005563800049927,0.9805563800049927,1.0305563800049926,1.0659736650087372,1.0,1.0,False,0,611111,333175,30
+Lorient,Benjamin Leroy,GK,0.3,0.852,1.152,0.872,0.952,1.002,1.014,1.0,1.0,False,0,122222,124901,37
+Lorient,Nathaniel Adjei,DF,0.517655469731533,1.0676554697315328,1.3196470720301827,1.0676554697315328,1.0876554697315328,1.0876554697315328,0.2,1.0,1.0,False,0,4888888,646829,24
+Lorient,Isaak Touré,DF,0.5062974027671421,1.056297402767142,1.2997704548424986,1.056297402767142,1.076297402767142,1.076297402767142,0.2,1.0,1.0,False,0,3666666,708678,23
+Lorient,Nosa Edward Obaretin,DF,0.49909910767190346,1.0490991076719034,1.2871734384258309,1.0490991076719034,1.0690991076719034,1.0690991076719034,0.2,1.0,1.0,False,0,3055555,704456,23
+Lorient,Formose Mendy,DF,0.4701210383424114,1.0201210383424113,1.2364618170992199,1.0201210383424113,1.0401210383424113,1.0401210383424113,0.2,1.0,1.0,False,0,1466666,649023,25
+Lorient,Arsène Kouassi,DF,0.5770384255292915,1.1270384255292913,1.4235672446762602,1.1270384255292913,1.1470384255292914,1.1470384255292914,0.2,1.0,1.0,False,0,22000000,1088199,22
+Lorient,Srđan Kuzmić,DF,0.49909910767190346,1.0490991076719034,1.2871734384258309,1.0490991076719034,1.0690991076719034,1.0690991076719034,0.2,1.0,1.0,False,0,3055555,722375,22
+Lorient,Dembo Sylla,DF,0.517655469731533,1.0676554697315328,1.3196470720301827,1.0676554697315328,1.0876554697315328,1.0876554697315328,0.2,1.0,1.0,False,0,4888888,1049151,24
+Lorient,Alec Georgen,DF,0.4701210383424114,1.0201210383424113,1.2364618170992199,1.0201210383424113,1.0401210383424113,1.0401210383424113,0.2,1.0,1.0,False,0,1466666,324800,28
+Lorient,Arthur Avom,MF,0.9711981973984437,1.3608468454472764,1.121198197398444,1.141198197398444,1.171198197398444,1.121198197398444,0.2,1.0,1.0,False,0,24444444,1074628,21
+Lorient,Noah Cadiou,MF,0.9397498377939234,1.3083122161393659,1.0897498377939232,1.1097498377939232,1.1397498377939232,1.0897498377939232,0.2,1.0,1.0,False,0,8555555,691958,28
+Lorient,Noah Mbamba,MF,0.8962974027671421,1.2297704548424986,1.0462974027671421,1.0662974027671421,1.0962974027671422,1.0462974027671421,0.2,1.0,1.0,False,0,3666666,743395,21
+Lorient,Théo Le Bris,MF,0.917655469731533,1.2696470720301827,1.0676554697315328,1.0876554697315328,1.1176554697315328,1.0676554697315328,0.2,1.0,1.0,False,0,4888888,766412,24
+Lorient,Jean-Victor Makengo,MF,0.9397498377939234,1.3083122161393659,1.0897498377939232,1.1097498377939232,1.1397498377939232,1.0897498377939232,0.2,1.0,1.0,False,0,8555555,322305,28
+Lorient,Gabin Bernardeau,MF,0.8962974027671421,1.2297704548424986,1.0462974027671421,1.0662974027671421,1.0962974027671422,1.0462974027671421,0.2,1.0,1.0,False,0,3666666,1254786,20
+Lorient,Bandiougou Fadiga,MF,0.815,1.0899999999999999,0.965,0.985,1.015,0.965,0.2,1.0,1.0,False,0,122222,590914,25
+Lorient,Isak Jensen,FW,1.2509748068959492,1.1176554697315328,0.667655469731533,1.1276554697315329,1.0676554697315328,1.0476554697315328,0.2,1.0,1.0,False,0,4888888,801886,22
+Lorient,Souleymane Faye,FW,1.2254191562260697,1.106297402767142,0.6562974027671421,1.116297402767142,1.056297402767142,1.0362974027671419,0.2,1.0,1.0,False,0,3666666,666971,23
+Lorient,Ibrahima Baldé,FW,1.2254191562260697,1.106297402767142,0.6562974027671421,1.116297402767142,1.056297402767142,1.0362974027671419,0.2,1.0,1.0,False,0,3666666,804884,23
+Lorient,Mamadou Koné,FW,1.2054191562260697,1.0962974027671422,0.6462974027671421,1.1062974027671422,1.0462974027671421,1.026297402767142,0.2,1.0,1.0,False,0,3666666,1459673,20
+Lorient,Mohamed Bamba,FW,1.1800410028954516,1.0861293346202006,0.6361293346202006,1.0961293346202006,1.0361293346202005,1.0161293346202005,0.2,1.0,1.0,False,0,2200000,619461,24
+Lorient,Aiyegun Tosin,FW,1.1638448389311644,1.0789310395249618,0.628931039524962,1.0889310395249618,1.0289310395249618,1.0089310395249618,0.2,1.0,1.0,False,0,1833333,239647,28
+Auxerre,Mamadou Diop,GK,0.32893103952496194,0.928931039524962,1.2289310395249617,0.948931039524962,1.0289310395249618,1.0789310395249618,1.1518793191686836,1.0,1.0,False,0,1833333,917147,26
+Auxerre,Paul Nardi,GK,0.3151210383424114,0.9151210383424114,1.2151210383424114,0.9351210383424114,1.0151210383424114,1.0651210383424115,1.12646181709922,1.0,1.0,False,0,1466666,189744,32
+Auxerre,Louis Mezerette,GK,0.3,0.895,1.195,0.915,0.995,1.0450000000000002,1.09,1.0,1.0,False,0,,1167216,20
+Auxerre,Clément Akpa,DF,0.5450218329737131,1.095021832973713,1.367538207703998,1.095021832973713,1.115021832973713,1.115021832973713,0.2,1.0,1.0,False,0,9777777,806793,25
+Auxerre,Sinaly Diomandé,DF,0.517655469731533,1.0676554697315328,1.3196470720301827,1.0676554697315328,1.0876554697315328,1.0876554697315328,0.2,1.0,1.0,False,0,4888888,702441,25
+Auxerre,Christ Makosso,DF,0.5062974027671421,1.056297402767142,1.2997704548424986,1.056297402767142,1.076297402767142,1.076297402767142,0.2,1.0,1.0,False,0,3666666,1113528,22
+Auxerre,Elikya Legros,DF,0.48028910648935286,1.030289106489353,1.2517559363563675,1.030289106489353,1.050289106489353,1.050289106489353,0.2,1.0,1.0,False,0,2444444,1291928,18
+Auxerre,Telli Siwe,DF,0.4441127420646222,0.9941127420646222,1.1884472986130887,0.9941127420646222,1.0141127420646223,1.0141127420646223,0.2,1.0,1.0,False,0,977777,1091353,21
+Auxerre,Alvin Petit Dol,DF,0.445,0.995,1.19,0.995,1.0150000000000001,1.0150000000000001,0.2,1.0,1.0,False,0,,1144938,20
+Auxerre,Mohamed Coulibaly,DF,0.445,0.995,1.19,0.995,1.0150000000000001,1.0150000000000001,0.2,1.0,1.0,False,0,,1353597,18
+Auxerre,Fredrik Oppegård,DF,0.49028910648935287,1.0402891064893527,1.2717559363563675,1.0402891064893527,1.0602891064893527,1.0602891064893527,0.2,1.0,1.0,False,0,2444444,539665,24
+Auxerre,Sékou Fofana,DF,0.46292274324717275,1.0129227432471726,1.2238648006825523,1.0129227432471726,1.0329227432471726,1.0329227432471726,0.2,1.0,1.0,False,0,1222222,668941,23
+Auxerre,Marvin Senaya,DF,0.5062974027671421,1.056297402767142,1.2997704548424986,1.056297402767142,1.076297402767142,1.076297402767142,0.2,1.0,1.0,False,0,3666666,830890,25
+Auxerre,Arthur Piedfort,MF,0.907655469731533,1.2496470720301827,1.057655469731533,1.077655469731533,1.107655469731533,1.057655469731533,0.2,1.0,1.0,False,0,4888888,775981,21
+Auxerre,Pierre Ekwah,MF,0.8902891064893529,1.2217559363563675,1.0402891064893527,1.0602891064893527,1.0902891064893527,1.0402891064893527,0.2,1.0,1.0,False,0,2444444,538994,24
+Auxerre,Lamfia Dioubaté,MF,0.8255563800049927,1.105973665008737,0.9755563800049927,0.9955563800049926,1.0255563800049927,0.9755563800049927,0.2,1.0,1.0,False,0,611111,1291922,19
+Auxerre,Yvan Zaddy,MF,0.845,1.14,0.995,1.0150000000000001,1.0450000000000002,0.995,0.2,1.0,1.0,False,0,,1291929,20
+Auxerre,Naouirou Ahamada,MF,0.917655469731533,1.2696470720301827,1.0676554697315328,1.0876554697315328,1.1176554697315328,1.0676554697315328,0.2,1.0,1.0,False,0,4888888,538971,24
+Auxerre,Tidiane Devernois,MF,0.8053883118580512,1.0706795457515894,0.9553883118580512,0.9753883118580512,1.0053883118580513,0.9553883118580512,0.2,1.0,1.0,False,0,366666,1174032,19
+Auxerre,Aristide Zossou,FW,1.169400489601044,1.080289106489353,0.6302891064893529,1.090289106489353,1.030289106489353,1.0102891064893529,0.2,1.0,1.0,False,0,2444444,1310513,21
+Auxerre,Rayan Mandengue,FW,1.0624480189755205,1.0327546751002314,0.5827546751002313,1.0427546751002315,0.9827546751002313,0.9627546751002313,0.2,1.0,1.0,False,0,733333,1119338,20
+Auxerre,Mamoudou Cissokho,FW,1.0,1.0050000000000001,0.5549999999999999,1.0150000000000001,0.955,0.9349999999999999,0.2,1.0,1.0,False,0,183333,1367596,18
+Auxerre,Cameron Archer,FW,1.368390293476619,1.1698401304340529,0.7198401304340528,1.179840130434053,1.1198401304340528,1.0998401304340528,0.2,1.0,1.0,False,0,18333333,533662,24
+Auxerre,Rémy Labeau Lascary,FW,1.2509748068959492,1.1176554697315328,0.667655469731533,1.1276554697315329,1.0676554697315328,1.0476554697315328,0.2,1.0,1.0,False,0,4888888,917778,23
+Auxerre,Ryan Rodin,FW,1.0,1.0050000000000001,0.5549999999999999,1.0150000000000001,0.955,0.9349999999999999,0.2,1.0,1.0,False,0,244444,1010856,20
+Auxerre,Xiangxin Wei,FW,1.0,1.0050000000000001,0.5549999999999999,1.0150000000000001,0.955,0.9349999999999999,0.2,1.0,1.0,False,0,244444,1265965,18
+Brest,Egil Selvik,GK,0.35129740276714205,0.9512974027671421,1.251297402767142,0.9712974027671422,1.051297402767142,1.101297402767142,1.1897704548424988,1.0,1.0,False,0,3666666,380744,29
+Brest,Mathieu Patouillet,GK,0.3,0.8927546751002313,1.1927546751002311,0.9127546751002313,0.9927546751002313,1.0427546751002312,1.0885706814254048,1.0,1.0,False,0,733333,744934,22
+Brest,Romain Cagnon,GK,0.3,0.86,1.16,0.88,0.96,1.01,1.03,1.0,1.0,False,0,122222,272619,29
+Brest,Noé Poillion,GK,0.3,0.895,1.195,0.915,0.995,1.0450000000000002,1.09,1.0,1.0,False,0,,1228465,19
+Brest,Gautier Lloris,DF,0.5012974027671421,1.051297402767142,1.2897704548424986,1.051297402767142,1.071297402767142,1.071297402767142,0.2,1.0,1.0,False,0,3666666,249636,31
+Brest,Bradley Locko,DF,0.5450218329737131,1.095021832973713,1.367538207703998,1.095021832973713,1.115021832973713,1.115021832973713,0.2,1.0,1.0,False,0,9777777,805908,24
+Brest,Justin Bourgault,DF,0.4441127420646222,0.9941127420646222,1.1884472986130887,0.9941127420646222,1.0141127420646223,1.0141127420646223,0.2,1.0,1.0,False,0,977777,1030153,21
+Brest,Luck Zogbé,DF,0.4601210383424114,1.0101210383424115,1.2164618170992199,1.0101210383424115,1.0301210383424115,1.0301210383424115,0.2,1.0,1.0,False,0,1466666,1144999,21
+Brest,Kenny Lala,DF,0.4571210383424114,1.0071210383424114,1.2104618170992199,1.0071210383424114,1.0271210383424114,1.0271210383424114,0.2,1.0,1.0,False,0,1466666,174196,35
+Brest,Joris Chotard,MF,0.9496720622871114,1.325676109002445,1.0996720622871112,1.1196720622871112,1.1496720622871113,1.0996720622871112,0.2,1.0,1.0,False,0,11000000,624037,25
+Brest,Mamady Diambou,MF,0.878931039524962,1.2018793191686834,1.0289310395249618,1.0489310395249618,1.0789310395249618,1.0289310395249618,0.2,1.0,1.0,False,0,1833333,671593,24
+Brest,Hugo Magnetti,MF,0.9397498377939234,1.3083122161393659,1.0897498377939232,1.1097498377939232,1.1397498377939232,1.0897498377939232,0.2,1.0,1.0,False,0,8555555,474662,28
+Brest,Lucas Tousart,MF,0.9012974027671421,1.2397704548424986,1.051297402767142,1.071297402767142,1.101297402767142,1.051297402767142,0.2,1.0,1.0,False,0,3666666,353948,29
+Brest,Joseph Nonge,MF,0.8802891064893529,1.2017559363563675,1.030289106489353,1.050289106489353,1.080289106489353,1.030289106489353,0.2,1.0,1.0,False,0,2444444,748807,21
+Brest,Kamory Doumbia,MF,0.9770384255292915,1.37356724467626,1.1270384255292913,1.1470384255292914,1.1770384255292914,1.1270384255292913,0.2,1.0,1.0,False,0,22000000,671594,23
+Brest,Pathé Mboup,FW,1.270797309556688,1.1264654709140836,0.6764654709140835,1.1364654709140836,1.0764654709140835,1.0564654709140835,0.2,1.0,1.0,False,0,6111111,979551,23
+Brest,Noah Edjouma,FW,1.2806871350363276,1.1297498377939235,0.6797498377939234,1.1397498377939235,1.0797498377939234,1.0597498377939234,0.2,1.0,1.0,False,0,8555555,1078326,21
+Brest,Giovani Versini,FW,1.270797309556688,1.1264654709140836,0.6764654709140835,1.1364654709140836,1.0764654709140835,1.0564654709140835,0.2,1.0,1.0,False,0,6111111,922685,22
+Brest,Ibrahim Yayiya Kanté,FW,1.0,1.0050000000000001,0.5549999999999999,1.0150000000000001,0.955,0.9349999999999999,0.2,1.0,1.0,False,0,244444,1131159,19
+Brest,Djylian N'Guessan,FW,1.250797309556688,1.1164654709140838,0.6664654709140835,1.1264654709140838,1.0664654709140837,1.0464654709140837,0.2,1.0,1.0,False,0,6111111,1200419,18
+Brest,Ludovic Ajorque,FW,1.2154191562260697,1.101297402767142,0.6512974027671421,1.111297402767142,1.051297402767142,1.031297402767142,0.2,1.0,1.0,False,0,3666666,283994,32
+Brest,Mama Baldé,FW,1.1992229922617827,1.0940991076719035,0.6440991076719034,1.1040991076719036,1.0440991076719035,1.0240991076719035,0.2,1.0,1.0,False,0,3055555,325223,31
+Brest,Mathis Lainé,FW,1.0,1.0050000000000001,0.5549999999999999,1.0150000000000001,0.955,0.9349999999999999,0.2,1.0,1.0,False,0,244444,1188254,19
+Le Havre,Arnaud Bodart,GK,0.32893103952496194,0.928931039524962,1.2289310395249617,0.948931039524962,1.0289310395249618,1.0789310395249618,1.1518793191686836,1.0,1.0,False,0,1833333,417278,28
+Le Havre,Gauthier Gallon,GK,0.3,0.8725563800049927,1.1725563800049925,0.8925563800049927,0.9725563800049927,1.0225563800049926,1.0499736650087372,1.0,1.0,False,0,611111,193256,33
+Le Havre,Ayumu Seko,DF,0.5264654709140836,1.0764654709140835,1.335064574099646,1.0764654709140835,1.0964654709140835,1.0964654709140835,0.2,1.0,1.0,False,0,6111111,405389,26
+Le Havre,Ahmed Touba,DF,0.49909910767190346,1.0490991076719034,1.2871734384258309,1.0490991076719034,1.0690991076719034,1.0690991076719034,0.2,1.0,1.0,False,0,3055555,325924,28
+Le Havre,Lamine N'Diaye,DF,0.4441127420646222,0.9941127420646222,1.1884472986130887,0.9941127420646222,1.0141127420646223,1.0141127420646223,0.2,1.0,1.0,False,0,977777,1207432,21
+Le Havre,Vincent Sasso,DF,0.402,0.952,1.1139999999999999,0.952,0.972,0.972,0.2,1.0,1.0,False,0,183333,122115,35
+Le Havre,Enzo Koffi,DF,0.48909910767190345,1.0390991076719036,1.2671734384258309,1.0390991076719036,1.0590991076719036,1.0590991076719036,0.2,1.0,1.0,False,0,3055555,1119881,20
+Le Havre,Elias Jelert,DF,0.5264654709140836,1.0764654709140835,1.335064574099646,1.0764654709140835,1.0964654709140835,1.0964654709140835,0.2,1.0,1.0,False,0,6111111,646478,23
+Le Havre,Djibril Ouziad,DF,0.48028910648935286,1.030289106489353,1.2517559363563675,1.030289106489353,1.050289106489353,1.050289106489353,0.2,1.0,1.0,False,0,2444444,1524445,17
+Le Havre,Junior Mwanga,MF,0.9264654709140835,1.285064574099646,1.0764654709140835,1.0964654709140835,1.1264654709140836,1.0764654709140835,0.2,1.0,1.0,False,0,6111111,1011200,23
+Le Havre,Mathéo Bodmer,MF,0.815,1.0899999999999999,0.965,0.985,1.015,0.965,0.2,1.0,1.0,False,0,244444,770438,22
+Le Havre,Rassoul Ndiaye,MF,0.9336637660093222,1.2976615905163138,1.083663766009322,1.103663766009322,1.133663766009322,1.083663766009322,0.2,1.0,1.0,False,0,7333333,662242,24
+Le Havre,Amir Richardson,MF,0.9264654709140835,1.285064574099646,1.0764654709140835,1.0964654709140835,1.1264654709140836,1.0764654709140835,0.2,1.0,1.0,False,0,6111111,893675,24
+Le Havre,Simon Ebonog,MF,0.9264654709140835,1.285064574099646,1.0764654709140835,1.0964654709140835,1.1264654709140836,1.0764654709140835,0.2,1.0,1.0,False,0,6111111,770436,22
+Le Havre,Guy-Noël Zohouri,MF,0.8049999999999999,1.0699999999999998,0.955,0.975,1.0050000000000001,0.955,0.2,1.0,1.0,False,0,122222,1119877,19
+Le Havre,Sota Nakamura,MF,0.8701210383424114,1.1864618170992198,1.0201210383424113,1.0401210383424113,1.0701210383424113,1.0201210383424113,0.2,1.0,1.0,False,0,1466666,1268075,24
+Le Havre,Kaito Mizuta,MF,0.8541127420646222,1.1584472986130887,1.004112742064622,1.024112742064622,1.0541127420646221,1.004112742064622,0.2,1.0,1.0,False,0,977777,677794,26
+Le Havre,Ismaïl Bouneb,MF,0.8255563800049927,1.105973665008737,0.9755563800049927,0.9955563800049926,1.0255563800049927,0.9755563800049927,0.2,1.0,1.0,False,0,611111,986286,20
+Le Havre,Hakim Dongopandji,FW,1.1078261723061387,1.0529227432471728,0.6029227432471728,1.0629227432471728,1.0029227432471728,0.9829227432471728,0.2,1.0,1.0,False,0,1222222,1228318,19
+Le Havre,Rayan Fofana,FW,1.2925491241908544,1.1350218329737132,0.6850218329737131,1.1450218329737132,1.0850218329737131,1.0650218329737131,0.2,1.0,1.0,False,0,9777777,1160814,20
+Le Havre,Josh Maja,FW,1.286993473520975,1.133663766009322,0.6836637660093222,1.143663766009322,1.083663766009322,1.063663766009322,0.2,1.0,1.0,False,0,7333333,453824,27
+Le Havre,Elysée Logbo,FW,1.02,1.015,0.565,1.025,0.965,0.945,0.2,1.0,1.0,False,0,183333,770407,22
+Angers,Anthony Lopes,GK,0.3,0.8911127420646222,1.1911127420646221,0.9111127420646222,0.9911127420646222,1.0411127420646222,1.0824472986130889,1.0,1.0,False,0,977777,60561,36
+Angers,Melvin Zinga,GK,0.3,0.865,1.1649999999999998,0.885,0.965,1.015,1.04,1.0,1.0,False,0,244444,548347,24
+Angers,Oumar Pona,GK,0.3,0.855,1.155,0.875,0.955,1.0050000000000001,1.02,1.0,1.0,False,0,244444,1073176,20
+Angers,Ousmane Camara,DF,0.5450218329737131,1.095021832973713,1.367538207703998,1.095021832973713,1.115021832973713,1.115021832973713,0.2,1.0,1.0,False,0,9777777,804711,23
+Angers,Emmanuel Biumla,DF,0.48028910648935286,1.030289106489353,1.2517559363563675,1.030289106489353,1.050289106489353,1.050289106489353,0.2,1.0,1.0,False,0,2444444,1071956,21
+Angers,Maël Gernigon,DF,0.45292274324717274,1.0029227432471728,1.2038648006825523,1.0029227432471728,1.0229227432471728,1.0229227432471728,0.2,1.0,1.0,False,0,1222222,1297628,17
+Angers,Jordan Lefort,DF,0.4457629713780205,0.9957629713780205,1.1905851999115358,0.9957629713780205,1.0157629713780205,1.0157629713780205,0.2,1.0,1.0,False,0,1100000,192492,33
+Angers,Joseph Kalulu,DF,0.517655469731533,1.0676554697315328,1.3196470720301827,1.0676554697315328,1.0876554697315328,1.0876554697315328,0.2,1.0,1.0,False,0,4888888,1117092,22
+Angers,Lilian Raolisoa,DF,0.517655469731533,1.0676554697315328,1.3196470720301827,1.0676554697315328,1.0876554697315328,1.0876554697315328,0.2,1.0,1.0,False,0,4888888,829874,26
+Angers,Carlens Arcus,DF,0.48112933462020063,1.0311293346202006,1.254476335585351,1.0311293346202006,1.0511293346202006,1.0511293346202006,0.2,1.0,1.0,False,0,2200000,371686,30
+Angers,Marius Louër,DF,0.46893103952496196,1.018931039524962,1.2318793191686834,1.018931039524962,1.038931039524962,1.038931039524962,0.2,1.0,1.0,False,0,1833333,1103652,19
+Angers,Yassin Belkhdim,MF,0.9336637660093222,1.2976615905163138,1.083663766009322,1.103663766009322,1.133663766009322,1.083663766009322,0.2,1.0,1.0,False,0,7333333,807688,24
+Angers,Branco van den Boomen,MF,0.8940991076719034,1.2271734384258308,1.0440991076719035,1.0640991076719035,1.0940991076719035,1.0440991076719035,0.2,1.0,1.0,False,0,3055555,203938,31
+Angers,Louis Mouton,MF,0.9062974027671421,1.2497704548424986,1.056297402767142,1.076297402767142,1.106297402767142,1.056297402767142,0.2,1.0,1.0,False,0,3666666,904662,24
+Angers,Bané Diatta,MF,0.8441127420646222,1.1384472986130887,0.9941127420646222,1.0141127420646223,1.0441127420646223,0.9941127420646222,0.2,1.0,1.0,False,0,977777,1382453,18
+Angers,Amine Sbaï,FW,1.286993473520975,1.133663766009322,0.6836637660093222,1.143663766009322,1.083663766009322,1.063663766009322,0.2,1.0,1.0,False,0,7333333,851220,26
+Angers,Anthony Bermont,FW,1.1892229922617827,1.0890991076719037,0.6390991076719034,1.0990991076719037,1.0390991076719036,1.0190991076719036,0.2,1.0,1.0,False,0,3055555,1088110,21
+Angers,Jim Allevinah,FW,1.1178261723061387,1.0579227432471727,0.6079227432471728,1.0679227432471727,1.0079227432471727,0.9879227432471728,0.2,1.0,1.0,False,0,1222222,646733,31
+Angers,Harouna Djibirin,FW,1.1078261723061387,1.0529227432471728,0.6029227432471728,1.0629227432471728,1.0029227432471728,0.9829227432471728,0.2,1.0,1.0,False,0,1222222,1133929,20
+Angers,Prosper Peter,FW,1.3123716268515933,1.1438318341562639,0.6938318341562636,1.153831834156264,1.0938318341562638,1.0738318341562638,0.2,1.0,1.0,False,0,12222222,1103958,19
+Angers,Amine El Ouazzani,FW,1.270797309556688,1.1264654709140836,0.6764654709140835,1.1364654709140836,1.0764654709140835,1.0564654709140835,0.2,1.0,1.0,False,0,6111111,735051,25
+Angers,Usman Simbakoli,FW,1.0961416804908732,1.0488407468848324,0.5988407468848325,1.0588407468848324,0.9988407468848325,0.9788407468848325,0.2,1.0,1.0,False,0,855555,766839,24
+Troyes,Patrick Beach,GK,0.32893103952496194,0.928931039524962,1.2289310395249617,0.948931039524962,1.0289310395249618,1.0789310395249618,1.1518793191686836,1.0,1.0,False,0,1833333,983578,23
+Troyes,Hillel Konaté,GK,0.3,0.8877546751002313,1.1877546751002312,0.9077546751002313,0.9877546751002313,1.0377546751002313,1.0785706814254048,1.0,1.0,False,0,733333,170549,31
+Troyes,Zacharie Boucher,GK,0.3,0.852,1.152,0.872,0.952,1.002,1.014,1.0,1.0,False,0,122222,111041,34
+Troyes,Junior Diaz,DF,0.5336637660093222,1.083663766009322,1.3476615905163138,1.083663766009322,1.103663766009322,1.103663766009322,0.2,1.0,1.0,False,0,7333333,1009596,23
+Troyes,Anis Ouzenadji,DF,0.5164654709140836,1.0664654709140837,1.315064574099646,1.0664654709140837,1.0864654709140837,1.0864654709140837,0.2,1.0,1.0,False,0,6111111,1119845,20
+Troyes,Ismaël Boura,DF,0.517655469731533,1.0676554697315328,1.3196470720301827,1.0676554697315328,1.0876554697315328,1.0876554697315328,0.2,1.0,1.0,False,0,4888888,770895,26
+Troyes,Lucas Maronnier,DF,0.48612933462020064,1.0361293346202005,1.264476335585351,1.0361293346202005,1.0561293346202005,1.0561293346202005,0.2,1.0,1.0,False,0,2200000,536473,26
+Troyes,Noah Donkor,DF,0.42555638000499263,0.9755563800049927,1.155973665008737,0.9755563800049927,0.9955563800049926,0.9955563800049926,0.2,1.0,1.0,False,0,611111,1119840,20
+Troyes,Alexandre Phliponeau,MF,0.8267463788224421,1.1105561629392735,0.9767463788224421,0.9967463788224421,1.026746378822442,0.9767463788224421,0.2,1.0,1.0,False,0,488888,585951,26
+Troyes,Roman Murcy,MF,0.8049999999999999,1.0699999999999998,0.955,0.975,1.0050000000000001,0.955,0.2,1.0,1.0,False,0,0,1174523,20
+Troyes,Mouhamed Diop,MF,0.9264654709140835,1.285064574099646,1.0764654709140835,1.0964654709140835,1.1264654709140836,1.0764654709140835,0.2,1.0,1.0,False,0,6111111,933147,26
+Troyes,Antoine Mille,MF,0.9012974027671421,1.2397704548424986,1.051297402767142,1.071297402767142,1.101297402767142,1.051297402767142,0.2,1.0,1.0,False,0,3666666,807653,29
+Troyes,Iron Gomis,MF,0.8701210383424114,1.1864618170992198,1.0201210383424113,1.0401210383424113,1.0701210383424113,1.0201210383424113,0.2,1.0,1.0,False,0,1466666,693352,27
+Troyes,Hugo Picard,MF,0.8990991076719034,1.2371734384258308,1.0490991076719034,1.0690991076719034,1.0990991076719034,1.0490991076719034,0.2,1.0,1.0,False,0,3055555,944181,23
+Troyes,Dermane Karim,MF,0.9264654709140835,1.285064574099646,1.0764654709140835,1.0964654709140835,1.1264654709140836,1.0764654709140835,0.2,1.0,1.0,False,0,6111111,969447,22
+Troyes,Idrissa Soukouna,MF,0.8053883118580512,1.0706795457515894,0.9553883118580512,0.9753883118580512,1.0053883118580513,0.9553883118580512,0.2,1.0,1.0,False,0,366666,1364925,18
+Troyes,Kandet Diawara,FW,1.1800410028954516,1.0861293346202006,0.6361293346202006,1.0961293346202006,1.0361293346202005,1.0161293346202005,0.2,1.0,1.0,False,0,2200000,575319,26
+Troyes,Merwan Ifnaoui,FW,1.2092229922617828,1.0990991076719034,0.6490991076719034,1.1090991076719035,1.0490991076719034,1.0290991076719034,0.2,1.0,1.0,False,0,3055555,976861,28
+Troyes,Amadou Diakité,FW,1.0,1.0050000000000001,0.5549999999999999,1.0150000000000001,0.955,0.9349999999999999,0.2,1.0,1.0,False,0,0,1179193,21
+Troyes,Jérémy Le Douaron,FW,1.2092229922617828,1.0990991076719034,0.6490991076719034,1.1090991076719035,1.0490991076719034,1.0290991076719034,0.2,1.0,1.0,False,0,3055555,737781,28
+Troyes,Timothé Nkada,FW,1.189400489601044,1.0902891064893527,0.6402891064893529,1.1002891064893527,1.0402891064893527,1.0202891064893527,0.2,1.0,1.0,False,0,2444444,522788,27
+Troyes,Christ Batola,FW,1.1078261723061387,1.0529227432471728,0.6029227432471728,1.0629227432471728,1.0029227432471728,0.9829227432471728,0.2,1.0,1.0,False,0,1222222,1337539,17
+Troyes,Renaud Ripart,FW,1.008567363195968,1.0084743836426524,0.5584743836426523,1.0184743836426524,0.9584743836426524,0.9384743836426523,0.2,1.0,1.0,False,0,427777,234802,33
+Troyes,Ibrahim Traoré,FW,1.0,1.0050000000000001,0.5549999999999999,1.0150000000000001,0.955,0.9349999999999999,0.2,1.0,1.0,False,0,0,1146422,20
+Le Mans,Nicolas Kocik,GK,0.34028910648935284,0.9402891064893529,1.2402891064893526,0.960289106489353,1.0402891064893527,1.0902891064893527,1.1717559363563677,1.0,1.0,False,0,2444444,357069,28
+Le Mans,Ewan Hatfout,GK,0.3,0.8855563800049927,1.1855563800049924,0.9055563800049927,0.9855563800049927,1.0355563800049925,1.0759736650087373,1.0,1.0,False,0,611111,725963,26
+Le Mans,Augustin Delbecque,GK,0.305,0.905,1.2049999999999998,0.925,1.005,1.055,1.11,1.0,1.0,False,0,,569359,24
+Le Mans,Noa Boissé,DF,0.48909910767190345,1.0390991076719036,1.2671734384258309,1.0390991076719036,1.0590991076719036,1.0590991076719036,0.2,1.0,1.0,False,0,3055555,1169041,20
+Le Mans,Raúl Torrente,DF,0.49909910767190346,1.0490991076719034,1.2871734384258309,1.0490991076719034,1.0690991076719034,1.0690991076719034,0.2,1.0,1.0,False,0,3055555,631222,25
+Le Mans,Harold Voyer,DF,0.4651210383424114,1.0151210383424114,1.2264618170992199,1.0151210383424114,1.0351210383424114,1.0351210383424114,0.2,1.0,1.0,False,0,1466666,344382,29
+Le Mans,Théo Eyoum,DF,0.4587629713780205,1.0087629713780204,1.2165851999115358,1.0087629713780204,1.0287629713780204,1.0287629713780204,0.2,1.0,1.0,False,0,1100000,801762,24
+Le Mans,Lucas Calodat,DF,0.5264654709140836,1.0764654709140835,1.335064574099646,1.0764654709140835,1.0964654709140835,1.0964654709140835,0.2,1.0,1.0,False,0,6111111,857653,24
+Le Mans,Yasser Larouci,DF,0.47893103952496197,1.0289310395249618,1.2518793191686834,1.0289310395249618,1.0489310395249618,1.0489310395249618,0.2,1.0,1.0,False,0,1833333,554251,25
+Le Mans,João Almeida,DF,0.4053883118580512,0.9553883118580512,1.1206795457515895,0.9553883118580512,0.9753883118580512,0.9753883118580512,0.2,1.0,1.0,False,0,366666,1092429,20
+Le Mans,Rayan Bamba,DF,0.49909910767190346,1.0490991076719034,1.2871734384258309,1.0490991076719034,1.0690991076719034,1.0690991076719034,0.2,1.0,1.0,False,0,3055555,979760,22
+Le Mans,Lucas Buades,DF,0.47893103952496197,1.0289310395249618,1.2518793191686834,1.0289310395249618,1.0489310395249618,1.0489310395249618,0.2,1.0,1.0,False,0,1833333,531960,28
+Le Mans,Lucas Bretelle,MF,0.9062974027671421,1.2497704548424986,1.056297402767142,1.076297402767142,1.106297402767142,1.056297402767142,0.2,1.0,1.0,False,0,3666666,941561,24
+Le Mans,Alexandre Lauray,MF,0.8491127420646222,1.1484472986130887,0.9991127420646222,1.0191127420646222,1.0491127420646222,0.9991127420646222,0.2,1.0,1.0,False,0,977777,666744,29
+Le Mans,Daouda Traoré,MF,0.8962974027671421,1.2297704548424986,1.0462974027671421,1.0662974027671421,1.0962974027671422,1.0462974027671421,0.2,1.0,1.0,False,0,3666666,986300,20
+Le Mans,Jean Vercruysse,MF,0.878931039524962,1.2018793191686834,1.0289310395249618,1.0489310395249618,1.0789310395249618,1.0289310395249618,0.2,1.0,1.0,False,0,1833333,626592,26
+Le Mans,Edwin Quarshie,MF,0.8217463788224421,1.1005561629392735,0.9717463788224421,0.9917463788224421,1.0217463788224421,0.9717463788224421,0.2,1.0,1.0,False,0,488888,590048,31
+Le Mans,Martin Rossignol,MF,0.815,1.0899999999999999,0.965,0.985,1.015,0.965,0.2,1.0,1.0,False,0,244444,1010671,23
+Le Mans,Erwan Colas,FW,1.0980036696454,1.0491127420646222,0.5991127420646222,1.0591127420646222,0.9991127420646222,0.9791127420646222,0.2,1.0,1.0,False,0,977777,804386,29
+Le Mans,Billal Brahimi,FW,1.1184666856005463,1.0587629713780204,0.6087629713780205,1.0687629713780205,1.0087629713780204,0.9887629713780205,0.2,1.0,1.0,False,0,1100000,543051,26
+Le Mans,Habib Diallo,FW,1.1992229922617827,1.0940991076719035,0.6440991076719034,1.1040991076719036,1.0440991076719035,1.0240991076719035,0.2,1.0,1.0,False,0,3055555,344888,31
+Le Mans,Louis Mafouta,FW,1.1538448389311644,1.073931039524962,0.623931039524962,1.083931039524962,1.023931039524962,1.0039310395249619,0.2,1.0,1.0,False,0,1833333,461790,32
+Le Mans,Dame Gueye,FW,1.0980036696454,1.0491127420646222,0.5991127420646222,1.0591127420646222,0.9991127420646222,0.9791127420646222,0.2,1.0,1.0,False,0,977777,422711,31
+Le Mans,Antoine Rabillard,FW,1.0861416804908732,1.0438407468848325,0.5938407468848325,1.0538407468848325,0.9938407468848325,0.9738407468848325,0.2,1.0,1.0,False,0,855555,146373,31
+Le Mans,William Harhouz,FW,1.0464293523504948,1.026746378822442,0.5767463788224421,1.036746378822442,0.9767463788224421,0.9567463788224421,0.2,1.0,1.0,False,0,488888,1029482,26
+Le Mans,Enzo Vagner,FW,1.09,1.0450000000000002,0.595,1.0550000000000002,0.995,0.975,0.2,1.0,1.0,False,0,,1027788,20
