@@ -1,0 +1,373 @@
+{
+  "leagues": [
+    {
+      "id": "epl_2026_27",
+      "name": "Premier League (2026-27, real results + squads)",
+      "teams": 20,
+      "country": "England",
+      "level": 1,
+      "kind": "league",
+      "season": "2026-27",
+      "source": "football-data.co.uk (matches/results) + Fantasy Premier League bootstrap-static (squads)",
+      "players": 679,
+      "matches_played": 140
+    },
+    {
+      "id": "championship_2026_27",
+      "name": "EFL Championship (2026-27)",
+      "teams": 24,
+      "country": "England",
+      "level": 2,
+      "kind": "league",
+      "season": "2026-27",
+      "source": "football-data.co.uk",
+      "matches_played": 228
+    },
+    {
+      "id": "league_one_2026_27",
+      "name": "EFL League One (2026-27)",
+      "teams": 24,
+      "country": "England",
+      "level": 3,
+      "kind": "league",
+      "season": "2026-27",
+      "source": "football-data.co.uk",
+      "matches_played": 204
+    },
+    {
+      "id": "league_two_2026_27",
+      "name": "EFL League Two (2026-27)",
+      "teams": 24,
+      "country": "England",
+      "level": 4,
+      "kind": "league",
+      "season": "2026-27",
+      "source": "football-data.co.uk",
+      "matches_played": 213
+    },
+    {
+      "id": "laliga_2026_27",
+      "name": "La Liga (2026-27)",
+      "teams": 20,
+      "country": "Spain",
+      "level": 1,
+      "kind": "league",
+      "season": "2026-27",
+      "source": "football-data.co.uk",
+      "matches_played": 151
+    },
+    {
+      "id": "laliga2_2026_27",
+      "name": "LaLiga Hypermotion (2026-27)",
+      "teams": 22,
+      "country": "Spain",
+      "level": 2,
+      "kind": "league",
+      "season": "2026-27",
+      "source": "football-data.co.uk",
+      "matches_played": 184
+    },
+    {
+      "id": "bundesliga_2026_27",
+      "name": "Bundesliga (2026-27)",
+      "teams": 18,
+      "country": "Germany",
+      "level": 1,
+      "kind": "league",
+      "season": "2026-27",
+      "source": "football-data.co.uk",
+      "matches_played": 108
+    },
+    {
+      "id": "bundesliga2_2026_27",
+      "name": "2. Bundesliga (2026-27)",
+      "teams": 18,
+      "country": "Germany",
+      "level": 2,
+      "kind": "league",
+      "season": "2026-27",
+      "source": "football-data.co.uk",
+      "matches_played": 126
+    },
+    {
+      "id": "serie_a_2026_27",
+      "name": "Serie A (2026-27)",
+      "teams": 20,
+      "country": "Italy",
+      "level": 1,
+      "kind": "league",
+      "season": "2026-27",
+      "source": "football-data.co.uk",
+      "matches_played": 140
+    },
+    {
+      "id": "serie_b_2026_27",
+      "name": "Serie B (2026-27)",
+      "teams": 20,
+      "country": "Italy",
+      "level": 2,
+      "kind": "league",
+      "season": "2026-27",
+      "source": "football-data.co.uk",
+      "matches_played": 150
+    },
+    {
+      "id": "ligue_1_2026_27",
+      "name": "Ligue 1 (2026-27)",
+      "teams": 18,
+      "country": "France",
+      "level": 1,
+      "kind": "league",
+      "season": "2026-27",
+      "source": "football-data.co.uk",
+      "matches_played": 117
+    },
+    {
+      "id": "ligue_2_2026_27",
+      "name": "Ligue 2 (2026-27)",
+      "teams": 18,
+      "country": "France",
+      "level": 2,
+      "kind": "league",
+      "season": "2026-27",
+      "source": "football-data.co.uk",
+      "matches_played": 126
+    },
+    {
+      "id": "eredivisie_2026_27",
+      "name": "Eredivisie (2026-27)",
+      "teams": 18,
+      "country": "Netherlands",
+      "level": 1,
+      "kind": "league",
+      "season": "2026-27",
+      "source": "football-data.co.uk",
+      "matches_played": 134
+    },
+    {
+      "id": "primeira_liga_2026_27",
+      "name": "Primeira Liga (2026-27)",
+      "teams": 18,
+      "country": "Portugal",
+      "level": 1,
+      "kind": "league",
+      "season": "2026-27",
+      "source": "football-data.co.uk",
+      "matches_played": 116
+    },
+    {
+      "id": "spfl_2026_27",
+      "name": "Scottish Premiership (2026-27)",
+      "teams": 12,
+      "country": "Scotland",
+      "level": 1,
+      "kind": "league",
+      "season": "2026-27",
+      "source": "football-data.co.uk",
+      "matches_played": 101
+    },
+    {
+      "id": "jupiler_pro_league_2026_27",
+      "name": "Belgian Pro League (2026-27)",
+      "teams": 18,
+      "country": "Belgium",
+      "level": 1,
+      "kind": "league",
+      "season": "2026-27",
+      "source": "football-data.co.uk",
+      "matches_played": 117
+    },
+    {
+      "id": "super_lig_2026_27",
+      "name": "Turkish Super Lig (2026-27)",
+      "teams": 18,
+      "country": "Turkey",
+      "level": 1,
+      "kind": "league",
+      "season": "2026-27",
+      "source": "football-data.co.uk",
+      "matches_played": 126
+    },
+    {
+      "id": "super_league_greece_2026_27",
+      "name": "Greek Super League (2026-27)",
+      "teams": 14,
+      "country": "Greece",
+      "level": 1,
+      "kind": "league",
+      "season": "2026-27",
+      "source": "football-data.co.uk",
+      "matches_played": 89
+    },
+    {
+      "id": "epl",
+      "name": "Premier League",
+      "teams": 20,
+      "country": "England",
+      "level": 1,
+      "kind": "league"
+    },
+    {
+      "id": "championship",
+      "name": "EFL Championship",
+      "teams": 24,
+      "country": "England",
+      "level": 2,
+      "kind": "league"
+    },
+    {
+      "id": "league_one",
+      "name": "EFL League One",
+      "teams": 24,
+      "country": "England",
+      "level": 3,
+      "kind": "league"
+    },
+    {
+      "id": "laliga",
+      "name": "La Liga",
+      "teams": 20,
+      "country": "Spain",
+      "level": 1,
+      "kind": "league"
+    },
+    {
+      "id": "laliga2",
+      "name": "LaLiga Hypermotion",
+      "teams": 22,
+      "country": "Spain",
+      "level": 2,
+      "kind": "league"
+    },
+    {
+      "id": "primera_federacion",
+      "name": "Primera Federaci\u00f3n (Group teams pool)",
+      "teams": 40,
+      "country": "Spain",
+      "level": 3,
+      "kind": "league"
+    },
+    {
+      "id": "bundesliga",
+      "name": "Bundesliga",
+      "teams": 18,
+      "country": "Germany",
+      "level": 1,
+      "kind": "league"
+    },
+    {
+      "id": "bundesliga2",
+      "name": "2. Bundesliga",
+      "teams": 18,
+      "country": "Germany",
+      "level": 2,
+      "kind": "league"
+    },
+    {
+      "id": "liga3",
+      "name": "3. Liga",
+      "teams": 20,
+      "country": "Germany",
+      "level": 3,
+      "kind": "league"
+    },
+    {
+      "id": "serie_a",
+      "name": "Serie A",
+      "teams": 20,
+      "country": "Italy",
+      "level": 1,
+      "kind": "league"
+    },
+    {
+      "id": "serie_b",
+      "name": "Serie B",
+      "teams": 20,
+      "country": "Italy",
+      "level": 2,
+      "kind": "league"
+    },
+    {
+      "id": "serie_c",
+      "name": "Serie C (Group teams pool)",
+      "teams": 40,
+      "country": "Italy",
+      "level": 3,
+      "kind": "league"
+    },
+    {
+      "id": "ligue_1",
+      "name": "Ligue 1",
+      "teams": 18,
+      "country": "France",
+      "level": 1,
+      "kind": "league"
+    },
+    {
+      "id": "ligue_2",
+      "name": "Ligue 2",
+      "teams": 20,
+      "country": "France",
+      "level": 2,
+      "kind": "league"
+    },
+    {
+      "id": "national",
+      "name": "Championnat National",
+      "teams": 18,
+      "country": "France",
+      "level": 3,
+      "kind": "league"
+    },
+    {
+      "id": "eredivisie",
+      "name": "Eredivisie",
+      "teams": 18,
+      "country": "Netherlands",
+      "level": 1,
+      "kind": "league"
+    },
+    {
+      "id": "eerste_divisie",
+      "name": "Eerste Divisie",
+      "teams": 20,
+      "country": "Netherlands",
+      "level": 2,
+      "kind": "league"
+    },
+    {
+      "id": "primeira_liga",
+      "name": "Primeira Liga",
+      "teams": 18,
+      "country": "Portugal",
+      "level": 1,
+      "kind": "league"
+    }
+  ],
+  "competitions": [
+    {
+      "id": "ucl",
+      "name": "UEFA Champions League (2024-25 league phase pool)",
+      "teams": 36,
+      "country": null,
+      "level": null,
+      "kind": "competition"
+    },
+    {
+      "id": "uel",
+      "name": "UEFA Europa League (2024-25 league phase pool)",
+      "teams": 36,
+      "country": null,
+      "level": null,
+      "kind": "competition"
+    },
+    {
+      "id": "uecl",
+      "name": "UEFA Conference League (2024-25 league phase pool)",
+      "teams": 36,
+      "country": null,
+      "level": null,
+      "kind": "competition"
+    }
+  ]
+}

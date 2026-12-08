@@ -1,0 +1,37 @@
+name,attack,defense,elo
+Real Madrid,1.45,0.75,1930
+Manchester City,1.429,0.766,1919
+Bayern Munich,1.408,0.781,1909
+Paris Saint-Germain,1.387,0.797,1898
+Liverpool,1.367,0.813,1888
+Inter,1.346,0.829,1877
+Barcelona,1.325,0.844,1867
+Bayer Leverkusen,1.304,0.86,1856
+Arsenal,1.283,0.876,1845
+Atletico Madrid,1.262,0.891,1835
+Borussia Dortmund,1.241,0.907,1824
+RB Leipzig,1.221,0.923,1814
+AC Milan,1.2,0.939,1803
+Juventus,1.179,0.954,1793
+Atalanta,1.158,0.97,1782
+Benfica,1.137,0.986,1771
+Sporting CP,1.116,1.001,1761
+PSV Eindhoven,1.095,1.017,1750
+Feyenoord,1.075,1.033,1740
+Lille,1.054,1.049,1729
+Monaco,1.033,1.064,1719
+Aston Villa,1.012,1.08,1708
+Bologna,0.991,1.096,1697
+Girona,0.97,1.111,1687
+Stuttgart,0.949,1.127,1676
+Brest,0.929,1.143,1666
+Celtic,0.908,1.159,1655
+Club Brugge,0.887,1.174,1645
+Shakhtar Donetsk,0.866,1.19,1634
+Dinamo Zagreb,0.845,1.206,1623
+Red Bull Salzburg,0.824,1.221,1613
+Red Star Belgrade,0.803,1.237,1602
+Young Boys,0.783,1.253,1592
+Sparta Prague,0.762,1.269,1581
+Slovan Bratislava,0.741,1.284,1571
+Sturm Graz,0.72,1.3,1560

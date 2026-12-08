@@ -1,0 +1,229 @@
+date,home,away,home_goals,away_goals,referee
+2026-08-14,Wolves,Blackburn,2,2,F Hallam
+2026-08-15,Bolton,Preston,2,1,A Herczeg
+2026-08-15,Bristol City,Millwall,0,2,L Smith
+2026-08-15,Charlton,Derby,2,1,B Speedie
+2026-08-15,Middlesbrough,Lincoln,2,1,R Madley
+2026-08-15,Norwich,West Brom,1,2,T Robinson
+2026-08-15,Portsmouth,QPR,1,3,W Finnie
+2026-08-15,Stoke,Swansea,1,2,O Langford
+2026-08-15,Sheffield United,Birmingham,0,0,G Ward
+2026-08-16,Watford,Southampton,2,1,M Donohue
+2026-08-16,Burnley,West Ham,2,2,J Smith
+2026-08-17,Cardiff,Wrexham,1,1,A Kitchen
+2026-08-22,Birmingham,Bristol City,2,2,W Finnie
+2026-08-22,Lincoln,Portsmouth,1,3,T Harrington
+2026-08-22,Millwall,Norwich,3,0,S Allison
+2026-08-22,Blackburn,Middlesbrough,2,1,T Reeves
+2026-08-22,Derby,Cardiff,2,2,R Ricardo
+2026-08-22,Preston,Wolves,1,3,E Bell
+2026-08-22,QPR,Bolton,0,0,E Duckworth
+2026-08-22,Southampton,Stoke,3,1,S Martin
+2026-08-22,Swansea,Sheffield United,0,0,T Nield
+2026-08-22,West Ham,Charlton,1,2,A Kitchen
+2026-08-22,Wrexham,Watford,1,1,J Busby
+2026-08-23,West Brom,Burnley,3,1,A Backhouse
+2026-08-28,Wrexham,Birmingham,1,2,R Jones
+2026-08-29,Derby,Swansea,0,3,D Webb
+2026-08-29,Middlesbrough,West Brom,3,1,P Tierney
+2026-08-29,Wolves,Stoke,4,1,T Nield
+2026-08-29,Blackburn,QPR,1,2,G Ward
+2026-08-29,Bolton,Lincoln,0,1,B Speedie
+2026-08-29,Bristol City,Portsmouth,2,1,J Bell
+2026-08-29,Cardiff,Sheffield United,2,2,J Busby
+2026-08-29,Charlton,Preston,1,0,T Reeves
+2026-08-29,Norwich,Burnley,4,1,E Bell
+2026-08-29,Southampton,Millwall,5,1,A Herczeg
+2026-08-29,Watford,West Ham,1,1,R Madley
+2026-09-01,Lincoln,Blackburn,0,0,W Finnie
+2026-09-01,Portsmouth,Derby,0,2,S Allison
+2026-09-01,Preston,Bristol City,1,3,R Ricardo
+2026-09-01,Sheffield United,Bolton,3,2,T Harrington
+2026-09-01,Swansea,Watford,2,0,E Duckworth
+2026-09-01,West Ham,Wolves,4,2,L Smith
+2026-09-01,Birmingham,Southampton,1,1,A Backhouse
+2026-09-01,Stoke,Norwich,1,0,A Kitchen
+2026-09-02,Millwall,Wrexham,0,3,O Langford
+2026-09-02,QPR,Cardiff,2,1,T Robinson
+2026-09-02,West Brom,Charlton,1,1,F Hallam
+2026-09-02,Burnley,Middlesbrough,1,1,M Donohue
+2026-09-05,Lincoln,Southampton,1,1,A Kitchen
+2026-09-05,Preston,Blackburn,2,1,A Backhouse
+2026-09-05,Stoke,Charlton,4,0,R Madley
+2026-09-05,Burnley,Bristol City,1,2,G Ward
+2026-09-05,Millwall,Bolton,4,0,W Finnie
+2026-09-05,Portsmouth,Cardiff,2,0,B Speedie
+2026-09-05,QPR,Middlesbrough,0,1,A Madley
+2026-09-05,Sheffield United,Norwich,1,3,J Smith
+2026-09-05,West Brom,Watford,1,0,M Salisbury
+2026-09-05,West Ham,Derby,3,0,O Langford
+2026-09-05,Swansea,Wrexham,0,0,E Bell
+2026-09-06,Birmingham,Wolves,2,2,A Herczeg
+2026-09-08,Blackburn,Sheffield United,1,2,M Donohue
+2026-09-08,Cardiff,Stoke,1,1,S Allison
+2026-09-08,Southampton,Swansea,3,1,L Smith
+2026-09-08,Watford,Preston,2,1,F Hallam
+2026-09-08,Wrexham,Burnley,1,1,T Robinson
+2026-09-08,Bolton,West Ham,2,3,D Webb
+2026-09-09,Derby,West Brom,0,1,J Bell
+2026-09-09,Norwich,Birmingham,2,1,T Reeves
+2026-09-09,Charlton,QPR,0,0,T Nield
+2026-09-11,West Ham,Wrexham,6,0,M Donohue
+2026-09-12,Bolton,Cardiff,1,0,T Parsons
+2026-09-12,Derby,Birmingham,1,2,J Busby
+2026-09-12,West Brom,QPR,1,1,R Ricardo
+2026-09-12,Blackburn,Millwall,3,1,J Smith
+2026-09-12,Charlton,Portsmouth,0,0,A Kitchen
+2026-09-12,Middlesbrough,Norwich,4,3,A Herczeg
+2026-09-12,Preston,Lincoln,0,1,S Martin
+2026-09-12,Southampton,Bristol City,4,1,S Allison
+2026-09-12,Swansea,Burnley,3,1,J Bell
+2026-09-12,Watford,Stoke,1,2,L Smith
+2026-09-13,Sheffield United,Wolves,0,1,R Jones
+2026-09-15,Bristol City,Lincoln,0,1,T Robinson
+2026-09-15,Middlesbrough,Millwall,2,2,R Madley
+2026-09-18,Bristol City,Watford,1,0,O Langford
+2026-09-19,Cardiff,Charlton,3,1,E Bell
+2026-09-19,Millwall,West Ham,2,2,P Tierney
+2026-09-19,Stoke,Sheffield United,2,1,T Robinson
+2026-09-19,Birmingham,Middlesbrough,2,2,D Webb
+2026-09-19,Burnley,Derby,1,1,S Martin
+2026-09-19,Lincoln,Swansea,1,2,A Backhouse
+2026-09-19,Portsmouth,Blackburn,2,2,J Busby
+2026-09-19,QPR,Preston,2,2,T Parsons
+2026-09-19,Wrexham,Southampton,2,1,G Ward
+2026-09-20,Wolves,West Brom,1,0,J Smith
+2026-09-20,Norwich,Bolton,3,4,T Nield
+2026-10-09,West Ham,QPR,1,1,R Ricardo
+2026-10-10,Charlton,Bristol City,1,1,T Reeves
+2026-10-10,Swansea,Norwich,2,1,A Kitchen
+2026-10-10,West Brom,Birmingham,0,1,G Ward
+2026-10-10,Blackburn,Cardiff,2,1,T Nield
+2026-10-10,Bolton,Stoke,1,2,T Kirk
+2026-10-10,Derby,Wrexham,1,1,M Donohue
+2026-10-10,Middlesbrough,Wolves,1,0,F Hallam
+2026-10-10,Preston,Millwall,0,1,B Speedie
+2026-10-10,Sheffield United,Lincoln,3,0,J Smith
+2026-10-10,Watford,Burnley,0,4,A Madley
+2026-10-11,Southampton,Portsmouth,1,0,A Herczeg
+2026-10-13,Bristol City,Blackburn,0,1,D Webb
+2026-10-13,Burnley,Charlton,2,2,A Backhouse
+2026-10-13,Cardiff,Watford,5,1,J Busby
+2026-10-13,Millwall,Swansea,0,1,E Duckworth
+2026-10-13,Wolves,Bolton,1,3,T Robinson
+2026-10-13,Wrexham,West Brom,1,2,T Kirk
+2026-10-13,Birmingham,Preston,4,0,S Allison
+2026-10-13,Stoke,Middlesbrough,2,3,E Bell
+2026-10-14,Norwich,Southampton,0,1,S Martin
+2026-10-14,Portsmouth,Sheffield United,3,2,O Langford
+2026-10-14,QPR,Derby,4,1,M Corlett
+2026-10-14,Lincoln,West Ham,0,6,R Madley
+2026-10-16,Burnley,Wolves,1,2,L Smith
+2026-10-17,Middlesbrough,Cardiff,2,2,T Nield
+2026-10-17,Millwall,Lincoln,2,2,R Ricardo
+2026-10-17,Watford,Charlton,2,0,T Bramall
+2026-10-17,Birmingham,QPR,3,0,T Kirk
+2026-10-17,Bristol City,Sheffield United,0,1,B Speedie
+2026-10-17,Derby,Stoke,0,1,O Langford
+2026-10-17,Norwich,Portsmouth,0,1,G Ward
+2026-10-17,Southampton,Bolton,0,0,M Donohue
+2026-10-17,Swansea,West Ham,0,1,J Smith
+2026-10-17,West Brom,Blackburn,3,2,A Herczeg
+2026-10-17,Wrexham,Preston,4,1,S Hooper
+2026-10-20,Wolves,Portsmouth,1,1,E Duckworth
+2026-10-23,Bolton,Middlesbrough,1,5,S Hooper
+2026-10-24,Charlton,Norwich,1,3,J Busby
+2026-10-24,Portsmouth,Millwall,2,1,T Reeves
+2026-10-24,Sheffield United,Derby,1,1,S Martin
+2026-10-24,Blackburn,Wrexham,2,0,M Corlett
+2026-10-24,Cardiff,Birmingham,1,0,T Robinson
+2026-10-24,Lincoln,Burnley,4,1,T Parsons
+2026-10-24,Preston,West Brom,1,1,E Bell
+2026-10-24,QPR,Swansea,5,0,S Allison
+2026-10-24,Stoke,Bristol City,0,0,J Bell
+2026-10-24,West Ham,Southampton,2,3,M Salisbury
+2026-10-24,Wolves,Watford,1,0,R Madley
+2026-10-30,Sheffield United,Wrexham,1,0,D Webb
+2026-10-31,Lincoln,Birmingham,1,3,L Smith
+2026-10-31,Norwich,Watford,3,2,B Speedie
+2026-10-31,Stoke,Preston,2,0,A Herczeg
+2026-10-31,Bolton,Bristol City,2,3,R Madley
+2026-10-31,Burnley,Portsmouth,0,0,R Ricardo
+2026-10-31,Middlesbrough,Charlton,3,0,W Finnie
+2026-10-31,Millwall,Derby,4,1,A Backhouse
+2026-10-31,Southampton,QPR,4,1,T Robinson
+2026-10-31,Swansea,Blackburn,4,0,G Ward
+2026-10-31,West Ham,West Brom,1,3,R Jones
+2026-10-31,Wolves,Cardiff,3,0,J Smith
+2026-11-03,Blackburn,Stoke,1,2,A Kitchen
+2026-11-03,Charlton,Bolton,0,1,S Martin
+2026-11-03,Derby,Norwich,0,4,S Allison
+2026-11-03,Portsmouth,Swansea,3,1,M Corlett
+2026-11-03,Preston,Sheffield United,2,3,J Busby
+2026-11-03,QPR,Burnley,1,1,T Reeves
+2026-11-03,Watford,Lincoln,1,0,J Bell
+2026-11-03,Birmingham,Millwall,3,0,D Webb
+2026-11-03,West Brom,Southampton,1,1,J Smith
+2026-11-04,Cardiff,West Ham,3,3,E Duckworth
+2026-11-04,Wrexham,Middlesbrough,2,0,O Langford
+2026-11-04,Bristol City,Wolves,1,2,T Nield
+2026-11-06,Derby,Bolton,3,1,J Bell
+2026-11-07,Bristol City,Norwich,0,5,L Smith
+2026-11-07,Portsmouth,Stoke,1,2,B Speedie
+2026-11-07,Wrexham,Wolves,1,1,A Kitchen
+2026-11-07,Birmingham,Swansea,2,1,A Backhouse
+2026-11-07,Blackburn,West Ham,2,1,T Kirk
+2026-11-07,Cardiff,Burnley,5,4,O Langford
+2026-11-07,Charlton,Sheffield United,2,1,M Corlett
+2026-11-07,Preston,Southampton,1,0,T Nield
+2026-11-07,QPR,Lincoln,2,1,M Madley
+2026-11-07,Watford,Middlesbrough,0,0,G Ward
+2026-11-07,West Brom,Millwall,3,0,T Bramall
+2026-11-21,Millwall,QPR,0,1,J Smith
+2026-11-21,Norwich,Cardiff,2,1,M Donohue
+2026-11-21,Southampton,Derby,2,0,S Allison
+2026-11-21,Bolton,Portsmouth,1,1,T Reeves
+2026-11-21,Lincoln,Wrexham,0,1,E Duckworth
+2026-11-21,Middlesbrough,Bristol City,2,0,R Ricardo
+2026-11-21,Sheffield United,Watford,4,0,T Robinson
+2026-11-21,Stoke,Birmingham,1,0,R Madley
+2026-11-21,Swansea,West Brom,2,2,T Kirk
+2026-11-21,West Ham,Preston,1,1,W Finnie
+2026-11-21,Wolves,Charlton,2,1,S Hooper
+2026-11-22,Burnley,Blackburn,2,2,L Smith
+2026-11-24,Bristol City,Wrexham,1,1,B Speedie
+2026-11-24,Cardiff,Preston,0,4,D Webb
+2026-11-24,Charlton,Lincoln,4,0,O Langford
+2026-11-24,Middlesbrough,Swansea,2,1,T Nield
+2026-11-24,Norwich,QPR,1,1,G Ward
+2026-11-24,Portsmouth,West Ham,1,0,A Kitchen
+2026-11-24,Sheffield United,Southampton,1,1,F Hallam
+2026-11-24,Wolves,Derby,3,0,J Busby
+2026-11-25,Bolton,West Brom,1,3,E Bell
+2026-11-25,Burnley,Birmingham,0,2,M Corlett
+2026-11-25,Watford,Blackburn,0,1,S Martin
+2026-11-25,Stoke,Millwall,2,1,J Bell
+2026-11-27,Southampton,Middlesbrough,2,0,T Harrington
+2026-11-28,Blackburn,Charlton,1,0,A Backhouse
+2026-11-28,Lincoln,Wolves,0,0,F Hallam
+2026-11-28,Preston,Norwich,1,1,T Reeves
+2026-11-28,Birmingham,Bolton,2,4,T Kirk
+2026-11-28,Derby,Watford,0,0,M Corlett
+2026-11-28,Millwall,Burnley,0,1,M Donohue
+2026-11-28,QPR,Sheffield United,1,1,T Parsons
+2026-11-28,West Brom,Bristol City,1,0,A Herczeg
+2026-11-28,West Ham,Stoke,1,0,T Nield
+2026-11-28,Wrexham,Portsmouth,1,0,R Madley
+2026-11-29,Swansea,Cardiff,3,0,R Ricardo
+2026-12-04,Sheffield United,West Ham,1,1,S Allison
+2026-12-05,Bolton,Blackburn,3,1,J Bell
+2026-12-05,Bristol City,Swansea,2,4,S Martin
+2026-12-05,Middlesbrough,Derby,1,1,T Robinson
+2026-12-05,Watford,Millwall,1,2,R Ricardo
+2026-12-05,Cardiff,Lincoln,3,2,J Busby
+2026-12-05,Charlton,Birmingham,2,1,E Duckworth
+2026-12-05,Norwich,Wrexham,1,1,W Finnie
+2026-12-05,Portsmouth,West Brom,0,2,M Salisbury
+2026-12-05,Stoke,QPR,1,0,F Hallam
+2026-12-05,Wolves,Southampton,4,1,R Jones
+2026-12-06,Burnley,Preston,1,1,R Madley

@@ -1,0 +1,205 @@
+date,home,away,home_goals,away_goals,referee
+2026-08-15,Notts County,Leicester,1,1,E Duckworth
+2026-08-15,Oxford,Milton Keynes Dons,2,2,O Yates
+2026-08-15,Reading,Luton,3,4,L Doughty
+2026-08-15,Barnsley,Bromley,0,1,R Martin
+2026-08-15,Blackpool,Wycombe,1,1,S Stockbridge
+2026-08-15,Bradford,Peterboro,2,0,T Harrington
+2026-08-15,Burton,Stevenage,1,1,M Coy
+2026-08-15,Cambridge,Wigan,3,2,A Chilowicz
+2026-08-15,Huddersfield,AFC Wimbledon,3,0,J Miles
+2026-08-15,Leyton Orient,Sheffield Weds,1,2,S Allison
+2026-08-15,Mansfield,Doncaster,2,1,D Whitestone
+2026-08-15,Plymouth,Stockport,1,3,D Rock
+2026-08-20,Sheffield Weds,Bradford,0,1,T Parsons
+2026-08-22,Doncaster,Barnsley,0,0,D Webb
+2026-08-22,Luton,Notts County,2,2,B Speedie
+2026-08-22,AFC Wimbledon,Reading,0,0,M Barlow
+2026-08-22,Bromley,Cambridge,1,1,K Dowle
+2026-08-22,Leicester,Burton,1,2,B Toner
+2026-08-22,Milton Keynes Dons,Huddersfield,1,1,A Byrne
+2026-08-22,Peterboro,Mansfield,2,1,M Woods
+2026-08-22,Stevenage,Oxford,1,2,J Oldham
+2026-08-22,Stockport,Blackpool,1,2,C Brook
+2026-08-22,Wigan,Leyton Orient,0,2,R Martin
+2026-08-22,Wycombe,Plymouth,1,1,N Hair
+2026-08-29,Blackpool,Peterboro,4,0,M Coy
+2026-08-29,Milton Keynes Dons,Leicester,0,0,T Parsons
+2026-08-29,Cambridge,Huddersfield,1,2,H Blair
+2026-08-29,Leyton Orient,Barnsley,1,3,S Jackson
+2026-08-29,Notts County,Burton,2,1,K Dowle
+2026-08-29,Plymouth,Bradford,2,0,C Brook
+2026-08-29,Sheffield Weds,Bromley,7,2,W Finnie
+2026-08-29,Stevenage,Doncaster,2,2,O Yates
+2026-08-29,Stockport,Wycombe,5,1,E Duckworth
+2026-08-30,AFC Wimbledon,Wigan,1,0,A Humphries
+2026-08-30,Mansfield,Luton,5,2,R Eley
+2026-09-01,Bradford,Cambridge,1,2,S Oldham
+2026-09-01,Bromley,Leyton Orient,0,5,S Parkinson
+2026-09-01,Doncaster,Notts County,1,1,Z Kennard-Kettle
+2026-09-01,Huddersfield,Oxford,3,1,B Speedie
+2026-09-01,Leicester,Plymouth,2,0,H Wager
+2026-09-01,Peterboro,Stevenage,0,0,D Drysdale
+2026-09-01,Wycombe,Sheffield Weds,1,2,D Rock
+2026-09-02,Barnsley,Blackpool,2,1,J O'Connor
+2026-09-02,Burton,AFC Wimbledon,4,1,D Brown
+2026-09-02,Luton,Stockport,2,0,C Hicks
+2026-09-02,Wigan,Milton Keynes Dons,3,1,P Howard
+2026-09-02,Reading,Mansfield,5,0,T Reeves
+2026-09-05,Peterboro,Sheffield Weds,1,2,A Humphries
+2026-09-05,Wigan,Stockport,0,4,T Parsons
+2026-09-05,Barnsley,Stevenage,1,5,N Hair
+2026-09-05,Bradford,Mansfield,1,0,Z Kennard-Kettle
+2026-09-05,Burton,Cambridge,2,2,E Swallow
+2026-09-05,Doncaster,Plymouth,2,3,M Corlett
+2026-09-05,Huddersfield,Notts County,1,1,R Martin
+2026-09-05,Leicester,Oxford,0,4,D Whitestone
+2026-09-05,Luton,Leyton Orient,1,1,O Yates
+2026-09-05,Reading,Blackpool,3,1,D Rock
+2026-09-05,Wycombe,Milton Keynes Dons,3,3,S Martin
+2026-09-07,Bromley,AFC Wimbledon,0,2,L Sandoe
+2026-09-10,Stevenage,Luton,2,1,B Toner
+2026-09-12,Leyton Orient,Wycombe,2,3,S Mather
+2026-09-12,Notts County,Bradford,0,1,A Chilowicz
+2026-09-12,AFC Wimbledon,Doncaster,1,0,E Swallow
+2026-09-12,Blackpool,Bromley,2,2,B Speedie
+2026-09-12,Cambridge,Reading,2,1,O Yates
+2026-09-12,Mansfield,Huddersfield,0,0,M Coy
+2026-09-12,Milton Keynes Dons,Peterboro,1,1,S Oldham
+2026-09-12,Oxford,Burton,3,0,W Davis
+2026-09-12,Plymouth,Barnsley,3,0,M Woods
+2026-09-12,Sheffield Weds,Wigan,0,0,S Stockbridge
+2026-09-12,Stockport,Leicester,3,4,T Kirk
+2026-09-17,AFC Wimbledon,Milton Keynes Dons,0,0,R Eley
+2026-09-19,Barnsley,Leicester,1,1,S Stockbridge
+2026-09-19,Burton,Mansfield,2,2,O Mackey
+2026-09-19,Blackpool,Plymouth,2,4,D Drysdale
+2026-09-19,Bromley,Huddersfield,2,1,C Brook
+2026-09-19,Leyton Orient,Stevenage,1,0,C Hicks
+2026-09-19,Luton,Bradford,0,1,R Martin
+2026-09-19,Oxford,Cambridge,1,1,T Kirk
+2026-09-19,Peterboro,Doncaster,0,2,W Davis
+2026-09-19,Reading,Notts County,2,0,S Mather
+2026-09-19,Sheffield Weds,Stockport,0,0,B Toner
+2026-09-19,Wigan,Wycombe,0,1,D Whitestone
+2026-09-26,Cambridge,AFC Wimbledon,1,1,B Toner
+2026-09-26,Plymouth,Burton,0,1,S Mather
+2026-09-26,Stockport,Peterboro,1,0,R Martin
+2026-09-26,Wycombe,Reading,2,2,T Reeves
+2026-10-03,Burton,Huddersfield,1,3,N Hair
+2026-10-03,Leyton Orient,Plymouth,0,2,S Oldham
+2026-10-03,Reading,Bradford,1,1,P Howard
+2026-10-10,Notts County,Oxford,1,2,C Brook
+2026-10-10,Plymouth,AFC Wimbledon,2,1,S Parkinson
+2026-10-10,Bradford,Leyton Orient,0,0,D Whitestone
+2026-10-10,Cambridge,Blackpool,1,0,L Sandoe
+2026-10-10,Doncaster,Burton,1,0,H Blair
+2026-10-10,Huddersfield,Sheffield Weds,2,2,E Duckworth
+2026-10-10,Leicester,Peterboro,1,3,S Hooper
+2026-10-10,Mansfield,Bromley,2,1,S Mather
+2026-10-10,Milton Keynes Dons,Reading,1,5,M Corlett
+2026-10-10,Stevenage,Wigan,1,0,A Byrne
+2026-10-10,Stockport,Barnsley,3,1,M Coy
+2026-10-10,Wycombe,Luton,1,4,S Oldham
+2026-10-15,Mansfield,Oxford,1,1,T Parsons
+2026-10-17,Milton Keynes Dons,Luton,2,1,M Coy
+2026-10-17,Peterboro,Burton,2,2,C Hicks
+2026-10-17,Barnsley,Cambridge,1,2,D Rock
+2026-10-17,Bradford,Stevenage,2,0,S Mather
+2026-10-17,Leicester,Doncaster,2,1,C Brook
+2026-10-17,Leyton Orient,Blackpool,2,0,J Busby
+2026-10-17,Plymouth,Huddersfield,0,2,D Whitestone
+2026-10-17,Sheffield Weds,AFC Wimbledon,5,0,E Heaslip
+2026-10-17,Stockport,Bromley,1,0,S Stockbridge
+2026-10-17,Wigan,Reading,1,0,E Duckworth
+2026-10-17,Wycombe,Notts County,2,0,L Sandoe
+2026-10-20,AFC Wimbledon,Mansfield,0,3,R Martin
+2026-10-20,Blackpool,Milton Keynes Dons,2,0,J Robinson
+2026-10-20,Bromley,Leicester,0,4,A Chilowicz
+2026-10-20,Burton,Bradford,0,0,S Gill
+2026-10-20,Cambridge,Wycombe,2,2,A Humphries
+2026-10-20,Doncaster,Stockport,0,2,A Young
+2026-10-20,Huddersfield,Peterboro,4,1,S Mather
+2026-10-20,Luton,Barnsley,2,1,C Brook
+2026-10-20,Notts County,Sheffield Weds,2,0,S Parkinson
+2026-10-20,Oxford,Wigan,2,1,E Heaslip
+2026-10-20,Stevenage,Plymouth,3,0,T Parsons
+2026-10-21,Reading,Leyton Orient,1,0,B Toner
+2026-10-24,Huddersfield,Wigan,2,1,D Rock
+2026-10-24,Luton,Leicester,2,1,M Woods
+2026-10-24,AFC Wimbledon,Wycombe,1,1,C Hicks
+2026-10-24,Blackpool,Mansfield,1,4,O Yates
+2026-10-24,Bromley,Peterboro,1,1,E Duckworth
+2026-10-24,Burton,Leyton Orient,2,1,R Eley
+2026-10-24,Cambridge,Plymouth,2,3,M Barlow
+2026-10-24,Doncaster,Sheffield Weds,2,0,R Martin
+2026-10-24,Notts County,Stockport,1,1,D Drysdale
+2026-10-24,Oxford,Bradford,0,0,N Hair
+2026-10-24,Reading,Barnsley,2,1,S Oldham
+2026-10-24,Stevenage,Milton Keynes Dons,0,1,W Finnie
+2026-10-27,Leicester,Wigan,3,0,L Doughty
+2026-10-27,Luton,Doncaster,3,1,M Russell
+2026-10-27,Milton Keynes Dons,Bromley,4,1,S Jackson
+2026-10-27,Oxford,Stockport,1,0,S Parkinson
+2026-10-27,Sheffield Weds,Cambridge,1,1,D Whitestone
+2026-10-31,Bradford,Huddersfield,0,3,L Doughty
+2026-10-31,Leyton Orient,Cambridge,3,0,G Laflin
+2026-10-31,Plymouth,Reading,0,0,S Martin
+2026-10-31,Barnsley,Oxford,1,1,O Mackey
+2026-10-31,Leicester,Stevenage,2,2,S Parkinson
+2026-10-31,Mansfield,Notts County,0,2,S Stockbridge
+2026-10-31,Milton Keynes Dons,Doncaster,6,1,A Humphries
+2026-10-31,Peterboro,Luton,0,2,L Sandoe
+2026-10-31,Stockport,AFC Wimbledon,2,1,D Whitestone
+2026-10-31,Wigan,Bromley,3,2,M Coy
+2026-10-31,Wycombe,Burton,2,0,T Parsons
+2026-11-01,Sheffield Weds,Blackpool,1,1,S Mather
+2026-11-03,Huddersfield,Luton,1,1,M Donohue
+2026-11-03,Wigan,Mansfield,0,0,S Oldham
+2026-11-04,Oxford,Reading,2,0,D Drysdale
+2026-11-14,AFC Wimbledon,Blackpool,1,0,O Mackey
+2026-11-14,Milton Keynes Dons,Burton,6,2,E Duckworth
+2026-11-14,Sheffield Weds,Plymouth,3,0,A Backhouse
+2026-11-14,Stockport,Reading,3,1,R Madley
+2026-11-14,Wigan,Barnsley,2,1,S Parkinson
+2026-11-20,Barnsley,Sheffield Weds,1,2,O Yates
+2026-11-21,Blackpool,Wigan,1,2,M Corlett
+2026-11-21,Reading,Bromley,0,1,R Martin
+2026-11-21,Bradford,Doncaster,2,2,D Drysdale
+2026-11-21,Burton,Luton,1,2,D Whitestone
+2026-11-21,Cambridge,Stockport,0,3,S Mather
+2026-11-21,Huddersfield,Leicester,0,1,S Oldham
+2026-11-21,Leyton Orient,AFC Wimbledon,4,1,I Searle
+2026-11-21,Mansfield,Milton Keynes Dons,1,1,E Heaslip
+2026-11-21,Notts County,Stevenage,0,1,N Hair
+2026-11-21,Oxford,Wycombe,4,3,M Coy
+2026-11-21,Plymouth,Peterboro,0,2,C Brook
+2026-11-24,Blackpool,Leicester,1,1,R Eley
+2026-11-24,Bradford,Barnsley,3,0,J Robinson
+2026-11-24,Bromley,Wycombe,1,1,O Mackey
+2026-11-24,Stevenage,Sheffield Weds,0,0,S Gill
+2026-11-26,Doncaster,Huddersfield,2,3,P Howard
+2026-11-28,Milton Keynes Dons,Notts County,0,0,H Blair
+2026-11-28,Peterboro,Cambridge,1,2,R Eley
+2026-11-28,AFC Wimbledon,Barnsley,2,0,A Byrne
+2026-11-28,Bromley,Burton,0,3,M Woods
+2026-11-28,Leicester,Mansfield,1,0,E Duckworth
+2026-11-28,Luton,Oxford,2,2,S Stockbridge
+2026-11-28,Sheffield Weds,Reading,1,4,M Coy
+2026-11-28,Stevenage,Blackpool,0,0,E Bell
+2026-11-28,Stockport,Leyton Orient,1,2,J O'Connor
+2026-11-28,Wigan,Plymouth,1,1,B Toner
+2026-11-28,Wycombe,Bradford,2,2,O Yates
+2026-12-01,Leyton Orient,Peterboro,2,1,S Parkinson
+2026-12-01,Barnsley,Wycombe,2,2,B Speedie
+2026-12-01,Blackpool,Luton,0,2,A Jackson
+2026-12-01,Bradford,Milton Keynes Dons,1,1,S Oldham
+2026-12-01,Burton,Wigan,1,1,A Humphries
+2026-12-01,Cambridge,Leicester,3,0,I Searle
+2026-12-01,Huddersfield,Stevenage,1,0,O Mackey
+2026-12-01,Mansfield,Stockport,0,2,S Gill
+2026-12-01,Notts County,AFC Wimbledon,1,1,L Doughty
+2026-12-01,Oxford,Sheffield Weds,2,1,S Martin
+2026-12-01,Plymouth,Bromley,2,2,D Brown
+2026-12-01,Reading,Doncaster,1,2,L Sandoe
+2026-12-05,Peterboro,Oxford,1,1,S Oldham

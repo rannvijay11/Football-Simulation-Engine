@@ -1,0 +1,14 @@
+{
+  "id": "eredivisie_2026_27",
+  "name": "Eredivisie (2026-27)",
+  "country": "Netherlands",
+  "level": 1,
+  "kind": "league",
+  "season": "2026-27",
+  "source": "football-data.co.uk",
+  "source_url": "https://www.football-data.co.uk/mmz4281/2627/N1.csv",
+  "source_note": "Real 2026-27 teams and played match results from football-data.co.uk. Ratings derived from played results (approximate simulation seeds).",
+  "matches_total": 134,
+  "matches_played": 134,
+  "teams": 18
+}

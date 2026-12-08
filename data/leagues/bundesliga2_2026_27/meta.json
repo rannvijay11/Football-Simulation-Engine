@@ -1,0 +1,14 @@
+{
+  "id": "bundesliga2_2026_27",
+  "name": "2. Bundesliga (2026-27)",
+  "country": "Germany",
+  "level": 2,
+  "kind": "league",
+  "season": "2026-27",
+  "source": "football-data.co.uk",
+  "source_url": "https://www.football-data.co.uk/mmz4281/2627/D2.csv",
+  "source_note": "Real 2026-27 teams and played match results from football-data.co.uk. Ratings derived from played results (approximate simulation seeds).",
+  "matches_total": 126,
+  "matches_played": 126,
+  "teams": 18
+}

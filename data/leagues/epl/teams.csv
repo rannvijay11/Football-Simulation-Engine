@@ -1,0 +1,21 @@
+name,attack,defense,elo
+Arsenal,1.4,0.75,1900
+Manchester City,1.366,0.779,1879
+Liverpool,1.332,0.808,1858
+Aston Villa,1.297,0.837,1837
+Tottenham Hotspur,1.263,0.866,1816
+Chelsea,1.229,0.895,1795
+Newcastle United,1.195,0.924,1774
+Manchester United,1.161,0.953,1753
+West Ham United,1.126,0.982,1732
+Crystal Palace,1.092,1.011,1711
+Brighton & Hove Albion,1.058,1.039,1689
+Bournemouth,1.024,1.068,1668
+Fulham,0.989,1.097,1647
+Wolverhampton Wanderers,0.955,1.126,1626
+Everton,0.921,1.155,1605
+Brentford,0.887,1.184,1584
+Nottingham Forest,0.853,1.213,1563
+Luton Town,0.818,1.242,1542
+Burnley,0.784,1.271,1521
+Sheffield United,0.75,1.3,1500

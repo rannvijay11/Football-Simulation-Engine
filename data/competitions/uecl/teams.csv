@@ -1,0 +1,37 @@
+name,attack,defense,elo
+Chelsea,1.24,0.75,1760
+Fiorentina,1.227,0.766,1751
+Real Betis,1.215,0.781,1742
+Heidenheim,1.202,0.797,1733
+Copenhagen,1.19,0.813,1725
+Molde,1.177,0.829,1716
+Gent,1.165,0.844,1707
+Legia Warsaw,1.152,0.86,1698
+LASK,1.139,0.876,1689
+Rapid Wien,1.127,0.891,1680
+Omonia,1.114,0.907,1671
+Pafos,1.102,0.923,1663
+Istanbul Basaksehir,1.089,0.939,1654
+Hearts,1.077,0.954,1645
+Shamrock Rovers,1.064,0.97,1636
+Djurgardens IF,1.051,0.986,1627
+Lugano,1.039,1.001,1618
+St. Gallen,1.026,1.017,1609
+Cercle Brugge,1.014,1.033,1601
+Jagiellonia,1.001,1.049,1592
+Panathinaikos,0.989,1.064,1583
+Olimpija Ljubljana,0.976,1.08,1574
+Noah,0.963,1.096,1565
+Larne,0.951,1.111,1556
+Vikingur Reykjavik,0.938,1.127,1547
+The New Saints,0.926,1.143,1539
+Celje,0.913,1.159,1530
+Borac Banja Luka,0.901,1.174,1521
+HJK Helsinki,0.888,1.19,1512
+TSC Backa Topola,0.875,1.206,1503
+Mlada Boleslav,0.863,1.221,1494
+Petrocub,0.85,1.237,1485
+Astana,0.838,1.253,1477
+Dinamo Minsk,0.825,1.269,1468
+Vitoria SC,0.813,1.284,1459
+FC Noah,0.8,1.3,1450

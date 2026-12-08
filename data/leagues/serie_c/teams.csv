@@ -1,0 +1,41 @@
+name,attack,defense,elo
+Cesena,1.03,0.75,1470
+Carrarese,1.026,0.764,1464
+Avellino,1.022,0.778,1459
+Juve Stabia,1.018,0.792,1453
+Padova,1.014,0.806,1447
+Vicenza,1.009,0.821,1442
+Torres,1.005,0.835,1436
+Benevento,1.001,0.849,1431
+Catania,0.997,0.863,1425
+Trapani,0.993,0.877,1419
+Pescara,0.989,0.891,1414
+Perugia,0.985,0.905,1408
+Arezzo,0.981,0.919,1402
+Taranto,0.977,0.933,1397
+Lucchese,0.973,0.947,1391
+SPAL,0.968,0.962,1385
+Triestina,0.964,0.976,1380
+Giana Erminio,0.96,0.99,1374
+Albinoleffe,0.956,1.004,1368
+Rimini,0.952,1.018,1363
+Virtus Entella,0.948,1.032,1357
+Pontedera,0.944,1.046,1352
+Novara,0.94,1.06,1346
+Pro Vercelli,0.936,1.074,1340
+Renate,0.932,1.088,1335
+Legnago Salus,0.927,1.103,1329
+Giugliano,0.923,1.117,1323
+Monopoli,0.919,1.131,1318
+Picerno,0.915,1.145,1312
+Crotone,0.911,1.159,1306
+Casertana,0.907,1.173,1301
+Messina,0.903,1.187,1295
+Brindisi,0.899,1.201,1289
+Latina,0.895,1.215,1284
+Sorrento,0.891,1.229,1278
+Monterosi,0.886,1.244,1273
+Foggia,0.882,1.258,1267
+Potenza,0.878,1.272,1261
+Pineto,0.874,1.286,1256
+Vis Pesaro,0.87,1.3,1250

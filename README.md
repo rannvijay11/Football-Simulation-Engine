@@ -13,8 +13,16 @@ It is written in pure Python 3.10+ with only the standard library, so it runs on
 ```bash
 cd /data/user/0/com.oc.ide/files/workspace/football-sim
 
+# List built-in real-team data packs
+python3 -m football_sim packs
+
 # List the demo teams
 python3 -m football_sim teams
+
+# Use a real league pack (examples)
+python3 -m football_sim teams --league epl_2026_27
+python3 -m football_sim season --league laliga_2026_27 --sims 500
+python3 -m football_sim cup --competition ucl --sims 1000
 
 # Forecast a match, with a 10,000-run Monte Carlo check
 python3 -m football_sim match "Northbridge United" "Riverside City"

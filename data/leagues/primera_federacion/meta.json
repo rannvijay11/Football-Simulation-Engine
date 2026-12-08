@@ -1,0 +1,12 @@
+{
+  "name": "Primera Federaci\u00f3n (Group teams pool)",
+  "country": "Spain",
+  "level": 3,
+  "kind": "league",
+  "season": "2024-25",
+  "top_elo": 1480,
+  "bottom_elo": 1260,
+  "top_att": 1.04,
+  "bottom_att": 0.86,
+  "source_note": "Real club list for 2024-25 season structure; ratings are approximate simulation seeds (not official)."
+}

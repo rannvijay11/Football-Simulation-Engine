@@ -1,0 +1,14 @@
+{
+  "id": "laliga_2026_27",
+  "name": "La Liga (2026-27)",
+  "country": "Spain",
+  "level": 1,
+  "kind": "league",
+  "season": "2026-27",
+  "source": "football-data.co.uk",
+  "source_url": "https://www.football-data.co.uk/mmz4281/2627/SP1.csv",
+  "source_note": "Real 2026-27 teams and played match results from football-data.co.uk. Ratings derived from played results (approximate simulation seeds).",
+  "matches_total": 151,
+  "matches_played": 151,
+  "teams": 20
+}

@@ -1,0 +1,10 @@
+{
+  "name": "UEFA Champions League (2024-25 league phase pool)",
+  "kind": "competition",
+  "season": "2024-25",
+  "top_elo": 1930,
+  "bottom_elo": 1560,
+  "top_att": 1.45,
+  "bottom_att": 0.72,
+  "source_note": "Real competition participant/team pool names; ratings are approximate simulation seeds (not official)."
+}

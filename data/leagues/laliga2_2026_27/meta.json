@@ -1,0 +1,14 @@
+{
+  "id": "laliga2_2026_27",
+  "name": "LaLiga Hypermotion (2026-27)",
+  "country": "Spain",
+  "level": 2,
+  "kind": "league",
+  "season": "2026-27",
+  "source": "football-data.co.uk",
+  "source_url": "https://www.football-data.co.uk/mmz4281/2627/SP2.csv",
+  "source_note": "Real 2026-27 teams and played match results from football-data.co.uk. Ratings derived from played results (approximate simulation seeds).",
+  "matches_total": 184,
+  "matches_played": 184,
+  "teams": 22
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Ligue 1",
+  "country": "France",
+  "level": 1,
+  "kind": "league",
+  "season": "2024-25",
+  "top_elo": 1890,
+  "bottom_elo": 1470,
+  "top_att": 1.4,
+  "bottom_att": 0.76,
+  "source_note": "Real club list for 2024-25 season structure; ratings are approximate simulation seeds (not official)."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "UEFA Conference League (2024-25 league phase pool)",
+  "kind": "competition",
+  "season": "2024-25",
+  "top_elo": 1760,
+  "bottom_elo": 1450,
+  "top_att": 1.24,
+  "bottom_att": 0.8,
+  "source_note": "Real competition participant/team pool names; ratings are approximate simulation seeds (not official)."
+}

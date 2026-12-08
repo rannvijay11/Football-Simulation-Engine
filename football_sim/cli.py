@@ -37,6 +37,9 @@ def _build_parser() -> argparse.ArgumentParser:
     )
 
     common = argparse.ArgumentParser(add_help=False)
+    common.add_argument("--league", help="Built-in league pack id/name (e.g. epl, laliga, bundesliga)")
+    common.add_argument("--competition", help="Built-in competition team pool id/name (e.g. ucl, uel, uecl)")
+    common.add_argument("--data-dir", help="Base directory containing league/competition data packs")
     common.add_argument("--teams-csv", help="CSV with team ratings (name,attack,defense,elo)")
     common.add_argument("--players-csv", help="CSV with player squads")
     common.add_argument("--matches-csv", help="CSV with historical results; enables Dixon-Coles fitting")
@@ -45,6 +48,11 @@ def _build_parser() -> argparse.ArgumentParser:
     common.add_argument("--seed", type=int, default=None, help="random seed for reproducible runs")
 
     subparsers = parser.add_subparsers(dest="command", required=True)
+
+    packs_parser = subparsers.add_parser("packs", help="list built-in league/competition data packs")
+    packs_parser.add_argument("--data-dir", help="Base directory containing league/competition data packs")
+    packs_parser.add_argument("--json", action="store_true")
+    packs_parser.set_defaults(func=cmd_packs)
 
     teams_parser = subparsers.add_parser(
         "teams", parents=[common], help="list teams and ratings"
@@ -133,6 +141,26 @@ def _build_parser() -> argparse.ArgumentParser:
     ui_parser.set_defaults(func=cmd_ui)
 
     return parser
+
+
+def cmd_packs(args: argparse.Namespace) -> int:
+    from .data.packs import load_index
+    idx = load_index(getattr(args, 'data_dir', None))
+    if args.json:
+        print(json.dumps(idx, indent=2))
+        return 0
+    leagues = idx.get('leagues', [])
+    comps = idx.get('competitions', [])
+    if leagues:
+        print('Leagues')
+        rows = [[l.get('id',''), l.get('name',''), l.get('country','') or '', l.get('level','') or '', l.get('teams','')] for l in leagues]
+        print(_format_table(['ID','Name','Country','Level','Teams'], rows, right={3,4}))
+        print()
+    if comps:
+        print('Competitions')
+        rows = [[c.get('id',''), c.get('name',''), c.get('teams','')] for c in comps]
+        print(_format_table(['ID','Name','Teams'], rows, right={2}))
+    return 0
 
 
 def cmd_teams(args: argparse.Namespace) -> int:
@@ -435,7 +463,32 @@ def cmd_squad(args: argparse.Namespace) -> int:
 
 def _load_teams(args: argparse.Namespace) -> list[Team]:
     teams: list[Team]
-    if args.teams_csv:
+    league = getattr(args, "league", None)
+    competition = getattr(args, "competition", None)
+    data_dir = getattr(args, "data_dir", None)
+    if league and competition:
+        raise ValueError("choose either --league or --competition, not both")
+    if league:
+        from .data.packs import load_pack
+        teams, _matches, meta = load_pack("league", league, data_dir)
+        setattr(args, "_pack_meta", meta)
+        setattr(args, "_pack_matches", _matches)
+        if not getattr(args, "matches_csv", None):
+            from .data.packs import resolve_pack
+            p = resolve_pack("league", league, data_dir) / "matches.csv"
+            if p.exists():
+                args.matches_csv = str(p)
+    elif competition:
+        from .data.packs import load_pack
+        teams, _matches, meta = load_pack("competition", competition, data_dir)
+        setattr(args, "_pack_meta", meta)
+        setattr(args, "_pack_matches", _matches)
+        if not getattr(args, "matches_csv", None):
+            from .data.packs import resolve_pack
+            p = resolve_pack("competition", competition, data_dir) / "matches.csv"
+            if p.exists():
+                args.matches_csv = str(p)
+    elif args.teams_csv:
         teams_path = Path(args.teams_csv)
         players_path = args.players_csv
         if not players_path:
@@ -453,6 +506,15 @@ def _load_teams(args: argparse.Namespace) -> list[Team]:
             for name, players in squads.items():
                 if name in by_name:
                     by_name[name].players = players
+
+    # Optional player overlay for pack/csv sources.
+    if (league or competition or args.teams_csv) and args.players_csv:
+        from .data.csv_source import load_players_csv
+        squads = load_players_csv(args.players_csv)
+        by_name = {team.name: team for team in teams}
+        for name, players in squads.items():
+            if name in by_name:
+                by_name[name].players = players
 
     if getattr(args, "state", None):
         teams = _apply_state_file(teams, args.state)

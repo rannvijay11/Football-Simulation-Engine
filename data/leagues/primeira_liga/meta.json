@@ -1,0 +1,12 @@
+{
+  "name": "Primeira Liga",
+  "country": "Portugal",
+  "level": 1,
+  "kind": "league",
+  "season": "2024-25",
+  "top_elo": 1820,
+  "bottom_elo": 1440,
+  "top_att": 1.34,
+  "bottom_att": 0.78,
+  "source_note": "Real club list for 2024-25 season structure; ratings are approximate simulation seeds (not official)."
+}

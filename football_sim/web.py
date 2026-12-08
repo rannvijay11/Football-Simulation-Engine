@@ -22,9 +22,28 @@ from .utils.rng import make_rng
 
 
 def _load_teams_payload(payload: dict[str, Any]) -> list[Team]:
+    league = payload.get("league")
+    competition = payload.get("competition")
+    data_dir = payload.get("data_dir")
     teams_csv = payload.get("teams_csv")
     players_csv = payload.get("players_csv")
-    if teams_csv:
+    if league and competition:
+        raise ValueError("choose either league or competition, not both")
+    if league:
+        from .data.packs import load_pack, resolve_pack
+        teams, _matches, _meta = load_pack("league", league, data_dir)
+        if not payload.get("matches_csv"):
+            p = resolve_pack("league", league, data_dir) / "matches.csv"
+            if p.exists():
+                payload["matches_csv"] = str(p)
+    elif competition:
+        from .data.packs import load_pack, resolve_pack
+        teams, _matches, _meta = load_pack("competition", competition, data_dir)
+        if not payload.get("matches_csv"):
+            p = resolve_pack("competition", competition, data_dir) / "matches.csv"
+            if p.exists():
+                payload["matches_csv"] = str(p)
+    elif teams_csv:
         teams_path = Path(teams_csv)
         if not players_csv:
             candidate = teams_path.with_name("players.csv")
@@ -32,6 +51,15 @@ def _load_teams_payload(payload: dict[str, Any]) -> list[Team]:
         teams = load_teams_csv(teams_csv, players_csv)
     else:
         teams = build_sample_teams()
+
+    if (league or competition or teams_csv) and players_csv:
+        from .data.csv_source import load_players_csv
+        squads = load_players_csv(players_csv)
+        by_name = {team.name: team for team in teams}
+        for name, players in squads.items():
+            if name in by_name:
+                by_name[name].players = players
+
     state = payload.get("state")
     if state:
         from .cli import _apply_state_file
@@ -119,6 +147,9 @@ HTML = r"""<!doctype html>
     <div class="grid">
       <div class="panel">
         <h2>Setup</h2>
+        <label>League / competition pack</label>
+        <select id="packSelect"><option value="">Custom / demo</option></select>
+        <div class="row"><button class="secondary" onclick="loadPacks()" style="margin-top:0">Refresh packs</button><button class="secondary" onclick="usePack()" style="margin-top:0">Use pack</button></div>
         <label>Teams CSV (optional)</label>
         <input id="teamsCsv" placeholder="data/teams.csv" />
         <label>Players CSV (optional)</label>
@@ -204,8 +235,17 @@ function showTab(name) {
 }
 function val(id){ return document.getElementById(id).value; }
 function num(id){ const v = val(id); return v === '' ? null : Number(v); }
+function selectedPack() {
+  const v = val('packSelect');
+  if (!v) return {};
+  const [kind, id] = v.split(':',2);
+  if (kind === 'league') return {league:id, competition:null};
+  if (kind === 'competition') return {competition:id, league:null};
+  return {};
+}
 function basePayload() {
-  return { teams_csv: val('teamsCsv')||null, players_csv: val('playersCsv')||null, matches_csv: val('matchesCsv')||null, model: val('modelPath')||null, state: val('statePath')||null, seed: num('seed') };
+  const p = selectedPack();
+  return { ...p, teams_csv: val('teamsCsv')||null, players_csv: val('playersCsv')||null, matches_csv: val('matchesCsv')||null, model: val('modelPath')||null, state: val('statePath')||null, seed: num('seed') };
 }
 async function api(path, body) {
   const res = await fetch(path, {method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify(body)});
@@ -224,13 +264,32 @@ function fillSelects() {
   }
   if (teams[1]) { document.getElementById('awayTeam').value = teams[1].name; document.getElementById('playAway').value = teams[1].name; }
 }
+async function loadPacks() {
+  setError('');
+  try {
+    const data = await api('/api/packs', {});
+    const sel = document.getElementById('packSelect');
+    const opts = ['<option value="">Custom / demo</option>'];
+    for (const l of (data.leagues||[])) opts.push(`<option value="league:${esc(l.id)}">League: ${esc(l.name)} (${esc(l.country||'')}${l.level?` L${l.level}`:''}, ${l.teams} teams)</option>`);
+    for (const c of (data.competitions||[])) opts.push(`<option value="competition:${esc(c.id)}">Competition: ${esc(c.name)} (${c.teams} teams)</option>`);
+    sel.innerHTML = opts.join('');
+    document.getElementById('teamStatus').textContent = `Loaded ${(data.leagues||[]).length} league packs and ${(data.competitions||[]).length} competitions.`;
+  } catch(e) { setError(e.message); }
+}
+async function usePack() {
+  document.getElementById('teamsCsv').value = '';
+  document.getElementById('playersCsv').value = '';
+  await loadPacks(); loadTeams();
+}
 async function loadTeams() {
   setError('');
   try {
     const data = await api('/api/teams', basePayload());
     teams = data.teams;
     fillSelects();
-    document.getElementById('teamStatus').textContent = `Loaded ${teams.length} teams.`;
+    const p = selectedPack();
+    const label = p.league ? `league ${p.league}` : (p.competition ? `competition ${p.competition}` : 'custom/demo');
+    document.getElementById('teamStatus').textContent = `Loaded ${teams.length} teams (${label}).`;
     renderTeams(data.teams);
   } catch(e) { setError(e.message); }
 }
@@ -341,7 +400,7 @@ async function runCup(){
       <div class="two"><div>${rounds}</div><div><h3>Champion probabilities</h3><table><thead><tr><th>Team</th><th>Prob</th><th>Wins</th></tr></thead><tbody>${probs || '<tr><td colspan="3" class="muted">No sims</td></tr>'}</tbody></table></div></div>`;
   } catch(e){ setError(e.message); }
 }
-loadTeams();
+loadPacks(); loadTeams();
 </script>
 </body>
 </html>
@@ -369,6 +428,11 @@ def create_server(host: str = "127.0.0.1", port: int = 8000) -> ThreadingHTTPSer
             parsed = urlparse(self.path)
             try:
                 payload = _read_json(self)
+                if parsed.path == "/api/packs":
+                    from .data.packs import load_index
+                    idx = load_index(payload.get("data_dir"))
+                    _json(self, 200, idx)
+                    return
                 if parsed.path == "/api/teams":
                     teams = _load_teams_payload(payload)
                     _json(self, 200, {"teams": [{"name": t.name, "attack": t.attack, "defense": t.defense, "elo": t.elo, "squad_size": len(t.players)} for t in teams]})

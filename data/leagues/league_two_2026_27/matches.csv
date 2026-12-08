@@ -1,0 +1,214 @@
+date,home,away,home_goals,away_goals,referee
+2026-08-15,Newport County,Rochdale,3,0,H Blair
+2026-08-15,Oldham,Port Vale,2,0,P Howard
+2026-08-15,Accrington,Colchester,2,2,E Swallow
+2026-08-15,Barnet,Salford,3,1,R Eley
+2026-08-15,Cheltenham,Rotherham,2,1,H Wager
+2026-08-15,Chesterfield,Fleetwood Town,0,1,A Dale
+2026-08-15,Crawley Town,Crewe,0,1,A Humphries
+2026-08-15,Gillingham,Walsall,0,3,E Heaslip
+2026-08-15,Grimsby,Exeter,1,0,A Byrne
+2026-08-15,Northampton,Swindon,0,0,S Oldham
+2026-08-15,Tranmere,Shrewsbury,2,0,J O'Connor
+2026-08-15,York,Bristol Rvs,3,2,T Nield
+2026-08-22,Bristol Rvs,Newport County,5,3,S Mather
+2026-08-22,Salford,Chesterfield,0,1,S Oldham
+2026-08-22,Walsall,Grimsby,0,0,M Russell
+2026-08-22,Colchester,Oldham,2,1,J Durkin
+2026-08-22,Crewe,Northampton,1,0,L Sandoe
+2026-08-22,Exeter,Accrington,2,0,S Jackson
+2026-08-22,Fleetwood Town,Gillingham,0,0,D Baines
+2026-08-22,Port Vale,Tranmere,1,1,D Brown
+2026-08-22,Rochdale,Crawley Town,1,2,Z Kennard-Kettle
+2026-08-22,Rotherham,York,1,1,D Bourne
+2026-08-22,Shrewsbury,Barnet,1,3,W Davis
+2026-08-22,Swindon,Cheltenham,2,1,C Hicks
+2026-08-29,Barnet,Cheltenham,2,2,A Byrne
+2026-08-29,Port Vale,Crewe,0,0,B Toner
+2026-08-29,Rotherham,Chesterfield,2,1,S Stockbridge
+2026-08-29,Colchester,Rochdale,1,0,D Bourne
+2026-08-29,Crawley Town,Bristol Rvs,0,2,L Doughty
+2026-08-29,Gillingham,Northampton,1,1,E Swallow
+2026-08-29,Grimsby,Fleetwood Town,2,2,R Massey-Ellis
+2026-08-29,Newport County,Tranmere,2,2,E Heaslip
+2026-08-29,Oldham,Swindon,3,0,D Whitestone
+2026-08-29,Shrewsbury,Salford,1,0,I Searle
+2026-08-29,Walsall,Accrington,3,2,W Davis
+2026-08-29,York,Exeter,2,1,O Langford
+2026-09-01,Accrington,Grimsby,2,2,M Barlow
+2026-09-01,Bristol Rvs,Colchester,2,0,A Chilowicz
+2026-09-01,Cheltenham,York,3,2,S Copeland
+2026-09-01,Chesterfield,Gillingham,1,1,R Martin
+2026-09-01,Crewe,Walsall,2,2,O Mackey
+2026-09-01,Exeter,Barnet,1,1,S Gill
+2026-09-01,Fleetwood Town,Oldham,1,1,W Davis
+2026-09-01,Northampton,Crawley Town,1,1,A Dale
+2026-09-01,Rochdale,Shrewsbury,3,0,S Mather
+2026-09-01,Salford,Newport County,2,1,M Russell
+2026-09-01,Swindon,Port Vale,3,1,M Corlett
+2026-09-01,Tranmere,Rotherham,2,2,M Woods
+2026-09-05,Fleetwood Town,Shrewsbury,2,0,E Duckworth
+2026-09-05,Salford,Port Vale,1,0,B Atkinson
+2026-09-05,Accrington,Crawley Town,3,2,T Kirk
+2026-09-05,Bristol Rvs,Rotherham,1,0,D Drysdale
+2026-09-05,Cheltenham,Grimsby,2,2,D Baines
+2026-09-05,Chesterfield,Barnet,3,3,L Doughty
+2026-09-05,Crewe,York,1,1,S Mather
+2026-09-05,Exeter,Walsall,0,0,B Blair
+2026-09-05,Northampton,Newport County,1,0,A Young
+2026-09-05,Rochdale,Gillingham,1,4,J Robinson
+2026-09-05,Swindon,Colchester,3,1,S Gill
+2026-09-05,Tranmere,Oldham,2,0,S Stockbridge
+2026-09-12,Crawley Town,Cheltenham,1,3,B Toner
+2026-09-12,Grimsby,Bristol Rvs,2,0,E Duckworth
+2026-09-12,Barnet,Accrington,2,1,N Hair
+2026-09-12,Colchester,Crewe,1,1,S Parkinson
+2026-09-12,Gillingham,Tranmere,2,0,A Young
+2026-09-12,Newport County,Fleetwood Town,1,1,S Gill
+2026-09-12,Oldham,Chesterfield,1,2,M Corlett
+2026-09-12,Port Vale,Exeter,1,0,L Doughty
+2026-09-12,Rotherham,Salford,3,3,D Whitestone
+2026-09-12,Shrewsbury,Northampton,2,0,E Heaslip
+2026-09-12,Walsall,Rochdale,0,0,J O'Connor
+2026-09-12,York,Swindon,4,0,D Drysdale
+2026-09-19,Rochdale,Oldham,2,0,S Parkinson
+2026-09-19,Walsall,Port Vale,2,0,J Oldham
+2026-09-19,Accrington,Newport County,0,0,J Robinson
+2026-09-19,Barnet,Fleetwood Town,3,1,S Jackson
+2026-09-19,Chesterfield,York,2,0,B Speedie
+2026-09-19,Colchester,Cheltenham,1,1,A Young
+2026-09-19,Crewe,Shrewsbury,1,1,A Chilowicz
+2026-09-19,Exeter,Tranmere,0,0,I Searle
+2026-09-19,Gillingham,Bristol Rvs,3,0,S Gill
+2026-09-19,Grimsby,Crawley Town,2,0,E Heaslip
+2026-09-19,Northampton,Rotherham,0,1,W Finnie
+2026-09-19,Salford,Swindon,1,0,N Hair
+2026-09-26,Bristol Rvs,Exeter,1,0,M Coy
+2026-09-26,Cheltenham,Chesterfield,2,1,D Whitestone
+2026-09-26,Fleetwood Town,Rochdale,1,2,A Chilowicz
+2026-09-26,Newport County,Grimsby,2,1,D Drysdale
+2026-09-26,Rotherham,Crewe,1,1,D Rock
+2026-09-26,Shrewsbury,Colchester,2,2,J Robinson
+2026-09-26,Swindon,Accrington,1,1,H Blair
+2026-09-26,Tranmere,Walsall,1,1,S Parkinson
+2026-09-26,York,Gillingham,3,0,S Oldham
+2026-09-26,Oldham,Salford,1,4,I Searle
+2026-10-03,Chesterfield,Tranmere,4,2,T Parsons
+2026-10-03,Accrington,Cheltenham,2,0,J O'Connor
+2026-10-03,Crewe,Bristol Rvs,3,1,M Russell
+2026-10-03,Exeter,Rotherham,1,0,L Sandoe
+2026-10-03,Gillingham,Newport County,0,0,C Brook
+2026-10-03,Grimsby,Shrewsbury,1,2,M Corlett
+2026-10-03,Rochdale,Swindon,1,0,A Dale
+2026-10-03,Salford,Fleetwood Town,1,0,R Martin
+2026-10-10,Oldham,Accrington,0,0,B Toner
+2026-10-10,Swindon,Crewe,0,1,J O'Connor
+2026-10-10,Bristol Rvs,Barnet,1,3,T Robinson
+2026-10-10,Cheltenham,Salford,0,2,D Rock
+2026-10-10,Crawley Town,Chesterfield,2,2,B Atkinson
+2026-10-10,Fleetwood Town,Walsall,1,1,J Robinson
+2026-10-10,Newport County,Colchester,1,0,O Mackey
+2026-10-10,Port Vale,Grimsby,1,0,R Martin
+2026-10-10,Rotherham,Gillingham,1,4,W Davis
+2026-10-10,Shrewsbury,Exeter,0,1,D Brown
+2026-10-10,Tranmere,Rochdale,1,1,S Gill
+2026-10-10,York,Northampton,1,1,M Barlow
+2026-10-17,Fleetwood Town,Rotherham,2,0,S Copeland
+2026-10-17,Shrewsbury,Bristol Rvs,1,0,B Toner
+2026-10-17,Accrington,Gillingham,3,1,W Finnie
+2026-10-17,Colchester,Exeter,0,0,B Atkinson
+2026-10-17,Crewe,Rochdale,3,2,A Jackson
+2026-10-17,Grimsby,Northampton,0,2,M Woods
+2026-10-17,Newport County,York,1,1,N Hair
+2026-10-17,Oldham,Cheltenham,4,1,S Oldham
+2026-10-17,Port Vale,Chesterfield,1,0,H Blair
+2026-10-17,Salford,Crawley Town,2,1,S Jackson
+2026-10-17,Swindon,Walsall,1,1,A Chilowicz
+2026-10-17,Tranmere,Barnet,1,2,J Robinson
+2026-10-20,Barnet,Swindon,1,3,B Atkinson
+2026-10-20,Bristol Rvs,Salford,1,2,D Whitestone
+2026-10-20,Cheltenham,Fleetwood Town,4,2,O Mackey
+2026-10-20,Chesterfield,Colchester,1,1,P Howard
+2026-10-20,Crawley Town,Shrewsbury,2,3,I Searle
+2026-10-20,Exeter,Crewe,2,0,H Wager
+2026-10-20,Northampton,Tranmere,0,1,A Jackson
+2026-10-20,Rochdale,Grimsby,2,2,D Bourne
+2026-10-20,Rotherham,Newport County,2,2,C Jones
+2026-10-20,Walsall,Oldham,3,0,A Dale
+2026-10-20,York,Accrington,1,1,D Brown
+2026-10-20,Gillingham,Port Vale,1,1,J O'Connor
+2026-10-24,Bristol Rvs,Swindon,0,0,S Stockbridge
+2026-10-24,Cheltenham,Newport County,1,0,B Speedie
+2026-10-24,Northampton,Colchester,2,0,S Jackson
+2026-10-24,Barnet,Oldham,1,1,A Young
+2026-10-24,Chesterfield,Crewe,5,1,W Davis
+2026-10-24,Crawley Town,Tranmere,1,1,L Sandoe
+2026-10-24,Exeter,Fleetwood Town,2,1,G Laflin
+2026-10-24,Gillingham,Grimsby,1,4,S Mulhall
+2026-10-24,Rochdale,Accrington,0,5,R Watkins
+2026-10-24,Rotherham,Shrewsbury,3,3,J Oldham
+2026-10-24,York,Port Vale,2,0,D Webb
+2026-10-26,Walsall,Salford,2,4,M Coy
+2026-10-27,Barnet,York,3,1,B Toner
+2026-10-30,Newport County,Chesterfield,4,1,Z Kennard-Kettle
+2026-10-31,Grimsby,York,5,2,A Jackson
+2026-10-31,Port Vale,Rochdale,4,2,E Heaslip
+2026-10-31,Accrington,Northampton,1,1,N Smith
+2026-10-31,Colchester,Walsall,1,3,D Brown
+2026-10-31,Crewe,Barnet,1,1,H Blair
+2026-10-31,Fleetwood Town,Bristol Rvs,3,1,R Eley
+2026-10-31,Oldham,Crawley Town,0,1,D Rock
+2026-10-31,Salford,Exeter,2,1,O Langford
+2026-10-31,Shrewsbury,Gillingham,1,2,N Hair
+2026-10-31,Swindon,Rotherham,2,1,I Searle
+2026-10-31,Tranmere,Cheltenham,3,1,R Martin
+2026-11-03,Northampton,Oldham,0,1,C Brook
+2026-11-14,Exeter,Cheltenham,1,0,A Humphries
+2026-11-14,Bristol Rvs,Chesterfield,0,2,N Hair
+2026-11-14,Colchester,Gillingham,2,0,L Sandoe
+2026-11-14,Crewe,Newport County,2,2,T Parsons
+2026-11-14,Port Vale,Accrington,4,2,S Mather
+2026-11-14,Rochdale,York,0,1,M Donohue
+2026-11-14,Salford,Northampton,1,1,B Toner
+2026-11-14,Shrewsbury,Oldham,2,1,R Martin
+2026-11-14,Swindon,Grimsby,1,4,R Ricardo
+2026-11-14,Fleetwood Town,Tranmere,1,0,P Howard
+2026-11-21,Gillingham,Crewe,3,3,D Bourne
+2026-11-21,Newport County,Swindon,2,0,L Doughty
+2026-11-21,Accrington,Salford,1,1,A Humphries
+2026-11-21,Barnet,Port Vale,2,1,S Mulhall
+2026-11-21,Cheltenham,Bristol Rvs,0,3,G Ward
+2026-11-21,Chesterfield,Shrewsbury,4,1,G Laflin
+2026-11-21,Crawley Town,Fleetwood Town,2,1,S Parkinson
+2026-11-21,Grimsby,Rotherham,0,0,J O'Connor
+2026-11-21,Northampton,Rochdale,3,2,C Jones
+2026-11-21,Oldham,Exeter,1,1,K Dowle
+2026-11-21,Tranmere,Colchester,2,1,H Blair
+2026-11-21,York,Walsall,0,0,S Stockbridge
+2026-11-24,Crawley Town,Barnet,0,0,C Hicks
+2026-11-24,Port Vale,Northampton,1,1,A Byrne
+2026-11-28,Bristol Rvs,Tranmere,1,3,C Hicks
+2026-11-28,Exeter,Crawley Town,0,0,R Watkins
+2026-11-28,Colchester,York,2,1,A Chilowicz
+2026-11-28,Crewe,Grimsby,2,3,B Atkinson
+2026-11-28,Fleetwood Town,Accrington,1,1,D Bourne
+2026-11-28,Port Vale,Newport County,3,2,K Dowle
+2026-11-28,Rochdale,Barnet,2,1,D Rock
+2026-11-28,Rotherham,Oldham,5,0,G Laflin
+2026-11-28,Salford,Gillingham,1,2,W Finnie
+2026-11-28,Shrewsbury,Cheltenham,1,3,W Davis
+2026-11-28,Swindon,Chesterfield,0,2,C Brook
+2026-11-28,Walsall,Northampton,3,0,R Martin
+2026-12-01,Accrington,Crewe,0,2,Z Kennard-Kettle
+2026-12-01,Barnet,Rotherham,3,0,J Durkin
+2026-12-01,Cheltenham,Rochdale,1,2,S Mulhall
+2026-12-01,Chesterfield,Exeter,1,0,S Mather
+2026-12-01,Crawley Town,Port Vale,0,3,D Whitestone
+2026-12-01,Gillingham,Swindon,1,0,S Jackson
+2026-12-01,Grimsby,Colchester,2,1,R Massey-Ellis
+2026-12-01,Newport County,Walsall,2,2,M Russell
+2026-12-01,Northampton,Fleetwood Town,0,1,D Drysdale
+2026-12-01,Oldham,Bristol Rvs,0,0,T Reeves
+2026-12-01,York,Shrewsbury,4,1,E Duckworth
+2026-12-05,Tranmere,Salford,2,1,S Stockbridge
+2026-12-05,Walsall,Crawley Town,0,2,T Parsons

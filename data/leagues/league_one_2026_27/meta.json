@@ -1,0 +1,14 @@
+{
+  "id": "league_one_2026_27",
+  "name": "EFL League One (2026-27)",
+  "country": "England",
+  "level": 3,
+  "kind": "league",
+  "season": "2026-27",
+  "source": "football-data.co.uk",
+  "source_url": "https://www.football-data.co.uk/mmz4281/2627/E2.csv",
+  "source_note": "Real 2026-27 teams and played match results from football-data.co.uk. Ratings derived from played results (approximate simulation seeds).",
+  "matches_total": 204,
+  "matches_played": 204,
+  "teams": 24
+}

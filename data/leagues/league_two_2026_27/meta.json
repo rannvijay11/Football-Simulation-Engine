@@ -1,0 +1,14 @@
+{
+  "id": "league_two_2026_27",
+  "name": "EFL League Two (2026-27)",
+  "country": "England",
+  "level": 4,
+  "kind": "league",
+  "season": "2026-27",
+  "source": "football-data.co.uk",
+  "source_url": "https://www.football-data.co.uk/mmz4281/2627/E3.csv",
+  "source_note": "Real 2026-27 teams and played match results from football-data.co.uk. Ratings derived from played results (approximate simulation seeds).",
+  "matches_total": 213,
+  "matches_played": 213,
+  "teams": 24
+}
