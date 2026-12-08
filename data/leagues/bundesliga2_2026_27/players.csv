@@ -1,0 +1,563 @@
+team,name,position,finishing,creativity,defense,pace,stamina,discipline,goalkeeping,form,fitness,injured,minutes
+Bielefeld,Jonas Kerksen,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Bielefeld,Felix Hagmann,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Bielefeld,Joel Felix,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Bielefeld,Maximilian Bauer,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Bielefeld,Marvin Mehlem,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Bielefeld,Henri Koudossou,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Bielefeld,Sam Schreck,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Bielefeld,David Min,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Bielefeld,Jannik Rochelt,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Bielefeld,Joel Grodowski,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Bielefeld,Lukas Kunze,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Bielefeld,Monju Momuluh,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Bielefeld,Arne Sicker,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Bielefeld,Leo Oppermann,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Bielefeld,Maximilian Großer,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Bielefeld,Stefano Russo,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Bielefeld,Leon Schneider,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Bielefeld,Benjamin Boakye,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Bielefeld,Tim Handwerker,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Bielefeld,Isaiah Young,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Bielefeld,Leon Jensen,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Bielefeld,Marius Wörl,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Bielefeld,Till Wegener,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Bielefeld,Daniel Richter,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Bielefeld,Eyyüb Yasar,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Bielefeld,Philip Hildesheim,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Bielefeld,Roberts Uldriķis,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Bochum,Timo Horn,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Bochum,Sean Klaiber,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Bochum,Philipp Strompf,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Bochum,Yiğit Karademir,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Bochum,Karol Mets,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Bochum,Enis Çokaj,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Bochum,Christian Rasmussen,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Bochum,Jean-Manuel Mbom,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Bochum,Berkan Taz,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Bochum,Oliver Olsen,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Bochum,Jarne Steuckers,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Bochum,Michael Steinwender,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Bochum,Tino Casali,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Bochum,Gerrit Holtmann,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Bochum,Daniel Hanslik,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Bochum,Koji Miyoshi,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Bochum,Mats Pannewig,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Bochum,Babis Drakas,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Bochum,Charlie Patiño,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Bochum,Mansour Ouro-Tagba,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Bochum,Leon Sawas,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Bochum,Maximilian Wittek,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Bochum,Philipp Hofmann,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Bochum,Tom Meyer,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Bochum,Luis Pick,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Bochum,Alessandro Crimaldi,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Bochum,Hugo Rölleke,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Bochum,Lasse Isbruch,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Bochum,Aurel Wagbe,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Bochum,Kacper Kościerski,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Bochum,Ibrahim Sissoko,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Bochum,Mikkel Rakneberg,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Darmstadt,Marcel Schuhen,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Darmstadt,Florian Kleinhansl,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Darmstadt,Grayson Dettoni,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Darmstadt,Marco Richter,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Darmstadt,Patric Pfeiffer,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Darmstadt,Noah Weißhaupt,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Darmstadt,Luca Marseiler,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Darmstadt,Lee Ho-Jae,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Darmstadt,Nicolas Verkooijen,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Darmstadt,Ibrahim El Kadiri,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Darmstadt,Meldin Drešković,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Darmstadt,Fabian Nürnberger,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Darmstadt,Hiroki Akiyama,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Darmstadt,Kai Klefisch,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Darmstadt,Raoul Petretta,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Darmstadt,Fynn Lakenmacher,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Darmstadt,Aleksandar Vukotić,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Darmstadt,Merveille Papela,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Darmstadt,Lars Kehl,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Darmstadt,Carlo Sickinger,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Darmstadt,Benedikt Börner,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Darmstadt,William Mikelbrencis,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Darmstadt,Matthias Bader,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Darmstadt,Christopher Lannert,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Darmstadt,Alexander Brunst-Zöllner,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Darmstadt,Milan Smit,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Darmstadt,Lance Duijvestijn,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Darmstadt,Yosuke Furukawa,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Darmstadt,Max Pfister,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Darmstadt,Milian Herbst,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Darmstadt,Manolo Merx,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Darmstadt,Yannik Lührs,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Darmstadt,Matej Maglica,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Dresden,Tim Schreiber,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Dresden,Kenneth Schmidt,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Dresden,Nicolai Rapp,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Dresden,Kennedy Okpala,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Dresden,Luca Herrmann,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Dresden,Vincent Vermeij,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Dresden,Jakob Lemmer,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Dresden,Kaan İnanoğlu,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Dresden,Brooklyn Ezeh,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Dresden,Nils Fröling,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Dresden,Ahmet Muhamedbegović,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Dresden,Robert Wagner,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Dresden,Alexander Rossipal,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Dresden,Ben Bobzien,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Dresden,Tobias Raschl,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Dresden,Lennart Grill,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Dresden,Lars Bünning,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Dresden,Patrice Čović,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Dresden,Niklas Hauptmann,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Dresden,Lukas Boeder,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Dresden,Jonas Sterner,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Dresden,Christoph Daferner,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Dresden,Till Neininger,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Dresden,Daniel Mesenhöler,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Dresden,Thomas Keller,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Dresden,Elias Bethke,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Dresden,Friedrich Müller,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Dresden,Simon Straudi,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Dresden,Jonas Oehmichen,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Braunschweig,Ron-Thorben Hoffmann,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Braunschweig,Noah Katterbach,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Braunschweig,Andi Hoti,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Braunschweig,Frederik Jäkel,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Braunschweig,Florian Flick,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Braunschweig,Yann Sturm,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Braunschweig,Mehmet Can Aydin,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Braunschweig,Maximilian Entrup,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Braunschweig,Samuele Di Benedetto,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Braunschweig,Jovan Mijatović,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Braunschweig,Max Marie,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Braunschweig,Aaron Opoku,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Braunschweig,Arlet Junior Zé,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Braunschweig,Lino Tempelmann,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Braunschweig,Kevin Ehlers,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Braunschweig,Fabio Di Michele Sánchez,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Braunschweig,Isidoros Koutsidis,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Braunschweig,Sidi Sané,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Braunschweig,Sanoussy Ba,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Braunschweig,Tristan Wagner,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Braunschweig,Jan Urbich,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Braunschweig,Lukas Frenkert,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Braunschweig,Robin Heußer,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Braunschweig,Benjamin Uphoff,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Braunschweig,Nick Bodon,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Braunschweig,Sidney Raebiger,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Braunschweig,Hugo Luis Afonso,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Braunschweig,Leonard Laatsch,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Braunschweig,Damjan Kovačević,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Braunschweig,Louis Breunig,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Braunschweig,Johan Gómez,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Cottbus,Marcel Lotka,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Cottbus,King Manu,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Cottbus,Henry Rorig,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Cottbus,Tim Campulka,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Cottbus,Dominik Pelivan,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Cottbus,Jonas Hofmann,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Cottbus,Christian Kinsombi,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Cottbus,Lukas Michelbrink,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Cottbus,Lucas Copado,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Cottbus,Tolcay Ciğerci,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Cottbus,Moritz Hannemann,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Cottbus,Dmytro Bohdanov,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Cottbus,Ryan Malone,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Cottbus,Julian Guttau,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Cottbus,Erik Engelhardt,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Cottbus,Jannis Boziaris,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Cottbus,Axel Borgmann,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Cottbus,Luca Erlein,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Cottbus,Fousseny Doumbia,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Cottbus,Anderson Lucoqui,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Cottbus,Leon Guwara,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Cottbus,Kevin Kratzsch,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Cottbus,Max Böhnke,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Cottbus,Justin Butler,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Cottbus,Leonardo Bittencourt,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Cottbus,Malte Wilke,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Cottbus,Jannis Zaydan,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Cottbus,Aaron Reschke,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Cottbus,Joey Taubeneck,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Cottbus,Ted Tattermusch,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Cottbus,Yusuf Wardak,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Greuther Furth,Florian Hellstern,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Greuther Furth,Lukas Reich,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Greuther Furth,Elias Benkara,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Greuther Furth,Maxim Dal,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Greuther Furth,Sacha Bansé,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Greuther Furth,Dennis Srbeny,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Greuther Furth,Shinta Appelkamp,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Greuther Furth,Jordan Siebatcheu,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Greuther Furth,Ole Pohlmann,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Greuther Furth,Aaron Keller,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Greuther Furth,Paul Will,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Greuther Furth,Omar Megeed,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Greuther Furth,Benjamin Zank,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Greuther Furth,Loris Giandomenico,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Greuther Furth,Mika Wallentowitz,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Greuther Furth,Jannis Heuer,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Greuther Furth,Jannik Dehm,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Greuther Furth,Gian-Luca Itter,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Greuther Furth,Doni Arifi,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Greuther Furth,Krisztián Keresztes,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Greuther Furth,Felix Klaus,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Greuther Furth,Hendry Blank,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Greuther Furth,Philipp Müller,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Greuther Furth,Faton Ademi,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Greuther Furth,Raul Marița,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Greuther Furth,Christian Ortag,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Greuther Furth,Omar Sillah,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Greuther Furth,Silas Prüfrock,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Greuther Furth,Mehmet Avlayici,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Greuther Furth,Olgherto Balliu,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Greuther Furth,Jakob Krautkrämer,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Greuther Furth,Noah König,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Greuther Furth,Leander Popp,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Greuther Furth,Pelle Boevink,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Hannover,Pascal Loretz,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Hannover,Boris Tomiak,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Hannover,Jean Hugonet,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Hannover,Virgil Ghiță,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Hannover,Mustapha Bundu,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Hannover,Waniss Taïbi,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Hannover,Benjamin Källman,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Hannover,Marcel Hartel,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Hannover,Benedikt Pichler,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Hannover,Franz Roggow,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Hannover,Husseyn Chakroun,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Hannover,Karl Steinmann,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Hannover,Bastian Allgeier,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Hannover,Ime Okon,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Hannover,Mwisho Mhango,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Hannover,Noah Engelbreth,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Hannover,Stefán Teitur Þórðarson,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Hannover,Yunus Ünal,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Hannover,Lars Gindorf,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Hannover,Tom Hobrecht,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Hannover,Hayate Matsuda,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Hannover,Taycan Etçibaşı,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Hannover,Kolja Oudenne,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Hannover,Leo Weinkauf,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Hannover,Maurice Neubauer,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Hannover,Denis Husser,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Hannover,Joschua Siewert,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Hannover,Alexander Vogel,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Hannover,Jasper Reinhold,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Hannover,Taycan Kurt,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Hannover,Jonas Schwanke,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Hannover,Emir Sahiti,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Hannover,William Kokolo,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Heidenheim,Frank Feller,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Heidenheim,Marnon Busch,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Heidenheim,Jan Schöppner,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Heidenheim,Tim Siersleben,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Heidenheim,Patrick Mainka,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Heidenheim,Paul Hennrich,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Heidenheim,Christian Conteh,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Heidenheim,Budu Zivzivadze,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Heidenheim,Maximilian Breunig,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Heidenheim,Julian Niehues,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Heidenheim,Mathias Honsak,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Heidenheim,Alessandro Vogt,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Heidenheim,Jonas Föhrenbach,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Heidenheim,Luca Kerber,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Heidenheim,Oualid Mhamdi,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Heidenheim,Leart Paqarada,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Heidenheim,Marcel Costly,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Heidenheim,Michael Heule,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Heidenheim,Adam Kölle,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Heidenheim,Mikkel Kaufmann,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Heidenheim,Sirlord Conteh,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Heidenheim,Thomas Dähne,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Heidenheim,Paul Tschernuth,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Heidenheim,Yannik Wagner,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Heidenheim,Felix Mark,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Heidenheim,Marko Zrilić,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Heidenheim,Benedikt Gimber,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Heidenheim,Adrian Beck,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Heidenheim,Marvin Pieringer,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Hertha,Julian Eitschberger,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Hertha,Josip Brekalo,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Hertha,Kevin Sessa,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Hertha,Gustaf Nilsson,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Hertha,Konstantin Heide,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Hertha,Sebastian Grønning,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Hertha,Luca Schuler,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Hertha,Oluwaseun Adewumi,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Hertha,Farid Alfa-Ruprecht,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Hertha,Boris Mamuzah Lum,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Hertha,Mads Pedersen,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Hertha,Jón Dagur Þorsteinsson,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Hertha,Niklas Hildebrandt,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Hertha,Niklas Kolbe,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Hertha,Jelani Ndi,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Hertha,Jerome Diallo,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Hertha,Paul Seguin,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Hertha,Márton Dárdai,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Hertha,Soufian Gouram,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Hertha,Marius Gersbeck,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Hertha,Pascal Klemens,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Hertha,Deyovaisio Zeefuik,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Hertha,Tim Goller,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Hertha,Linus Gechter,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Hertha,Selim Telib,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Hertha,Marten Winkler,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Hertha,Gustav Christensen,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Hertha,Leon Jensen,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Holstein Kiel,Timon Weiner,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Holstein Kiel,Frederik Roslyng,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Holstein Kiel,Niko Takahashi,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Holstein Kiel,Sebastian Schonlau,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Holstein Kiel,Noah Madsen,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Holstein Kiel,Steven Skrzybski,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Holstein Kiel,Guillermo Balzi,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Holstein Kiel,Giorgi Kvilitaia,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Holstein Kiel,Jonas Therkelsen,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Holstein Kiel,Gyan de Regt,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Holstein Kiel,Ivan Nekić,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Holstein Kiel,Kasper Davidsen,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Holstein Kiel,Andu Kelati,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Holstein Kiel,Faride Alidou,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Holstein Kiel,Phil Harres,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Holstein Kiel,Adrián Kaprálik,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Holstein Kiel,Moritz Reimers,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Holstein Kiel,Lasse Rosenboom,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Holstein Kiel,Taisei Abe,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Holstein Kiel,David Zec,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Holstein Kiel,Ikem Ugoh,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Holstein Kiel,Jonas Meffert,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Holstein Kiel,Tayar Tasdelen,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Holstein Kiel,Marcel Engelhardt,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Holstein Kiel,Hiroki Sekine,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Holstein Kiel,Leon Parduzi,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Holstein Kiel,Lio Rothenhagen,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Holstein Kiel,Till Wiese,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Holstein Kiel,Mark Richter,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Holstein Kiel,Caspar Medlin,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Holstein Kiel,John Tolkin,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Holstein Kiel,Hamza Muqaj,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Holstein Kiel,Ben Schmit,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Holstein Kiel,Alexander Bernhardsson,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Holstein Kiel,Marcus Müller,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Holstein Kiel,Marko Ivezić,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Kaiserslautern,Julian Krahl,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Kaiserslautern,Simon Asta,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Kaiserslautern,Alex Murphy,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Kaiserslautern,Maxwell Gyamfi,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Kaiserslautern,Kelven Frees,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Kaiserslautern,Fabian Kunze,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Kaiserslautern,Marlon Ritter,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Kaiserslautern,Semih Şahin,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Kaiserslautern,Ivan Prtajin,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Kaiserslautern,Ibrahim Kanaté,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Kaiserslautern,Jacob Rasmussen,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Kaiserslautern,Naatan Skyttä,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Kaiserslautern,Erencan Yardımcı,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Kaiserslautern,Mërgim Berisha,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Kaiserslautern,Mário Sauer,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Kaiserslautern,Mika Haas,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Kaiserslautern,Ivan Knežević,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Kaiserslautern,Paul Joly,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Kaiserslautern,Jan Elvedi,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Kaiserslautern,Yannick Onohiol,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Kaiserslautern,Leon Robinson,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Kaiserslautern,Thierry Tazemeta,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Kaiserslautern,Enis Kamga,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Kaiserslautern,David Schramm,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Kaiserslautern,Erik Müller,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Kaiserslautern,Owen Gibs,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Kaiserslautern,Dion Hofmeister,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Kaiserslautern,Miloš Luković,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Kaiserslautern,Kian Scheer,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Kaiserslautern,Ben Jungfleisch,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Kaiserslautern,Erik Wekesser,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Karlsruhe,Hans Christian Bernat,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Karlsruhe,Sebastian Jung,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Karlsruhe,Deniz Ofli,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Karlsruhe,Héliton,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Karlsruhe,Kwon Hyeok-Kyu,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Karlsruhe,Santeri Väänänen,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Karlsruhe,Kevin Wiethaup,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Karlsruhe,Moritz Broschinski,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Karlsruhe,Marvin Wanitzek,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Karlsruhe,Noel Eichinger,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Karlsruhe,Shio Fukuda,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Karlsruhe,Paul Scholl,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Karlsruhe,Eymen Laghrissi,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Karlsruhe,Ferdinand Gebert,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Karlsruhe,Louey Ben Farhat,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Karlsruhe,Christoph Kobald,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Karlsruhe,Tim Civeja,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Karlsruhe,Sandro Trémoulet,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Karlsruhe,Lilian Egloff,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Karlsruhe,Danyal Zor,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Karlsruhe,John Davis Meyer,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Karlsruhe,Marcel Franke,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Karlsruhe,Robin Himmelmann,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Karlsruhe,Viktor Bergh,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Karlsruhe,Rafael Pinto Pedrosa,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Karlsruhe,Jason Ponente-Ramirez,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Karlsruhe,Andreas Müller,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Karlsruhe,Niclas Dühring,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Magdeburg,Dominik Reimann,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Magdeburg,Anselmo García MacNulty,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Magdeburg,Eldin Dzogovic,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Magdeburg,Tobias Müller,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Magdeburg,Paul Jaeckel,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Magdeburg,Herbert Bockhorn,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Magdeburg,Emmanuel Iyoha,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Magdeburg,Roko Šimić,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Magdeburg,Moritz-Broni Kwarteng,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Magdeburg,Felipe Chávez,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Magdeburg,Tony Reitz,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Magdeburg,Daniel Heber,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Magdeburg,Alexander Nollenberger,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Magdeburg,Lee Chung-Hyun,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Magdeburg,Lubambo Musonda,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Magdeburg,Kevin Manthey,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Magdeburg,Falko Michel,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Magdeburg,Mateusz Żukowski,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Magdeburg,Barış Atik,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Magdeburg,Tarek Chahed,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Magdeburg,Torben Müsel,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Magdeburg,Yoon Do-Young,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Magdeburg,Pierre Nadjombe,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Magdeburg,Richmond Tachie,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Magdeburg,Noah Kruth,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Magdeburg,Leon Mergner,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Magdeburg,Magnus Baars,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Magdeburg,Luka Hyryläinen,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Magdeburg,Robert Kampa,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Magdeburg,Alexander Ahl Holmström,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Nurnberg,Jan Reichert,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Nurnberg,Alexios Kalogeropoulos,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Nurnberg,Styopa Mkrtchyan,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Nurnberg,Adam Markhiyev,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Nurnberg,Rayan Ghrieb,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Nurnberg,Javier Fernández,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Nurnberg,Sigurd Haugen,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Nurnberg,Julian Justvan,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Nurnberg,William Bøving,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Nurnberg,Robin Lisewski,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Nurnberg,Andrea Ceresoli,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Nurnberg,Mikayil Faye,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Nurnberg,Marko Soldić,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Nurnberg,Rafael Lubach,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Nurnberg,Piet Scobel,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Nurnberg,Fynn Otto,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Nurnberg,Giannis Masouras,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Nurnberg,Finn Ole Becker,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Nurnberg,Mohamed Ali Zoma,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Nurnberg,Christian Mathenia,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Nurnberg,Can Moustfa,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Nurnberg,Tim Janisch,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Nurnberg,Marc Kornwachs Barjuan,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Nurnberg,Kristian Mandić,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Nurnberg,Winners Osawe,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Nurnberg,Adriano Grimaldi,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Nurnberg,Eric Porstner,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Nurnberg,Tobias Heß,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Nurnberg,Khalid Abu El Haija,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Nurnberg,Nicolas Ortegel,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Nurnberg,Ayoub Chaikhoun,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Nurnberg,Justin von der Hitz,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Osnabruck,Niklas Sauter,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Osnabruck,Joël Abu Hanna,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Osnabruck,Jonathan Wensing,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Osnabruck,Bryan Henning,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Osnabruck,Daniel-Kofi Kyereh,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Osnabruck,Leonhard Münst,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Osnabruck,Ismail Badjie,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Osnabruck,Robin Meißner,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Osnabruck,Adem Bukvić,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Osnabruck,Bjarke Jacobsen,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Osnabruck,Luca Raimund,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Osnabruck,Leon Flach,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Osnabruck,Leon Opitz,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Osnabruck,Theo Janotta,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Osnabruck,Adrian Beck,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Osnabruck,Bernd Riesselmann,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Osnabruck,Tony Lesueur,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Osnabruck,Jannik Müller,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Osnabruck,Niklas Wiemann,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Osnabruck,Fridolin Wagner,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Osnabruck,Robin Fabinski,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Osnabruck,Konrad Faber,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Osnabruck,Patrick Kammerbauer,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Osnabruck,Jonas Krumrey,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Osnabruck,Lowe Bjerlestam,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Osnabruck,Luca Böggemann,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Osnabruck,Elias Bakatukanda,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Osnabruck,Luca Kröger,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Osnabruck,Jonathan Gómez,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Osnabruck,David Kopacz,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Osnabruck,Lukas Bornschein,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+St Pauli,Ben Voll,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+St Pauli,Rony Jansson,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+St Pauli,David Nemeth,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+St Pauli,Gísli Þórðarson,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+St Pauli,Marcus Mathisen,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+St Pauli,Youssoupha Niang,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+St Pauli,Eric Smith,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+St Pauli,Abdoulie Ceesay,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+St Pauli,Branimir Hrgota,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+St Pauli,Arkadiusz Pyrka,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+St Pauli,Erik Ahlstrand,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+St Pauli,Tomoya Ando,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+St Pauli,Joel Chima Fujita,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+St Pauli,Scott Banks,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+St Pauli,Taichi Hara,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+St Pauli,Martijn Kaars,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+St Pauli,Mathias Rasmussen,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+St Pauli,Lars Ritzka,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+St Pauli,Sam Klein,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+St Pauli,Louis Oppie,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+St Pauli,Conor Metcalfe,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+St Pauli,Adam Dźwigała,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+St Pauli,Ricky Jade-Jones,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+St Pauli,Mathias Pereira Lage,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+St Pauli,Simon Spari,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+St Pauli,Dimitar Mitov,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+St Pauli,Marwin Schmitz,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+St Pauli,Nick Schmidt,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+St Pauli,Haron Sabah,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+St Pauli,Jannik Robatsch,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Wolfsburg,Timon Wellenreuther,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Wolfsburg,Kilian Fischer,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Wolfsburg,Vinicius Souza,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Wolfsburg,Hauke Wahl,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Wolfsburg,Kento Shiogai,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Wolfsburg,Bence Dárdai,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Wolfsburg,Fraser Hornby,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Wolfsburg,Fabian Reese,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Wolfsburg,Pavao Pervan,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Wolfsburg,Rogério,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Wolfsburg,Pharrell Hensel,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Wolfsburg,Alexander Bernhardsson,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Wolfsburg,Jonas Adjetey,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Wolfsburg,Robert Glatzel,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Wolfsburg,Muhammed Damar,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Wolfsburg,Joakim Mæhle,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Wolfsburg,Mathys Angély,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Wolfsburg,Alessio Besio,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Wolfsburg,Aaron Zehnter,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Wolfsburg,Saël Kumbedi,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Wolfsburg,Maximilian Arnold,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Wolfsburg,Jakub Zieliński,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Wolfsburg,Yannick Gerhardt,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Wolfsburg,Mattias Svanberg,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Wolfsburg,Cleiton,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Wolfsburg,Aster Vranckx,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Wolfsburg,Elvis Rexhbecaj,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Wolfsburg,Bruno Katz,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Wolfsburg,Trevor Benedict,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Wolfsburg,Dženan Pejčinović,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Wolfsburg,Jan Bürger,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Wolfsburg,Kamil Grabara,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Wolfsburg,Eryk Grzywacz,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Wolfsburg,Denis Vavro,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Wolfsburg,Mohammed Amoura,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Wolfsburg,Moritz Jenz,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Wolfsburg,Christian Eriksen,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0

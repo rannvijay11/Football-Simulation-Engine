@@ -4,16 +4,16 @@
   "level": 1,
   "kind": "league",
   "season": "2026-27",
-  "source": "football-data.co.uk (matches/results) + Fantasy Premier League bootstrap-static (squads)",
+  "source": "football-data.co.uk (matches/results) + Fantasy Premier League bootstrap-static (squads) + FootballSquads (squads)",
   "source_urls": [
     "https://www.football-data.co.uk/mmz4281/2627/E0.csv",
     "https://fantasy.premierleague.com/api/bootstrap-static/"
   ],
-  "source_note": "Real 2026-27 EPL teams, played results/fixtures, and real squad names from FPL. Player attribute ratings are derived from FPL season stats (approximate simulation seeds, not official ratings).",
+  "source_note": "Real 2026-27 EPL teams, played results/fixtures, and real squad names from FPL. Player attribute ratings are derived from FPL season stats (approximate simulation seeds, not official ratings). Squad rosters imported from FootballSquads 2026/27 pages.",
   "matches_total": 140,
   "matches_played": 140,
   "teams": 20,
-  "players": 679,
+  "players": 1222,
   "id": "epl_2026_27",
   "source_url": "https://www.football-data.co.uk/mmz4281/2627/E0.csv"
 }

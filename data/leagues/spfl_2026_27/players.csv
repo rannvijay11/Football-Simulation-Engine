@@ -1,0 +1,448 @@
+team,name,position,finishing,creativity,defense,pace,stamina,discipline,goalkeeping,form,fitness,injured,minutes
+Aberdeen,Nicky Devlin,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Aberdeen,Mitchel Frame,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Aberdeen,Kristers Tobers,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Aberdeen,Mats Knoester,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Aberdeen,Tony Yogane,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Aberdeen,Brad Lyons,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Aberdeen,Ayoub Mouloua,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Aberdeen,Alexander Briedl,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Aberdeen,Lewis Smith,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Aberdeen,Hicham Mahou,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Aberdeen,Kevin Nisbet,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Aberdeen,Stuart Armstrong,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Aberdeen,Ante Palaversa,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Aberdeen,Toyosi Olusanya,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Aberdeen,Gavin Molloy,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Aberdeen,Jack Milne,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Aberdeen,Lewis Mayo,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Aberdeen,Nesta Guinness-Walker,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Aberdeen,Connor Ronan,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Aberdeen,Dan Happe,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Aberdeen,Marius Müller,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Aberdeen,Chris Cadden,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Aberdeen,Daniel Klein,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Aberdeen,Mitchy Ntelo,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Aberdeen,Afeez Aremu,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Aberdeen,Findlay Marshall,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Aberdeen,Cooper Masson,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Aberdeen,Andrew Fasanya,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Aberdeen,Emmanuel Gyamfi,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Aberdeen,Aaron Cummings,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Aberdeen,Rodrigo Vītols,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Aberdeen,Dimitar Mitov,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Aberdeen,Kjartan Már Kjartansson,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Aberdeen,Dylan Lobban,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Aberdeen,Jamie Mercer,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Aberdeen,Joel Okhuoya,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Aberdeen,Kenan Bilalović,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Aberdeen,Kusini Yengi,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Aberdeen,Nick Suman,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Celtic,Viljami Sinisalo,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Celtic,Alistair Johnston,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Celtic,Jordan Lotomba,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Celtic,Liam Scales,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Celtic,Auston Trusty,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Celtic,Jota,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Celtic,Benjamin Nygren,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Celtic,Kasper Høgh,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Celtic,Camilo Durán,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Celtic,Landon Emenalo,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Celtic,Yang Hyun-Jun,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Celtic,Luke McCowan,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Celtic,Sebastian Tounekti,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Celtic,Oliver Sørensen,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Celtic,Callum Osmand,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Celtic,Cameron Carter-Vickers,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Celtic,Alex Oxlade-Chamberlain,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Celtic,Mika Baur,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Celtic,Haissem Hassan,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Celtic,Sam Johnstone,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Celtic,Shim Mheuka,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Celtic,Ross Doohan,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Celtic,Sean McArdle,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Celtic,Joel van den Berg,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Celtic,Callum McGregor,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Celtic,Dane Murray,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Celtic,James Forrest,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Celtic,Colby Donovan,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Celtic,Anthony Ralston,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Celtic,Joseph Haney,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Celtic,Lucas Clearie,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Celtic,Kieran Tierney,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Celtic,Paulo Bernardo,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Celtic,Arne Engels,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Celtic,Adam Montgomery,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Celtic,Michel-Ange Balikwisha,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Celtic,Johnny Kenny,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Celtic,Reo Hatate,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Celtic,Liam Kennedy,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Dundee,Owen Goodman,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Dundee,Brad Halliday,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Dundee,Idris Odutayo,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Dundee,Ryan Astley,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Dundee,Owen Bevan,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Dundee,Matai Akinmboni,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Dundee,Drey Wright,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Dundee,Ryan Finnigan,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Dundee,Bobby Wales,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Dundee,Finlay Robertson,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Dundee,Ashley Hay,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Dundee,Imari Samuels,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Dundee,Kieran O'Hara,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Dundee,Alan Forrest,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Dundee,Simon Murray,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Dundee,Žan Bešir,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Dundee,Charlie Reilly,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Dundee,Joe Westley,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Dundee,Bradley Fink,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Dundee,Joe Wright,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Dundee,Joe Bevan,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Dundee,Callum Jones,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Dundee,Harrison Sharp,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Dundee,Cole Perrie,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Dundee,Ashton Leiper,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Dundee,Ethan Hamilton,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Dundee,Rory Hughes,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Dundee,Ryan Bland,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Dundee,Alfie Harrison,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Dundee,Aaron Donnelly,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Dundee,Charley Oosenbrugh,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Dundee,Ethan Crombie,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Dundee,Jack Moorhouse,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Dundee United,Jack Walton,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Dundee United,Bert Esselink,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Dundee United,Iurie Iovu,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Dundee United,Ross Graham,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Dundee United,Mehdi Merghem,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Dundee United,Panutche Camará,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Dundee United,Zac Sapsford,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Dundee United,Dylan Tait,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Dundee United,Will Ferry,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Dundee United,Emmanuel Agyei,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Dundee United,Zidane Iqbal,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Dundee United,Lachlan Rose,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Dundee United,Lyall Cameron,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Dundee United,Michael Forbes,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Dundee United,Kevin Ciubotaru,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Dundee United,Neil Farrugia,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Dundee United,Jesse Randall,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Dundee United,Dario Naamo,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Dundee United,Joshua Rawlins,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Dundee United,Abdoulaye Yoro,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Dundee United,Jordan Amissah,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Dundee United,Cohen Leiper,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Dundee United,Lorenzo Sassetti,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Dundee United,Daniel Bennie,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Dundee United,Idjessi Metsoko,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Dundee United,Samuel Harding,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Dundee United,Owen Stirton,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Dundee United,Ruairidh Adams,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Dundee United,Matthew Mudie,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Dundee United,Scott Constable,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Dundee United,Keir Gilligan,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Dundee United,Jack Anderson,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Dundee United,Jamie Forrest,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Dundee United,Charlie Dewar,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Dundee United,Julius Eskesen,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Dundee United,Vicko Ševelj,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Dundee United,Miller Thomson,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Falkirk,Nicky Hogarth,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Falkirk,Keelan Adams,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Falkirk,Leon McCann,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Falkirk,Jack McMillan,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Falkirk,Liam Henderson,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Falkirk,Coll Donaldson,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Falkirk,Ben Parkinson,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Falkirk,Brad Spencer,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Falkirk,Ross MacIver,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Falkirk,Craig Sibbald,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Falkirk,Paul McGovern,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Falkirk,Ethan Laidlaw,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Falkirk,Finn Yeats,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Falkirk,Lewis Neilson,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Falkirk,Finley Barbrook,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Falkirk,Scott Tanser,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Falkirk,Joe Gardner,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Falkirk,Scott Bain,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Falkirk,Connor Allan,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Falkirk,Deniss Meļņiks,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Falkirk,Ryan Strain,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Falkirk,Ethan Ross,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Falkirk,Jacob Murrell,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Falkirk,Aidan Nesbitt,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Falkirk,Conor McLeod,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Falkirk,Ben Krauhaus,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Falkirk,Leo Harris,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Falkirk,Owen Eames,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Falkirk,Aodhan Doherty,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Falkirk,CJ Fodrey,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Falkirk,Jay Hogarth,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Falkirk,Kalvin Bennet,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Falkirk,Joe Hastings,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Falkirk,Kai Brown,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Falkirk,Alfie Agyeman,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Hearts,Beau Reus,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Hearts,Christian Borchgrevink,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Hearts,Stephen Kingsley,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Hearts,Craig Halkett,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Hearts,Jamie McCart,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Hearts,Oisin McEntee,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Hearts,Calvin Miller,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Hearts,Eduardo Ageu,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Hearts,JJ Williams,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Hearts,Cláudio Braga,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Hearts,Pierre Landry Kaboré,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Hearts,Tom Renaud,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Hearts,Elton Kabangu,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Hearts,Josh McPake,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Hearts,Blair Spittal,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Hearts,Stuart Findlay,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Hearts,Harry Milne,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Hearts,Sabri Guendouz,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Hearts,Leart Kabashi,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Hearts,James Wilson,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Hearts,Tómas Bent Magnússon,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Hearts,Jordi Altena,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Hearts,Aron Benjaminsen,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Hearts,Zander Clark,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Hearts,Sabah Kerjota,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Hearts,Ryan Fulton,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Hearts,Yan Dhanda,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Hearts,Finlay Pollock,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Hearts,Kieran Wright,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Hearts,Malachi Fagan-Walcott,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Hearts,Rogers Mato,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Hearts,Amadou Ba-Sy,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Hearts,Laurent Mendy,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Hearts,Gus Stevenson,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Hearts,Matthew Gillies,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Hearts,Alexander Schwolow,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Hearts,Adam Forrester,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Hearts,Alexandros Kyziridis,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Hearts,Sander Erik Kartum,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Hearts,MJ Kamson-Kamara,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Hibernian,Raphael Sallinger,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Hibernian,Adam Mayor,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Hibernian,Grant Hanley,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Hibernian,Marko Ivezić,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Hibernian,Jason Kerr,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Hibernian,Owen Elding,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Hibernian,Josh Mulligan,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Hibernian,Nathan Lowe,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Hibernian,Martin Boyle,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Hibernian,Joe Newell,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Hibernian,Alex Williams,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Hibernian,Jordan Smith,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Hibernian,Miguel Chaiwa,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Hibernian,Jack Iredale,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Hibernian,Jamie McGrath,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Hibernian,Thibault Klidjé,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Hibernian,Nicky Cadden,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Hibernian,Jordan Obita,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Hibernian,Ante Šuto,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Hibernian,Callum Wright,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Hibernian,Jacob Devaney,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Hibernian,Felix Passlack,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Hibernian,Kanayo Megwa,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Hibernian,Rocky Bushiri,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Hibernian,Zach Bruce,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Hibernian,Freddie Owens,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Hibernian,Rabbi Matondo,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Hibernian,Azeem Abdulai,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Hibernian,Murray Johnson,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Hibernian,Chris Cadden,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Hibernian,Joseph McGrath,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Hibernian,Alasana Manneh,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Hibernian,Warren O'Hora,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Hibernian,Josh Campbell,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Hibernian,Rudi Molotnikov,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Hibernian,Jacob MacIntyre,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Kilmarnock,Maksymilian Stryjek,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Kilmarnock,Jamie Brandon,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Kilmarnock,MJ Kamson-Kamara,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Kilmarnock,Cathal McCarthy,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Kilmarnock,Mark O'Hara,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Kilmarnock,Robbie Deas,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Kilmarnock,Rory McKenzie,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Kilmarnock,Erik Ring,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Kilmarnock,Joe Hugill,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Kilmarnock,Tyreece John-Jules,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Kilmarnock,Greg Kiltie,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Kilmarnock,Calum Ferrie,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Kilmarnock,George Stanger,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Kilmarnock,Johnly Yfeko,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Kilmarnock,Tom Lowery,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Kilmarnock,Jonathan Meier,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Kilmarnock,Nicky Cleșcenco,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Kilmarnock,Michael Schjønning-Larsen,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Kilmarnock,Roshaun Mathurin,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Kilmarnock,Ieuan Owen,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Kilmarnock,Djenairo Daniels,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Kilmarnock,Aaron Tshibola,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Kilmarnock,Cole Burke,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Kilmarnock,Bailey Rice,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Kilmarnock,Dylan Brown,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Kilmarnock,Nico Mantl,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Kilmarnock,Ben Brannan,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Kilmarnock,Eddie Beach,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Kilmarnock,Dominic Thompson,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Kilmarnock,Ruari Ellis,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Kilmarnock,Cole Coughlin,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Kilmarnock,Scott Tiffoney,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Kilmarnock,Ethan Brown,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Kilmarnock,Jack Thomson,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Kilmarnock,Corey Armour,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Kilmarnock,Euan Bowie,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Motherwell,Alex Paulsen,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Motherwell,Stephen O'Donnell,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Motherwell,Jake Girdwood-Reich,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Motherwell,Jamie Knight-Lebel,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Motherwell,Martin Moormann,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Motherwell,Jordan McGhee,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Motherwell,Tom Sparrow,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Motherwell,Lukas Fadinger,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Motherwell,Alex Lowry,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Motherwell,Oscar Priestman,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Motherwell,Jardell Kanga,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Motherwell,Callum Hendry,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Motherwell,Eyþór Björgólfs­son,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Motherwell,Paul McGinn,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Motherwell,Regan Charles-Cook,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Motherwell,Tawanda Maswanhise,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Motherwell,Ibrahim Said,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Motherwell,Dylan Williams,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Motherwell,Matty Connelly,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Motherwell,Johnny Koutroumbis,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Motherwell,Ewan Wilson,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Motherwell,Jon-Joe Friel,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Motherwell,Mikey Booth,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Motherwell,Aaron Buchanan,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Motherwell,Jack Dalziel,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Motherwell,Jack McConnell,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Motherwell,Robbie Hunter,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Motherwell,Aiden Tearney,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Motherwell,Blane Watson,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Motherwell,Jude Henderson,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Motherwell,Joshua Clarkson,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Motherwell,Leo Lee,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Motherwell,Scott MacCrimmon,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Motherwell,Lewis McGahey,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Motherwell,Kai McFarlane,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Motherwell,Samuel Ngandu,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Motherwell,Matthew Pettigrew,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Motherwell,Emmanuel Longelo,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Motherwell,Seb Palmer-Houlden,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Motherwell,Dylan Levitt,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Motherwell,Joe Hodge,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Motherwell,Willy Vogt,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Motherwell,Olly Whyte,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Motherwell,Lucas Weir,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Motherwell,Luca Ross,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Motherwell,Apostolos Stamatelopoulos,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Motherwell,Zander McAllister,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Motherwell,Aaron Thomson,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Rangers,Ivor Pandur,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Rangers,Ross McCrorie,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Rangers,Ben Godfrey,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Rangers,John Souttar,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Rangers,Dan Neil,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Rangers,Lawrence Shankland,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Rangers,Youssef Chermiti,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Rangers,Kim Min-su,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Rangers,Cameron Devlin,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Rangers,Daisuke Yokota,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Rangers,Kosta Nedeljković,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Rangers,Kevin Kelsy,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Rangers,Ryan Naderi,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Rangers,Dujon Sterling,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Rangers,Vanja Dragojević,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Rangers,Djeidi Gassama,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Rangers,Olwethu Makhanya,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Rangers,Tuur Rommens,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Rangers,Badredine Bouanani,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Rangers,Bojan Miovski,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Rangers,James Penrice,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Rangers,Liam Kelly,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Rangers,Emmanuel Fernandez,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Rangers,Tochi Chukwuani,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Rangers,Nicolas Raskin,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Rangers,Ross McCausland,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Rangers,Rydnn McGuire,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Rangers,Findlay Curtis,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Rangers,Kyle Glasgow,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Rangers,Mohammed Diomande,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Rangers,Connor Barron,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Rangers,Lyall Cameron,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Rangers,Thelo Aasgaard,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Rangers,Mason Munn,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Rangers,Clinton Nsiala,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Rangers,Zander Hutton,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+St Johnstone,Toby Steward,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+St Johnstone,Enes Alić,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+St Johnstone,Cheick Diabaté,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+St Johnstone,Morgan Boyes,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+St Johnstone,Božo Mikulić,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+St Johnstone,Taylor Steven,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+St Johnstone,Jason Holt,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+St Johnstone,Josh Fowler,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+St Johnstone,Jamie Gullan,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+St Johnstone,Sam Stanton,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+St Johnstone,Matty Foulds,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+St Johnstone,Kai Fotheringham,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+St Johnstone,Danny Finlayson,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+St Johnstone,Ross Sinclair,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+St Johnstone,Danny Schmidt,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+St Johnstone,Logan Chalmers,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+St Johnstone,Macaulay Tait,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+St Johnstone,Matty Todd,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+St Johnstone,Joel Cotterill,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+St Johnstone,Josh Campbell,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+St Johnstone,Liam Smith,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+St Johnstone,Kyle Thomson,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+St Johnstone,Reece McAlear,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+St Johnstone,Arran Brookfield,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+St Johnstone,Unax Álvarez,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+St Johnstone,Ruari Paton,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+St Johnstone,Jack Baird,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+St Johnstone,Craig Hepburn,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+St Johnstone,Jack Robertson,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+St Johnstone,Louis Lloyd,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+St Johnstone,Zach Mitchell,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+St Mirren,Jacob Chapman,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+St Mirren,Jayden Richardson,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+St Mirren,Declan John,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+St Mirren,Liam Donnelly,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+St Mirren,Richard King,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+St Mirren,Louis Jackson,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+St Mirren,Ryan Carr,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+St Mirren,Eseosa Sule,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+St Mirren,Samuel Ramos,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+St Mirren,Jonah Ayunga,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+St Mirren,Alex Gogić,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+St Mirren,Luke Thomas,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+St Mirren,Keanu Baccus,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+St Mirren,Malik Dijksteel,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+St Mirren,Ismeal Kabia,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+St Mirren,Jake Young,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+St Mirren,Marcus Fraser,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+St Mirren,Chris Mochrie,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+St Mirren,Josh Farquhar,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+St Mirren,Nikolas Agrafiotis,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+St Mirren,Marcello De Barros,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+St Mirren,Fraser Taylor,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+St Mirren,Ryan Mullen,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+St Mirren,Luke Douglas,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+St Mirren,Grant Tamosevicius,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+St Mirren,Carrick McEvoy,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+St Mirren,Calvin Ramsay,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+St Mirren,Paul Nsio,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+St Mirren,Henry Fieldson,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+St Mirren,Killian Phillips,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+St Mirren,Stevie Mallan,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+St Mirren,Tunmise Sobowale,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+St Mirren,Thomas Falconer,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+St Mirren,Roland Idowu,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+St Mirren,Theo McCormick,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+St Mirren,Jalmaro Calvin,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+St Mirren,Peter Urminský,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0

@@ -1,0 +1,552 @@
+team,name,position,finishing,creativity,defense,pace,stamina,discipline,goalkeeping,form,fitness,injured,minutes
+Alanyaspor,Mahmut Can Kara,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Alanyaspor,Nuno Lima,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Alanyaspor,Bedirhan Özyurt,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Alanyaspor,Fidan Aliti,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Alanyaspor,İbrahim Kaya,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Alanyaspor,Enes Keskin,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Alanyaspor,Omar Ben Ali,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Alanyaspor,Ianis Hagi,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Alanyaspor,Ruan,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Alanyaspor,Meschack Elia,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Alanyaspor,Emre Demir,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Alanyaspor,Hwang Ui-Jo,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Alanyaspor,Arda Usluoğlu,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Alanyaspor,Iván Cédric,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Alanyaspor,Fatih Aksoy,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Alanyaspor,Paolo Fernandes,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Alanyaspor,Mert Bayram,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Alanyaspor,İzzet Çelik,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Alanyaspor,Şahin Dik,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Alanyaspor,Arouna Soro,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Alanyaspor,Gaïus Makouta,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Alanyaspor,Bilal Demirağ,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Alanyaspor,Paulo Victor,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Alanyaspor,Baran Gezek,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Alanyaspor,Maestro,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Alanyaspor,Yusuf Özdemir,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Alanyaspor,Eymen Karataş,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Alanyaspor,Florent Hadergjonaj,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Alanyaspor,Ümit Akdağ,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Amedspor,Miraç Acar,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Amedspor,David Bates,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Amedspor,Lumbardh Dellova,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Amedspor,Cem Üstündag,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Amedspor,Ermal Krasniqi,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Amedspor,Furkan Soyalp,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Amedspor,Samuel Ballet,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Amedspor,Yira Sor,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Amedspor,Umut Meraş,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Amedspor,Gökhan Gül,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Amedspor,Muhammed Hasan Yıldırım,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Amedspor,Mehmet Yeşil,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Amedspor,Rayan Raveloson,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Amedspor,Mustafa Burak Bozan,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Amedspor,Amadou Cissé,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Amedspor,Alban Lafont,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Amedspor,Mbaye Diagne,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Amedspor,Kahraman Demirtaş,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Amedspor,Mohamed Khalil,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Amedspor,Dilhan Demir,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Amedspor,Ali Turap Bülbül,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Amedspor,Dia Saba,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Amedspor,Rayan Lutin,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Amedspor,Muhammed Damar,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Amedspor,Berk Kızıldemir,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Amedspor,Gift Orban,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Amedspor,Emrullah Ertuş,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Amedspor,Civan Süer,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Besiktas,Alexander Nübel,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Besiktas,Wilfred Ndidi,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Besiktas,Salih Özcan,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Besiktas,Milot Rashica,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Besiktas,Kartal Yılmaz,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Besiktas,Oh Hyeon-Gyu,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Besiktas,Orkun Kökçü,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Besiktas,Kassoum Ouattara,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Besiktas,Emmanuel Agbadou,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Besiktas,Junior Olaitan,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Besiktas,Ernest Poku,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Besiktas,Václav Černý,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Besiktas,Leandro Trossard,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Besiktas,Fabio Miretti,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Besiktas,Taylan Bulut,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Besiktas,Mustafa Hekimoğlu,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Besiktas,Dušan Vlahović,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Besiktas,Ilhan Fakılı,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Besiktas,Rıdvan Yılmaz,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Besiktas,Tiago Djaló,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Besiktas,Ümit Akdağ,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Besiktas,Emir Han Topçu,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Besiktas,Yasin Özcan,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Besiktas,Michael Amir Murillo,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Besiktas,Azem Yortaç,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Besiktas,Ozan Sevim,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Besiktas,Ahmet Sami Bircan,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Besiktas,Doğan Alemdar,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Besiktas,Semih Kılıçsoy,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Besiktas,Emir Yaşar,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Besiktas,Devrim Şahin,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Besiktas,Felix Uduokhai,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Besiktas,Cumali Gürsel,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Besiktas,Amir Hadžiahmetović,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Corum,Marcos Felipe,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Corum,Çağlar Söyüncü,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Corum,Berat Özdemir,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Corum,Serdar Saatçı,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Corum,Alexandre Penetra,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Corum,Hrvoje Smolčić,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Corum,Cengiz Ünder,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Corum,Markus Karlsbakk,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Corum,Mame Baba Thiam,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Corum,Mohammed Diomande,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Corum,Gökhan Sazdağı,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Corum,Youssoufa Moukoko,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Corum,Arda Şengül,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Corum,Fredy,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Corum,Emircan Gürlük,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Corum,Erhan Erentürk,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Corum,Jesús Ramírez,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Corum,Ylber Ramadani,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Corum,Göktan Gürpüz,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Corum,Hüseyin Bulut,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Corum,Hasanege Akdoğan,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Corum,Andrei Borza,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Corum,Ermin Mahmić,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Corum,Ahmed Ildız,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Corum,Furkan Çetinkaya,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Corum,Arif Şimşir,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Corum,Cemali Sertel,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Corum,Alexandros Kyziridis,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Corum,Hasan Abdulkareem,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Corum,Serdar Gürler,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Corum,Kenan Fakılı,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Erzurumspor,Ertuğrul Taşkıran,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Erzurumspor,Festy Ebosele,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Erzurumspor,Yakup Kirtay,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Erzurumspor,Amar Gerxhaliu,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Erzurumspor,Brandon Baiye,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Erzurumspor,Sefa Akgün,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Erzurumspor,Gyrano Kerk,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Erzurumspor,Eren Tozlu,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Erzurumspor,Guram Giorbelidze,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Erzurumspor,Erkan Anapa,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Erzurumspor,Nihad Mujakić,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Erzurumspor,Ibrahim Diabate,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Erzurumspor,Miguel Cardoso,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Erzurumspor,Emirhan Acar,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Erzurumspor,Mustafa Yumlu,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Erzurumspor,Cengizhan Bayrak,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Erzurumspor,Ömer Arda Kara,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Erzurumspor,Matija Orbanić,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Erzurumspor,Elisha Owusu,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Erzurumspor,Evren Çelik,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Erzurumspor,Orhan Ovacıklı,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Erzurumspor,Martin Rodríguez,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Erzurumspor,Lawrence Agyekum,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Erzurumspor,Nariman Akhundzada,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Erzurumspor,Mustafa Fettahoğlu,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Erzurumspor,Furkan Özhan,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Erzurumspor,Serkan Köse,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Erzurumspor,Mert Önal,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Erzurumspor,Kerem Erener,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Erzurumspor,Murat Cem Akpınar,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Erzurumspor,İlkan Sever,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Erzurumspor,Fernando Andrade,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Eyupspor,Emre Bilgin,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Eyupspor,Arda Yavuz,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Eyupspor,Seyfettin Anıl Yaşar,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Eyupspor,Jawad El Yamiq,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Eyupspor,Talha Ülvan,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Eyupspor,David Costa,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Eyupspor,Yusuf Barası,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Eyupspor,Abdelhamid Sabiri,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Eyupspor,Lenny Pintor,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Eyupspor,Charles-André Raux-Yao,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Eyupspor,Hamza Akman,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Eyupspor,Simone Giordano,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Eyupspor,Abdou Khadre Sy,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Eyupspor,Yiğit Demir,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Eyupspor,Taşkın İlter,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Eyupspor,Ahmed Abdullahi,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Eyupspor,Horaţiu Moldovan,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Eyupspor,Zak Jules,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Eyupspor,Berhan Kutlay Şatlı,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Eyupspor,Ömer Ahmet Ceyhan,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Eyupspor,Musa Eren Karakaş,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Eyupspor,Mete Demir,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Eyupspor,Konrad Michalak,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Eyupspor,Christ Sadia,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Eyupspor,Chandrel Massanga,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Eyupspor,Bilal Boutobba,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Eyupspor,Umut Keseci,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Eyupspor,Calegari,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Fenerbahce,Archie Brown,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Fenerbahce,İsmail Yüksek,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Fenerbahce,Mattéo Guendouzi,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Fenerbahce,Muhammed Kerem Aktürkoğlu,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Fenerbahce,Mert Hakan Yandaş,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Fenerbahce,Romelu Lukaku,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Fenerbahce,Marco Asensio,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Fenerbahce,Mason Greenwood,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Fenerbahce,Tarık Çetin,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Fenerbahce,Yiğit Efe Demir,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Fenerbahce,Nathan Aké,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Fenerbahce,İrfan Can Kahveci,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Fenerbahce,Mert Müldür,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Fenerbahce,Vedat Muriqi,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Fenerbahce,Kojo Peprah Oppong,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Fenerbahce,Levent Mercan,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Fenerbahce,Jayden Oosterwolde,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Fenerbahce,Nélson Semedo,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Fenerbahce,Bartuğ Elmaz,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Fenerbahce,Ederson,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Fenerbahce,Mert Günok,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Fenerbahce,Milan Škriniar,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Fenerbahce,Dorgeles Nene,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Fenerbahce,Oğuz Aydın,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Fenerbahce,Kuzey Sapaz,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Fenerbahce,Ognjen Mimović,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Fenerbahce,Ngolo Kanté,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Fenerbahce,Anthony Musaba,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Fenerbahce,Sidiki Chérif,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Fenerbahce,Çağlar Söyüncü,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Fenerbahce,Adem Yeşilyurt,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Fenerbahce,Anderson Talisca,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Galatasaray,Uğurcan Çakır,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Galatasaray,El Chadaille Bitshiabu,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Galatasaray,Ismail Jakobs,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Galatasaray,Eyüp Aydın,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Galatasaray,Davinson Sánchez,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Galatasaray,Roland Sallai,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Galatasaray,Gabriel Sara,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Galatasaray,Leroy Sané,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Galatasaray,Yunus Akgün,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Galatasaray,Evren Eren Elmalı,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Galatasaray,Lesley Ugochukwu,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Galatasaray,Günay Güvenç,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Galatasaray,İlkay Gündoğan,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Galatasaray,Deniz Gül,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Galatasaray,Kaan Ayhan,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Galatasaray,Jankat Yılmaz,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Galatasaray,Rafael Leão,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Galatasaray,Armando Güner,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Galatasaray,Lucas Torreira,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Galatasaray,Abdülkerim Bardakcı,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Galatasaray,Victor Osimhen,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Galatasaray,Barış Alper Yılmaz,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Galatasaray,Arda Yılmaz,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Galatasaray,Ada Yüzgeç,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Galatasaray,Enes Emre Büyük,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Galatasaray,Berat Luş,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Galatasaray,Renato Nhaga,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Galatasaray,Aleksey Batrakov,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Galatasaray,Kazımcan Karataş,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Galatasaray,Wilfried Singo,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Galatasaray,Arda Ünyay,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Galatasaray,Mario Lemina,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Galatasaray,Victor Nelsson,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Gaziantep,Luis Pérez,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Gaziantep,Drissa Camara,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Gaziantep,Arda Kızıldağ,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Gaziantep,Efe Sarıkaya,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Gaziantep,Ulrich Meleke,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Gaziantep,Juninho Bacuna,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Gaziantep,Victor Gidado,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Gaziantep,Trivante Stewart,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Gaziantep,Kacper Kozłowski,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Gaziantep,Mirza Cihan,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Gaziantep,Myenty Abena,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Gaziantep,Karamba Gassama,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Gaziantep,Deian Sorescu,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Gaziantep,Serdar Dursun,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Gaziantep,Abakar Sylla,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Gaziantep,Sontje Hansen,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Gaziantep,Kerim Çalhanoğlu,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Gaziantep,Kacper Tobiasz,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Gaziantep,Enver Kulašin,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Gaziantep,Halil Dervişoğlu,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Gaziantep,Nazim Sangaré,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Gaziantep,Ataberk Dadakdeniz,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Gaziantep,Alexandru Maxim,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Gaziantep,Ali Osman Kalın,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Gaziantep,Ogün Özçiçek,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Gaziantep,Sabahattin Destici,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Gaziantep,Cemilhan Aslan,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Gaziantep,Fuat Bavuk,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Gaziantep,Florin Ștefan,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Genclerbirligi,Thalisson Kelven,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Genclerbirligi,Hamza Aydar,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Genclerbirligi,Oghenekaro Etebo,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Genclerbirligi,Dimitris Goutas,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Genclerbirligi,Tiago Gouveia,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Genclerbirligi,Pedro Mendes,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Genclerbirligi,Franco Tongya,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Genclerbirligi,Kévin Rodrigues,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Genclerbirligi,Victor Orakpo,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Genclerbirligi,Pedro Pereira,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Genclerbirligi,Adama Traoré,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Genclerbirligi,Arda Çağan Çelik,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Genclerbirligi,Erk Aslan,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Genclerbirligi,Cheikh Niasse,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Genclerbirligi,Sekou Koita,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Genclerbirligi,Gökhan Akkan,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Genclerbirligi,Oğulcan Ülgün,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Genclerbirligi,Ousmane Diabaté,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Genclerbirligi,Prince Martor Jr,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Genclerbirligi,Salih Uçan,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Genclerbirligi,Göktuğ Erdem,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Genclerbirligi,Ensar Çavuşoğlu,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Genclerbirligi,Berk Deniz Çukurcu,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Genclerbirligi,İrfan Can Eğribayat,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Genclerbirligi,Abdurrahim Dursun,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Genclerbirligi,Rafael Luis,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Genclerbirligi,Fıratcan Üzüm,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Genclerbirligi,Metehan Baltacı,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Genclerbirligi,Ayaz Özcan,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Genclerbirligi,Žan Žužek,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Genclerbirligi,Ensar Kemaloğlu,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Genclerbirligi,Moussa Kyabou,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Goztep,Arda Özçimen,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Goztep,Arda Kurtulan,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Goztep,Allan Godói,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Goztep,Taha Altıkardeş,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Goztep,Rhaldney,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Goztep,Alex Matos,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Goztep,André Henrique,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Goztep,Alexis Antunes,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Goztep,Juan,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Goztep,Efkan Bekiroğlu,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Goztep,Richard Akonnor,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Goztep,Ege Yıldırım,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Goztep,Bekir Turaç Böke,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Goztep,Ogün Bayrak,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Goztep,Gökdeniz Bayrakdar,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Goztep,Tino Anjorin,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Goztep,Noah Sonko Sundberg,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Goztep,Novatus Miroshi,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Goztep,Sinclair Armstrong,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Goztep,Furkan Bayır,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Goztep,Luka Gugeshashvili,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Goztep,Malcom Bokele,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Goztep,Ibrahim Sabra,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Goztep,Şamil Öztürk,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Goztep,Janderson,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Goztep,Nevzat Üzel,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Goztep,Guilherme Luiz,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Goztep,Amine Cherni,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Buyuksehyr,Volkan Babacan,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Buyuksehyr,Jerome Opoku,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Buyuksehyr,Onur Ergün,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Buyuksehyr,Onur Bulut,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Buyuksehyr,Yusuf Sari,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Buyuksehyr,Olivier Kemen,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Buyuksehyr,Davie Selke,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Buyuksehyr,Edin Višća,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Buyuksehyr,Abbosbek Fayzullaev,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Buyuksehyr,Eldor Shomurodov,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Buyuksehyr,Hamza Güreler,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Buyuksehyr,Muhammet Şengezer,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Buyuksehyr,Umut Bozok,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Buyuksehyr,Jakub Kałuziński,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Buyuksehyr,Berkay Özcan,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Buyuksehyr,Umut Güneş,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Buyuksehyr,Christopher Operi,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Buyuksehyr,Emin Bayram,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Buyuksehyr,Ousseynou Ba,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Buyuksehyr,Michał Karbownik,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Buyuksehyr,Saba Kharebashvili,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Buyuksehyr,Ömer Ali Şahiner,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Buyuksehyr,Andreas Skov Olsen,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Buyuksehyr,Ivan Brnić,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Buyuksehyr,Ege Öztürk,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Buyuksehyr,Bertuğ Yıldırım,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Buyuksehyr,Deniz Dilmen,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Buyuksehyr,Tuğra Turhan,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Kasimpasa,Andreas Gianniotis,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Kasimpasa,Cláudio Winck,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Kasimpasa,Adem Arous,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Kasimpasa,Jakob Jessen,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Kasimpasa,Ali Yavuz Kol,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Kasimpasa,Atakan Müjde,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Kasimpasa,Adrian Benedyczak,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Kasimpasa,Haris Hajradinović,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Kasimpasa,Thiemoko Diarra,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Kasimpasa,Mortadha Ben Ouanes,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Kasimpasa,Kévin Mouanga,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Kasimpasa,Andri Fannar Baldursson,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Kasimpasa,Jesurun Rak-Sakyi,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Kasimpasa,Ömer Bayram,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Kasimpasa,Marcus Rafferty,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Kasimpasa,Kamil Ahmet Çörekçi,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Kasimpasa,Sinan Alkaş,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Kasimpasa,Salih Arıcı,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Kasimpasa,Ali Emre Yanar,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Kasimpasa,Kerem Demirbay,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Kasimpasa,Matei Ilie,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Kasimpasa,Ahmet Taha Dağbaşı,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Kasimpasa,Fousseni Diabaté,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Kasimpasa,Sercan Deniz,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Kasimpasa,Ayberk Karapo,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Kasimpasa,Güven Yalçın,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Kasimpasa,Elson Mendes,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Kasimpasa,Ege Albayrak,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Kasimpasa,Emirhan Boz,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Kasimpasa,Muhammed Emin Bektaş,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Kasimpasa,Burak Gültekin,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Kasimpasa,Taylan Utku Aydın,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Kasimpasa,Ramazan Özkanlı,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Kocaelispor,Aleksandar Jovanović,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Kocaelispor,Anfernee Dijksteel,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Kocaelispor,Muharrem Cinan,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Kocaelispor,Tanguy Zoukrou,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Kocaelispor,Emir Ortakaya,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Kocaelispor,Matej Maglica,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Kocaelispor,Daniel Agyei,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Kocaelispor,Tobias Gulliksen,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Kocaelispor,Bruno Petković,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Kocaelispor,Berkan Kutlu,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Kocaelispor,Gonçalo Sousa,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Kocaelispor,Show,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Kocaelispor,Arda Özyar,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Kocaelispor,Hulisi Destici,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Kocaelispor,Haydar Karataş,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Kocaelispor,Mahamadou Susoho,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Kocaelispor,Massadio Haïdara,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Kocaelispor,Uğur Kaan Yıldız,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Kocaelispor,Onurcan Piri,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Kocaelispor,Metehan Altunbaş,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Kocaelispor,Ege Bilim,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Kocaelispor,Makana Baku,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Kocaelispor,Onur Öztonga,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Kocaelispor,Tayfur Bingöl,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Kocaelispor,Serhat Öztaşdelen,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Kocaelispor,Bedirhan Yıldız,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Kocaelispor,Florian Ayé,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Kocaelispor,Rigoberto Rivas,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Kocaelispor,Habib Keïta,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Konyaspor,Deniz Ertaş,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Konyaspor,Ahmet Oğuz,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Konyaspor,Arif Boşluk,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Konyaspor,Adil Demirbağ,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Konyaspor,Uğurcan Yazğılı,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Konyaspor,Diogo Gonçalves,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Konyaspor,Marko Jevtović,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Konyaspor,Deniz Türüç,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Konyaspor,Enis Bardhi,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Konyaspor,Jackson Muleka,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Konyaspor,Bahadır Han Güngördü,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Konyaspor,Chidozie Awaziem,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Konyaspor,Ata Yanık,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Konyaspor,Yhoan Andzouana,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Konyaspor,Ebrima Colley,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Konyaspor,Rayyan Baniya,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Konyaspor,Mücahit İbrahimoğlu,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Konyaspor,Ömer Çobanoğlu,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Konyaspor,Arthur Masuaku,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Konyaspor,Egemen Aydın,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Konyaspor,Da Mata,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Konyaspor,Mostafa Mohamed,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Konyaspor,Emir Bars,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Konyaspor,Emir Gündoğdu,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Konyaspor,Rajmund Tóth,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Konyaspor,Melih İbrahimoğlu,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Konyaspor,Jean-Luc Dompé,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Konyaspor,Enis Destan,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Konyaspor,Eren Yağmur,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Konyaspor,Berke Özçelik,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Konyaspor,Blaž Kramer,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Rizespor,Husniddin Aliqulov,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Rizespor,Attila Mocsi,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Rizespor,Tayyip Talha Sanuç,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Rizespor,Moussa Diakité,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Rizespor,Valentin Mihăilă,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Rizespor,Dal Varešanović,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Rizespor,Ali Sowe,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Rizespor,Ibrahim Olawoyin,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Rizespor,Adedire Mebude,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Rizespor,Taylan Antalyalı,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Rizespor,Zakaria Ariss,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Rizespor,Umut Erdem,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Rizespor,Qazim Laçi,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Rizespor,Siaka Bakayoko,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Rizespor,Ahmed Kutucu,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Rizespor,Gennaro Borrelli,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Rizespor,Zafer Görgen,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Rizespor,Hasan Yağız Döne,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Rizespor,Taha Şahin,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Rizespor,Emirhan Yılmaz,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Rizespor,Mithat Pala,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Rizespor,Can Bozdoğan,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Rizespor,Yahia Fofana,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Rizespor,Iustin Doicaru,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Rizespor,Mustafa Coşkun Tosun,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Rizespor,Modibo Sagnan,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Rizespor,Yakup Ayan,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Rizespor,Efe Doğan,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Rizespor,Emrecan Bulut,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Rizespor,Furkan Orak,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Rizespor,Mame Mor Faye,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Samsunspor,Okan Koçuk,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Samsunspor,Joe Mendes,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Samsunspor,Igor Drapiński,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Samsunspor,Elliot Watt,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Samsunspor,Celil Yüksel,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Samsunspor,Elayis Tavşan,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Samsunspor,Samed Onur,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Samsunspor,Tanguy Coulibaly,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Samsunspor,Emre Kılınç,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Samsunspor,Efe Yiğit Üstün,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Samsunspor,Fatih Kaya,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Samsunspor,Jaurès Assoumou,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Samsunspor,Strahinja Eraković,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Samsunspor,Logi Tómasson,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Samsunspor,Mohamed Bayo,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Samsunspor,Oskar Øhlenschlæger,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Samsunspor,Yalçın Kayan,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Samsunspor,Yunus Emre Çift,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Samsunspor,Enes Albak,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Samsunspor,Bilal Bayazit,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Samsunspor,Mustafa Tan,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Samsunspor,Saikuba Jarju,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Samsunspor,Gabriele Guarino,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Samsunspor,Anto Sekongo,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Samsunspor,Afonso Sousa,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Samsunspor,Bedirhan Çetin,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Samsunspor,Antoine Makoumbou,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Samsunspor,Eyüp Değirmenci,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Samsunspor,Ali Badra Diabaté,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Samsunspor,Toni Borevković,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Samsunspor,Tahsin Bülbül,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Samsunspor,Marius Mouandilmadji,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Trabzonspor,Ahmet Yıldırım,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Trabzonspor,Batista Mendy,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Trabzonspor,Samet Akaydin,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Trabzonspor,Okay Yokuşlu,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Trabzonspor,Fabinho,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Trabzonspor,Ernest Muçi,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Trabzonspor,Benjamin Bouchouari,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Trabzonspor,Franculino Djú,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Trabzonspor,Mohamed Salah,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Trabzonspor,Ozan Tufan,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Trabzonspor,Umut Nayir,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Trabzonspor,Stefan Savić,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Trabzonspor,Ruslan Malinovskyi,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Trabzonspor,Mustafa Eskihellaç,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Trabzonspor,Wagner Pina,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Trabzonspor,André Onana,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Trabzonspor,Onuralp Çevikkan,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Trabzonspor,Tim Jabol-Folcarelli,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Trabzonspor,Chibuike Nwaiwu,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Trabzonspor,Paul Onuachu,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Trabzonspor,Cenk Özkaçar,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Trabzonspor,Arseniy Batahov,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Trabzonspor,Sidny Cabral,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Trabzonspor,Melih Kabasakal,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Trabzonspor,Aral Şimşir,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Trabzonspor,Cihan Çanak,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Trabzonspor,Noah Saviolo,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Trabzonspor,Metehan Mimaroğlu,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Trabzonspor,Erol Can Çolak,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Trabzonspor,Ali Habeşoğlu,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Trabzonspor,René Mitongo,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0

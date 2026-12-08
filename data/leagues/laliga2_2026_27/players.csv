@@ -1,0 +1,758 @@
+team,name,position,finishing,creativity,defense,pace,stamina,discipline,goalkeeping,form,fitness,injured,minutes
+Albacete,Carlos Marín,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Albacete,Loren Aguado,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Albacete,Agustín Medina,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Albacete,Javi Moreno,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Albacete,Antonio Pacheco,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Albacete,Antonio Puertas,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Albacete,Javi Villar,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Albacete,Mario Soberón,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Albacete,Roberto González,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Albacete,Victor Valverde,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Albacete,Higinio Marín,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Albacete,Diego Mariño,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Albacete,Víctor San Bartolomé,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Albacete,Fran Gámez,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Albacete,Munir El Haddadi,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Albacete,José Corpas,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Albacete,Sergio Ortuño,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Albacete,Álex Rubio,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Albacete,Samuel Obeng,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Albacete,Carlos Neva,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Albacete,Lluís López,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Albacete,Pepe Sánchez,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Albacete,Jesús Vallejo,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Albacete,Capi,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Albacete,Daniel Bernabéu,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Albacete,Antonio Velilla,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Albacete,Mario Ramos,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Albacete,Alvaro Pastor,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Albacete,Agustín Albarracín,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Albacete,Tomás Inglés,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Albacete,Vicente Vidal,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Albacete,Scott Belem,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Albacete,Diego Rodríguez,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Albacete,Fabio García-Moreno,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Albacete,Jota Domingo,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Albacete,Antonio David,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Almeria,Andrés Fernández,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Almeria,Marcos Luna,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Almeria,Álex Muñoz,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Almeria,Jorge Pulido,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Almeria,Mikel Vesga,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Almeria,Jon Morcillo,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Almeria,Gui,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Almeria,Thalys,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Almeria,Nico Melamed,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Almeria,Sergio Arribas,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Almeria,Léo Baptistão,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Almeria,Fernando,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Almeria,Javi Muñoz,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Almeria,Leonardo Lelo,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Almeria,Brian Cipenga,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Almeria,Federico Bonini,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Almeria,Rodrigo Ely,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Almeria,Álex Sola,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Almeria,Chumi,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Almeria,Daijiro Chirino,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Almeria,Adri Embarba,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Almeria,Miguel De La Fuente,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Almeria,Kassoum Koné,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Almeria,Dani Sanchez,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Almeria,Ayouba Koné,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Almeria,Stefan Džodić,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Almeria,Jesús López,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Almeria,Áron Yaakobishvili,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Almeria,Andrej Popović,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Almeria,Quim Junyent,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Almeria,Marciano Tchami,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Almeria,Nélson Monte,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Andorra,Nicolás Ratti,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Andorra,Juan Sebastián,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Andorra,Lautaro Spatz,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Andorra,Gael Alonso,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Andorra,Marc Bombardó,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Andorra,Hugo Solozábal,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Andorra,Álex Calvo,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Andorra,Efe Akman,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Andorra,Julian Rijkhoff,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Andorra,Marc Doménech,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Andorra,Lautaro De León,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Andorra,Enes Sali,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Andorra,Pau López,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Andorra,Sergio Molina,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Andorra,Jordi Cano,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Andorra,Randy Schneider,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Andorra,Thomas Carrique,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Andorra,Andoni López,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Andorra,Nacho Quintana,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Andorra,Martí Vila,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Andorra,Moró Sidibe,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Andorra,Diego Díaz,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Andorra,Diego Alende,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Andorra,Théo Le Normand,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Andorra,Jesús Owono,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Andorra,Stefan Golubović,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Andorra,Tiago Olmedo,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Andorra,Hugo López,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Andorra,Aitor Uzkudun,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Andorra,Jan Lagunas,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Burgos,Bruno Iribarne,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Burgos,Álex Lizancos,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Burgos,Ignasi Vilarrasa,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Burgos,Pablo Galdames,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Burgos,Marcelo Expósito,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Burgos,Sergio González,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Burgos,Jon Karrikaburu,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Burgos,Grego,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Burgos,Alex Forés,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Burgos,Kévin Appin,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Burgos,Víctor Mollejo,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Burgos,Unai Vencedor,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Burgos,Ander Cantero,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Burgos,David González,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Burgos,Oier Luengo,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Burgos,Curro Sánchez,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Burgos,Mario Cantero,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Burgos,Saúl del Cerro,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Burgos,Javi Llabrés,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Burgos,José Gragera,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Burgos,Fermín García,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Burgos,Brais Martínez,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Burgos,Alberto Dadie,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Burgos,Santiago Lencina,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Burgos,Marc Monedero,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Burgos,Irian Ribas,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Burgos,Diego González,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Burgos,Iván Martínez,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Burgos,Cristian Torrelavid,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Burgos,David Hernaiz,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Burgos,Pablo Sagredo,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Burgos,Mateo Mejía,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Cadiz,David Gil,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Cadiz,Beñat de Jesús,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Cadiz,Sergio Arribas,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Cadiz,Javier Castro,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Cadiz,Marc-Olivier Doué,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Cadiz,Manu Fernández,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Cadiz,Iuri Tabatadze,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Cadiz,Efe Ugiagbe,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Cadiz,Álvaro García Pascual,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Cadiz,Javi Ontiveros,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Cadiz,Giorgi Gocholeishvili,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Cadiz,Jokin Ezkieta,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Cadiz,Bojan Kovačević,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Cadiz,Kenan Toibibou,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Cadiz,Antoñito Cordero,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Cadiz,Aïmen Moueffek,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Cadiz,Jandro Orellana,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Cadiz,Urko Izeta,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Cadiz,Borja Vázquez,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Cadiz,Vladyslav Kopotun,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Cadiz,Cristian Gutiérrez,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Cadiz,Damián Rodríguez,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Cadiz,Ibon Sánchez,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Cadiz,Gonzalo Petit,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Cadiz,Rubén Domínguez,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Cadiz,Juan Díaz,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Cadiz,Dilan Zárate,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Cadiz,César Díaz,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Cadiz,Noah Obioma Ukwuije,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Cadiz,Roberto Rosado,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Cadiz,Manu Rivera,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Cadiz,Raúl Martínez,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Cadiz,Juan Gavilán,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Cadiz,Rominigue Kouamé,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Cadiz,Suso,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Cadiz,Iker Recio,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Cadiz,Joaquín González,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Cadiz,José Antonio de la Rosa,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Castellon,Amir Saipi,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Castellon,Juanjo Nieto,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Castellon,Agustín Sienra,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Castellon,Alberto Jiménez,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Castellon,Matías Orozco,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Castellon,Raúl Sánchez,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Castellon,Diego Barri,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Castellon,Ousmane Camara,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Castellon,Israel Suero,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Castellon,Federico Ceccherini,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Castellon,Lucas Alcázar,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Castellon,Romain Matthys,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Castellon,Íñigo Córdoba,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Castellon,Ilias Kostis,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Castellon,Adam Jakobsen,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Castellon,Fran Castillo,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Castellon,Pablo Santiago,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Castellon,Hamza Bellari,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Castellon,Tincho,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Castellon,Álvaro Martín,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Castellon,Jérémy Mellot,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Castellon,Álvaro García,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Castellon,David Nzanza,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Castellon,Jari Vlak,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Castellon,Rodrigo Rêgo,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Castellon,Antonio Gala,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Castellon,Iago Parente,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Castellon,Michal Willmann,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Castellon,Óscar Albiol,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Castellon,Axel Pérez,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Castellon,Miguelón,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Castellon,Jaime Pérez,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Castellon,Sergi Torner,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Castellon,José Nadal,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Castellon,Manuel Juan,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Castellon,Nico Font,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Castellon,Douglas Aurélio,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Castellon,José Albert,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Castellon,Marc-Olivier Doué,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Celta B,Coke Carrillo,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Celta B,Pablo Gavián,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Celta B,Quique Ribes,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Celta B,Seyni Mbaye Ndiaye,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Celta B,Hugo Burcio,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Celta B,Pablo Meixús,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Celta B,Bernard Somuah,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Celta B,Andrés Antañón,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Celta B,Álvaro Martín,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Celta B,Óscar Marcos,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Celta B,Ángel Arcos,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Celta B,Caio Barone,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Celta B,Jan Oliveras,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Celta B,Aldrine Kibet,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Celta B,Adrià Capdevila,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Celta B,Hugo Cuenca,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Celta B,Joel López,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Celta B,Ángel Davila,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Celta B,Anxo Rodríguez,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Celta B,Alexis Olmedo,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Celta B,Stefan Bajčetić,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Celta B,Germain Milla,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Celta B,Marcos González,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Celta B,Jorge Pérez-Lafuente,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Celta B,Noah Rodríguez,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Celta B,Vlad,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Celta B,Mateo Sobral,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Celta B,Iago Barreiros,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Celta B,Raúl Chirveches,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Celta B,Hugo López,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Celta B,David Sueiro,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Celta B,Pablo Rodriguez,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Celta B,Cristian Carro,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Ceuta,Pedro López,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Ceuta,Toni Abad,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Ceuta,José Matos,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Ceuta,Albert Caparrós,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Ceuta,Adrián Lapeña,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Ceuta,Carlos Hernández,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Ceuta,Alex Camacho,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Ceuta,Kuki Zalazar,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Ceuta,Jordi Escobar,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Ceuta,Marino Illescas,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Ceuta,Cédric Teguia,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Ceuta,Guille Vallejo,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Ceuta,Yann Bodiger,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Ceuta,Joaquín González,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Ceuta,Carlos Redru,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Ceuta,Mawuli Mensah,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Ceuta,Álex Petxarroman,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Ceuta,Edgar Sevikyan,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Ceuta,Ale Meléndez,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Ceuta,Kenneth Mamah,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Ceuta,Kialy Abdoul Kone,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Ceuta,Anuar,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Ceuta,Arick Betancourt,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Ceuta,Umaru Konare,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Ceuta,Abraham Bueno,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Ceuta,Omar Sadik,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Ceuta,Ádrián Romero,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Ceuta,Gabriel Okoro,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Ceuta,Magno Murillo,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Ceuta,Dani Más,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Ceuta,Josemi,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Ceuta,Victor Corral,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Cordoba,Iker Álvarez,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Cordoba,Dani Tasende,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Cordoba,Álex Martín,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Cordoba,Juan Gutiérrez,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Cordoba,Damián Cáceres,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Cordoba,Théo Zidane,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Cordoba,Isma Ruiz,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Cordoba,Diego Percan,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Cordoba,Kevin Medina,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Cordoba,Diego Bri,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Cordoba,Franck Fomeyem,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Cordoba,Guilherme Fernandes,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Cordoba,Adnane Ghailan,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Cordoba,Victor Sánchez,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Cordoba,Rubén González,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Cordoba,Adilson Mendes,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Cordoba,Enol Rodríguez,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Cordoba,Ibai Sanz,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Cordoba,Nélson Monte,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Cordoba,Carlos Albarrán,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Cordoba,Youssouf Diarra,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Cordoba,Cristian Carracedo,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Cordoba,Salim El Jebari,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Cordoba,Alejandro Arévalo,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Cordoba,Egoitz Muñoz,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Cordoba,Eder García,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Cordoba,Daniel Budesca,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Cordoba,Alex López,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Cordoba,Borja García,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Eibar,Luis López,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Eibar,Sergio Cubero,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Eibar,Imanol García,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Eibar,Unai Elgezábal,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Eibar,Peru Nolaskoain,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Eibar,Sergio Álvarez,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Eibar,Malcom Adu Ares,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Eibar,Mada,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Eibar,Jon Bautista,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Eibar,Jon Guruzeta,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Eibar,Jon Magunazelaia,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Eibar,Jon Mikel Magunagoitia,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Eibar,Lander Olaetxea,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Eibar,Jair,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Eibar,Pejiño,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Eibar,Markel Arana,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Eibar,Eric Pérez,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Eibar,Javier Martón,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Eibar,Iván Gil,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Eibar,Álvaro Rodríguez,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Eibar,Anaitz Arbilla,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Eibar,Juan Bernat,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Eibar,Elijah Gift,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Eibar,Lucas Núñez,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Eibar,Iker Zubiría,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Eibar,Aleix Garrido,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Eibar,Carlos Lumbrereas,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Eibar,Oier Llorente,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Eibar,Haritz Ortuzar,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Eibar,Lucas Sarasketa,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Eldense,Ramon Vila,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Eldense,Iker Recio,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Eldense,Juan Larios,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Eldense,Floris Smand,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Eldense,Alex Serradell,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Eldense,Borja Calvo,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Eldense,Jorge Rastrojo,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Eldense,Marcos Bustillo,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Eldense,Mariano Carmona,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Eldense,Fidel,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Eldense,Manuel Nieto,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Eldense,Roberto López,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Eldense,Juanpa,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Eldense,Justin Smith,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Eldense,Carlos Guirao,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Eldense,Pau Cabanes,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Eldense,Jesús Clemente,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Eldense,Guillermo Macho,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Eldense,Alejandro Ibarrondo,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Eldense,Waldo Rubio,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Eldense,David Ruiz,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Eldense,Julien Yanda,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Eldense,Jordi Martín,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Eldense,Javi Martínez,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Eldense,Iker Carbonell,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Eldense,Cristian Amarillo,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Eldense,Dinis Rodrigues,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Eldense,David Rodríguez,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Eldense,Antonio David,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Eldense,Aingeru Olabarrieta,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Eldense,Javier Olaizola,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Eldense,David Bernabéu,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Eldense,Rodri Val,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Girona,Sergi Puig,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Girona,Abdul Mumin,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Girona,Mateu Morey,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Girona,Javier Boñar,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Girona,David López,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Girona,Donny van de Beek,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Girona,Cristhian Stuani,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Girona,Fran Beltrán,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Girona,Abel Ruiz,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Girona,Portu,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Girona,Álex Moreno,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Girona,Paulo Gazzaniga,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Girona,Iván Morante,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Girona,Oleksandr Pyshchur,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Girona,Alejandro Francés,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Girona,Bryan Gil,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Girona,Vladyslav Vanat,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Girona,Jastin García,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Girona,Yáser Asprilla,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Girona,Carles Pérez,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Girona,Izan González,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Girona,Vladyslav Krapyvtsov,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Girona,Gibi,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Girona,Lass Kourouma,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Girona,Unai Hernández,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Girona,Juan Arango,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Girona,Mauro Furtado,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Girona,Mohamed Hamony,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Girona,Javier Sarasa,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Girona,Antonio Salguero,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Girona,Holmes Junior,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Girona,Guillem Badia,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Girona,Alex Cantarell,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Girona,Jordi Danso,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Girona,Iván Martín,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Girona,Arnau Martínez,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Girona,Viktor Tsyhankov,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Girona,Kim Min-su,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Girona,Antal Yaakobishvili,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Girona,Dawda Camara,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Girona,Azzedine Ounahi,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Granada,Alberto Flores,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Granada,Pau Casadesús,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Granada,Diego Hormigo,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Granada,Rubén Alcaraz,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Granada,Manu Lama,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Granada,Gerard Gumbau,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Granada,Sergio Rodelas,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Granada,Pedro Alemañ,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Granada,Alejandro Marqués,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Granada,Jorge Pascual,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Granada,José Arnáiz,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Granada,Raúl Lizoain,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Granada,Diego Pampín,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Granada,Kader Bamba,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Granada,Sergio López,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Granada,Chinaza Onouha,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Granada,Baïla Diallo,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Granada,Benedikt Gimber,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Granada,Mario Gambín,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Granada,Juan José Flores,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Granada,Dylan Rodríguez,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Granada,Angelo García,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Granada,Manuel Maza,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Granada,Bourama Dembélé,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Granada,Owen Emeka,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Granada,Íker García,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Granada,Oscar Naasei Oppong,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Las Palmas,Marvin Park,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Las Palmas,Nicholas Opoku,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Las Palmas,Alex Suárez,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Las Palmas,Enrique Clemente,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Las Palmas,Iñaki González,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Las Palmas,Jefté,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Las Palmas,Sergio Ruiz,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Las Palmas,Jeremía Recoba,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Las Palmas,Jesé,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Las Palmas,Taisei Miyashiro,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Las Palmas,Enzo Loiodice,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Las Palmas,José Antonio Caro,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Las Palmas,Manu Fuster,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Las Palmas,Juanma Herzog,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Las Palmas,Mateo Aćimović,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Las Palmas,Viti,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Las Palmas,Edward Cedeño,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Las Palmas,Sandro Ramírez,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Las Palmas,Kirian Rodríguez,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Las Palmas,Giovanni Bonfanti,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Las Palmas,Ale García,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Las Palmas,Andrés Rodríguez,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Las Palmas,Iván Jaime,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Las Palmas,Valentín Pezzolesi,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Las Palmas,Aboubacar Bassinga,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Las Palmas,Aimar Domínguez,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Las Palmas,Elías Romero,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Las Palmas,Iván Medina,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Las Palmas,Adam Arvelo,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Las Palmas,Rafa Cruz,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Las Palmas,Jorge Cruz,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Las Palmas,Sergio Viera,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Las Palmas,Adrián Suárez,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Las Palmas,Arturo Rodríguez,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Las Palmas,Aidan Pérez,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Las Palmas,Jorge Valverde,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Las Palmas,Rachid Saiah,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Las Palmas,Eduardo Mohedano,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Las Palmas,Adrian Rodríguez,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Las Palmas,Jeredian López,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Las Palmas,Carlos Navarro,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Las Palmas,Dinko Horkaš,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Las Palmas,Víctor Villote,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Leganes,Raúl,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Leganes,Marvel,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Leganes,Francisco Montero,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Leganes,Rubén Pulido,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Leganes,Ignasi Miquel,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Leganes,Lalo Aguilar,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Leganes,Rubén Peña,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Leganes,Yassine Kechta,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Leganes,Álex Millán,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Leganes,Zico Buurmeester,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Leganes,Naim García,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Leganes,Luca Zidane,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Leganes,Dani Rodríguez,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Leganes,Enric Franquesa,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Leganes,Unax del Cura,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Leganes,Ismaël Gharbi,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Leganes,Andrés Campos,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Leganes,Patrick Soko,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Leganes,Miguel Ángel Atienza,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Leganes,Álvaro Morata,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Leganes,Álex Sancris,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Leganes,Álvaro Tejero,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Leganes,Amadou Diawara,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Leganes,Alex Fita,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Leganes,Nico Lozano,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Leganes,Suleiman El Haddadi,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Leganes,Jorge Herrero,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Leganes,Sulaiman Mulumba,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Leganes,Ale Gorrín,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Leganes,Jorge Martínez,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Leganes,Diego Pérez,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Leganes,Juan Soriano,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Leganes,Javi Hernández,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Leganes,Benjamin Pauwels,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Leganes,Roberto López,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Leganes,Gonzalo Melero,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Leganes,Beltrán Auguste,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Leganes,David Hamansenya,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Mallorca,Arnau Tenas,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Mallorca,Guille Fernández,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Mallorca,Toni Lato,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Mallorca,David López,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Mallorca,Alberto Moreno,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Mallorca,Antonio Sánchez,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Mallorca,Álex Sala,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Mallorca,Manu Morlanes,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Mallorca,Abdón Prats,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Mallorca,Sergi Darder,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Mallorca,Zito Luvumbo,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Mallorca,Lucas Bergström,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Mallorca,Daniel Luna,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Mallorca,John Chetauya,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Mallorca,Adam Buksa,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Mallorca,Arnau Puigmal,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Mallorca,Adrián Fuentes,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Mallorca,Josep Cerdà,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Mallorca,Pablo Torre,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Mallorca,Antonio Raíllo,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Mallorca,Aboubaka Soumahoro,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Mallorca,Antoniu Roca,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Mallorca,Martin Valjent,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Mallorca,Iván Cuéllar,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Mallorca,Luis Orejuela,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Mallorca,Justin Kalumba,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Mallorca,Abdou Diallo,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Mallorca,Adrián Liso,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Mallorca,Miguel Calatayud,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Mallorca,Aimar Peña,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Mallorca,Toni Dols,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Mallorca,Jandro García,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Mallorca,Alejandro Yerga,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Mallorca,Iago Mendes,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Mallorca,Fran Tafalla,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Mallorca,Marc Domenech,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Mallorca,Mateu Morey,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Oviedo,Miguel Narváez,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Oviedo,Aisar Ahmed,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Oviedo,Juan Cruz,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Oviedo,David Costas,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Oviedo,Youness Lachhab,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Oviedo,Dani Villahermosa,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Oviedo,Ilyas Chaira,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Oviedo,Mikel Goti,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Oviedo,Chris Ramos,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Oviedo,Alberto Reina,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Oviedo,Jacobo González,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Oviedo,Dani Calvo,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Oviedo,Aarón Escandell,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Oviedo,Carlos Fernández,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Oviedo,Samu Rodríguez,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Oviedo,Aritz Aldasoro,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Oviedo,Estanis Pedrola,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Oviedo,Victor Mingo,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Oviedo,Brandon Dominguès,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Oviedo,Pablo Sáenz,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Oviedo,David Jiménez,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Oviedo,Nacho Vidal,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Oviedo,Carlos Domínguez,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Oviedo,Alexandru Ișfan,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Oviedo,José Luis Morales,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Oviedo,Mate Sauri,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Oviedo,Samuel Franganillo,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Oviedo,Diego Menéndez,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Oviedo,Marco Esteban,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Oviedo,Enzo Pérez,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Oviedo,Óscar de la Hera,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Oviedo,Enzo Cazorla,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Oviedo,Xavi Vicente,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Oviedo,Joaquín Delgado,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Oviedo,Luka Ilić,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Sociedad B,Aitor Fraga,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Sociedad B,Jon Garro,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Sociedad B,Jon Balda,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Sociedad B,Luken Beitia,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Sociedad B,Kazunari Kita,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Sociedad B,Alex Lebarbier,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Sociedad B,Dani Díaz,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Sociedad B,Ibai Aguirre,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Sociedad B,Ekain Orobengoa,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Sociedad B,Arkaitz Mariezkurrena,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Sociedad B,Alex Marchal,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Sociedad B,Joan Oleaga,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Sociedad B,Theo Folgado,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Sociedad B,Tomy Carbonell,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Sociedad B,Iker Calderón,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Sociedad B,Jakes Gorosabel,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Sociedad B,Lander Astiazaran,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Sociedad B,Gorka Carrera,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Sociedad B,Javier Soroeta,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Sociedad B,Sydney Osazuwa,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Sociedad B,Jon Eceizabarrena,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Sociedad B,Iñaki Rupérez,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Sociedad B,Unax Agote,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Sociedad B,Unax Ayo,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Sociedad B,Beñat Isasa,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Sociedad B,Iker Ropero,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Sociedad B,Peru Larrañaga,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Sociedad B,Oihan Telletxea,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Sociedad B,Lander Olasagasti,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Sociedad B,Eloy Nebreda,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Sociedad B,Andrews Adjabeng,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Sociedad B,Daniel Galilea,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Sociedad B,Hodei Garitaonaindia,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Sociedad B,Xuban Fernández,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Sociedad B,Jon Martín,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Sabadell,Diego Fuoli,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Sabadell,Pipa,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Sabadell,Genar Fornés,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Sabadell,Miki Codina,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Sabadell,Arthur Bonaldo,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Sabadell,Edgar,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Sabadell,Ton Ripoli,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Sabadell,Pere Pons,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Sabadell,Nikolay Obolskiy,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Sabadell,Ángel Baena,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Sabadell,Javi López,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Sabadell,Gastón Vallés,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Sabadell,José Ortega,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Sabadell,Óscar Sanz,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Sabadell,Kaiser,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Sabadell,Nicholas Gioacchini,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Sabadell,Yussif Owusu,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Sabadell,Yanis Rahmani,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Sabadell,Urri,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Sabadell,Alain Ribeiro,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Sabadell,Quadri Liameed,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Sabadell,Joel Priego,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Sabadell,Eneko Aguilar,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Sabadell,Marc Vidal,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Sabadell,José Luis Català,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Sabadell,Patrick Nuamah,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Sabadell,Xavi Moreno,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Sabadell,Manel Estévez,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Sabadell,Roger Farrerons,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Sabadell,Quim Utgés,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Sabadell,Samuel Bauló,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Sabadell,Fran Rivera,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Sabadell,Rodrigo Escudero,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Sabadell,Agustín Coscia,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Sabadell,Miguelete,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Sp Gijon,Rubén Yáñez,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Sp Gijon,Guille Rosas,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Sp Gijon,Pablo García,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Sp Gijon,Emanuel Gularte,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Sp Gijon,Diego Sánchez,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Sp Gijon,Nacho Martín,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Sp Gijon,Gaspar Campos,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Sp Gijon,Manu Rodríguez,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Sp Gijon,Andrés Ferrari,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Sp Gijon,César Gelabert,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Sp Gijon,Konrad de la Fuente,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Sp Gijon,Egoitz Arana,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Sp Gijon,Àlex Corredera,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Sp Gijon,Pablo Vázquez,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Sp Gijon,Alejo Sarco,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Sp Gijon,Antonio Casas,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Sp Gijon,Juan Ferney Otero,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Sp Gijon,Nikita Iosifov,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Sp Gijon,Mamadou Loum,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Sp Gijon,Hugo Guillamón,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Sp Gijon,Jorge Sáenz,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Sp Gijon,Aimar Duñabeitia,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Sp Gijon,Iker Martínez,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Sp Gijon,Enol Prendes,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Sp Gijon,Miguel Conde,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Sp Gijon,Álex Diego,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Sp Gijon,Mata,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Sp Gijon,Christian Ferreres,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Sp Gijon,Bruno Rubio,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Sp Gijon,Fernando Vega,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Sp Gijon,Andrés Cuenca,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Tenerife,Dani Martín,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Tenerife,David Rodríguez,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Tenerife,Roko Jureškin,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Tenerife,José León,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Tenerife,Jorge Moreno,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Tenerife,Juanjo Sánchez,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Tenerife,Martin Pečar,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Tenerife,Victor Moreno,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Tenerife,Nacho Gil,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Tenerife,Noel López,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Tenerife,Anthony Landázuri,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Tenerife,Gerard Valentin,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Tenerife,Fabricio,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Tenerife,Jesús Álvarez,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Tenerife,Christian Gomis,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Tenerife,Enric Gallego,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Tenerife,César Álvarez,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Tenerife,Mauro Pittón,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Tenerife,Marc Mateu,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Tenerife,Grant-Leon Ranos,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Tenerife,Anes Krdžalić,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Tenerife,Ivan Chapela,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Tenerife,Baba Diocou,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Tenerife,Neal Viereck,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Tenerife,Pau Fernández,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Tenerife,Dani Fernández,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Tenerife,Sergio Aragoneses,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Tenerife,Joel Pérez,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Tenerife,Óscar Bazaga,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Tenerife,Gabriel De Vuyst,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Tenerife,Oier Gastesi,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Tenerife,Mahamadou Baldé,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Tenerife,Jesús de Miguel,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Valladolid,Álvaro Aceves,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Valladolid,Trilli,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Valladolid,Homam Ahmed,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Valladolid,David Torres,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Valladolid,Ramón Martínez,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Valladolid,Mathis Lachuer,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Valladolid,Luis Chacón,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Valladolid,Thiago Ojeda,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Valladolid,Juanmi Latasa,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Valladolid,Ryotaro Ito,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Valladolid,Yeray Cabanzón,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Valladolid,Miguel Rubio,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Valladolid,Dani Martín,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Valladolid,Iván Alejo,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Valladolid,Pablo Tomeo,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Valladolid,Álex Balboa,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Valladolid,Víctor Barberá,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Valladolid,Carlos Clerc,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Valladolid,Adrián Arnu,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Valladolid,Robin van Duiven,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Valladolid,Julien Ponceau,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Valladolid,Kaj de Rooij,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Valladolid,Tay Abed,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Valladolid,Stanko Jurić,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Valladolid,Lucas Lavagnino,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Valladolid,Iván Garriel,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Valladolid,Dani Pérez,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Valladolid,Víctor Fernández,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Valladolid,Hugo Wauthier,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Valladolid,Marcos Parriego,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Valladolid,Tomy,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Valladolid,Brain Obosso,MF,0.75,1.05,0.85,1.00,1.05,0.95,0.05,1.00,1.00,false,0
+Valladolid,Galde,DF,0.35,0.55,1.10,0.95,1.00,1.00,0.05,1.00,1.00,false,0
+Valladolid,Hugo Calvo,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Valladolid,Jorge Delgado,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Valladolid,Álvaro de Pablo,GK,0.05,0.20,1.20,0.90,1.00,1.05,1.30,1.00,1.00,false,0
+Valladolid,Vegard Erlien,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0
+Valladolid,Marcos André,FW,1.10,0.85,0.45,1.05,1.00,0.95,0.05,1.00,1.00,false,0

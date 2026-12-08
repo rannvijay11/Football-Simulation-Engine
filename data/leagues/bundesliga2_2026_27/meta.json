@@ -5,10 +5,11 @@
   "level": 2,
   "kind": "league",
   "season": "2026-27",
-  "source": "football-data.co.uk",
+  "source": "football-data.co.uk + FootballSquads (squads)",
   "source_url": "https://www.football-data.co.uk/mmz4281/2627/D2.csv",
-  "source_note": "Real 2026-27 teams and played match results from football-data.co.uk. Ratings derived from played results (approximate simulation seeds).",
+  "source_note": "Real 2026-27 teams and played match results from football-data.co.uk. Ratings derived from played results (approximate simulation seeds). Squad rosters imported from FootballSquads 2026/27 pages.",
   "matches_total": 126,
   "matches_played": 126,
-  "teams": 18
+  "teams": 18,
+  "players": 562
 }
