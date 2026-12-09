@@ -2,7 +2,7 @@ import random
 import unittest
 from collections import Counter
 
-from football_sim.data.models import Team
+from football_sim.data.models import Player, Team
 from football_sim.fixtures import generate_fixtures
 from football_sim.ratings.models import PoissonModel
 from football_sim.sim.season import LeagueTable, SeasonSimulator
@@ -89,6 +89,32 @@ class SeasonSimulatorTests(unittest.TestCase):
             sum(p.relegation_probability for p in projections), 1.0, places=9
         )
         self.assertGreater(projections[0].title_probability, projections[-1].title_probability)
+
+    def test_progression_is_recorded_without_result_history(self):
+        def make_squad():
+            return (
+                [Player(f"GK {i}", position="GK") for i in range(1)]
+                + [Player(f"DF {i}", position="DF") for i in range(4)]
+                + [Player(f"MF {i}", position="MF") for i in range(3)]
+                + [Player(f"FW {i}", position="FW") for i in range(3)]
+            )
+
+        team_objects = [
+            Team(name, attack=1.1, defense=0.9, players=make_squad())
+            for name in self.teams
+        ]
+        simulator = SeasonSimulator(
+            PoissonModel({team.name: team for team in team_objects}),
+            team_objects,
+            rng=random.Random(11),
+        )
+
+        result = simulator.simulate(include_results=False, use_playbyplay=True)
+
+        self.assertFalse(result.results)
+        self.assertTrue(result.player_stats)
+        self.assertGreater(sum(p.goals for p in result.player_stats), 0)
+        self.assertTrue(any(p.minutes > 0 for p in result.player_stats))
 
 
 if __name__ == "__main__":

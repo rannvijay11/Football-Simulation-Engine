@@ -4,7 +4,7 @@ import json
 from pathlib import Path
 from typing import Any
 
-from .csv_source import load_matches_csv, load_teams_csv
+from .csv_source import build_team_name_map, load_matches_csv, load_teams_csv
 from .models import Match, Team
 
 DATA_DIR = Path(__file__).resolve().parents[2] / "data"
@@ -61,7 +61,11 @@ def load_pack(kind: str, name: str, base: str | Path | None = None) -> tuple[lis
     players_path = pack_dir / "players.csv"
     matches_path = pack_dir / "matches.csv"
     teams = load_teams_csv(teams_path, players_path if players_path.exists() else None)
-    matches = load_matches_csv(matches_path) if matches_path.exists() else []
+    matches = (
+        load_matches_csv(matches_path, build_team_name_map(teams))
+        if matches_path.exists()
+        else []
+    )
     meta: dict[str, Any] = {"id": pack_dir.name, "kind": kind, "path": str(pack_dir)}
     meta_path = pack_dir / "meta.json"
     if meta_path.exists():

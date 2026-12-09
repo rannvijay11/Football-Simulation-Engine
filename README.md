@@ -192,12 +192,17 @@ Optional columns:
 - `attack` — attacking multiplier, `1.0` = league average
 - `defense` — goals-conceded multiplier, lower is better, `1.0` = league average
 - `elo` — starting Elo rating
+- `aliases` — alternate spellings used by other data files, separated by `;` or `|`
 
 ```csv
-name,attack,defense,elo
-Northbridge United,1.26,0.79,1660
-Riverside City,1.18,0.85,1620
+name,attack,defense,elo,aliases
+Northbridge United,1.26,0.79,1660,
+Riverside City,1.18,0.85,1620,Riverside;Riverside City FC
 ```
+
+Aliases only affect lookups: the canonical `name` is still the name shown in
+tables and match output. This is how a pack can keep one row per club even
+when `players.csv` or `matches.csv` uses a longer official name.
 
 ### `players.csv` (optional)
 

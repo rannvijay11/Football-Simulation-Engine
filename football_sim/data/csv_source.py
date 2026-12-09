@@ -7,6 +7,56 @@ from typing import Any, Iterable
 from .models import Match, Player, Team
 
 
+def build_team_name_map(teams: Iterable[Team]) -> dict[str, str]:
+    """Map every known team name (canonical or alias) to the canonical name.
+
+    Lookups are exact first; a case-insensitive fallback is also recorded so
+    data files that differ only in capitalisation still resolve correctly.
+    """
+    names: dict[str, str] = {}
+    folded: dict[str, str] = {}
+    for team in teams:
+        canonical = team.name.strip()
+        names.setdefault(canonical, canonical)
+        folded.setdefault(canonical.casefold(), canonical)
+        for alias in team.aliases:
+            alias = alias.strip()
+            if not alias:
+                continue
+            names.setdefault(alias, canonical)
+            folded.setdefault(alias.casefold(), canonical)
+    # Case-insensitive fallback for names that were not matched exactly.
+    for key, canonical in folded.items():
+        names.setdefault(key, canonical)
+    return names
+
+
+def resolve_team_name(name: str, name_map: dict[str, str]) -> str:
+    """Return the canonical team name for ``name`` (unchanged if unknown)."""
+    clean = name.strip()
+    return name_map.get(clean, name_map.get(clean.casefold(), clean))
+
+
+def attach_players(teams: Iterable[Team], squads: dict[str, list[Player]]) -> list[str]:
+    """Attach squads to teams, resolving alternate team names.
+
+    Returns the squad keys that could not be matched to a team, so callers
+    can surface useful diagnostics instead of silently dropping players.
+    """
+    team_list = list(teams)
+    by_name = {team.name: team for team in team_list}
+    name_map = build_team_name_map(team_list)
+    unresolved: list[str] = []
+    for team_name, players in squads.items():
+        canonical = resolve_team_name(team_name, name_map)
+        team = by_name.get(canonical)
+        if team is None:
+            unresolved.append(team_name)
+        else:
+            team.players = players
+    return unresolved
+
+
 def load_teams_csv(
     path: str | Path,
     players_path: str | Path | None = None,
@@ -33,15 +83,13 @@ def load_teams_csv(
                     attack=_float(row, ("attack", "att"), default=1.0),
                     defense=_float(row, ("defense", "defence", "def"), default=1.0),
                     elo=_float(row, ("elo", "rating"), default=1500.0),
+                    aliases=_list(row, ("aliases", "alias", "alt_names", "alternate_names")),
                 )
             )
 
     if players_path is not None:
         squads = load_players_csv(players_path)
-        by_name = {team.name: team for team in teams}
-        for team_name, players in squads.items():
-            if team_name in by_name:
-                by_name[team_name].players = players
+        attach_players(teams, squads)
 
     return teams
 
@@ -89,14 +137,18 @@ def load_players_csv(path: str | Path) -> dict[str, list[Player]]:
     return squads
 
 
-def load_matches_csv(path: str | Path) -> list[Match]:
+def load_matches_csv(path: str | Path, aliases: dict[str, str] | None = None) -> list[Match]:
     """Load historical results from a CSV file.
 
     Accepted headers include ``home``/``home_team``,
     ``away``/``away_team``, ``home_goals``/``home_score``/``hg`` and
     ``away_goals``/``away_score``/``ag``.  ``date`` is optional.
+
+    ``aliases`` maps alternate team names to their canonical names, so
+    results written with a different spelling still line up with the teams.
     """
     matches: list[Match] = []
+    name_map = aliases or {}
     with Path(path).open(newline="", encoding="utf-8-sig") as handle:
         reader = csv.DictReader(handle)
         if reader.fieldnames is None:
@@ -110,8 +162,8 @@ def load_matches_csv(path: str | Path) -> list[Match]:
                 raise ValueError(f"incomplete match row: {row}")
             matches.append(
                 Match(
-                    home=home.strip(),
-                    away=away.strip(),
+                    home=resolve_team_name(home, name_map),
+                    away=resolve_team_name(away, name_map),
                     home_goals=int(float(home_goals)),
                     away_goals=int(float(away_goals)),
                     date=_value(row, ("date", "match_date", "kickoff")),
@@ -131,7 +183,11 @@ def load_league(directory: str | Path) -> tuple[list[Team], list[Match]]:
     teams = load_teams_csv(teams_path, players_path if players_path.exists() else None)
 
     matches_path = root / "matches.csv"
-    matches = load_matches_csv(matches_path) if matches_path.exists() else []
+    matches = (
+        load_matches_csv(matches_path, build_team_name_map(teams))
+        if matches_path.exists()
+        else []
+    )
     return teams, matches
 
 
@@ -159,3 +215,16 @@ def _bool(row: dict[str, Any], names: Iterable[str]) -> bool:
     if value is None:
         return False
     return value.strip().lower() in {"1", "true", "yes", "y"}
+
+
+def _list(row: dict[str, Any], names: Iterable[str]) -> list[str]:
+    """Parse a delimited list cell (``;`` or ``|`` separated)."""
+    value = _value(row, names)
+    if value is None:
+        return []
+    parts: list[str] = []
+    for chunk in value.replace("|", ";").split(";"):
+        item = chunk.strip()
+        if item and item not in parts:
+            parts.append(item)
+    return parts

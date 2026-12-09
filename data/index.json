@@ -14,7 +14,7 @@
     {
       "id": "jupiler_pro_league_2026_27",
       "name": "Belgian Pro League (2026-27)",
-      "teams": 21,
+      "teams": 18,
       "country": "Belgium",
       "level": 1,
       "kind": "league",
@@ -48,7 +48,7 @@
     {
       "id": "epl_2026_27",
       "name": "Premier League (2026-27)",
-      "teams": 23,
+      "teams": 20,
       "country": "England",
       "level": 1,
       "kind": "league",
@@ -60,7 +60,7 @@
     {
       "id": "championship_2026_27",
       "name": "EFL Championship (2026-27)",
-      "teams": 25,
+      "teams": 24,
       "country": "England",
       "level": 2,
       "kind": "league",
@@ -96,7 +96,7 @@
     {
       "id": "ligue_1_2026_27",
       "name": "Ligue 1 (2026-27)",
-      "teams": 20,
+      "teams": 18,
       "country": "France",
       "level": 1,
       "kind": "league",
@@ -120,7 +120,7 @@
     {
       "id": "bundesliga_2026_27",
       "name": "Bundesliga (2026-27)",
-      "teams": 21,
+      "teams": 18,
       "country": "Germany",
       "level": 1,
       "kind": "league",
@@ -144,7 +144,7 @@
     {
       "id": "super_league_greece_2026_27",
       "name": "Greek Super League (2026-27)",
-      "teams": 18,
+      "teams": 14,
       "country": "Greece",
       "level": 1,
       "kind": "league",
@@ -180,7 +180,7 @@
     {
       "id": "eredivisie_2026_27",
       "name": "Eredivisie (2026-27)",
-      "teams": 19,
+      "teams": 18,
       "country": "Netherlands",
       "level": 1,
       "kind": "league",
@@ -203,7 +203,7 @@
     {
       "id": "primeira_liga_2026_27",
       "name": "Primeira Liga (2026-27)",
-      "teams": 24,
+      "teams": 18,
       "country": "Portugal",
       "level": 1,
       "kind": "league",
@@ -227,7 +227,7 @@
     {
       "id": "laliga_2026_27",
       "name": "La Liga (2026-27)",
-      "teams": 25,
+      "teams": 20,
       "country": "Spain",
       "level": 1,
       "kind": "league",
@@ -273,7 +273,7 @@
     {
       "id": "super_lig_2026_27",
       "name": "Turkish Super Lig (2026-27)",
-      "teams": 23,
+      "teams": 18,
       "country": "Turkey",
       "level": 1,
       "kind": "league",

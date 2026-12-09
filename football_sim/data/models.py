@@ -88,6 +88,10 @@ class Team:
     defense: float = 1.0
     elo: float = 1500.0
     players: list[Player] = field(default_factory=list)
+    # Extra names a club is known by in other data sources (for example
+    # "Manchester City" for "Man City").  They are only used to resolve
+    # references; the canonical ``name`` is what gets displayed everywhere.
+    aliases: list[str] = field(default_factory=list)
 
     def __post_init__(self) -> None:
         if not self.name.strip():

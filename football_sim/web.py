@@ -10,7 +10,7 @@ from pathlib import Path
 from typing import Any
 from urllib.parse import parse_qs, urlparse
 
-from .data.csv_source import load_matches_csv, load_teams_csv
+from .data.csv_source import attach_players, build_team_name_map, load_matches_csv, load_teams_csv
 from .data.models import Team
 from .data.sample import build_sample_teams
 from .ratings.models import DixonColesModel, PoissonModel
@@ -55,10 +55,7 @@ def _load_teams_payload(payload: dict[str, Any]) -> list[Team]:
     if (league or competition or teams_csv) and players_csv:
         from .data.csv_source import load_players_csv
         squads = load_players_csv(players_csv)
-        by_name = {team.name: team for team in teams}
-        for name, players in squads.items():
-            if name in by_name:
-                by_name[name].players = players
+        attach_players(teams, squads)
 
     state = payload.get("state")
     if state:
@@ -73,7 +70,7 @@ def _build_model_payload(payload: dict[str, Any], teams: list[Team]):
     if model_path:
         return DixonColesModel.from_dict(json.loads(Path(model_path).read_text(encoding="utf-8")))
     if matches_csv:
-        matches = load_matches_csv(matches_csv)
+        matches = load_matches_csv(matches_csv, build_team_name_map(teams))
         if matches:
             return DixonColesModel.fit(matches)
     return PoissonModel({t.name: t for t in teams})

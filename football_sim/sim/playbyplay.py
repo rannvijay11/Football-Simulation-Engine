@@ -454,6 +454,8 @@ class PlayByPlaySimulator:
             return
         # one window check loosely: allow up to 3 windows; after 80 easier
         on_pitch = self._on_pitch(state)
+        if not on_pitch:
+            return
         tired = [p for p in on_pitch if p.fatigue < 0.76 and p.position != "GK"]
         trailing = goals_for < goals_against
         if not tired and not (trailing and minute >= 65 and self.rng.random() < 0.15):

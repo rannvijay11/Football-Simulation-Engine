@@ -53,6 +53,34 @@ class CsvTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 load_teams_csv(path)
 
+    def test_aliases_attach_players_and_normalise_matches(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / "teams.csv").write_text(
+                "name,attack,defense,elo,aliases\n"
+                "Man City,1.4,0.8,1600,Manchester City;City\n"
+                "Man United,1.0,1.0,1500,\n",
+                encoding="utf-8",
+            )
+            (root / "players.csv").write_text(
+                "team,name,position\n"
+                "Manchester City,Erling Haaland,FW\n",
+                encoding="utf-8",
+            )
+            (root / "matches.csv").write_text(
+                "date,home,away,hg,ag\n"
+                "2026-01-01,Manchester City,Man United,3,0\n",
+                encoding="utf-8",
+            )
+
+            teams, matches = load_league(root)
+
+            self.assertEqual([team.name for team in teams], ["Man City", "Man United"])
+            self.assertEqual(teams[0].aliases, ["Manchester City", "City"])
+            self.assertEqual([player.name for player in teams[0].players], ["Erling Haaland"])
+            self.assertEqual(matches[0].home, "Man City")
+            self.assertEqual(matches[0].away, "Man United")
+
 
 if __name__ == "__main__":
     unittest.main()

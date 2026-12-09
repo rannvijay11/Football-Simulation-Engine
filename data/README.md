@@ -5,4 +5,6 @@
 - `data/index.json` lists available packs.
 
 Team CSV columns: `name,attack,defense,elo` (attack/defense optional).
+Optional `aliases` column: alternate names used by `players.csv`/`matches.csv`,
+separated by `;` or `|`; only the canonical `name` is displayed.
 Player CSV columns: `team,name,position,...` (same as engine format).

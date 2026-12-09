@@ -23,3 +23,14 @@ class PackTests(unittest.TestCase):
         teams, matches, meta = load_pack('competition', 'ucl')
         self.assertEqual(meta['id'], 'ucl')
         self.assertEqual(len(teams), 36)
+
+    def test_alias_pack_has_no_duplicate_teams(self):
+        teams, matches, _meta = load_pack('league', 'epl_2026_27')
+        names = [team.name for team in teams]
+        self.assertEqual(len(names), 20)
+        self.assertEqual(len(names), len(set(names)))
+        self.assertNotIn('Manchester City', names)
+        self.assertTrue(all(team.players for team in teams))
+        man_city = next(team for team in teams if team.name == 'Man City')
+        self.assertIn('Manchester City', man_city.aliases)
+        self.assertTrue(all(match.home in names and match.away in names for match in matches))

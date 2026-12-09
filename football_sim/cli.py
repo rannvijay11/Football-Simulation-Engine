@@ -6,7 +6,7 @@ import sys
 from pathlib import Path
 from typing import Any, Iterable, Sequence
 
-from .data.csv_source import load_matches_csv, load_teams_csv
+from .data.csv_source import attach_players, build_team_name_map, load_matches_csv, load_teams_csv
 from .data.models import MatchResult, TableRow, Team
 from .data.sample import build_sample_teams
 from .ratings.elo import EloRatings
@@ -502,19 +502,13 @@ def _load_teams(args: argparse.Namespace) -> list[Team]:
             from .data.csv_source import load_players_csv
 
             squads = load_players_csv(args.players_csv)
-            by_name = {team.name: team for team in teams}
-            for name, players in squads.items():
-                if name in by_name:
-                    by_name[name].players = players
+            attach_players(teams, squads)
 
     # Optional player overlay for pack/csv sources.
     if (league or competition or args.teams_csv) and args.players_csv:
         from .data.csv_source import load_players_csv
         squads = load_players_csv(args.players_csv)
-        by_name = {team.name: team for team in teams}
-        for name, players in squads.items():
-            if name in by_name:
-                by_name[name].players = players
+        attach_players(teams, squads)
 
     if getattr(args, "state", None):
         teams = _apply_state_file(teams, args.state)
@@ -531,7 +525,7 @@ def _build_model(
 
     matches = []
     if args.matches_csv:
-        matches = load_matches_csv(args.matches_csv)
+        matches = load_matches_csv(args.matches_csv, build_team_name_map(teams))
     if not matches:
         return PoissonModel({team.name: team for team in teams}), []
 

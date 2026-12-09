@@ -195,7 +195,14 @@ class SeasonSimulator:
                 pbp = PlayByPlaySimulator(self.model, self.team_map, rng=self.rng)
                 result = pbp.simulate(fixture.home, fixture.away)
                 if not include_results:
-                    result = MatchResult(home=result.home, away=result.away, home_goals=result.home_goals, away_goals=result.away_goals)
+                    # Keep the match stats: player progression is applied below.
+                    result = MatchResult(
+                        home=result.home,
+                        away=result.away,
+                        home_goals=result.home_goals,
+                        away_goals=result.away_goals,
+                        stats=result.stats,
+                    )
                 self._apply_progression(result, stats_map)
             else:
                 home_goals, away_goals = self.match_simulator.sample_score(fixture.home, fixture.away)
