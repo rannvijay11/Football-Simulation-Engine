@@ -116,6 +116,24 @@ class SeasonSimulatorTests(unittest.TestCase):
         self.assertGreater(sum(p.goals for p in result.player_stats), 0)
         self.assertTrue(any(p.minutes > 0 for p in result.player_stats))
 
+    def test_progression_survives_tiny_and_empty_squads(self):
+        squads = {
+            "Strong": [Player("Solo Keeper", position="GK")],
+            "Good": [Player("Only Forward", position="FW")],
+            "Mid": [],
+            "Weak": [Player("A", position="DF"), Player("B", position="MF")],
+        }
+        team_objects = [
+            Team(name, attack=1.1, defense=0.9, players=squads[name])
+            for name in self.teams
+        ]
+        model = PoissonModel({team.name: team for team in team_objects})
+        for seed in range(5):
+            simulator = SeasonSimulator(model, team_objects, rng=random.Random(seed))
+            result = simulator.simulate(include_results=False, use_playbyplay=True)
+            self.assertEqual(len(result.table), len(self.teams))
+            self.assertTrue(all(row.played == 6 for row in result.table))
+
 
 if __name__ == "__main__":
     unittest.main()

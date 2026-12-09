@@ -452,20 +452,21 @@ class PlayByPlaySimulator:
     def _maybe_tactical_sub(self, team_name: str, state: dict[str, Any], minute: int, goals_for: int, goals_against: int, events: list[Event], subs_used: dict[str, int], windows_used: dict[str, int]) -> None:
         if state["subs_made"] >= MAX_SUBS or minute < 55 or minute > 90:
             return
-        # one window check loosely: allow up to 3 windows; after 80 easier
-        on_pitch = self._on_pitch(state)
-        if not on_pitch:
+        # Goalkeepers are never taken off tactically, and a lineup made up
+        # only of keepers (or with nobody on the pitch at all) has nothing
+        # useful to swap.  Checking this before selecting the outgoing player
+        # keeps this safe for tiny/incomplete squads.
+        candidates = [p for p in self._on_pitch(state) if p.position != "GK"]
+        if not candidates:
             return
-        tired = [p for p in on_pitch if p.fatigue < 0.76 and p.position != "GK"]
+        tired = [p for p in candidates if p.fatigue < 0.76]
         trailing = goals_for < goals_against
         if not tired and not (trailing and minute >= 65 and self.rng.random() < 0.15):
             return
         # limit substitution frequency
         if self.rng.random() > (0.18 if tired else 0.08):
             return
-        off = sorted(tired or on_pitch, key=lambda p: (p.fatigue, -p.minutes_played))[0]
-        if off.position == "GK":
-            return
+        off = min(tired or candidates, key=lambda p: (p.fatigue, -p.minutes_played))
         reason = "tactical" if not tired else "fatigue"
         self._make_sub(team_name, state, minute, events, subs_used, windows_used, reason=reason, off=off)
 

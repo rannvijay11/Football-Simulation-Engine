@@ -3,7 +3,7 @@ from __future__ import annotations
 import math
 from dataclasses import dataclass, field
 from datetime import date
-from typing import Iterable, Sequence
+from typing import Iterable, Mapping, Sequence
 
 from ..config import DEFAULT_BASE_GOALS, DEFAULT_HOME_ADVANTAGE, DEFAULT_RHO
 from ..data.models import Match, Team
@@ -136,6 +136,9 @@ class DixonColesModel(StrengthModel):
         rho_min: float = -0.20,
         rho_max: float = 0.20,
         rho_step: float = 0.01,
+        elo: Mapping[str, float] | None = None,
+        elo_weight: float = 0.25,
+        elo_scale: float = 0.0018,
     ) -> "DixonColesModel":
         """Fit the model to a sequence of historical results.
 
@@ -143,6 +146,14 @@ class DixonColesModel(StrengthModel):
         one half-life old counts half as much as a match played today.
         This is important for real-world accuracy because team strength
         changes across seasons.
+
+        ``elo`` optionally supplies a team rating (for example from
+        ClubElo) that acts as a prior.  A short run of current-season
+        results is very noisy, so blending the fitted goal difference
+        towards the Elo difference stops one lucky fortnight from turning
+        a mid-table side into a 50% title favourite.  ``elo_weight`` is the
+        fraction of the way to move towards the Elo target (0 disables the
+        prior, 1 ignores the fitted goal difference entirely).
         """
         if not matches:
             raise ValueError("at least one match is required to fit the model")
@@ -258,6 +269,15 @@ class DixonColesModel(StrengthModel):
             teams=teams,
             n_matches=n,
         )
+        if elo and elo_weight > 0:
+            _apply_elo_prior(
+                model,
+                matches,
+                weights,
+                elo=elo,
+                weight=elo_weight,
+                scale=elo_scale,
+            )
         model.rho = _fit_rho(
             model,
             matches,
@@ -310,6 +330,68 @@ def _match_weights(matches: Sequence[Match], half_life_days: float | None) -> li
             age = max((latest - match_date).days, 0)
             weights.append(0.5 ** (age / half_life_days))
     return weights
+
+
+def _apply_elo_prior(
+    model: DixonColesModel,
+    matches: Sequence[Match],
+    weights: Sequence[float],
+    *,
+    elo: Mapping[str, float],
+    weight: float,
+    scale: float,
+) -> None:
+    """Blend the fitted goal difference towards an Elo-based target.
+
+    Elo ratings are a stable summary of long-run strength.  The fitted
+    attack/defence parameters only see the matches in the CSV, which may be
+    a dozen games into a season.  Moving part of the way towards Elo keeps
+    the model responsive to current results without letting a small sample
+    swing the ratings wildly.
+    """
+    ratings = [float(elo[team]) for team in model.teams if team in elo]
+    if len(ratings) < 2 or max(ratings) - min(ratings) < 1e-9:
+        return
+    weight = max(0.0, min(1.0, float(weight)))
+    if weight <= 0.0:
+        return
+    mean_elo = sum(ratings) / len(ratings)
+
+    total_weight = sum(weights) or 1.0
+    before = sum(
+        w * sum(model.expected_goals(match.home, match.away))
+        for match, w in zip(matches, weights)
+    ) / total_weight
+
+    for team in model.teams:
+        if team not in elo:
+            continue
+        fitted = model.attack[team] - model.defense[team]
+        target = scale * (float(elo[team]) - mean_elo)
+        delta = weight * (target - fitted)
+        model.attack[team] += delta / 2.0
+        model.defense[team] -= delta / 2.0
+
+    # Re-centre attack/defence so the additive parameterisation stays
+    # identifiable.  Moving the means into mu leaves every prediction
+    # unchanged.
+    count = len(model.teams)
+    mean_attack = sum(model.attack[team] for team in model.teams) / count
+    mean_defense = sum(model.defense[team] for team in model.teams) / count
+    for team in model.teams:
+        model.attack[team] -= mean_attack
+        model.defense[team] -= mean_defense
+    model.mu += mean_attack + mean_defense
+
+    # A convex blend in log space changes the average goal level slightly.
+    # Put it back on the training-data average so season totals stay realistic.
+    after = sum(
+        w * sum(model.expected_goals(match.home, match.away))
+        for match, w in zip(matches, weights)
+    ) / total_weight
+    if before > 0 and after > 0:
+        model.mu += math.log(before / after)
+    model.mu = max(-2.0, min(2.0, model.mu))
 
 
 def _fit_rho(

@@ -58,6 +58,50 @@ class ModelTests(unittest.TestCase):
                     places=9,
                 )
 
+    def test_elo_prior_pulls_strength_towards_elo(self):
+        matches = []
+        for _ in range(30):
+            matches.append(Match("A", "B", 3, 0))
+            matches.append(Match("B", "A", 0, 3))
+        without = DixonColesModel.fit(matches, iterations=400, elo_weight=0.0)
+        blended = DixonColesModel.fit(
+            matches,
+            iterations=400,
+            elo={"A": 1400.0, "B": 1600.0},
+            elo_weight=0.5,
+        )
+        net_without = without.attack["A"] - without.defense["A"]
+        net_blended = blended.attack["A"] - blended.defense["A"]
+        self.assertGreater(net_without, 0.0)
+        self.assertLess(net_blended, net_without)
+
+    def test_elo_prior_keeps_goal_level(self):
+        matches = sample_matches(seasons=1)
+        elo = {team.name: team.elo for team in build_sample_teams()}
+        plain = DixonColesModel.fit(matches, iterations=400)
+        blended = DixonColesModel.fit(matches, iterations=400, elo=elo, elo_weight=0.4)
+
+        def average_goals(model):
+            return sum(
+                sum(model.expected_goals(match.home, match.away))
+                for match in matches
+            ) / len(matches)
+
+        self.assertAlmostEqual(average_goals(plain), average_goals(blended), places=6)
+
+    def test_elo_prior_is_noop_without_variation(self):
+        matches = sample_matches(seasons=1)
+        plain = DixonColesModel.fit(matches, iterations=300, elo_weight=0.0)
+        flat = DixonColesModel.fit(
+            matches,
+            iterations=300,
+            elo={team: 1500.0 for team in plain.teams},
+            elo_weight=0.5,
+        )
+        for team in plain.teams:
+            self.assertAlmostEqual(plain.attack[team], flat.attack[team], places=9)
+            self.assertAlmostEqual(plain.defense[team], flat.defense[team], places=9)
+
     def test_sample_teams_have_squads(self):
         teams = build_sample_teams()
         self.assertGreaterEqual(len(teams), 2)

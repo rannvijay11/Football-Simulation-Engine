@@ -11,7 +11,7 @@ It is written in pure Python 3.10+ with only the standard library, so it runs on
 ## Quick start
 
 ```bash
-cd /data/user/0/com.oc.ide/files/workspace/football-sim
+cd /storage/emulated/0/Download/football-sim
 
 # List built-in real-team data packs
 python3 -m football_sim packs
@@ -21,8 +21,8 @@ python3 -m football_sim teams
 
 # Use a real league pack (examples)
 python3 -m football_sim teams --league epl_2026_27
-python3 -m football_sim season --league laliga_2026_27 --sims 500
-python3 -m football_sim cup --competition ucl --sims 1000
+python3 -m football_sim season --league laliga_2026_27 --sims 500 --seed 42
+python3 -m football_sim cup --competition ucl --sims 1000 --seed 42
 
 # Forecast a match, with a 10,000-run Monte Carlo check
 python3 -m football_sim match "Northbridge United" "Riverside City"
@@ -109,8 +109,14 @@ The expected goal level is calibrated to the same `lambda` values as the fast mo
 Generates a double round-robin schedule, simulates one sample season, then runs many seasons for projections.
 
 ```bash
-python3 -m football_sim season --sims 1000 --top-n 4 --relegation-n 3
-python3 -m football_sim season --sims 5000 --seed 1 --progress
+# One league, seeded so runs are reproducible
+python3 -m football_sim season --league epl_2026_27 --sims 1000 --seed 42 --top-n 4 --relegation-n 3
+
+# Same seed, more Monte Carlo runs = more stable probabilities
+python3 -m football_sim season --league epl_2026_27 --sims 5000 --seed 42 --progress
+
+# Play-by-play + player progression (slower); add --json for machine output
+python3 -m football_sim season --league epl_2026_27 --sims 0 --seed 42 --json
 ```
 
 Output includes:
@@ -122,6 +128,15 @@ Output includes:
 - average points, average position, and points standard deviation
 
 Use `--single` for a single round-robin, `--no-table` to skip the sample table.
+
+The sample season uses the play-by-play engine (with squads) while the
+projections use the fast scoreline sampler, so their exact tables can differ.
+Pass `--seed N` for reproducible output and raise `--sims` (for example
+`--sims 5000`) to make probability estimates more stable between runs.
+
+After updating the code, restart any running UI server (`Ctrl+C`, then
+`python3 -m football_sim ui` / `bash run_ui.sh`) — an old process keeps the
+previous code in memory.
 
 ### `cup`
 
@@ -141,8 +156,18 @@ Fits a Dixon-Coles style bivariate Poisson model from historical results.
 
 ```bash
 python3 -m football_sim fit --matches-csv data/matches.csv
-python3 -m football_sim fit --matches-csv data/matches.csv --half-life-days 365
-python3 -m football_sim fit --matches-csv data/matches.csv --out model.json
+python3 -m football_sim fit --league epl_2026_27 --half-life-days 365
+python3 -m football_sim fit --league epl_2026_27 --out model.json
+```
+
+When the team data includes Elo ratings (the bundled packs and CSV loader
+both support an `elo` column), the fit blends its goal-difference estimates
+25% of the way towards Elo. That keeps a hot or cold run of a dozen matches
+from dominating the ratings. Control it with `--elo-weight`:
+
+```bash
+python3 -m football_sim fit --league epl_2026_27 --elo-weight 0      # pure Dixon-Coles
+python3 -m football_sim fit --league epl_2026_27 --elo-weight 0.4    # trust Elo more
 ```
 
 The fitted model records:

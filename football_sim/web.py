@@ -10,6 +10,7 @@ from pathlib import Path
 from typing import Any
 from urllib.parse import parse_qs, urlparse
 
+from . import __version__
 from .data.csv_source import attach_players, build_team_name_map, load_matches_csv, load_teams_csv
 from .data.models import Team
 from .data.sample import build_sample_teams
@@ -72,7 +73,11 @@ def _build_model_payload(payload: dict[str, Any], teams: list[Team]):
     if matches_csv:
         matches = load_matches_csv(matches_csv, build_team_name_map(teams))
         if matches:
-            return DixonColesModel.fit(matches)
+            return DixonColesModel.fit(
+                matches,
+                elo={team.name: team.elo for team in teams},
+                elo_weight=float(payload.get("elo_weight", 0.25)),
+            )
     return PoissonModel({t.name: t for t in teams})
 
 
@@ -153,12 +158,14 @@ HTML = r"""<!doctype html>
         <input id="playersCsv" placeholder="data/players.csv" />
         <label>Matches CSV (optional, fits model)</label>
         <input id="matchesCsv" placeholder="data/matches.csv" />
+        <label>Elo prior weight (0-1, 0 disables)</label>
+        <input id="eloWeight" type="number" value="0.25" step="0.05" min="0" max="1" />
         <label>Model JSON (optional)</label>
         <input id="modelPath" placeholder="model.json" />
         <label>Season state JSON (optional)</label>
         <input id="statePath" placeholder="season_state.json" />
         <div class="row">
-          <div><label>Seed</label><input id="seed" type="number" placeholder="42" /></div>
+          <div><label>Seed</label><input id="seed" type="number" value="42" /></div>
           <div><label>Simulations</label><input id="sims" type="number" value="2000" /></div>
         </div>
         <button class="secondary" onclick="loadTeams()">Load teams</button>
@@ -201,6 +208,7 @@ HTML = r"""<!doctype html>
           </div>
           <label>Save state to (optional)</label><input id="saveState" placeholder="season_state.json" />
           <button onclick="runSeason()">Run season</button>
+          <div class="footer">Same seed + inputs = identical results. More season sims = steadier probabilities.</div>
         </div>
 
         <div id="tab-cup" class="hidden">
@@ -242,7 +250,7 @@ function selectedPack() {
 }
 function basePayload() {
   const p = selectedPack();
-  return { ...p, teams_csv: val('teamsCsv')||null, players_csv: val('playersCsv')||null, matches_csv: val('matchesCsv')||null, model: val('modelPath')||null, state: val('statePath')||null, seed: num('seed') };
+  return { ...p, teams_csv: val('teamsCsv')||null, players_csv: val('playersCsv')||null, matches_csv: val('matchesCsv')||null, model: val('modelPath')||null, state: val('statePath')||null, seed: num('seed'), elo_weight: num('eloWeight') ?? 0.25 };
 }
 async function api(path, body) {
   const res = await fetch(path, {method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify(body)});
@@ -417,7 +425,7 @@ def create_server(host: str = "127.0.0.1", port: int = 8000) -> ThreadingHTTPSer
                 self.wfile.write(body)
                 return
             if parsed.path == "/api/health":
-                _json(self, 200, {"ok": True})
+                _json(self, 200, {"ok": True, "version": __version__, "module": __file__})
                 return
             _json(self, 404, {"error": "Not found"})
 
@@ -534,6 +542,7 @@ def serve(host: str = "127.0.0.1", port: int = 8000, open_browser: bool = False)
     server = create_server(host, port)
     url = f"http://{host}:{port}/"
     print(f"Football Sim UI running at {url}")
+    print(f"Version {__version__} ({__file__})")
     print("Press Ctrl+C to stop.")
     if open_browser:
         threading.Timer(0.3, lambda: open_url(url)).start()

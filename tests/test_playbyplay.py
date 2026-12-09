@@ -63,6 +63,40 @@ class PlayByPlayTests(unittest.TestCase):
         self.assertGreaterEqual(result.away_goals, 0)
         self.assertTrue(any(event.kind == "kickoff" for event in result.events))
 
+    def test_tactical_sub_handles_goalkeeper_only_lineup(self):
+        from football_sim.data.models import Player
+
+        keeper_team = Team(
+            "Keepers",
+            players=[Player("K1", position="GK"), Player("K2", position="GK")],
+        )
+        other = self.teams[self.names[0]]
+        model = PoissonModel({"Keepers": keeper_team, self.names[0]: other})
+        simulator = PlayByPlaySimulator(
+            model,
+            {"Keepers": keeper_team, self.names[0]: other},
+            rng=random.Random(31),
+        )
+        state = simulator._prepare_team_state(keeper_team)
+        events = []
+        subs_used = {"Keepers": 0}
+        windows = {"Keepers": 0}
+        # This used to raise IndexError when the list of outfield players was
+        # empty and `sorted(...)[0]` was reached.
+        for minute in range(55, 91):
+            simulator._maybe_tactical_sub(
+                "Keepers", state, minute, 0, 1, events, subs_used, windows
+            )
+        self.assertEqual(state["subs_made"], 0)
+
+    def test_tactical_sub_handles_empty_lineup(self):
+        model = PoissonModel({"A": Team("A"), "B": Team("B")})
+        simulator = PlayByPlaySimulator(model, {"A": Team("A"), "B": Team("B")}, rng=random.Random(32))
+        state = simulator._prepare_team_state(Team("A"))
+        # Must be a no-op rather than an IndexError for a club with no squad.
+        simulator._maybe_tactical_sub("A", state, 70, 0, 1, [], {"A": 0}, {"A": 0})
+        self.assertEqual(state["subs_made"], 0)
+
     def test_player_phase3_stats_present(self):
         simulator = PlayByPlaySimulator(self.model, self.teams, rng=random.Random(21))
         result = simulator.simulate(self.names[0], self.names[1])

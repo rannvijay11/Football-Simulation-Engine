@@ -6,6 +6,7 @@ import sys
 from pathlib import Path
 from typing import Any, Iterable, Sequence
 
+from . import __version__
 from .data.csv_source import attach_players, build_team_name_map, load_matches_csv, load_teams_csv
 from .data.models import MatchResult, TableRow, Team
 from .data.sample import build_sample_teams
@@ -35,6 +36,11 @@ def _build_parser() -> argparse.ArgumentParser:
         prog="football-sim",
         description="Football (soccer) match, season and cup simulator.",
     )
+    parser.add_argument(
+        "--version",
+        action="version",
+        version=f"%(prog)s {__version__} ({__file__})",
+    )
 
     common = argparse.ArgumentParser(add_help=False)
     common.add_argument("--league", help="Built-in league pack id/name (e.g. epl, laliga, bundesliga)")
@@ -46,6 +52,12 @@ def _build_parser() -> argparse.ArgumentParser:
     common.add_argument("--model", help="JSON model produced by the fit command")
     common.add_argument("--state", help="JSON season/team state file (loads progressed player form/fitness/injuries)")
     common.add_argument("--seed", type=int, default=None, help="random seed for reproducible runs")
+    common.add_argument(
+        "--elo-weight",
+        type=float,
+        default=0.25,
+        help="blend fitted strengths toward team Elo ratings (0 disables, 1 uses Elo only)",
+    )
 
     subparsers = parser.add_subparsers(dest="command", required=True)
 
@@ -363,6 +375,11 @@ def cmd_ui(args: argparse.Namespace) -> int:
 
 
 def cmd_fit(args: argparse.Namespace) -> int:
+    elo: dict[str, float] | None = None
+    if getattr(args, "league", None) or getattr(args, "competition", None) or getattr(args, "teams_csv", None):
+        teams = _load_teams(args)
+        elo = {team.name: team.elo for team in teams}
+
     matches_path = args.matches_csv or str(DEFAULT_MATCHES)
     matches = load_matches_csv(matches_path)
     if not matches:
@@ -373,6 +390,8 @@ def cmd_fit(args: argparse.Namespace) -> int:
         regularization=args.regularization,
         iterations=args.iterations,
         half_life_days=args.half_life_days,
+        elo=elo,
+        elo_weight=getattr(args, "elo_weight", 0.25),
     )
 
     if args.out:
@@ -534,6 +553,8 @@ def _build_model(
         regularization=getattr(args, "regularization", 0.01),
         iterations=getattr(args, "iterations", 1000),
         half_life_days=getattr(args, "half_life_days", None),
+        elo={team.name: team.elo for team in teams},
+        elo_weight=getattr(args, "elo_weight", 0.25),
     )
     return model, matches
 
