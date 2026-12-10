@@ -40,6 +40,10 @@ python3 -m football_sim season --sims 200 --state season_state.json
 # Knockout cup
 python3 -m football_sim cup --sims 1000
 
+# Optional multi-season career: every league promotes/relegates together
+python3 -m football_sim career --countries England --seasons 3 --seed 42
+python3 -m football_sim career --countries England,Spain --seasons 5 --seed 42 --transfers --state career.json
+
 # Inspect a squad (player ratings)
 python3 -m football_sim squad "Northbridge United"
 
@@ -149,6 +153,49 @@ python3 -m football_sim cup --seeded
 ```
 
 By default the draw is randomized. `--seeded` keeps the supplied order.
+
+### `career`
+
+An optional, Football-Manager-style world that simulates several seasons at
+once. Every bundled league is loaded into memory at the same time, so clubs
+move between divisions together:
+
+```bash
+# Explore the pyramid first (no packs are modified)
+python3 -m football_sim career --list
+
+# Three seasons with the English four-tier pyramid
+python3 -m football_sim career --countries England --seasons 3 --seed 42
+
+# Several countries, optional transfer windows, saved between runs
+python3 -m football_sim career --countries England,Spain,Germany --seasons 10 \
+  --seed 42 --transfers --transfer-activity 0.1 --state career.json
+```
+
+How it works:
+
+- **Simultaneous promotion/relegation.** After all leagues finish, the bottom
+  clubs of each division swap with the top clubs of the division below. The
+  last promotion place is decided by a four-team play-off (semi-finals and
+  final) involving the next-best clubs.
+- **Configurable slots.** England uses 3/3/4 places between its four tiers;
+  Spain, Germany, France, and Italy use three between their two tiers. Other
+  countries default to three.
+- **World Elo scale.** Pack ratings are normalised inside each league, so the
+  career shifts every tier below the top down by `TIER_ELO_GAP` (120 Elo).
+  Promoted clubs start as underdogs and have to earn their new level; clubs
+  relegated from above arrive strong.
+- **Reproducible.** The same seed and inputs replay the same career. Save the
+  state with `--state`/`--save` and continue later.
+- **Temporary transfers (opt-in).** `--transfers` swaps comparable players
+  between clubs in the same division and nudges those clubs' Elo. `--state`
+  stores squads in a separate career JSON file. The bundled `data/leagues/*`
+  packs are read-only and never change, so deleting the career file restores
+  the original world.
+
+The UI has a **Career** tab for the same flow (start, advance seasons, enable
+transfers). The career world lives in the server's memory; restarting the
+server resets it.
 
 ### `fit`
 
@@ -313,12 +360,13 @@ The minute engine:
 
 Because chance rates are divided by the mean xG, the expected goals match the fast model before game-state effects.
 
-### 5. Season and cup
+### 5. Season, cup and career
 
 - Fixtures use the circle method for balanced round-robin schedules.
 - League tables use points, goal difference, goals scored, then name as tie-breakers.
 - Season Monte Carlo aggregates title, top-N, relegation, average points, average position, and points standard deviation.
 - Cup ties use a single match, then 30 minutes of extra time, then a penalty shootout.
+- Career mode keeps every league in memory, updates one world Elo scale, applies promotion/relegation and four-team promotion play-offs, and can run optional same-division transfer windows. It writes only to its own JSON state file, never to `data/`.
 
 ---
 
@@ -337,10 +385,10 @@ The language does not make a football model accurate. These do:
 
 ### Current limitations
 
-- No injuries, suspensions, transfers, or squad rotation.
+- Single-season commands have no injuries, suspensions, transfers, or squad rotation. Career mode adds simple temporary transfers but still has no wages, contracts, or ageing.
 - No in-match tactical changes beyond simple game-state effects.
 - No neutral-venue handling in the scoreline model yet.
-- No promotion/relegation or multi-division structure.
+- Promotion/relegation exists only in career mode; the `season` and `match` commands stay single-league.
 - No xG-based fitting yet; it fits on goals.
 - No betting odds, by design.
 
@@ -366,12 +414,13 @@ football-sim/
 │       ├── match.py        # fast scoreline simulator
 │       ├── playbyplay.py   # minute-by-minute engine
 │       ├── season.py       # league table and season Monte Carlo
-│       └── tournament.py   # knockout cup
+│       ├── tournament.py   # knockout cup
+│       └── career.py       # optional multi-season career world
 ├── examples/
 │   └── quickstart.py       # small library example
 ├── web.py                   # dependency-free local web UI
 ├── run_ui.sh                # Android-friendly UI launcher
-├── tests/                   # 36 unittest cases
+├── tests/                   # 67 unittest cases
 ├── data/                   # demo CSV data
 ├── pyproject.toml
 └── README.md
@@ -385,7 +434,7 @@ football-sim/
 python3 -m unittest discover -s tests -v
 ```
 
-The suite covers Poisson maths, scoreline normalization, model fitting, Monte Carlo agreement, fixture balance, league tables, play-by-play consistency, CSV loading, and cup brackets.
+The suite covers Poisson maths, scoreline normalization, model fitting, Monte Carlo agreement, fixture balance, league tables, play-by-play consistency, CSV loading, cup brackets, and the multi-season career (promotion/relegation, play-offs, reproducibility, save/load, and temporary transfers).
 
 ---
 

@@ -111,6 +111,33 @@ def _build_parser() -> argparse.ArgumentParser:
     season_parser.add_argument("--json", action="store_true")
     season_parser.set_defaults(func=cmd_season)
 
+    career_parser = subparsers.add_parser(
+        "career",
+        help="multi-season career: every league promotes and relegates together",
+    )
+    career_parser.add_argument("--data-dir", help="Base directory containing league/competition data packs")
+    career_parser.add_argument(
+        "--countries",
+        help="comma-separated countries (default: every current-season league pack)",
+    )
+    career_parser.add_argument("--seasons", type=int, default=1, help="seasons to simulate (default 1)")
+    career_parser.add_argument("--seed", type=int, default=None, help="random seed for reproducible careers")
+    career_parser.add_argument("--transfers", action="store_true", help="enable optional transfer windows")
+    career_parser.add_argument(
+        "--transfer-activity",
+        type=float,
+        default=0.10,
+        help="share of clubs involved in a transfer window (0-1, default 0.10)",
+    )
+    career_parser.add_argument(
+        "--state",
+        help="career JSON state: load it if it exists, then update it in place",
+    )
+    career_parser.add_argument("--save", help="write the career JSON state here after each season")
+    career_parser.add_argument("--list", action="store_true", help="list the bundled career pyramid and exit")
+    career_parser.add_argument("--json", action="store_true")
+    career_parser.set_defaults(func=cmd_career)
+
     cup_parser = subparsers.add_parser(
         "cup", parents=[common], help="simulate a knockout cup"
     )
@@ -314,6 +341,142 @@ def cmd_season(args: argparse.Namespace) -> int:
         print()
         print(f"Saved season state to {args.save_state}")
     return 0
+
+
+def cmd_career(args: argparse.Namespace) -> int:
+    from .data.packs import load_index
+    from .sim.career import Career
+
+    if args.list:
+        index = load_index(args.data_dir)
+        items = index.get("leagues", [])
+        seasons = sorted(
+            {str(item.get("season", ""))[:4] for item in items if item.get("season")}
+        )
+        marker = seasons[-1] if seasons else ""
+        rows = [
+            [
+                item.get("country", "") or "",
+                item.get("level", "") or "",
+                item.get("id", ""),
+                item.get("name", ""),
+                item.get("teams", ""),
+            ]
+            for item in items
+            if not marker or str(item.get("season", ""))[:4] == marker
+        ]
+        rows.sort(key=lambda row: (str(row[0]), int(row[1] or 0), str(row[2])))
+        print("Career pyramid (current-season packs)")
+        print()
+        print(_format_table(["Country", "Level", "ID", "League", "Teams"], rows, right={1, 4}))
+        print()
+        print("Use --countries England,Spain to limit a career; omit it for the whole world.")
+        return 0
+
+    rng = make_rng(args.seed)
+    state_path = Path(args.state) if args.state else None
+    if state_path and state_path.exists():
+        career = Career.load(state_path, rng=rng)
+    else:
+        countries = [c.strip() for c in (args.countries or "").split(",") if c.strip()]
+        career = Career.from_packs(
+            countries=countries or None,
+            data_dir=args.data_dir,
+            rng=rng,
+        )
+
+    save_path = Path(args.save) if args.save else state_path
+    seasons = max(0, int(args.seasons))
+    records: list[dict[str, Any]] = []
+    for _ in range(seasons):
+        records.append(
+            career.play_season(
+                transfers=bool(args.transfers),
+                transfer_activity=float(args.transfer_activity),
+            )
+        )
+        # Save after every season so an interrupted career keeps its progress.
+        if save_path:
+            career.save(save_path)
+
+    if args.json:
+        payload: dict[str, Any] = {"world": career.summary(), "seasons": records}
+        if save_path:
+            payload["saved_state"] = str(save_path)
+        print(json.dumps(payload, indent=2))
+        return 0
+
+    _print_career_world(career.summary())
+    for record in records:
+        print()
+        _print_career_season(record)
+    if save_path:
+        print()
+        print(f"Saved career state to {save_path} (bundled data packs were not modified).")
+    return 0
+
+
+def _print_career_world(summary: dict[str, Any]) -> None:
+    leagues = summary.get("leagues", [])
+    tiers: dict[str, int] = {}
+    for league in leagues:
+        tiers[league["country"]] = tiers.get(league["country"], 0) + 1
+    pyramids = [country for country, count in tiers.items() if count > 1]
+    print(
+        f"Career {summary.get('season', '')}: {len(leagues)} leagues, "
+        f"{summary.get('teams', 0)} clubs, {len(tiers)} countries"
+    )
+    if pyramids:
+        print("Multi-tier pyramids: " + ", ".join(sorted(pyramids)))
+    print()
+    rows = [
+        [league["country"], league["level"], league["name"], league["teams"]]
+        for league in leagues
+    ]
+    print(_format_table(["Country", "Level", "League", "Teams"], rows, right={1, 3}))
+
+
+def _print_career_season(record: dict[str, Any]) -> None:
+    print(f"Season {record.get('season', '')}")
+    rows = []
+    for league in record.get("leagues", []):
+        champion = league.get("champion", "")
+        points = next(
+            (row.get("points", 0) for row in league.get("table", []) if row.get("team") == champion),
+            0,
+        )
+        rows.append([league.get("country", ""), league.get("level", ""), league.get("name", ""), champion, points])
+    print(_format_table(["Country", "Level", "League", "Champion", "Pts"], rows, right={1, 4}))
+
+    moves = record.get("promotions") or []
+    if moves:
+        print()
+        print("Promotion & relegation")
+        for move in moves:
+            promoted = ", ".join(move.get("promoted", [])) or "-"
+            relegated = ", ".join(move.get("relegated", [])) or "-"
+            play = ""
+            if move.get("playoff_winner"):
+                play = f" (play-off: {move['playoff_winner']})"
+            print(
+                f"  {move.get('country', '')}: {move.get('lower_name', '')} -> "
+                f"{move.get('upper_name', '')}: up {promoted}{play}; down {relegated}"
+            )
+
+    transfers = record.get("transfers") or []
+    if transfers:
+        print()
+        print(f"Transfers: {len(transfers)} moves")
+        for transfer in transfers[:10]:
+            print(
+                f"  {transfer.get('player', '')} ({transfer.get('position', '')}): "
+                f"{transfer.get('from', '')} -> {transfer.get('to', '')}"
+            )
+        if len(transfers) > 10:
+            print(f"  ... {len(transfers) - 10} more")
+    elif record.get("transfers") is not None:
+        print()
+        print("Transfers: none")
 
 
 def cmd_cup(args: argparse.Namespace) -> int:

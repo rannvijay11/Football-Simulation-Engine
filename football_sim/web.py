@@ -144,7 +144,7 @@ HTML = r"""<!doctype html>
 <body>
   <div class="wrap">
     <h1>⚽ Football Sim</h1>
-    <div class="sub">Match forecasts, play-by-play, season projections, and persistent player progression (local engine).</div>
+    <div class="sub">Match forecasts, play-by-play, season projections, player progression, and an optional multi-season career world (local engine).</div>
 
     <div class="grid">
       <div class="panel">
@@ -178,6 +178,7 @@ HTML = r"""<!doctype html>
           <div class="tab" data-tab="play" onclick="showTab('play')">Play-by-play</div>
           <div class="tab" data-tab="season" onclick="showTab('season')">Season</div>
           <div class="tab" data-tab="cup" onclick="showTab('cup')">Cup</div>
+          <div class="tab" data-tab="career" onclick="showTab('career')">Career</div>
         </div>
 
         <div id="tab-match">
@@ -221,6 +222,22 @@ HTML = r"""<!doctype html>
           <button onclick="runCup()">Run cup</button>
         </div>
 
+        <div id="tab-career" class="hidden">
+          <div class="row">
+            <div><label>Countries (comma-separated, empty = all)</label><input id="careerCountries" placeholder="England,Spain" /></div>
+            <div><label>Seasons to advance</label><input id="careerSeasons" type="number" value="1" min="1" /></div>
+          </div>
+          <div class="row">
+            <div><label>Transfer activity (0-1)</label><input id="careerActivity" type="number" value="0.1" step="0.05" min="0" max="1" /></div>
+            <div><label>Temporary transfers</label><label style="margin-top:0"><input type="checkbox" id="careerTransfers" style="width:auto;margin-right:8px" />Enable</label></div>
+          </div>
+          <div class="row">
+            <button onclick="startCareer()">Start / reset career</button>
+            <button onclick="advanceCareer()">Advance season(s)</button>
+          </div>
+          <div class="footer">Every league promotes and relegates together, including play-offs. Same seed + inputs = identical career. The bundled data packs are never modified.</div>
+        </div>
+
         <div id="error" class="footer" style="color: #fca5a5;"></div>
       </div>
     </div>
@@ -236,7 +253,7 @@ HTML = r"""<!doctype html>
 let teams = [];
 function showTab(name) {
   for (const el of document.querySelectorAll('.tab')) el.classList.toggle('active', el.dataset.tab === name);
-  for (const id of ['match','play','season','cup']) document.getElementById('tab-'+id).classList.toggle('hidden', id !== name);
+  for (const id of ['match','play','season','cup','career']) document.getElementById('tab-'+id).classList.toggle('hidden', id !== name);
 }
 function val(id){ return document.getElementById(id).value; }
 function num(id){ const v = val(id); return v === '' ? null : Number(v); }
@@ -405,6 +422,54 @@ async function runCup(){
       <div class="two"><div>${rounds}</div><div><h3>Champion probabilities</h3><table><thead><tr><th>Team</th><th>Prob</th><th>Wins</th></tr></thead><tbody>${probs || '<tr><td colspan="3" class="muted">No sims</td></tr>'}</tbody></table></div></div>`;
   } catch(e){ setError(e.message); }
 }
+function careerPayload(action, extra={}) {
+  const countries = val('careerCountries').split(',').map(s=>s.trim()).filter(Boolean);
+  return { action, seed: num('seed'), countries, ...extra };
+}
+async function startCareer(){
+  setError('');
+  try {
+    const data = await api('/api/career', careerPayload('start'));
+    renderCareer(data);
+  } catch(e){ setError(e.message); }
+}
+async function advanceCareer(){
+  setError('');
+  try {
+    const body = careerPayload('advance', {
+      seasons: num('careerSeasons') ?? 1,
+      transfers: document.getElementById('careerTransfers').checked,
+      transfer_activity: num('careerActivity') ?? 0.1,
+    });
+    const data = await api('/api/career', body);
+    renderCareer(data);
+  } catch(e){ setError(e.message); }
+}
+function renderCareer(data){
+  const w = data.world;
+  let html = '';
+  if (w) {
+    html += `<div class="cards">
+      <div class="card"><div class="k">Career season</div><div class="v" style="font-size:20px">${esc(w.season)}</div></div>
+      <div class="card"><div class="k">Leagues</div><div class="v">${w.leagues.length}</div></div>
+      <div class="card"><div class="k">Clubs</div><div class="v">${w.teams}</div></div>
+      <div class="card"><div class="k">Countries</div><div class="v">${w.countries.length}</div></div>
+    </div>`;
+  }
+  for (const s of (data.seasons||[])) {
+    const rows = (s.leagues||[]).map(l=>{
+      const top = l.table && l.table[0];
+      return `<tr><td>${esc(l.country)}</td><td>${l.level}</td><td>${esc(l.name)}</td><td>${esc(l.champion)}</td><td>${top?top.points:''}</td></tr>`;
+    }).join('');
+    const moves = (s.promotions||[]).map(m=>`<div class="event"><div class="minute">${esc(m.country)}</div><div>${esc(m.lower_name)} → ${esc(m.upper_name)}: <strong>up</strong> ${esc(m.promoted.join(', '))}${m.playoff_winner?` <span class="muted">(play-off ${esc(m.playoff_winner)})</span>`:''}<br/><span class="muted"><strong>down</strong> ${esc(m.relegated.join(', '))}</span></div></div>`).join('');
+    const transfers = s.transfers||[];
+    html += `<h3 style="margin-top:14px">Season ${esc(s.season)}</h3>
+      <table><thead><tr><th>Country</th><th>Lvl</th><th>League</th><th>Champion</th><th>Pts</th></tr></thead><tbody>${rows}</tbody></table>`;
+    if (moves) html += `<h3 style="margin-top:14px">Promotion &amp; relegation</h3><div class="events">${moves}</div>`;
+    html += `<p class="muted" style="margin-top:8px">${transfers.length} temporary transfers${transfers.length?` — e.g. ${esc(transfers[0].player)}: ${esc(transfers[0].from)} → ${esc(transfers[0].to)}`:''}</p>`;
+  }
+  document.getElementById('output').innerHTML = html || '<div class="muted">Career ready. Advance a season.</div>';
+}
 loadPacks(); loadTeams();
 </script>
 </body>
@@ -490,6 +555,52 @@ def create_server(host: str = "127.0.0.1", port: int = 8000) -> ThreadingHTTPSer
                     probs = cup.champion_probabilities(names, sims, randomize=not bool(payload.get("seeded"))) if sims > 0 else []
                     _json(self, 200, {"tournament": result.as_dict(), "champion_probabilities": probs})
                     return
+                if parsed.path == "/api/career":
+                    from .sim.career import Career
+
+                    action = str(payload.get("action") or "advance")
+                    server = self.server
+                    with server.career_lock:  # type: ignore[attr-defined]
+                        if action == "start":
+                            countries = payload.get("countries") or None
+                            if isinstance(countries, str):
+                                countries = [c.strip() for c in countries.split(",") if c.strip()]
+                            career = Career.from_packs(
+                                countries=countries,
+                                data_dir=payload.get("data_dir"),
+                                rng=make_rng(payload.get("seed")),
+                            )
+                            server.career = career  # type: ignore[attr-defined]
+                            _json(self, 200, {"world": career.summary(), "seasons": []})
+                            return
+                        if action == "reset":
+                            server.career = None  # type: ignore[attr-defined]
+                            _json(self, 200, {"world": None, "seasons": []})
+                            return
+                        career = getattr(server, "career", None)
+                        if career is None:
+                            raise ValueError("start a career first")
+                        if action == "save":
+                            path = payload.get("path")
+                            if not path:
+                                raise ValueError("a save path is required")
+                            career.save(path)
+                            _json(self, 200, {"world": career.summary(), "seasons": [], "saved_state": path})
+                            return
+                        seasons = max(1, int(payload.get("seasons") or 1))
+                        activity = float(payload.get("transfer_activity", 0.10))
+                        records = [
+                            career.play_season(
+                                transfers=bool(payload.get("transfers")),
+                                transfer_activity=activity,
+                            )
+                            for _ in range(seasons)
+                        ]
+                        saved_state = payload.get("save")
+                        if saved_state:
+                            career.save(saved_state)
+                        _json(self, 200, {"world": career.summary(), "seasons": records, "saved_state": saved_state})
+                        return
                 _json(self, 404, {"error": "Not found"})
             except Exception as exc:  # noqa: BLE001
                 _json(self, 400, {"error": str(exc)})
@@ -497,7 +608,12 @@ def create_server(host: str = "127.0.0.1", port: int = 8000) -> ThreadingHTTPSer
         def log_message(self, format: str, *args: Any) -> None:  # noqa: A003
             return
 
-    return ThreadingHTTPServer((host, port), Handler)
+    server = ThreadingHTTPServer((host, port), Handler)
+    # The optional career world lives in memory only; it is never written to
+    # the bundled data packs.  A lock keeps concurrent requests consistent.
+    server.career = None  # type: ignore[attr-defined]
+    server.career_lock = threading.Lock()  # type: ignore[attr-defined]
+    return server
 
 
 def _match_result_dict(result: Any) -> dict[str, Any]:
