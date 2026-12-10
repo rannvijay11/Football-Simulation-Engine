@@ -22,7 +22,7 @@ python3 -m football_sim teams
 # Use a real league pack (examples)
 python3 -m football_sim teams --league epl_2026_27
 python3 -m football_sim season --league laliga_2026_27 --sims 500 --seed 42
-python3 -m football_sim cup --competition ucl --sims 1000 --seed 42
+python3 -m football_sim cup --competition ucl_2026_27 --sims 1000 --seed 42
 
 # Forecast a match, with a 10,000-run Monte Carlo check
 python3 -m football_sim match "Northbridge United" "Riverside City"
@@ -187,11 +187,16 @@ How it works:
   relegated from above arrive strong.
 - **Reproducible.** The same seed and inputs replay the same career. Save the
   state with `--state`/`--save` and continue later.
-- **Temporary transfers (opt-in).** `--transfers` swaps comparable players
-  between clubs in the same division and nudges those clubs' Elo. `--state`
-  stores squads in a separate career JSON file. The bundled `data/leagues/*`
-  packs are read-only and never change, so deleting the career file restores
-  the original world.
+- **Temporary transfers (opt-in).** `--transfers` gives every squad
+  division-relative player quality in memory, then swaps players between clubs
+  in the same division. Each club's Elo moves by the quality difference, so a
+  transfer actually changes next season's team strength; every move reports its
+  `elo_change`. `--state` stores squads in a separate career JSON file. The
+  bundled `data/leagues/*` packs are read-only and never change, so deleting the
+  career file restores the original world.
+
+Career mode uses the newest bundled season (currently **2026-27**). The old
+2024-25 packs have been removed, so a career always starts from current squads.
 
 The UI has a **Career** tab for the same flow (start, advance seasons, enable
 transfers). The career world lives in the server's memory; restarting the
@@ -366,7 +371,7 @@ Because chance rates are divided by the mean xG, the expected goals match the fa
 - League tables use points, goal difference, goals scored, then name as tie-breakers.
 - Season Monte Carlo aggregates title, top-N, relegation, average points, average position, and points standard deviation.
 - Cup ties use a single match, then 30 minutes of extra time, then a penalty shootout.
-- Career mode keeps every league in memory, updates one world Elo scale, applies promotion/relegation and four-team promotion play-offs, and can run optional same-division transfer windows. It writes only to its own JSON state file, never to `data/`.
+- Career mode keeps every league in memory, updates one world Elo scale, applies promotion/relegation and four-team promotion play-offs, and can run optional same-division transfer windows that adjust club Elo. It writes only to its own JSON state file, never to `data/`.
 
 ---
 
@@ -420,7 +425,7 @@ football-sim/
 │   └── quickstart.py       # small library example
 ├── web.py                   # dependency-free local web UI
 ├── run_ui.sh                # Android-friendly UI launcher
-├── tests/                   # 67 unittest cases
+├── tests/                   # 70 unittest cases
 ├── data/                   # demo CSV data
 ├── pyproject.toml
 └── README.md

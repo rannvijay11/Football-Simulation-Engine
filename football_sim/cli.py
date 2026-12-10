@@ -43,8 +43,8 @@ def _build_parser() -> argparse.ArgumentParser:
     )
 
     common = argparse.ArgumentParser(add_help=False)
-    common.add_argument("--league", help="Built-in league pack id/name (e.g. epl, laliga, bundesliga)")
-    common.add_argument("--competition", help="Built-in competition team pool id/name (e.g. ucl, uel, uecl)")
+    common.add_argument("--league", help="Built-in league pack id/name (e.g. epl_2026_27, laliga_2026_27)")
+    common.add_argument("--competition", help="Built-in competition team pool id/name (e.g. ucl_2026_27, uel_2026_27)")
     common.add_argument("--data-dir", help="Base directory containing league/competition data packs")
     common.add_argument("--teams-csv", help="CSV with team ratings (name,attack,defense,elo)")
     common.add_argument("--players-csv", help="CSV with player squads")
@@ -345,15 +345,12 @@ def cmd_season(args: argparse.Namespace) -> int:
 
 def cmd_career(args: argparse.Namespace) -> int:
     from .data.packs import load_index
-    from .sim.career import Career
+    from .sim.career import Career, _latest_season_marker, _matches_season
 
     if args.list:
         index = load_index(args.data_dir)
         items = index.get("leagues", [])
-        seasons = sorted(
-            {str(item.get("season", ""))[:4] for item in items if item.get("season")}
-        )
-        marker = seasons[-1] if seasons else ""
+        marker = _latest_season_marker(index)
         rows = [
             [
                 item.get("country", "") or "",
@@ -363,10 +360,14 @@ def cmd_career(args: argparse.Namespace) -> int:
                 item.get("teams", ""),
             ]
             for item in items
-            if not marker or str(item.get("season", ""))[:4] == marker
+            if _matches_season(item.get("season"), str(item.get("id", "")), marker)
         ]
         rows.sort(key=lambda row: (str(row[0]), int(row[1] or 0), str(row[2])))
-        print("Career pyramid (current-season packs)")
+        if marker.isdigit():
+            label = f"{marker}-{str(int(marker) + 1)[-2:]}"
+            print(f"Career pyramid ({label} packs)")
+        else:
+            print("Career pyramid (current-season packs)")
         print()
         print(_format_table(["Country", "Level", "ID", "League", "Teams"], rows, right={1, 4}))
         print()
@@ -468,9 +469,11 @@ def _print_career_season(record: dict[str, Any]) -> None:
         print()
         print(f"Transfers: {len(transfers)} moves")
         for transfer in transfers[:10]:
+            elo = transfer.get("elo_change")
+            impact = f" [{transfer.get('to', '')} {elo:+.1f} Elo]" if elo is not None else ""
             print(
                 f"  {transfer.get('player', '')} ({transfer.get('position', '')}): "
-                f"{transfer.get('from', '')} -> {transfer.get('to', '')}"
+                f"{transfer.get('from', '')} -> {transfer.get('to', '')}{impact}"
             )
         if len(transfers) > 10:
             print(f"  ... {len(transfers) - 10} more")

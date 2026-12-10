@@ -25,7 +25,7 @@ def load_index(base: str | Path | None = None) -> dict[str, Any]:
 def resolve_pack(kind: str, name: str, base: str | Path | None = None) -> Path:
     """Resolve a league/competition pack directory.
 
-    `name` can be an id (epl), a folder name, or a display name.
+    `name` can be an id (``epl_2026_27``), a folder name, or a display name.
     """
     root = Path(base) if base else DATA_DIR
     kind_dir = root / ("leagues" if kind == "league" else "competitions")

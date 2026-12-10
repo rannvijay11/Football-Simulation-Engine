@@ -13,6 +13,7 @@ JSON file.
 from __future__ import annotations
 
 import copy
+import hashlib
 import json
 import math
 import random
@@ -40,6 +41,22 @@ ELO_GOALS_SCALE = 0.35
 # many Elo points lower.  Promoted clubs then begin as underdogs and have to
 # earn their new level, while relegated clubs are strong in the lower tier.
 TIER_ELO_GAP = 120.0
+
+# Career squads are derived from real pack squads, but the packs are uneven:
+# some leagues carry detailed player ratings, while others repeat the same
+# placeholder ratings for every player.  A career needs player quality to
+# differ between clubs so a transfer window can actually move a team.  These
+# two scales create that variation in memory only (the pack files are never
+# touched): a club near the top of its division gets better players, and a
+# small deterministic jitter gives each player an individual quality.
+CLUB_SQUAD_ELO_SCALE = 0.10
+PLAYER_QUALITY_JITTER = 0.035
+
+# A transfer changes a club's Elo by (incoming overall - outgoing overall)
+# times this scale, capped per player so one window cannot rewrite a league.
+TRANSFER_ELO_SCALE = 180.0
+TRANSFER_ELO_CAP = 30.0
+TRANSFER_WINDOW_ELO_CAP = 80.0
 
 CAREER_VERSION = 1
 
@@ -109,6 +126,50 @@ def _matches_season(season: Any, pack_id: str, marker: str) -> bool:
     if text:
         return text[:4] == marker
     return f"_{marker}_" in pack_id
+
+
+_QUALITY_ATTRIBUTES = (
+    "finishing",
+    "creativity",
+    "defense",
+    "pace",
+    "stamina",
+    "goalkeeping",
+)
+
+
+def _player_quality_offset(name: str) -> float:
+    """A stable value in ``[-1, 1]`` for a player name."""
+    digest = hashlib.blake2b(name.encode("utf-8"), digest_size=8).digest()
+    return (int.from_bytes(digest, "big") / 2**64) * 2.0 - 1.0
+
+
+def _prepare_career_squads(
+    leagues: Iterable[CareerLeague], teams: dict[str, Team]
+) -> None:
+    """Give career squads division-relative quality, in memory only.
+
+    Some packs contain real, varied player ratings; others repeat the same
+    placeholder for every player.  Career transfers need a difference in
+    player quality to have an effect, so this paints each squad with its
+    club's position in the division plus a small deterministic per-player
+    jitter.  It never writes to ``data/``.
+    """
+    for league in leagues:
+        members = [teams[name] for name in league.teams if name in teams]
+        if not members:
+            continue
+        mean_elo = sum(team.elo for team in members) / len(members)
+        for team in members:
+            club_delta = (team.elo - mean_elo) / 400.0
+            club_factor = 1.0 + CLUB_SQUAD_ELO_SCALE * club_delta
+            for player in team.players:
+                jitter = PLAYER_QUALITY_JITTER * _player_quality_offset(
+                    f"{player.name}|{player.position}"
+                )
+                factor = max(0.65, club_factor + jitter)
+                for attribute in _QUALITY_ATTRIBUTES:
+                    setattr(player, attribute, getattr(player, attribute) * factor)
 
 
 @dataclass
@@ -228,7 +289,7 @@ class Career:
         season_marker: str | None = None,
         data_dir: str | Path | None = None,
         rng: random.Random | None = None,
-        season: int = 2026,
+        season: int | None = None,
     ) -> "Career":
         """Build a career world from the newest season's league packs.
 
@@ -241,6 +302,8 @@ class Career:
         index = load_index(data_dir)
         if season_marker is None:
             season_marker = _latest_season_marker(index)
+        if season is None:
+            season = int(season_marker) if season_marker.isdigit() else 2026
         teams: dict[str, Team] = {}
         leagues: list[CareerLeague] = []
         seen_ids: set[str] = set()
@@ -299,6 +362,7 @@ class Career:
         if not leagues:
             raise ValueError("no current-season leagues found for this career")
         leagues.sort(key=lambda league: (league.country, league.level, league.name))
+        _prepare_career_squads(leagues, teams)
         return cls(leagues, teams, season=season, rng=rng)
 
     @classmethod
@@ -650,6 +714,7 @@ class Career:
         swaps = max(1, int(total_clubs * activity))
         records: list[dict[str, Any]] = []
         moved: set[int] = set()
+        window_elo: dict[str, float] = {}
 
         for _ in range(swaps):
             pool = self.rng.choice(pools)
@@ -680,8 +745,18 @@ class Career:
             ]
             second_player = self.rng.choice(close or second_players)
 
-            before_first = _squad_rating(first)
-            before_second = _squad_rating(second)
+            first_quality = first_player.overall
+            second_quality = second_player.overall
+            # The first club loses first_player (who leaves) and gains
+            # second_player (who arrives), and vice versa for the second club.
+            first_change = (second_quality - first_quality) * TRANSFER_ELO_SCALE
+            second_change = (first_quality - second_quality) * TRANSFER_ELO_SCALE
+            first_change = _clamp_transfer_change(
+                first, first_change, window_elo
+            )
+            second_change = _clamp_transfer_change(
+                second, second_change, window_elo
+            )
 
             first.players.remove(first_player)
             second.players.remove(second_player)
@@ -689,13 +764,8 @@ class Career:
             second.players.append(first_player)
             moved.add(id(first_player))
             moved.add(id(second_player))
-
-            after_first = _squad_rating(first)
-            after_second = _squad_rating(second)
-
-            # A transfer window should nudge strength, not dominate it.
-            first.elo += (after_first - before_first) * 180.0
-            second.elo += (after_second - before_second) * 180.0
+            first.elo += first_change
+            second.elo += second_change
 
             records.append(
                 {
@@ -704,7 +774,8 @@ class Career:
                     "from": first.name,
                     "to": second.name,
                     "position": first_player.position,
-                    "rating": round(first_player.overall, 3),
+                    "rating": round(first_quality, 3),
+                    "elo_change": round(second_change, 2),
                 }
             )
             records.append(
@@ -714,7 +785,8 @@ class Career:
                     "from": second.name,
                     "to": first.name,
                     "position": second_player.position,
-                    "rating": round(second_player.overall, 3),
+                    "rating": round(second_quality, 3),
+                    "elo_change": round(first_change, 2),
                 }
             )
         return records
@@ -754,11 +826,20 @@ def _count_position(team: Team, position: str) -> int:
     return sum(1 for player in team.players if player.position == position)
 
 
-def _squad_rating(team: Team) -> float:
-    if not team.players:
-        return 1.0
-    values = sorted((player.overall for player in team.players), reverse=True)[:11]
-    return sum(values) / len(values)
+def _clamp_transfer_change(
+    team: Team, change: float, window: dict[str, float]
+) -> float:
+    """Clamp one transfer's Elo move and the club's whole-window total."""
+    change = max(-TRANSFER_ELO_CAP, min(TRANSFER_ELO_CAP, change))
+    used = window.get(team.name, 0.0)
+    if change > 0:
+        room = max(0.0, TRANSFER_WINDOW_ELO_CAP - max(used, 0.0))
+        change = min(change, room)
+    else:
+        room = max(0.0, TRANSFER_WINDOW_ELO_CAP - max(-used, 0.0))
+        change = max(change, -room)
+    window[team.name] = used + change
+    return change
 
 
 def _player_to_dict(player: Player) -> dict[str, Any]:

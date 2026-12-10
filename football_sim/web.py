@@ -235,7 +235,7 @@ HTML = r"""<!doctype html>
             <button onclick="startCareer()">Start / reset career</button>
             <button onclick="advanceCareer()">Advance season(s)</button>
           </div>
-          <div class="footer">Every league promotes and relegates together, including play-offs. Same seed + inputs = identical career. The bundled data packs are never modified.</div>
+          <div class="footer">Every league promotes and relegates together, including play-offs. Temporary transfers change squad quality and club Elo, so they affect later seasons. Same seed + inputs = identical career. The bundled data packs are never modified.</div>
         </div>
 
         <div id="error" class="footer" style="color: #fca5a5;"></div>
@@ -463,10 +463,14 @@ function renderCareer(data){
     }).join('');
     const moves = (s.promotions||[]).map(m=>`<div class="event"><div class="minute">${esc(m.country)}</div><div>${esc(m.lower_name)} → ${esc(m.upper_name)}: <strong>up</strong> ${esc(m.promoted.join(', '))}${m.playoff_winner?` <span class="muted">(play-off ${esc(m.playoff_winner)})</span>`:''}<br/><span class="muted"><strong>down</strong> ${esc(m.relegated.join(', '))}</span></div></div>`).join('');
     const transfers = s.transfers||[];
+    const firstTransfer = transfers[0];
+    const transferExample = firstTransfer
+      ? ` — e.g. ${esc(firstTransfer.player)}: ${esc(firstTransfer.from)} → ${esc(firstTransfer.to)}${firstTransfer.elo_change != null ? ` (${firstTransfer.elo_change > 0 ? '+' : ''}${Number(firstTransfer.elo_change).toFixed(1)} Elo)` : ''}`
+      : '';
     html += `<h3 style="margin-top:14px">Season ${esc(s.season)}</h3>
       <table><thead><tr><th>Country</th><th>Lvl</th><th>League</th><th>Champion</th><th>Pts</th></tr></thead><tbody>${rows}</tbody></table>`;
     if (moves) html += `<h3 style="margin-top:14px">Promotion &amp; relegation</h3><div class="events">${moves}</div>`;
-    html += `<p class="muted" style="margin-top:8px">${transfers.length} temporary transfers${transfers.length?` — e.g. ${esc(transfers[0].player)}: ${esc(transfers[0].from)} → ${esc(transfers[0].to)}`:''}</p>`;
+    html += `<p class="muted" style="margin-top:8px">${transfers.length} temporary transfers${transferExample}</p>`;
   }
   document.getElementById('output').innerHTML = html || '<div class="muted">Career ready. Advance a season.</div>';
 }

@@ -1,5 +1,8 @@
 # Data packs
 
+The bundled packs are the **2026-27** season. Older 2024-25 packs were
+removed so career mode always starts from current squads.
+
 - `data/leagues/<league_id>/teams.csv` (+ optional `players.csv`, `matches.csv`)
 - `data/competitions/<competition_id>/teams.csv` for cup/team-pool lists
 - `data/index.json` lists available packs.

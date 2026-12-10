@@ -10,6 +10,7 @@ from football_sim.data.models import Player, Team
 from football_sim.sim.career import (
     DEFAULT_PROMOTION_SLOTS,
     TIER_ELO_GAP,
+    TRANSFER_ELO_CAP,
     Career,
     CareerLeague,
     _available_countries,
@@ -21,7 +22,7 @@ from football_sim.utils.rng import make_rng
 DATA_DIR = Path(__file__).resolve().parent.parent / "data"
 
 
-def _players(team: str) -> list[Player]:
+def _players(team: str, quality: float = 1.05) -> list[Player]:
     squad = []
     for position, count in (("GK", 2), ("DF", 4), ("MF", 4), ("FW", 2)):
         for index in range(count):
@@ -29,20 +30,26 @@ def _players(team: str) -> list[Player]:
                 Player(
                     name=f"{team} {position}{index}",
                     position=position,
-                    finishing=1.05,
-                    creativity=1.05,
-                    defense=1.05,
-                    pace=1.05,
-                    stamina=1.05,
-                    discipline=1.05,
-                    goalkeeping=1.05,
+                    finishing=quality,
+                    creativity=quality,
+                    defense=quality,
+                    pace=quality,
+                    stamina=quality,
+                    discipline=quality,
+                    goalkeeping=quality,
                 )
             )
     return squad
 
 
-def _team(name: str, elo: float = 1500.0, *, squad: bool = True) -> Team:
-    return Team(name=name, elo=elo, players=_players(name) if squad else [])
+def _team(
+    name: str,
+    elo: float = 1500.0,
+    *,
+    squad: bool = True,
+    quality: float = 1.05,
+) -> Team:
+    return Team(name=name, elo=elo, players=_players(name, quality) if squad else [])
 
 
 def _world(seed: int = 3, *, squads: bool = True) -> Career:
@@ -58,6 +65,36 @@ def _world(seed: int = 3, *, squads: bool = True) -> Career:
             country="Testland",
             level=2,
             teams=[t.name for t in second],
+        ),
+    ]
+    teams = {team.name: team for team in (*top, *second)}
+    return Career(leagues, teams, season=2026, rng=make_rng(seed))
+
+
+def _varied_world(seed: int = 3) -> Career:
+    """A synthetic world where clubs have genuinely different player quality."""
+    top = [
+        _team(f"Top {index}", 1600 - index * 25, quality=1.20 - index * 0.02)
+        for index in range(8)
+    ]
+    second = [
+        _team(f"Second {index}", 1400 - index * 25, quality=1.00 - index * 0.02)
+        for index in range(8)
+    ]
+    leagues = [
+        CareerLeague(
+            id="top",
+            name="Top League",
+            country="Testland",
+            level=1,
+            teams=[team.name for team in top],
+        ),
+        CareerLeague(
+            id="second",
+            name="Second League",
+            country="Testland",
+            level=2,
+            teams=[team.name for team in second],
         ),
     ]
     teams = {team.name: team for team in (*top, *second)}
@@ -174,6 +211,7 @@ class CareerTransferTests(unittest.TestCase):
         for transfer in record["transfers"]:
             self.assertIn(transfer["player"], [p.name for p in career.teams[transfer["to"]].players])
             self.assertNotIn(transfer["player"], [p.name for p in career.teams[transfer["from"]].players])
+            self.assertIn("elo_change", transfer)
         self.assertEqual(
             {name: len(team.players) for name, team in career.teams.items()}, sizes
         )
@@ -182,6 +220,47 @@ class CareerTransferTests(unittest.TestCase):
         career = _world(squads=False)
         record = career.play_season(transfers=True, transfer_activity=1.0)
         self.assertEqual(record["transfers"], [])
+
+    def test_transfers_change_team_strength(self) -> None:
+        career = _varied_world(seed=7)
+        before = {name: team.elo for name, team in career.teams.items()}
+        records = career._simulate_transfers("2026-27", activity=0.6)
+
+        self.assertTrue(records)
+        impactful = [row for row in records if abs(row["elo_change"]) > 0.01]
+        self.assertTrue(impactful)
+        for row in records:
+            self.assertLessEqual(abs(row["elo_change"]), TRANSFER_ELO_CAP + 1e-9)
+        moved = {
+            name
+            for name, team in career.teams.items()
+            if abs(team.elo - before[name]) > 1e-9
+        }
+        self.assertTrue(moved)
+        self.assertTrue({row["to"] for row in impactful} & moved)
+
+    def test_transfer_records_are_deterministic(self) -> None:
+        first = _varied_world(seed=9)
+        second = _varied_world(seed=9)
+        self.assertEqual(
+            json.dumps(first._simulate_transfers("2026-27", activity=0.4), sort_keys=True),
+            json.dumps(second._simulate_transfers("2026-27", activity=0.4), sort_keys=True),
+        )
+
+    def test_transfers_alter_the_next_season(self) -> None:
+        without = _varied_world(seed=5)
+        with_transfers = _varied_world(seed=5)
+        without.play_season(transfers=False)
+        with_transfers.play_season(transfers=True, transfer_activity=1.0)
+
+        without.rng = make_rng(77)
+        with_transfers.rng = make_rng(77)
+        plain = without.play_season()
+        changed = with_transfers.play_season()
+        self.assertNotEqual(
+            json.dumps(plain["leagues"], sort_keys=True),
+            json.dumps(changed["leagues"], sort_keys=True),
+        )
 
 
 class CareerPersistenceTests(unittest.TestCase):
@@ -255,6 +334,11 @@ class CareerPackTests(unittest.TestCase):
 
         before = digest()
         career = Career.from_packs(countries=["England"], data_dir=DATA_DIR, rng=make_rng(4))
+        self.assertEqual(career.season, 2026)
+        self.assertEqual(career.season_label, "2026-27")
+        self.assertTrue(
+            all(league.id.endswith("_2026_27") for league in career._sorted_leagues())
+        )
         self.assertEqual(
             [league.level for league in career._sorted_leagues()], [1, 2, 3, 4]
         )
@@ -271,6 +355,9 @@ class CareerPackTests(unittest.TestCase):
         self.assertGreater(average[2], average[3])
         self.assertGreater(average[3], average[4])
         self.assertAlmostEqual(average[1] - average[2], TIER_ELO_GAP, delta=10.0)
+
+        window = career._simulate_transfers("2026-27", activity=0.1)
+        self.assertTrue(any(abs(row["elo_change"]) > 0.01 for row in window))
 
         career.play_season(transfers=True, transfer_activity=0.05)
         with tempfile.TemporaryDirectory() as tmp:
