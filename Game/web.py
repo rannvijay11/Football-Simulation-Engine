@@ -1,0 +1,756 @@
+from __future__ import annotations
+
+import json
+import threading
+import webbrowser
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+from pathlib import Path
+from typing import Any
+from urllib.parse import parse_qs, urlparse
+
+from .career import ManagerCareer
+
+DEFAULT_SAVE = Path(__file__).resolve().parent / "saves" / "career.json"
+
+STATE: dict[str, Any] = {"career": None, "save": DEFAULT_SAVE}
+LOCK = threading.RLock()
+
+
+def _query(handler: BaseHTTPRequestHandler) -> dict[str, str]:
+    parsed = urlparse(handler.path)
+    return {key: values[0] for key, values in parse_qs(parsed.query).items()}
+
+
+def _json(handler: BaseHTTPRequestHandler, status: int, payload: Any) -> None:
+    body = json.dumps(payload, ensure_ascii=False).encode("utf-8")
+    handler.send_response(status)
+    handler.send_header("Content-Type", "application/json; charset=utf-8")
+    handler.send_header("Content-Length", str(len(body)))
+    handler.send_header("Cache-Control", "no-store")
+    handler.end_headers()
+    handler.wfile.write(body)
+
+
+def _read_json(handler: BaseHTTPRequestHandler) -> dict[str, Any]:
+    length = int(handler.headers.get("Content-Length") or 0)
+    if not length:
+        return {}
+    try:
+        return json.loads(handler.rfile.read(length).decode("utf-8"))
+    except Exception:
+        return {}
+
+
+def _career() -> ManagerCareer:
+    career = STATE.get("career")
+    if career is None:
+        raise ValueError("no career loaded; create one first")
+    return career
+
+
+def _autosave(career: ManagerCareer) -> None:
+    path = Path(STATE["save"])
+    path.parent.mkdir(parents=True, exist_ok=True)
+    career.save(path)
+
+
+def _serve_asset(handler: BaseHTTPRequestHandler, url_path: str) -> bool:
+    suffix = url_path[len("/assets/"):]
+    root = Path(__file__).resolve().parent / "assets"
+    candidate = (root / suffix).resolve()
+    if not candidate.is_relative_to(root.resolve()) or not candidate.is_file():
+        return False
+    content_types = {
+        ".png": "image/png",
+        ".jpg": "image/jpeg",
+        ".jpeg": "image/jpeg",
+        ".webp": "image/webp",
+        ".svg": "image/svg+xml",
+        ".gif": "image/gif",
+    }
+    body = candidate.read_bytes()
+    handler.send_response(200)
+    handler.send_header("Content-Type", content_types.get(candidate.suffix.lower(), "application/octet-stream"))
+    handler.send_header("Content-Length", str(len(body)))
+    handler.send_header("Cache-Control", "public, max-age=604800")
+    handler.end_headers()
+    handler.wfile.write(body)
+    return True
+
+
+INDEX_HTML = r"""<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Game 27 — Deep Career</title>
+<style>
+:root{
+  --bg:#0b1220;--panel:#111c31;--panel2:#16243d;--line:#233758;--text:#e8eefc;
+  --muted:#8fa3c4;--accent:#38e07b;--accent2:#4aa8ff;--warn:#ffb347;--bad:#ff5c72;
+  --gold:#ffd166;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:
+  radial-gradient(1200px 600px at 80% -10%,#17305a 0%,transparent 60%),
+  radial-gradient(900px 500px at -10% 10%,#123d31 0%,transparent 55%),var(--bg);
+  color:var(--text);min-height:100vh}
+a{color:var(--accent2);text-decoration:none}
+.top{display:flex;align-items:center;gap:14px;padding:14px 22px;border-bottom:1px solid var(--line);
+  background:rgba(9,16,29,.85);backdrop-filter:blur(10px);position:sticky;top:0;z-index:20}
+.brand{font-weight:800;letter-spacing:.12em;font-size:13px;color:var(--accent)}
+.brand span{color:var(--muted);font-weight:600}
+.crumbs{display:flex;gap:8px;align-items:center;color:var(--muted);font-size:13px;flex:1;min-width:0}
+.crumbs b{color:var(--text);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.season{background:var(--panel2);border:1px solid var(--line);padding:5px 10px;border-radius:999px;font-size:12px;color:var(--gold)}
+.layout{display:grid;grid-template-columns:230px 1fr;min-height:calc(100vh - 60px)}
+.side{border-right:1px solid var(--line);padding:16px 12px;display:flex;flex-direction:column;gap:6px;background:rgba(13,22,39,.55)}
+.nav{display:flex;align-items:center;gap:10px;padding:11px 12px;border-radius:10px;cursor:pointer;color:var(--muted);font-weight:600;font-size:14px;border:1px solid transparent}
+.nav:hover{background:var(--panel);color:var(--text)}
+.nav.active{background:linear-gradient(90deg,rgba(56,224,123,.18),rgba(56,224,123,.03));border-color:rgba(56,224,123,.35);color:var(--text)}
+.side .spacer{flex:1}
+.side .foot{font-size:11px;color:var(--muted);line-height:1.5;padding:10px}
+main{padding:22px;max-width:1400px;width:100%}
+.grid{display:grid;gap:16px}
+.g2{grid-template-columns:1.5fr 1fr}
+.g3{grid-template-columns:repeat(3,1fr)}
+@media(max-width:1000px){.layout{grid-template-columns:1fr}.side{flex-direction:row;overflow:auto;border-right:0;border-bottom:1px solid var(--line);padding:8px}.side .spacer,.side .foot{display:none}.g2,.g3{grid-template-columns:1fr}}
+.card{background:linear-gradient(180deg,var(--panel),rgba(17,28,49,.7));border:1px solid var(--line);border-radius:14px;padding:16px;box-shadow:0 10px 30px rgba(0,0,0,.18)}
+.card h2{margin:0 0 12px;font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.hero{display:flex;gap:18px;align-items:center}
+.crest{width:74px;height:74px;object-fit:contain;background:#fff;border-radius:12px;padding:6px;flex:none}
+.crest.sm{width:26px;height:26px;border-radius:6px;padding:2px;background:#fff}
+.crest.lg{width:56px;height:56px;border-radius:10px;padding:5px;background:#fff}
+.hero h1{margin:0;font-size:26px;line-height:1.1}
+.hero .sub{color:var(--muted);margin-top:5px;font-size:13px}
+.pill{display:inline-flex;align-items:center;gap:6px;padding:4px 9px;border-radius:999px;font-size:11px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;border:1px solid var(--line);color:var(--muted);background:var(--panel2)}
+.pill.good{color:var(--accent);border-color:rgba(56,224,123,.4);background:rgba(56,224,123,.09)}
+.pill.bad{color:var(--bad);border-color:rgba(255,92,114,.4);background:rgba(255,92,114,.09)}
+.pill.warn{color:var(--warn);border-color:rgba(255,179,71,.4);background:rgba(255,179,71,.09)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:16px}
+@media(max-width:700px){.stats{grid-template-columns:repeat(2,1fr)}}
+.stat{background:rgba(8,14,26,.55);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.stat .k{font-size:10px;text-transform:uppercase;letter-spacing:.1em;color:var(--muted)}
+.stat .v{font-size:20px;font-weight:800;margin-top:3px}
+.stat .v small{font-size:11px;color:var(--muted);font-weight:600}
+.btn{appearance:none;border:1px solid var(--line);background:var(--panel2);color:var(--text);padding:9px 14px;border-radius:10px;font-weight:700;font-size:13px;cursor:pointer;transition:.15s}
+.btn:hover{border-color:var(--accent2)}
+.btn.primary{background:linear-gradient(180deg,#39e884,#23b967);color:#04120a;border-color:transparent}
+.btn.primary:hover{filter:brightness(1.08)}
+.btn.ghost{background:transparent}
+.btn.small{padding:6px 10px;font-size:12px;border-radius:8px}
+.btn.danger:hover{border-color:var(--bad);color:var(--bad)}
+.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th{text-align:left;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);padding:7px 8px;border-bottom:1px solid var(--line)}
+td{padding:8px;border-bottom:1px solid rgba(35,55,88,.5);vertical-align:middle}
+tr:hover td{background:rgba(74,168,255,.045)}
+.num{text-align:right;font-variant-numeric:tabular-nums}
+.center{text-align:center}
+.muted{color:var(--muted)}
+.small{font-size:12px}
+.tiny{font-size:11px}
+.teamcell{display:flex;align-items:center;gap:9px;min-width:0}
+.teamcell b{font-weight:650;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pos{width:26px;height:22px;border-radius:6px;display:inline-flex;align-items:center;justify-content:center;font-size:11px;font-weight:800;background:var(--panel2);color:var(--muted)}
+.pos.up{background:rgba(56,224,123,.18);color:var(--accent)}
+.pos.down{background:rgba(255,92,114,.18);color:var(--bad)}
+.pos.eur{background:rgba(74,168,255,.16);color:var(--accent2)}
+.msg{border:1px solid var(--line);background:rgba(8,14,26,.45);border-radius:10px;padding:11px 12px;margin-bottom:9px}
+.msg .from{font-size:10px;text-transform:uppercase;letter-spacing:.1em;color:var(--accent2);font-weight:800}
+.msg .subj{font-weight:700;margin:3px 0 4px}
+.msg .body{font-size:12.5px;color:var(--muted);white-space:pre-wrap;line-height:1.5}
+.fixture{display:grid;grid-template-columns:60px 1fr auto 1fr;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid rgba(35,55,88,.5);font-size:13px}
+.fixture .md{font-size:10px;color:var(--muted);letter-spacing:.08em}
+.fixture .h{text-align:right}
+.fixture .v{font-size:10px;color:var(--muted);padding:2px 7px;border:1px solid var(--line);border-radius:6px}
+input,select{background:#0a1322;border:1px solid var(--line);color:var(--text);border-radius:9px;padding:9px 11px;font-size:13px;outline:none}
+input:focus,select:focus{border-color:var(--accent2)}
+label{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:700;display:block;margin-bottom:5px}
+.formgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;align-items:end}
+.toast{position:fixed;right:18px;bottom:18px;padding:12px 16px;border-radius:10px;background:#173f2b;border:1px solid rgba(56,224,123,.5);color:#d8ffe8;font-size:13px;font-weight:650;opacity:0;transform:translateY(8px);transition:.25s;z-index:50;max-width:420px}
+.toast.show{opacity:1;transform:none}
+.toast.err{background:#3f1720;border-color:rgba(255,92,114,.5);color:#ffdbe1}
+.hidden{display:none!important}
+.bar{height:6px;border-radius:99px;background:#0a1322;overflow:hidden}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--accent),#9ef0bf)}
+.overlay{position:fixed;inset:0;background:rgba(4,9,18,.82);backdrop-filter:blur(6px);display:flex;align-items:center;justify-content:center;z-index:40;padding:20px}
+.modal{width:min(760px,100%);max-height:88vh;overflow:auto}
+.kv{display:grid;grid-template-columns:1fr 1fr;gap:8px 18px;font-size:13px}
+.kv .k{color:var(--muted)}
+.empty{padding:26px;text-align:center;color:var(--muted);font-size:13px}
+.tabs{display:flex;gap:6px;margin-bottom:12px;flex-wrap:wrap}
+.tab{padding:6px 11px;border-radius:8px;border:1px solid var(--line);background:transparent;color:var(--muted);font-size:12px;font-weight:700;cursor:pointer}
+.tab.active{background:var(--panel2);color:var(--text);border-color:var(--accent2)}
+</style>
+</head>
+<body>
+<div class="top">
+  <div class="brand">GAME<span>27</span></div>
+  <div class="crumbs" id="crumbs"><b>Deep career mode</b><span class="muted">· loading…</span></div>
+  <span class="season" id="season">—</span>
+  <button class="btn small primary" id="continueBtn">Continue</button>
+</div>
+<div class="layout">
+  <aside class="side">
+    <div class="nav active" data-tab="dashboard">▦ Dashboard</div>
+    <div class="nav" data-tab="squad">👥 Squad</div>
+    <div class="nav" data-tab="transfers">⇄ Transfers</div>
+    <div class="nav" data-tab="fixtures">📅 Fixtures</div>
+    <div class="nav" data-tab="league">🏆 League</div>
+    <div class="nav" data-tab="inbox">✉ Inbox</div>
+    <div class="spacer"></div>
+    <div class="foot">Real 2026-27 squads, real club and league crests, promotion &amp; relegation across every league, transfers, tactics and a living inbox.<br/><br/>Seed: <b id="seedLabel">—</b></div>
+  </aside>
+  <main id="app"></main>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>
+const $ = (sel) => document.querySelector(sel);
+const el = (tag, attrs={}, html="") => {
+  const n = document.createElement(tag);
+  for (const [k,v] of Object.entries(attrs)) {
+    if (k === "class") n.className = v;
+    else if (k.startsWith("on")) n.addEventListener(k.slice(2), v);
+    else n.setAttribute(k, v);
+  }
+  if (html !== "") n.innerHTML = html;
+  return n;
+};
+const fmt = (n) => n == null ? "—" : Number(n).toLocaleString("en-GB");
+const money = (n) => {
+  if (n == null) return "—";
+  if (n >= 1e9) return "£" + (n/1e9).toFixed(2) + "B";
+  if (n >= 1e6) return "£" + (n/1e6).toFixed(2) + "M";
+  if (n >= 1e3) return "£" + Math.round(n/1e3) + "k";
+  return "£" + n;
+};
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let STATE = null;
+let TAB = "dashboard";
+
+function toast(msg, err=false) {
+  const t = $("#toast");
+  t.textContent = msg;
+  t.className = "toast show" + (err ? " err" : "");
+  clearTimeout(toast._t);
+  toast._t = setTimeout(() => t.className = "toast", 3400);
+}
+
+async function api(path, opts={}) {
+  const res = await fetch(path, {headers:{"Content-Type":"application/json"}, ...opts});
+  let data = null;
+  try { data = await res.json(); } catch(e) {}
+  if (!res.ok) throw new Error((data && (data.error || data.detail)) || ("HTTP " + res.status));
+  return data;
+}
+
+function crest(url, cls="crest sm") {
+  if (!url) return '<span class="crest sm" style="display:inline-block;background:#20304d"></span>';
+  return `<img class="${cls}" src="${esc(url)}" alt="" loading="lazy" onerror="this.style.visibility='hidden'">`;
+}
+function leaguePill(league) {
+  if (!league) return '<span class="pill">No league</span>';
+  return `<span class="pill">${crest(league.logo, "crest sm")}<span>${esc(league.name)}</span></span>`;
+}
+function formDots(form) {
+  if (!form) return '<span class="muted tiny">—</span>';
+  return [...form].map(c => `<span class="pill ${c==="W"?"good":c==="L"?"bad":"warn"}" style="padding:2px 6px;font-size:9px">${c}</span>`).join(" ");
+}
+
+function renderDashboard() {
+  const c = STATE;
+  const club = c.club || {};
+  const fin = c.finances || {};
+  const app = $("#app");
+  app.innerHTML = "";
+  const hero = el("div","card");
+  hero.innerHTML = `
+    <div class="hero">
+      ${crest(club.logo, "crest lg")}
+      <div style="min-width:0;flex:1">
+        <div class="row" style="gap:8px;margin-bottom:4px">
+          <h1>${esc(club.name || "—")}</h1>
+          <span class="pill good">${esc(c.manager.name)}</span>
+        </div>
+        <div class="sub row" style="gap:8px">${leaguePill(c.league)} <span class="muted">Reputation ${esc(c.manager.reputation)}</span> <span class="muted">·</span> <span class="muted">${esc(c.season)} season</span></div>
+      </div>
+      <div style="text-align:right">
+        <div class="muted tiny">Squad average</div>
+        <div style="font-size:26px;font-weight:800">${(club.avg_overall ?? 0).toFixed(2)}</div>
+      </div>
+    </div>
+    <div class="stats">
+      <div class="stat"><div class="k">Transfer budget</div><div class="v">${money(fin.transfer_budget)}</div></div>
+      <div class="stat"><div class="k">Weekly wages</div><div class="v">${money(fin.weekly_wage_bill)}</div></div>
+      <div class="stat"><div class="k">Squad value</div><div class="v">${money(fin.squad_value)}</div></div>
+      <div class="stat"><div class="k">Squad size</div><div class="v">${fin.squad_size ?? 0} <small>/ 30</small></div></div>
+    </div>
+  `;
+  app.appendChild(hero);
+
+  const grid = el("div","grid g2");
+  const left = el("div","grid");
+  const right = el("div","grid");
+
+  // League table preview
+  const tableCard = el("div","card");
+  const rows = (c.current_table || []).map((r, i) => {
+    const pos = r.position || i+1;
+    const cls = pos <= 4 ? "eur" : pos >= (c.current_table.length - 3) ? "down" : "";
+    return `<tr>
+      <td><span class="pos ${cls}">${pos}</span></td>
+      <td><div class="teamcell">${crest((c.logos.clubs||{})[r.team])}<b>${esc(r.team)}</b></div></td>
+      <td class="num">${r.played ?? 0}</td>
+      <td class="num">${r.won ?? 0}</td>
+      <td class="num">${r.drawn ?? 0}</td>
+      <td class="num">${r.lost ?? 0}</td>
+      <td class="num">${r.goal_difference > 0 ? "+" : ""}${r.goal_difference ?? 0}</td>
+      <td class="num"><b>${r.points ?? 0}</b></td>
+      <td class="center">${formDots(r.form)}</td>
+    </tr>`;
+  }).join("");
+  tableCard.innerHTML = `<h2>League table ${c.current_table?.[0]?.projected ? '<span class="pill warn" style="margin-left:8px">Pre-season projection</span>' : ""}</h2>
+    <table><thead><tr><th>#</th><th>Club</th><th class="num">P</th><th class="num">W</th><th class="num">D</th><th class="num">L</th><th class="num">GD</th><th class="num">Pts</th><th class="center">Form</th></tr></thead><tbody>${rows || '<tr><td colspan="9" class="empty">No table yet</td></tr>'}</tbody></table>`;
+  left.appendChild(tableCard);
+
+  // Recent season history
+  const histCard = el("div","card");
+  const hist = (c.history || []).slice().reverse();
+  histCard.innerHTML = `<h2>Manager history</h2>` + (hist.length ? hist.map(h => `
+    <div class="row" style="justify-content:space-between;border-bottom:1px solid rgba(35,55,88,.5);padding:8px 0">
+      <div><b>${esc(h.season)}</b> <span class="muted small">${esc(h.league || "")}</span></div>
+      <div class="row" style="gap:8px">
+        <span class="pill ${h.promoted?"good":h.relegated?"bad":""}">${h.promoted?"Promoted":h.relegated?"Relegated":"P"+(h.position ?? "—")}</span>
+        <span class="muted small">${h.points ?? 0} pts</span>
+      </div>
+    </div>`).join("") : '<div class="empty">No completed seasons yet. Hit Continue to simulate the first season.</div>');
+  left.appendChild(histCard);
+
+  // Inbox
+  const inboxCard = el("div","card");
+  inboxCard.innerHTML = `<h2>Inbox</h2>` + ((c.inbox||[]).length ? c.inbox.slice(0,4).map(m => `
+    <div class="msg"><div class="from">${esc(m.from)}</div><div class="subj">${esc(m.subject)}</div><div class="body">${esc(m.body)}</div></div>`).join("") : '<div class="empty">No messages.</div>');
+  right.appendChild(inboxCard);
+
+  // Job offers
+  const jobsCard = el("div","card");
+  jobsCard.innerHTML = `<h2>Job offers</h2>` + ((c.job_offers||[]).length ? c.job_offers.map(o => `
+    <div class="row" style="justify-content:space-between;border-bottom:1px solid rgba(35,55,88,.5);padding:9px 0;gap:10px">
+      <div style="min-width:0">
+        <div class="teamcell">${crest((c.logos.clubs||{})[o.club])}<b>${esc(o.club)}</b></div>
+        <div class="tiny muted" style="margin-top:3px">${esc(o.league_name)} · ${esc(o.reason)}</div>
+      </div>
+      <button class="btn small" onclick="acceptJob('${esc(o.club).replace(/'/g,"\\'")}')">Take job</button>
+    </div>`).join("") : '<div class="empty">No offers right now. Win matches to raise your reputation.</div>');
+  right.appendChild(jobsCard);
+
+  // Transfer log
+  const logCard = el("div","card");
+  logCard.innerHTML = `<h2>Recent transfers</h2>` + ((c.transfer_log||[]).length ? c.transfer_log.slice(0,8).map(t => `
+    <div class="row" style="justify-content:space-between;padding:6px 0;border-bottom:1px solid rgba(35,55,88,.4);font-size:13px">
+      <div><b>${esc(t.player)}</b> <span class="pill" style="padding:1px 6px">${esc(t.position)}</span></div>
+      <div class="muted small">${t.to === c.manager.club ? "IN from " + esc(t.from) : "OUT"} · ${money(t.fee)}</div>
+    </div>`).join("") : '<div class="empty">No transfer business yet.</div>');
+  right.appendChild(logCard);
+
+  grid.append(left,right);
+  app.appendChild(grid);
+}
+
+function renderSquad() {
+  const app = $("#app");
+  api("/api/squad").then(s => {
+    app.innerHTML = "";
+    const card = el("div","card");
+    const counts = {GK:0,DF:0,MF:0,FW:0};
+    s.players.forEach(p => counts[p.position] = (counts[p.position]||0)+1);
+    card.innerHTML = `
+      <div class="row" style="justify-content:space-between;margin-bottom:12px">
+        <div class="row">${crest(s.logo,"crest lg")}<div><h2 style="margin:0">${esc(s.club)} squad</h2><div class="muted small">${esc(s.league?.name || "")} · ${s.players.length} players · avg age ${s.average_age}</div></div></div>
+        <div class="row">${Object.entries(counts).map(([k,v]) => `<span class="pill">${k} ${v}</span>`).join("")}</div>
+      </div>
+      <table><thead><tr><th>Player</th><th>Pos</th><th class="num">Age</th><th class="num">OVR</th><th class="num">Value</th><th class="num">Wage</th><th class="num">Fin</th><th class="num">Cre</th><th class="num">Def</th><th class="num">Pac</th><th class="num">Sta</th><th class="num">Form</th><th></th></tr></thead>
+      <tbody>${s.players.map(p => `
+        <tr>
+          <td><b>${esc(p.name)}</b> ${p.injured ? '<span class="pill bad" style="margin-left:6px">INJ</span> : ""}</td>
+          <td><span class="pill">${esc(p.position)}</span></td>
+          <td class="num">${p.age}</td>
+          <td class="num"><b>${p.overall.toFixed(2)}</b></td>
+          <td class="num">${money(p.value)}</td>
+          <td class="num">${money(p.wage)}</td>
+          <td class="num">${p.finishing.toFixed(2)}</td>
+          <td class="num">${p.creativity.toFixed(2)}</td>
+          <td class="num">${p.defense.toFixed(2)}</td>
+          <td class="num">${p.pace.toFixed(2)}</td>
+          <td class="num">${p.stamina.toFixed(2)}</td>
+          <td class="num">${p.form.toFixed(2)}</td>
+          <td class="num"><button class="btn small danger" onclick="sellPlayer('${esc(p.name).replace(/'/g,"\\'")}')">Sell</button></td>
+        </tr>`).join("")}</tbody></table>
+    `;
+    app.appendChild(card);
+  }).catch(e => toast(e.message,true));
+}
+
+let SEARCH = {q:"", position:"", max:""};
+function renderTransfers() {
+  const app = $("#app");
+  const form = el("div","card");
+  form.innerHTML = `
+    <h2>Recruitment</h2>
+    <div class="formgrid">
+      <div><label>Player name</label><input id="q" placeholder="Search players…" value="${esc(SEARCH.q)}"></div>
+      <div><label>Position</label><select id="pos"><option value="">Any</option>${["GK","DF","MF","FW"].map(p=>`<option ${SEARCH.position===p?"selected":""}>${p}</option>`).join("")}</select></div>
+      <div><label>Max value</label><input id="max" type="number" placeholder="Any" value="${esc(SEARCH.max)}"></div>
+      <div><button class="btn primary" id="searchBtn">Search</button></div>
+    </div>
+    <div class="tiny muted" style="margin-top:10px">Budget: <b>${money(STATE?.finances?.transfer_budget)}</b> · squad limit 30 players.</div>
+  `;
+  app.appendChild(form);
+  const results = el("div","card");
+  results.id = "results";
+  results.innerHTML = '<div class="empty">Search for a player to begin scouting.</div>';
+  app.appendChild(results);
+  $("#searchBtn").onclick = runSearch;
+  $("#q").addEventListener("keydown", e => { if (e.key === "Enter") runSearch(); });
+  runSearch();
+}
+
+async function runSearch() {
+  SEARCH = {q: $("#q")?.value || "", position: $("#pos")?.value || "", max: $("#max")?.value || ""};
+  const box = $("#results");
+  box.innerHTML = '<div class="empty">Scouting…</div>';
+  try {
+    const params = new URLSearchParams();
+    if (SEARCH.q) params.set("q", SEARCH.q);
+    if (SEARCH.position) params.set("position", SEARCH.position);
+    if (SEARCH.max) params.set("max_value", SEARCH.max);
+    const rows = await api("/api/search?" + params.toString());
+    box.innerHTML = `<h2>Scouting results <span class="muted small" style="text-transform:none;letter-spacing:0">(${rows.length})</span></h2>` +
+      (rows.length ? `<table><thead><tr><th>Player</th><th>Club</th><th>Pos</th><th class="num">Age</th><th class="num">OVR</th><th class="num">Value</th><th class="num">Wage</th><th></th></tr></thead><tbody>${
+        rows.map(p => `<tr>
+          <td><b>${esc(p.name)}</b></td>
+          <td><div class="teamcell">${crest(p.club_logo)}<span class="small">${esc(p.club)}</span></div></td>
+          <td><span class="pill">${esc(p.position)}</span></td>
+          <td class="num">${p.age}</td>
+          <td class="num"><b>${p.overall.toFixed(2)}</b></td>
+          <td class="num">${money(p.value)}</td>
+          <td class="num">${money(p.wage)}</td>
+          <td class="num"><button class="btn small primary" onclick="signPlayer('${esc(p.name).replace(/'/g,"\\'")}','${esc(p.club).replace(/'/g,"\\'")}',${p.value})">Sign</button></td>
+        </tr>`).join("")}</tbody></table>` : '<div class="empty">No players matched your filters.</div>');
+  } catch(e) { box.innerHTML = `<div class="empty">${esc(e.message)}</div>`; }
+}
+
+async function signPlayer(name, club, value) {
+  if (!confirm(`Sign ${name} from ${club} for ${money(value)}?`)) return;
+  try {
+    const rec = await api("/api/sign", {method:"POST", body:JSON.stringify({player:name, from_club:club})});
+    toast(`Signed ${rec.player} · Elo ${rec.elo_change >= 0 ? "+" : ""}${rec.elo_change}`);
+    await reload();
+  } catch(e) { toast(e.message, true); }
+}
+async function sellPlayer(name) {
+  if (!confirm(`Sell ${name}?`)) return;
+  try {
+    const rec = await api("/api/sell", {method:"POST", body:JSON.stringify({player:name})});
+    toast(`Sold ${rec.player} for ${money(rec.fee)} · Elo ${rec.elo_change}`);
+    await reload();
+  } catch(e) { toast(e.message, true); }
+}
+async function acceptJob(club) {
+  if (!confirm(`Accept the job at ${club}?`)) return;
+  try {
+    const r = await api("/api/job", {method:"POST", body:JSON.stringify({club})});
+    toast(`You are now manager of ${r.to}`);
+    await reload();
+  } catch(e) { toast(e.message, true); }
+}
+
+async function renderFixtures() {
+  const app = $("#app");
+  app.innerHTML = '<div class="card"><div class="empty">Loading fixtures…</div></div>';
+  try {
+    const fx = await api("/api/fixtures");
+    const myClub = STATE?.manager?.club;
+    const byMd = {};
+    fx.forEach(f => (byMd[f.matchday] = byMd[f.matchday] || []).push(f));
+    const card = el("div","card");
+    card.innerHTML = `<h2>${esc(STATE?.league?.name || "League")} fixtures</h2>` +
+      Object.keys(byMd).sort((a,b)=>a-b).map(md => `
+        <div style="margin-top:12px"><div class="pill" style="margin-bottom:4px">Matchday ${md}</div>
+        ${byMd[md].map(f => {
+          const isMine = f.home === myClub || f.away === myClub;
+          return `<div class="fixture" style="${isMine?"background:rgba(74,168,255,.07);border-radius:8px;padding-left:8px;padding-right:8px":""}">
+            <div class="md">MD ${f.matchday}</div>
+            <div class="h teamcell" style="justify-content:flex-end">${esc(f.home)} ${crest((STATE.logos.clubs||{})[f.home])}</div>
+            <div class="v">v</div>
+            <div class="teamcell">${crest((STATE.logos.clubs||{})[f.away])} ${esc(f.away)}</div>
+          </div>`;
+        }).join("")}</div>`).join("");
+    app.innerHTML = "";
+    app.appendChild(card);
+  } catch(e) { app.innerHTML = `<div class="card"><div class="empty">${esc(e.message)}</div></div>`; }
+}
+
+function renderLeague() {
+  const app = $("#app");
+  const table = STATE?.current_table || [];
+  const card = el("div","card");
+  card.innerHTML = `<div class="row" style="justify-content:space-between;margin-bottom:10px">
+      <div class="row">${crest(STATE?.league?.logo, "crest lg")}<h2 style="margin:0">${esc(STATE?.league?.name || "League")}</h2></div>
+      <span class="pill">${esc(STATE?.league?.country || "")}</span>
+    </div>
+    <table><thead><tr><th>#</th><th>Club</th><th class="num">P</th><th class="num">W</th><th class="num">D</th><th class="num">L</th><th class="num">GF</th><th class="num">GA</th><th class="num">GD</th><th class="num">Pts</th><th></th></tr></thead>
+    <tbody>${table.map((r,i)=>`<tr>
+      <td><span class="pos ${r.position<=4?"eur":r.position>=table.length-3?"down":""}">${r.position}</span></td>
+      <td><div class="teamcell">${crest((STATE.logos.clubs||{})[r.team])}<b>${esc(r.team)}</b></div></td>
+      <td class="num">${r.played}</td><td class="num">${r.won}</td><td class="num">${r.drawn}</td><td class="num">${r.lost}</td>
+      <td class="num">${r.goals_for}</td><td class="num">${r.goals_against}</td><td class="num">${r.goal_difference>0?"+":""}${r.goal_difference}</td>
+      <td class="num"><b>${r.points}</b></td><td>${formDots(r.form)}</td>
+    </tr>`).join("")}</tbody></table>`;
+  app.innerHTML = "";
+  app.appendChild(card);
+}
+
+function renderInbox() {
+  const app = $("#app");
+  const card = el("div","card");
+  card.innerHTML = `<h2>Inbox</h2>` + ((STATE?.inbox||[]).length ? STATE.inbox.map(m => `
+    <div class="msg"><div class="row" style="justify-content:space-between"><span class="from">${esc(m.from)}</span><span class="tiny muted">${esc(STATE.season)}</span></div><div class="subj">${esc(m.subject)}</div><div class="body">${esc(m.body)}</div></div>`).join("") : '<div class="empty">No messages yet.</div>');
+  app.innerHTML = "";
+  app.appendChild(card);
+}
+
+function render() {
+  if (!STATE) return;
+  $("#season").textContent = STATE.season || "—";
+  $("#crumbs").innerHTML = `<b>${esc(STATE.manager.club)}</b><span class="muted">· ${esc(STATE.manager.name)}</span>`;
+  document.querySelectorAll(".nav").forEach(n => n.classList.toggle("active", n.dataset.tab === TAB));
+  if (TAB === "dashboard") renderDashboard();
+  else if (TAB === "squad") renderSquad();
+  else if (TAB === "transfers") renderTransfers();
+  else if (TAB === "fixtures") renderFixtures();
+  else if (TAB === "league") renderLeague();
+  else if (TAB === "inbox") renderInbox();
+}
+
+async function reload() {
+  try {
+    STATE = await api("/api/state");
+    render();
+  } catch(e) {
+    if (/no career/i.test(e.message)) showNewCareer();
+    else toast(e.message, true);
+  }
+}
+
+function showNewCareer() {
+  const wrap = el("div","overlay");
+  const modal = el("div","card modal");
+  modal.innerHTML = `
+    <h2>Start a new career</h2>
+    <p class="muted small">Take charge of any of the 428 real clubs across 24 leagues. Season 2026-27 squads, real crests, promotion and relegation, transfers, tactics and a living inbox.</p>
+    <div class="formgrid" style="grid-template-columns:1fr 1fr">
+      <div><label>Manager name</label><input id="mgr" value="Alex Morgan"></div>
+      <div><label>Club</label><input id="clubSearch" placeholder="Type to search 428 clubs…" autocomplete="off"></div>
+    </div>
+    <div id="clubResults" style="max-height:260px;overflow:auto;margin-top:10px;border:1px solid var(--line);border-radius:10px" class="hidden"></div>
+    <div class="row" style="margin-top:14px;justify-content:flex-end">
+      <button class="btn ghost" id="cancelNew">Cancel</button>
+      <button class="btn primary" id="startNew">Start career</button>
+    </div>
+  `;
+  wrap.appendChild(modal);
+  document.body.appendChild(wrap);
+  $("#cancelNew").onclick = () => wrap.remove();
+  let selected = null;
+  const results = $("#clubResults");
+  $("#clubSearch").addEventListener("input", async (e) => {
+    const q = e.target.value.trim();
+    if (q.length < 2) { results.classList.add("hidden"); return; }
+    const clubs = await api("/api/clubs?query=" + encodeURIComponent(q));
+    results.classList.remove("hidden");
+    results.innerHTML = clubs.slice(0,40).map(cl => `<div class="row" style="padding:8px 10px;border-bottom:1px solid var(--line);cursor:pointer" onmouseenter="this.style.background='#16243d'" onmouseleave="this.style.background='transparent'" onclick="selectClub('${esc(cl.name).replace(/'/g,"\\'")}','${esc(cl.league_name).replace(/'/g,"\\'")}')">${crest(cl.logo)}<div style="flex:1"><b>${esc(cl.name)}</b><div class="tiny muted">${esc(cl.league_name)} · ${esc(cl.country)}</div></div><span class="pill">${cl.elo}</span></div>`).join("") || '<div class="empty">No clubs found.</div>';
+  });
+  window.selectClub = (name, league) => {
+    selected = name;
+    $("#clubSearch").value = name;
+    results.classList.add("hidden");
+    toast(`Selected ${name} (${league})`);
+  };
+  $("#startNew").onclick = async () => {
+    const manager = $("#mgr").value.trim() || "Alex Morgan";
+    const club = selected || $("#clubSearch").value.trim();
+    if (!club) { toast("Choose a club first", true); return; }
+    try {
+      await api("/api/new", {method:"POST", body:JSON.stringify({manager, club, seed:2027})});
+      wrap.remove();
+      await reload();
+      toast(`Welcome to ${club}`);
+    } catch(e) { toast(e.message, true); }
+  };
+}
+
+document.querySelectorAll(".nav").forEach(n => n.onclick = () => { TAB = n.dataset.tab; render(); });
+$("#continueBtn").onclick = async () => {
+  if (!STATE) return showNewCareer();
+  const btn = $("#continueBtn");
+  btn.disabled = true; btn.textContent = "Simulating…";
+  try {
+    const r = await api("/api/advance", {method:"POST", body:JSON.stringify({seasons:1, transfers:true})});
+    toast(`Season complete: ${r.season}`);
+    await reload();
+  } catch(e) { toast(e.message, true); }
+  finally { btn.disabled = false; btn.textContent = "Continue"; }
+};
+
+reload();
+</script>
+</body>
+</html>
+"""
+
+
+class Handler(BaseHTTPRequestHandler):
+    def log_message(self, format: str, *args: Any) -> None:  # noqa: A003
+        pass
+
+    def _serve_index(self) -> None:
+        body = INDEX_HTML.encode("utf-8")
+        self.send_response(200)
+        self.send_header("Content-Type", "text/html; charset=utf-8")
+        self.send_header("Content-Length", str(len(body)))
+        self.send_header("Cache-Control", "no-store")
+        self.end_headers()
+        self.wfile.write(body)
+
+    def do_GET(self) -> None:  # noqa: N802
+        path = urlparse(self.path).path
+        query = _query(self)
+        try:
+            if path == "/":
+                self._serve_index()
+            elif path.startswith("/assets/"):
+                if not _serve_asset(self, path):
+                    _json(self, 404, {"error": "asset not found"})
+            elif path == "/api/state":
+                with LOCK:
+                    career = STATE.get("career")
+                    if career is None:
+                        _json(self, 404, {"error": "no career loaded"})
+                    else:
+                        _json(self, 200, career.dashboard())
+            elif path == "/api/squad":
+                with LOCK:
+                    _json(self, 200, _career().squad())
+            elif path == "/api/fixtures":
+                with LOCK:
+                    _json(self, 200, _career().fixtures())
+            elif path == "/api/search":
+                with LOCK:
+                    rows = _career().search_players(
+                        query=query.get("q", ""),
+                        position=query.get("position", ""),
+                        max_value=int(query["max_value"]) if query.get("max_value") else None,
+                    )
+                    _json(self, 200, rows)
+            elif path == "/api/clubs":
+                with LOCK:
+                    needle = query.get("query", "").strip().lower()
+                    rows = []
+                    for league in _career().world._sorted_leagues():
+                        for name in league.teams:
+                            if needle and needle not in name.lower():
+                                continue
+                            rows.append(
+                                {
+                                    "name": name,
+                                    "country": league.country,
+                                    "league_id": league.id,
+                                    "league_name": _career().league_names.get(league.id, league.name),
+                                    "elo": round(_career().world.teams[name].elo),
+                                    "logo": _career().club_logos.get(name),
+                                }
+                            )
+                    rows.sort(key=lambda r: (-r["elo"], r["name"]))
+                    _json(self, 200, rows[:200])
+            else:
+                _json(self, 404, {"error": "not found"})
+        except Exception as exc:  # pragma: no cover - defensive
+            _json(self, 400, {"error": str(exc)})
+
+    def do_POST(self) -> None:  # noqa: N802
+        path = urlparse(self.path).path
+        payload = _read_json(self)
+        try:
+            if path == "/api/new":
+                with LOCK:
+                    club = str(payload.get("club", "")).strip()
+                    career = ManagerCareer.create(
+                        manager_name=str(payload.get("manager", "Manager")),
+                        club_name=club,
+                        seed=int(payload.get("seed", 2027)),
+                    )
+                    STATE["career"] = career
+                    _autosave(career)
+                    _json(self, 200, career.dashboard())
+            elif path == "/api/advance":
+                with LOCK:
+                    career = _career()
+                    reports = career.advance(
+                        seasons=int(payload.get("seasons", 1)),
+                        transfers=bool(payload.get("transfers", True)),
+                    )
+                    _autosave(career)
+                    _json(self, 200, {"season": career.season, "reports": reports})
+            elif path == "/api/sign":
+                with LOCK:
+                    career = _career()
+                    record = career.sign_player(str(payload["player"]), str(payload["from_club"]))
+                    _autosave(career)
+                    _json(self, 200, record)
+            elif path == "/api/sell":
+                with LOCK:
+                    career = _career()
+                    record = career.sell_player(str(payload["player"]))
+                    _autosave(career)
+                    _json(self, 200, record)
+            elif path == "/api/tactics":
+                with LOCK:
+                    career = _career()
+                    _json(self, 200, career.set_tactics(str(payload.get("formation", "4-3-3")), str(payload.get("mentality", "Balanced"))))
+            elif path == "/api/job":
+                with LOCK:
+                    career = _career()
+                    result = career.accept_job(str(payload["club"]))
+                    _autosave(career)
+                    _json(self, 200, result)
+            else:
+                _json(self, 404, {"error": "not found"})
+        except Exception as exc:  # pragma: no cover - defensive
+            _json(self, 400, {"error": str(exc)})
+
+
+def create_server(host: str = "127.0.0.1", port: int = 8127) -> ThreadingHTTPServer:
+    save = Path(STATE["save"])
+    if save.exists():
+        try:
+            STATE["career"] = ManagerCareer.load(save, seed=2027)
+        except Exception:
+            STATE["career"] = None
+    return ThreadingHTTPServer((host, port), Handler)
+
+
+def serve(host: str = "127.0.0.1", port: int = 8127, open_browser: bool = False) -> None:
+    server = create_server(host, port)
+    url = f"http://{host}:{port}"
+    print(f"Game 27 career UI: {url}")
+    if open_browser:
+        threading.Timer(0.7, lambda: webbrowser.open(url)).start()
+    try:
+        server.serve_forever()
+    except KeyboardInterrupt:
+        pass
+    finally:
+        server.server_close()

@@ -44,6 +44,12 @@ python3 -m football_sim cup --sims 1000
 python3 -m football_sim career --countries England --seasons 3 --seed 42
 python3 -m football_sim career --countries England,Spain --seasons 5 --seed 42 --transfers --state career.json
 
+# Deep Football-Manager-style career game (manager, transfers, tactics, web UI)
+python3 -m Game clubs --country England
+python3 -m Game new --manager "Alex Morgan" --club Arsenal --seed 2027
+python3 -m Game advance --seasons 1
+python3 -m Game web --port 8127 --open
+
 # Inspect a squad (player ratings)
 python3 -m football_sim squad "Northbridge United"
 
@@ -201,6 +207,31 @@ Career mode uses the newest bundled season (currently **2026-27**). The old
 The UI has a **Career** tab for the same flow (start, advance seasons, enable
 transfers). The career world lives in the server's memory; restarting the
 server resets it.
+
+### `Game` — deep Football-Manager-style career
+
+`Game/` is a separate manager-career game built on the same engine. It loads the
+2026-27 world (24 leagues, 428 real clubs, real squads), bundles real club and
+league crests, and adds the human-manager layer: finances, wages, scouting,
+permanent signings and sales, tactics, job offers, inbox, history, fixtures and
+a single-page browser UI.
+
+```bash
+python3 -m Game new --manager "Alex Morgan" --club Arsenal --seed 2027
+python3 -m Game show
+python3 -m Game advance --seasons 1
+python3 -m Game job --club Chelsea
+python3 -m Game web --port 8127 --open
+```
+
+Signing a player moves the real player object between clubs, adjusts both
+clubs' Elo by the quality difference, and deducts the fee from the transfer
+budget. Seasons simulate every bundled league at once, including promotion,
+relegation and play-offs. Saves are normal JSON under `Game/saves/` and never
+touch `data/`.
+
+See [`Game/README.md`](Game/README.md) for the UI/API, save format, logo asset
+pipeline, source attribution and licensing caveats.
 
 ### `fit`
 
@@ -425,7 +456,8 @@ football-sim/
 │   └── quickstart.py       # small library example
 ├── web.py                   # dependency-free local web UI
 ├── run_ui.sh                # Android-friendly UI launcher
-├── tests/                   # 70 unittest cases
+├── Game/                    # deep manager career game (FM-style UI + assets)
+├── tests/                   # 79 unittest cases
 ├── data/                   # demo CSV data
 ├── pyproject.toml
 └── README.md
@@ -439,7 +471,7 @@ football-sim/
 python3 -m unittest discover -s tests -v
 ```
 
-The suite covers Poisson maths, scoreline normalization, model fitting, Monte Carlo agreement, fixture balance, league tables, play-by-play consistency, CSV loading, cup brackets, and the multi-season career (promotion/relegation, play-offs, reproducibility, save/load, and temporary transfers).
+The suite covers Poisson maths, scoreline normalization, model fitting, Monte Carlo agreement, fixture balance, league tables, play-by-play consistency, CSV loading, cup brackets, the multi-season career (promotion/relegation, play-offs, reproducibility, save/load, and temporary transfers), and the `Game` manager career (dashboard, logos, save/load, transfers, tactics, fixtures, determinism).
 
 ---
 
