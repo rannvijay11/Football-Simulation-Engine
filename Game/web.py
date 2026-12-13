@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import gzip
 import json
 import threading
 import webbrowser
@@ -21,14 +22,44 @@ def _query(handler: BaseHTTPRequestHandler) -> dict[str, str]:
     return {key: values[0] for key, values in parse_qs(parsed.query).items()}
 
 
-def _json(handler: BaseHTTPRequestHandler, status: int, payload: Any) -> None:
-    body = json.dumps(payload, ensure_ascii=False).encode("utf-8")
+def _accepts_gzip(handler: BaseHTTPRequestHandler) -> bool:
+    return "gzip" in (handler.headers.get("Accept-Encoding") or "").lower()
+
+
+def _write_body(
+    handler: BaseHTTPRequestHandler,
+    status: int,
+    body: bytes,
+    content_type: str,
+    *,
+    cache_control: str | None = None,
+) -> None:
+    """Write a response, gzipping larger bodies for compatible clients."""
+    encoding = None
+    if len(body) >= 1024 and _accepts_gzip(handler):
+        body = gzip.compress(body, 5)
+        encoding = "gzip"
     handler.send_response(status)
-    handler.send_header("Content-Type", "application/json; charset=utf-8")
+    handler.send_header("Content-Type", content_type)
+    if encoding:
+        handler.send_header("Content-Encoding", encoding)
+        handler.send_header("Vary", "Accept-Encoding")
     handler.send_header("Content-Length", str(len(body)))
-    handler.send_header("Cache-Control", "no-store")
+    if cache_control:
+        handler.send_header("Cache-Control", cache_control)
     handler.end_headers()
     handler.wfile.write(body)
+
+
+def _json(handler: BaseHTTPRequestHandler, status: int, payload: Any) -> None:
+    body = json.dumps(payload, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+    _write_body(
+        handler,
+        status,
+        body,
+        "application/json; charset=utf-8",
+        cache_control="no-store",
+    )
 
 
 def _read_json(handler: BaseHTTPRequestHandler) -> dict[str, Any]:
@@ -68,11 +99,22 @@ def _serve_asset(handler: BaseHTTPRequestHandler, url_path: str) -> bool:
         ".svg": "image/svg+xml",
         ".gif": "image/gif",
     }
+    stat = candidate.stat()
+    etag = f'"{stat.st_size:x}-{int(stat.st_mtime):x}"'
+    cache_control = "public, max-age=31536000, immutable"
+    if handler.headers.get("If-None-Match") == etag:
+        handler.send_response(304)
+        handler.send_header("ETag", etag)
+        handler.send_header("Cache-Control", cache_control)
+        handler.send_header("Content-Length", "0")
+        handler.end_headers()
+        return True
     body = candidate.read_bytes()
     handler.send_response(200)
     handler.send_header("Content-Type", content_types.get(candidate.suffix.lower(), "application/octet-stream"))
     handler.send_header("Content-Length", str(len(body)))
-    handler.send_header("Cache-Control", "public, max-age=604800")
+    handler.send_header("Cache-Control", cache_control)
+    handler.send_header("ETag", etag)
     handler.end_headers()
     handler.wfile.write(body)
     return True
@@ -613,17 +655,21 @@ reload();
 
 
 class Handler(BaseHTTPRequestHandler):
+    # Keep-alive: the page, its API calls and its crests reuse connections.
+    protocol_version = "HTTP/1.1"
+    timeout = 60
+
     def log_message(self, format: str, *args: Any) -> None:  # noqa: A003
         pass
 
     def _serve_index(self) -> None:
-        body = INDEX_HTML.encode("utf-8")
-        self.send_response(200)
-        self.send_header("Content-Type", "text/html; charset=utf-8")
-        self.send_header("Content-Length", str(len(body)))
-        self.send_header("Cache-Control", "no-store")
-        self.end_headers()
-        self.wfile.write(body)
+        _write_body(
+            self,
+            200,
+            INDEX_HTML.encode("utf-8"),
+            "text/html; charset=utf-8",
+            cache_control="no-store",
+        )
 
     def do_GET(self) -> None:  # noqa: N802
         path = urlparse(self.path).path
@@ -743,7 +789,14 @@ def create_server(host: str = "127.0.0.1", port: int = 8127) -> ThreadingHTTPSer
 
 
 def serve(host: str = "127.0.0.1", port: int = 8127, open_browser: bool = False) -> None:
-    server = create_server(host, port)
+    try:
+        server = create_server(host, port)
+    except OSError as exc:
+        print(
+            f"Could not start on http://{host}:{port} ({exc}). "
+            "Another server may already be using that port; pass --port to choose another."
+        )
+        return
     url = f"http://{host}:{port}"
     print(f"Game 27 career UI: {url}")
     if open_browser:

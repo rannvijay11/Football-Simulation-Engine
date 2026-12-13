@@ -144,6 +144,12 @@ projections use the fast scoreline sampler, so their exact tables can differ.
 Pass `--seed N` for reproducible output and raise `--sims` (for example
 `--sims 5000`) to make probability estimates more stable between runs.
 
+**Speed:** play-by-play progression is roughly 10x slower than the fast
+sampler. Add `--fast` for scoreline-only results (~1s per season here). The
+web UI now defaults to fast mode with 150 sims; switch to
+"Play-by-play + progression" only when you need player form/fitness data.
+Responses are gzip-compressed and reused via keep-alive connections.
+
 After updating the code, restart any running UI server (`Ctrl+C`, then
 `python3 -m football_sim ui` / `bash run_ui.sh`) — an old process keeps the
 previous code in memory.

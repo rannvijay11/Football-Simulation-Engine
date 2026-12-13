@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import gzip
 import json
 import shutil
 import subprocess
@@ -81,14 +82,41 @@ def _build_model_payload(payload: dict[str, Any], teams: list[Team]):
     return PoissonModel({t.name: t for t in teams})
 
 
-def _json(handler: BaseHTTPRequestHandler, status: int, payload: Any) -> None:
-    body = json.dumps(payload, indent=2).encode("utf-8")
+def _accepts_gzip(handler: BaseHTTPRequestHandler) -> bool:
+    return "gzip" in (handler.headers.get("Accept-Encoding") or "").lower()
+
+
+def _write_body(
+    handler: BaseHTTPRequestHandler,
+    status: int,
+    body: bytes,
+    content_type: str,
+    *,
+    cache_control: str | None = None,
+) -> None:
+    """Send ``body``, compressing larger payloads when the client allows it."""
+    encoding = None
+    if len(body) >= 1024 and _accepts_gzip(handler):
+        body = gzip.compress(body, 5)
+        encoding = "gzip"
     handler.send_response(status)
-    handler.send_header("Content-Type", "application/json; charset=utf-8")
+    handler.send_header("Content-Type", content_type)
+    if encoding:
+        handler.send_header("Content-Encoding", encoding)
+        handler.send_header("Vary", "Accept-Encoding")
     handler.send_header("Content-Length", str(len(body)))
     handler.send_header("Access-Control-Allow-Origin", "*")
+    if cache_control:
+        handler.send_header("Cache-Control", cache_control)
     handler.end_headers()
     handler.wfile.write(body)
+
+
+def _json(handler: BaseHTTPRequestHandler, status: int, payload: Any) -> None:
+    # Compact separators keep large payloads (season tables, careers) small;
+    # the browser does not need pretty-printed JSON.
+    body = json.dumps(payload, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+    _write_body(handler, status, body, "application/json; charset=utf-8", cache_control="no-store")
 
 
 def _read_json(handler: BaseHTTPRequestHandler) -> dict[str, Any]:
@@ -200,8 +228,8 @@ HTML = r"""<!doctype html>
 
         <div id="tab-season" class="hidden">
           <div class="row">
-            <div><label>Season sims</label><input id="seasonSims" type="number" value="500" /></div>
-            <div><label>Mode</label><select id="seasonMode"><option value="progression">Play-by-play + progression</option><option value="fast">Fast (no progression)</option></select></div>
+            <div><label>Season sims</label><input id="seasonSims" type="number" value="150" /></div>
+            <div><label>Mode</label><select id="seasonMode"><option value="fast">Fast (recommended)</option><option value="progression">Play-by-play + progression (slow)</option></select></div>
           </div>
           <div class="row">
             <div><label>Top N</label><input id="topN" type="number" value="4" /></div>
@@ -483,15 +511,22 @@ loadPacks(); loadTeams();
 
 def create_server(host: str = "127.0.0.1", port: int = 8000) -> ThreadingHTTPServer:
     class Handler(BaseHTTPRequestHandler):
+        # HTTP/1.1 enables keep-alive, so a page and its follow-up API calls
+        # reuse one connection instead of reconnecting per request.
+        protocol_version = "HTTP/1.1"
+        # Drop idle keep-alive connections instead of holding a thread forever.
+        timeout = 60
+
         def do_GET(self) -> None:  # noqa: N802
             parsed = urlparse(self.path)
             if parsed.path in {"/", "/index.html"}:
-                body = HTML.encode("utf-8")
-                self.send_response(200)
-                self.send_header("Content-Type", "text/html; charset=utf-8")
-                self.send_header("Content-Length", str(len(body)))
-                self.end_headers()
-                self.wfile.write(body)
+                _write_body(
+                    self,
+                    200,
+                    HTML.encode("utf-8"),
+                    "text/html; charset=utf-8",
+                    cache_control="no-store",
+                )
                 return
             if parsed.path == "/api/health":
                 _json(self, 200, {"ok": True, "version": __version__, "module": __file__})
@@ -659,7 +694,14 @@ def open_url(url: str) -> None:
 
 
 def serve(host: str = "127.0.0.1", port: int = 8000, open_browser: bool = False) -> None:
-    server = create_server(host, port)
+    try:
+        server = create_server(host, port)
+    except OSError as exc:
+        print(
+            f"Could not start on http://{host}:{port}/ ({exc}). "
+            "Another server may already be using that port; pass --port to choose another."
+        )
+        return
     url = f"http://{host}:{port}/"
     print(f"Football Sim UI running at {url}")
     print(f"Version {__version__} ({__file__})")

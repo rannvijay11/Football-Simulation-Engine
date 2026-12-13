@@ -53,7 +53,13 @@ def resolve_pack(kind: str, name: str, base: str | Path | None = None) -> Path:
     raise FileNotFoundError(f"unknown {kind} {name!r}. Available: {options}")
 
 
-def load_pack(kind: str, name: str, base: str | Path | None = None) -> tuple[list[Team], list[Match], dict[str, Any]]:
+def load_pack(
+    kind: str,
+    name: str,
+    base: str | Path | None = None,
+    *,
+    with_matches: bool = True,
+) -> tuple[list[Team], list[Match], dict[str, Any]]:
     pack_dir = resolve_pack(kind, name, base)
     teams_path = pack_dir / "teams.csv"
     if not teams_path.exists():
@@ -63,7 +69,7 @@ def load_pack(kind: str, name: str, base: str | Path | None = None) -> tuple[lis
     teams = load_teams_csv(teams_path, players_path if players_path.exists() else None)
     matches = (
         load_matches_csv(matches_path, build_team_name_map(teams))
-        if matches_path.exists()
+        if with_matches and matches_path.exists()
         else []
     )
     meta: dict[str, Any] = {"id": pack_dir.name, "kind": kind, "path": str(pack_dir)}

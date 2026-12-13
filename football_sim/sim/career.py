@@ -270,9 +270,17 @@ class Career:
         season: int = 2026,
         rng: random.Random | None = None,
         history: list[dict[str, Any]] | None = None,
+        copy_teams: bool = True,
     ) -> None:
         self.leagues = {league.id: career_league(league) for league in leagues}
-        self.teams = {name: copy.deepcopy(team) for name, team in teams.items()}
+        # ``copy_teams=False`` is used by :meth:`from_packs`, which already owns
+        # freshly parsed teams.  Skipping the copy there halves construction
+        # time on large data sets without sharing state between careers.
+        self.teams = (
+            {name: copy.deepcopy(team) for name, team in teams.items()}
+            if copy_teams
+            else dict(teams)
+        )
         self.season = int(season)
         self.rng = rng or make_rng()
         self.history: list[dict[str, Any]] = list(history or [])
@@ -323,7 +331,9 @@ class Career:
             ):
                 continue
             try:
-                pack_teams, _matches, meta = load_pack("league", pack_id, data_dir)
+                pack_teams, _matches, meta = load_pack(
+                    "league", pack_id, data_dir, with_matches=False
+                )
             except Exception:
                 continue
             if len(pack_teams) < 2:
@@ -353,7 +363,9 @@ class Career:
                     if team.name not in league.teams:
                         league.teams.append(team.name)
                     continue
-                world_team = copy.deepcopy(team)
+                # ``load_pack`` returns fresh objects; ``Career.__init__`` is
+                # told not to copy again, so take ownership directly.
+                world_team = team
                 # Move pack ratings onto the single career-wide Elo scale.
                 world_team.elo -= TIER_ELO_GAP * (level - 1)
                 teams[team.name] = world_team
@@ -363,7 +375,7 @@ class Career:
             raise ValueError("no current-season leagues found for this career")
         leagues.sort(key=lambda league: (league.country, league.level, league.name))
         _prepare_career_squads(leagues, teams)
-        return cls(leagues, teams, season=season, rng=rng)
+        return cls(leagues, teams, season=season, rng=rng, copy_teams=False)
 
     @classmethod
     def load(cls, path: str | Path, *, rng: random.Random | None = None) -> "Career":
