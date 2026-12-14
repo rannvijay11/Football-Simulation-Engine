@@ -13,8 +13,25 @@ from .career import ManagerCareer
 
 DEFAULT_SAVE = Path(__file__).resolve().parent / "saves" / "career.json"
 
-STATE: dict[str, Any] = {"career": None, "save": DEFAULT_SAVE}
+STATE: dict[str, Any] = {"career": None, "save": DEFAULT_SAVE, "clubs": None}
 LOCK = threading.RLock()
+CLUBS_LOCK = threading.RLock()
+
+
+def _club_catalog() -> list[dict[str, Any]]:
+    """Cached club catalog so the new-career search works without a career."""
+    clubs = STATE.get("clubs")
+    if clubs is not None:
+        return clubs
+    with CLUBS_LOCK:
+        clubs = STATE.get("clubs")
+        if clubs is not None:
+            return clubs
+        from .data import club_catalog
+
+        clubs = club_catalog()
+        STATE["clubs"] = clubs
+        return clubs
 
 
 def _query(handler: BaseHTTPRequestHandler) -> dict[str, str]:
@@ -704,22 +721,33 @@ class Handler(BaseHTTPRequestHandler):
             elif path == "/api/clubs":
                 with LOCK:
                     needle = query.get("query", "").strip().lower()
-                    rows = []
-                    for league in _career().world._sorted_leagues():
-                        for name in league.teams:
-                            if needle and needle not in name.lower():
-                                continue
-                            rows.append(
-                                {
-                                    "name": name,
-                                    "country": league.country,
-                                    "league_id": league.id,
-                                    "league_name": _career().league_names.get(league.id, league.name),
-                                    "elo": round(_career().world.teams[name].elo),
-                                    "logo": _career().club_logos.get(name),
-                                }
-                            )
-                    rows.sort(key=lambda r: (-r["elo"], r["name"]))
+                    career = STATE.get("career")
+                    if career is None:
+                        rows = _club_catalog()
+                        if needle:
+                            rows = [
+                                r for r in rows
+                                if needle in str(r["name"]).lower()
+                                or needle in str(r.get("country", "")).lower()
+                                or needle in str(r.get("league_name", "")).lower()
+                            ]
+                    else:
+                        rows = []
+                        for league in career.world._sorted_leagues():
+                            for name in league.teams:
+                                if needle and needle not in name.lower():
+                                    continue
+                                rows.append(
+                                    {
+                                        "name": name,
+                                        "country": league.country,
+                                        "league_id": league.id,
+                                        "league_name": career.league_names.get(league.id, league.name),
+                                        "elo": round(career.world.teams[name].elo),
+                                        "logo": career.club_logos.get(name),
+                                    }
+                                )
+                        rows.sort(key=lambda r: (-int(r["elo"]), str(r["name"])))
                     _json(self, 200, rows[:200])
             else:
                 _json(self, 404, {"error": "not found"})

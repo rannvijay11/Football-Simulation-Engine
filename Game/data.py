@@ -4,7 +4,8 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
 
-from football_sim.data.packs import load_index
+from football_sim.data.csv_source import load_teams_csv
+from football_sim.data.packs import load_index, resolve_pack
 from football_sim.sim.career import Career, _latest_season_marker, _matches_season
 
 from .logos import ensure_logo
@@ -46,3 +47,39 @@ def load_world(
         league_logos.setdefault(str(item["id"]), ensure_logo("league", str(item["id"])))
 
     return WorldPack(career=career, league_names=league_names, league_logos=league_logos, club_logos=club_logos)
+
+
+def club_catalog(*, data_dir: str | Path | None = None) -> list[dict[str, Any]]:
+    """List playable clubs without building the heavy career world.
+
+    Used by the web UI's new-career search so the page is usable before a
+    full career exists. Reads team CSVs only (no matches, no copies).
+    """
+    index = load_index(data_dir)
+    marker = _latest_season_marker(index)
+    rows: list[dict[str, Any]] = []
+    for item in index.get("leagues", []):
+        if not _matches_season(item.get("season"), str(item.get("id", "")), marker):
+            continue
+        pack_id = str(item["id"])
+        try:
+            teams = load_teams_csv(resolve_pack("league", pack_id, data_dir) / "teams.csv")
+        except Exception:
+            continue
+        league_name = str(item.get("name", pack_id))
+        country = str(item.get("country", ""))
+        level = int(item.get("level", 1) or 1)
+        for team in teams:
+            rows.append(
+                {
+                    "name": team.name,
+                    "country": country,
+                    "league_id": pack_id,
+                    "league_name": league_name,
+                    "level": level,
+                    "elo": round(float(team.elo)),
+                    "logo": ensure_logo("club", team.name),
+                }
+            )
+    rows.sort(key=lambda r: (-int(r["elo"]), str(r["name"])))
+    return rows
