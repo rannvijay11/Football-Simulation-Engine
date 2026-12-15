@@ -22,6 +22,37 @@ from .sim.season import SeasonSimulator
 from .sim.tournament import KnockoutSimulator
 from .utils.rng import make_rng
 
+# Reuse the local crest manifests bundled with the Game manager UI.
+try:
+    from Game.logos import CLUB_LOGOS, LEAGUE_LOGOS
+except Exception:  # pragma: no cover - optional in isolated installs
+    CLUB_LOGOS, LEAGUE_LOGOS = {}, {}
+
+
+def _crest_url(name: str) -> str | None:
+    rel = CLUB_LOGOS.get(name)
+    return f"/assets/logos/{rel.lstrip('/')}" if rel else None
+
+
+def _league_logo_url(league_id: str) -> str | None:
+    rel = LEAGUE_LOGOS.get(league_id)
+    return f"/assets/logos/{rel.lstrip('/')}" if rel else None
+
+
+def _team_payload(team: Team) -> dict[str, Any]:
+    return {
+        "name": team.name,
+        "attack": team.attack,
+        "defense": team.defense,
+        "elo": team.elo,
+        "squad_size": len(team.players),
+        "logo": _crest_url(team.name),
+    }
+
+
+def _logos_for_names(names: list[str] | set[str]) -> dict[str, str | None]:
+    return {name: _crest_url(name) for name in names}
+
 
 def _load_teams_payload(payload: dict[str, Any]) -> list[Team]:
     league = payload.get("league")
@@ -117,6 +148,29 @@ def _json(handler: BaseHTTPRequestHandler, status: int, payload: Any) -> None:
     # the browser does not need pretty-printed JSON.
     body = json.dumps(payload, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
     _write_body(handler, status, body, "application/json; charset=utf-8", cache_control="no-store")
+
+
+LOGO_ASSETS_DIR = Path(__file__).resolve().parent.parent / "Game" / "assets" / "logos"
+
+
+def _serve_logo_asset(handler: BaseHTTPRequestHandler, url_path: str) -> bool:
+    suffix = url_path[len("/assets/"):]
+    candidate = (LOGO_ASSETS_DIR / suffix).resolve()
+    if not candidate.is_relative_to(LOGO_ASSETS_DIR.resolve()) or not candidate.is_file():
+        return False
+    content_types = {
+        ".png": "image/png", ".jpg": "image/jpeg", ".jpeg": "image/jpeg",
+        ".webp": "image/webp", ".svg": "image/svg+xml", ".gif": "image/gif",
+        ".json": "application/json; charset=utf-8",
+    }
+    body = candidate.read_bytes()
+    handler.send_response(200)
+    handler.send_header("Content-Type", content_types.get(candidate.suffix.lower(), "application/octet-stream"))
+    handler.send_header("Content-Length", str(len(body)))
+    handler.send_header("Cache-Control", "public, max-age=31536000, immutable")
+    handler.end_headers()
+    handler.wfile.write(body)
+    return True
 
 
 def _read_json(handler: BaseHTTPRequestHandler) -> dict[str, Any]:
@@ -306,6 +360,14 @@ async function api(path, body) {
 function setError(msg=''){ document.getElementById('error').textContent = msg; }
 function esc(s){ return String(s ?? '').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;'); }
 function pct(x){ return (x*100).toFixed(1) + '%'; }
+function crest(url, size=22){
+  if (!url) return `<span style="display:inline-block;width:${size}px;height:${size}px;border-radius:6px;background:#1b2542;border:1px solid #36436f;vertical-align:middle"></span>`;
+  return `<img src="${esc(url)}" alt="" loading="lazy" style="width:${size}px;height:${size}px;object-fit:contain;background:#fff;border-radius:6px;padding:2px;vertical-align:middle" onerror="this.style.visibility='hidden'">`;
+}
+function teamCell(name, logo){ return `<div style="display:flex;align-items:center;gap:8px">${crest(logo)}<span>${esc(name)}</span></div>`; }
+const LOGOS = {};
+function rememberLogos(items){ for (const t of (items||[])) { if (t && t.name && t.logo) LOGOS[t.name]=t.logo; } }
+function logoFor(name, fallback){ return (fallback && fallback[name]) || LOGOS[name] || null; }
 function fillSelects() {
   const ids = ['homeTeam','awayTeam','playHome','playAway'];
   for (const id of ids) {
@@ -336,6 +398,7 @@ async function loadTeams() {
   try {
     const data = await api('/api/teams', basePayload());
     teams = data.teams;
+    rememberLogos(teams);
     fillSelects();
     const p = selectedPack();
     const label = p.league ? `league ${p.league}` : (p.competition ? `competition ${p.competition}` : 'custom/demo');
@@ -344,7 +407,7 @@ async function loadTeams() {
   } catch(e) { setError(e.message); }
 }
 function renderTeams(list) {
-  const rows = list.map(t=>`<tr><td>${esc(t.name)}</td><td>${Number(t.attack).toFixed(2)}</td><td>${Number(t.defense).toFixed(2)}</td><td>${Math.round(t.elo)}</td><td>${t.squad_size}</td></tr>`).join('');
+  const rows = list.map(t=>`<tr><td>${teamCell(t.name, t.logo)}</td><td>${Number(t.attack).toFixed(2)}</td><td>${Number(t.defense).toFixed(2)}</td><td>${Math.round(t.elo)}</td><td>${t.squad_size}</td></tr>`).join('');
   document.getElementById('output').innerHTML = `<div class="cards"><div class="card"><div class="k">Teams</div><div class="v">${list.length}</div></div></div><table><thead><tr><th>Team</th><th>Attack</th><th>Defense</th><th>Elo</th><th>Squad</th></tr></thead><tbody>${rows}</tbody></table>`;
 }
 async function runMatch(){
@@ -419,10 +482,11 @@ async function runSeason(){
     const body = {...basePayload(), sims: num('seasonSims') ?? 500, top_n: num('topN') ?? 4, relegation_n: num('relN') ?? 3, fast: val('seasonMode')==='fast', save_state: val('saveState')||null};
     const data = await api('/api/season', body);
     const season = data.sample_season;
-    const tableRows = (season.table||[]).map((r,i)=>`<tr><td>${i+1}</td><td>${esc(r.team)}</td><td>${r.played}</td><td>${r.won}</td><td>${r.drawn}</td><td>${r.lost}</td><td>${r.goals_for}</td><td>${r.goals_against}</td><td>${r.goal_difference}</td><td>${r.points}</td><td>${esc(r.form||'')}</td></tr>`).join('');
-    const projRows = (data.projections||[]).map((p,i)=>`<tr><td>${i+1}</td><td>${esc(p.team)}</td><td>${pct(p.title_probability)}</td><td>${pct(p.top_n_probability)}</td><td>${pct(p.relegation_probability)}</td><td>${p.average_points.toFixed(1)}</td><td>${p.average_position.toFixed(1)}</td></tr>`).join('');
+    const logos = data.logos || {};
+    const tableRows = (season.table||[]).map((r,i)=>`<tr><td>${i+1}</td><td>${teamCell(r.team, logoFor(r.team, logos))}</td><td>${r.played}</td><td>${r.won}</td><td>${r.drawn}</td><td>${r.lost}</td><td>${r.goals_for}</td><td>${r.goals_against}</td><td>${r.goal_difference}</td><td>${r.points}</td><td>${esc(r.form||'')}</td></tr>`).join('');
+    const projRows = (data.projections||[]).map((p,i)=>`<tr><td>${i+1}</td><td>${teamCell(p.team, logoFor(p.team, logos))}</td><td>${pct(p.title_probability)}</td><td>${pct(p.top_n_probability)}</td><td>${pct(p.relegation_probability)}</td><td>${p.average_points.toFixed(1)}</td><td>${p.average_position.toFixed(1)}</td></tr>`).join('');
     const leaders = (season.player_stats||[]).filter(p=>p.goals>0 || p.assists>0).sort((a,b)=>b.goals-a.goals || b.assists-a.assists).slice(0,10);
-    const leaderRows = leaders.map(p=>`<tr><td>${esc(p.name)}</td><td>${esc(p.team)}</td><td>${p.goals}</td><td>${p.assists}</td><td>${Number(p.average_rating||0).toFixed(2)}</td><td>${Number(p.form||0).toFixed(2)}</td><td>${Number(p.fitness||0).toFixed(2)}</td></tr>`).join('');
+    const leaderRows = leaders.map(p=>`<tr><td>${esc(p.name)}</td><td>${teamCell(p.team, logoFor(p.team, logos))}</td><td>${p.goals}</td><td>${p.assists}</td><td>${Number(p.average_rating||0).toFixed(2)}</td><td>${Number(p.form||0).toFixed(2)}</td><td>${Number(p.fitness||0).toFixed(2)}</td></tr>`).join('');
     document.getElementById('output').innerHTML = `
       <div class="cards">
         <div class="card"><div class="k">Champion (sample)</div><div class="v" style="font-size:20px">${esc(season.champion||'—')}</div></div>
@@ -487,7 +551,9 @@ function renderCareer(data){
   for (const s of (data.seasons||[])) {
     const rows = (s.leagues||[]).map(l=>{
       const top = l.table && l.table[0];
-      return `<tr><td>${esc(l.country)}</td><td>${l.level}</td><td>${esc(l.name)}</td><td>${esc(l.champion)}</td><td>${top?top.points:''}</td></tr>`;
+      const champ = l.champion || '';
+      const champLogo = (l.logos && l.logos[champ]) || logoFor(champ);
+      return `<tr><td>${esc(l.country)}</td><td>${l.level}</td><td>${esc(l.name)}</td><td>${teamCell(champ, champLogo)}</td><td>${top?top.points:''}</td></tr>`;
     }).join('');
     const moves = (s.promotions||[]).map(m=>`<div class="event"><div class="minute">${esc(m.country)}</div><div>${esc(m.lower_name)} → ${esc(m.upper_name)}: <strong>up</strong> ${esc(m.promoted.join(', '))}${m.playoff_winner?` <span class="muted">(play-off ${esc(m.playoff_winner)})</span>`:''}<br/><span class="muted"><strong>down</strong> ${esc(m.relegated.join(', '))}</span></div></div>`).join('');
     const transfers = s.transfers||[];
@@ -531,6 +597,9 @@ def create_server(host: str = "127.0.0.1", port: int = 8000) -> ThreadingHTTPSer
             if parsed.path == "/api/health":
                 _json(self, 200, {"ok": True, "version": __version__, "module": __file__})
                 return
+            if parsed.path.startswith("/assets/"):
+                if _serve_logo_asset(self, parsed.path):
+                    return
             _json(self, 404, {"error": "Not found"})
 
         def do_POST(self) -> None:  # noqa: N802
@@ -544,7 +613,7 @@ def create_server(host: str = "127.0.0.1", port: int = 8000) -> ThreadingHTTPSer
                     return
                 if parsed.path == "/api/teams":
                     teams = _load_teams_payload(payload)
-                    _json(self, 200, {"teams": [{"name": t.name, "attack": t.attack, "defense": t.defense, "elo": t.elo, "squad_size": len(t.players)} for t in teams]})
+                    _json(self, 200, {"teams": [_team_payload(t) for t in teams]})
                     return
                 if parsed.path == "/api/match":
                     teams = _load_teams_payload(payload)
@@ -582,7 +651,8 @@ def create_server(host: str = "127.0.0.1", port: int = 8000) -> ThreadingHTTPSer
                     if saved_state:
                         from .cli import _save_season_state
                         _save_season_state(saved_state, season)
-                    _json(self, 200, {"sample_season": season.as_dict(), "projections": [p.as_dict() for p in projections], "simulations": sims, "saved_state": saved_state})
+                    logos = _logos_for_names([r.team for r in season.table])
+                    _json(self, 200, {"sample_season": season.as_dict(), "projections": [p.as_dict() for p in projections], "simulations": sims, "saved_state": saved_state, "logos": logos})
                     return
                 if parsed.path == "/api/cup":
                     teams = _load_teams_payload(payload)
@@ -638,6 +708,13 @@ def create_server(host: str = "127.0.0.1", port: int = 8000) -> ThreadingHTTPSer
                         saved_state = payload.get("save")
                         if saved_state:
                             career.save(saved_state)
+                        for rec in records:
+                            logos = {}
+                            for lg in rec.get("leagues", []):
+                                champ = lg.get("champion")
+                                if champ:
+                                    logos[champ] = _crest_url(champ)
+                            rec["logos"] = logos
                         _json(self, 200, {"world": career.summary(), "seasons": records, "saved_state": saved_state})
                         return
                 _json(self, 404, {"error": "Not found"})

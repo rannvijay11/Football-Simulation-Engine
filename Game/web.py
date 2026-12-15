@@ -241,6 +241,12 @@ label{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--m
 .tabs{display:flex;gap:6px;margin-bottom:12px;flex-wrap:wrap}
 .tab{padding:6px 11px;border-radius:8px;border:1px solid var(--line);background:transparent;color:var(--muted);font-size:12px;font-weight:700;cursor:pointer}
 .tab.active{background:var(--panel2);color:var(--text);border-color:var(--accent2)}
+.status{font-size:12px;color:var(--muted);padding:6px 10px;border-radius:999px;border:1px solid var(--line);background:rgba(8,14,26,.45);max-width:38vw;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.status.busy{color:var(--accent2);border-color:rgba(74,168,255,.35)}
+.status.err{color:var(--bad);border-color:rgba(255,92,114,.35)}
+.loading{display:flex;align-items:center;gap:12px;padding:22px;color:var(--muted);font-size:13px}
+.spin{width:18px;height:18px;border-radius:50%;border:2px solid #2a3b5f;border-top-color:var(--accent2);animation:spin .8s linear infinite;flex:none}
+@keyframes spin{to{transform:rotate(360deg)}}
 </style>
 </head>
 <body>
@@ -248,6 +254,7 @@ label{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--m
   <div class="brand">GAME<span>27</span></div>
   <div class="crumbs" id="crumbs"><b>Deep career mode</b><span class="muted">· loading…</span></div>
   <span class="season" id="season">—</span>
+  <span id="status" class="status">Starting…</span>
   <button class="btn small primary" id="continueBtn">Continue</button>
 </div>
 <div class="layout">
@@ -288,6 +295,7 @@ const money = (n) => {
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 let STATE = null;
 let TAB = "dashboard";
+let BUSY = null;
 
 function toast(msg, err=false) {
   const t = $("#toast");
@@ -297,12 +305,45 @@ function toast(msg, err=false) {
   toast._t = setTimeout(() => t.className = "toast", 3400);
 }
 
-async function api(path, opts={}) {
-  const res = await fetch(path, {headers:{"Content-Type":"application/json"}, ...opts});
-  let data = null;
-  try { data = await res.json(); } catch(e) {}
-  if (!res.ok) throw new Error((data && (data.error || data.detail)) || ("HTTP " + res.status));
-  return data;
+function setStatus(msg, kind="") {
+  const s = $("#status");
+  if (!s) return;
+  s.textContent = msg || "";
+  s.className = "status" + (kind ? " " + kind : "");
+}
+
+function setLoading(msg) {
+  const app = $("#app");
+  if (!app) return;
+  app.innerHTML = `<div class="card loading"><div class="spin"></div><div><b>${esc(msg)}</b><div class="muted tiny" style="margin-top:4px">This can take a moment on Android while real data is being prepared.</div></div></div>`;
+}
+
+async function api(path, opts={}, label="") {
+  if (label) setStatus(label, "busy");
+  const t0 = performance.now();
+  try {
+    const res = await fetch(path, {headers:{"Content-Type":"application/json"}, ...opts});
+    let data = null;
+    try { data = await res.json(); } catch(e) {}
+    if (!res.ok) {
+      const msg = (data && (data.error || data.detail)) || ("HTTP " + res.status);
+      throw new Error(msg);
+    }
+    const ms = Math.round(performance.now() - t0);
+    if (label) setStatus(`${label.replace(/…$/, "")} ✓ (${ms} ms)`);
+    return data;
+  } catch (e) {
+    if (label) setStatus(`${label.replace(/…$/, "")} failed: ${e.message}`, "err");
+    throw e;
+  }
+}
+
+async function busy(label, fn) {
+  if (BUSY) throw new Error("Please wait — " + BUSY);
+  BUSY = label;
+  setStatus(label, "busy");
+  try { return await fn(); }
+  finally { if (BUSY === label) BUSY = null; }
 }
 
 function crest(url, cls="crest sm") {
@@ -596,11 +637,26 @@ function render() {
 
 async function reload() {
   try {
-    STATE = await api("/api/state");
+    setLoading("Loading career state…");
+    STATE = await api("/api/state", {}, "Fetching /api/state…");
     render();
+    setStatus("Ready");
   } catch(e) {
-    if (/no career/i.test(e.message)) showNewCareer();
-    else toast(e.message, true);
+    if (/no career/i.test(e.message)) {
+      $("#crumbs").innerHTML = `<b>Deep career mode</b><span class="muted">· start a new career</span>`;
+      $("#app").innerHTML = `<div class="card"><h2>Welcome to Game 27</h2><p class="muted">No active career found. Choose a club to begin.</p><div class="row" style="margin-top:10px"><button class="btn primary" id="openNew">Start new career</button></div></div>`;
+      $("#openNew").onclick = () => showNewCareer();
+      setStatus("No career loaded — choose a club");
+      showNewCareer();
+    } else {
+      setStatus("Failed: " + e.message, "err");
+      $("#app").innerHTML = `<div class="card"><h2>Could not load career</h2><div class="empty" style="text-align:left">
+        <p><b>What failed:</b> ${esc(e.message)}</p>
+        <p class="muted">The UI tried to fetch <code>/api/state</code>. Check that the Game 27 server is running on this port and was restarted after updates.</p>
+        <p class="muted">Try: <code>python3 -m Game web --port 8127</code> from the football-sim folder, then refresh this page.</p>
+      </div></div>`;
+      toast(e.message, true);
+    }
   }
 }
 
@@ -627,10 +683,18 @@ function showNewCareer() {
   const results = $("#clubResults");
   $("#clubSearch").addEventListener("input", async (e) => {
     const q = e.target.value.trim();
-    if (q.length < 2) { results.classList.add("hidden"); return; }
-    const clubs = await api("/api/clubs?query=" + encodeURIComponent(q));
+    if (q.length < 2) { results.classList.add("hidden"); results.innerHTML = ""; return; }
     results.classList.remove("hidden");
-    results.innerHTML = clubs.slice(0,40).map(cl => `<div class="row" style="padding:8px 10px;border-bottom:1px solid var(--line);cursor:pointer" onmouseenter="this.style.background='#16243d'" onmouseleave="this.style.background='transparent'" onclick="selectClub('${esc(cl.name).replace(/'/g,"\\'")}','${esc(cl.league_name).replace(/'/g,"\\'")}')">${crest(cl.logo)}<div style="flex:1"><b>${esc(cl.name)}</b><div class="tiny muted">${esc(cl.league_name)} · ${esc(cl.country)}</div></div><span class="pill">${cl.elo}</span></div>`).join("") || '<div class="empty">No clubs found.</div>';
+    results.innerHTML = '<div class="empty"><span class="spin" style="display:inline-block;vertical-align:middle;margin-right:8px"></span>Fetching clubs…</div>';
+    try {
+      const clubs = await api("/api/clubs?query=" + encodeURIComponent(q), {}, "Fetching /api/clubs…");
+      // only render if query is still current
+      if (($("#clubSearch")?.value || "").trim() !== q) return;
+      results.innerHTML = clubs.slice(0,40).map(cl => `<div class="row" style="padding:8px 10px;border-bottom:1px solid var(--line);cursor:pointer" onmouseenter="this.style.background='#16243d'" onmouseleave="this.style.background='transparent'" onclick="selectClub('${esc(cl.name).replace(/'/g,"\\'")}','${esc(cl.league_name).replace(/'/g,"\\'")}')">${crest(cl.logo)}<div style="flex:1"><b>${esc(cl.name)}</b><div class="tiny muted">${esc(cl.league_name)} · ${esc(cl.country)}</div></div><span class="pill">${cl.elo}</span></div>`).join("") || '<div class="empty">No clubs found.</div>';
+    } catch(err) {
+      results.innerHTML = `<div class="empty">Could not load clubs: ${esc(err.message)}</div>`;
+      toast(err.message, true);
+    }
   });
   window.selectClub = (name, league) => {
     selected = name;
@@ -642,12 +706,20 @@ function showNewCareer() {
     const manager = $("#mgr").value.trim() || "Alex Morgan";
     const club = selected || $("#clubSearch").value.trim();
     if (!club) { toast("Choose a club first", true); return; }
+    const btn = $("#startNew");
+    btn.disabled = true; btn.textContent = "Creating career…";
+    setStatus("Creating career (loading real squads)…", "busy");
     try {
-      await api("/api/new", {method:"POST", body:JSON.stringify({manager, club, seed:2027})});
+      await api("/api/new", {method:"POST", body:JSON.stringify({manager, club, seed:2027})}, "Creating career /api/new…");
       wrap.remove();
       await reload();
       toast(`Welcome to ${club}`);
-    } catch(e) { toast(e.message, true); }
+    } catch(e) {
+      toast(e.message, true);
+      setStatus("Create career failed: " + e.message, "err");
+    } finally {
+      btn.disabled = false; btn.textContent = "Start career";
+    }
   };
 }
 
@@ -656,11 +728,12 @@ $("#continueBtn").onclick = async () => {
   if (!STATE) return showNewCareer();
   const btn = $("#continueBtn");
   btn.disabled = true; btn.textContent = "Simulating…";
+  setLoading("Simulating season…");
   try {
-    const r = await api("/api/advance", {method:"POST", body:JSON.stringify({seasons:1, transfers:true})});
+    const r = await api("/api/advance", {method:"POST", body:JSON.stringify({seasons:1, transfers:true})}, "Simulating season /api/advance…");
     toast(`Season complete: ${r.season}`);
     await reload();
-  } catch(e) { toast(e.message, true); }
+  } catch(e) { toast(e.message, true); setStatus("Simulation failed: " + e.message, "err"); }
   finally { btn.disabled = false; btn.textContent = "Continue"; }
 };
 
