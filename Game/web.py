@@ -268,7 +268,9 @@ label{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--m
     <div class="spacer"></div>
     <div class="foot">Real 2026-27 squads, real club and league crests, promotion &amp; relegation across every league, transfers, tactics and a living inbox.<br/><br/>Seed: <b id="seedLabel">—</b></div>
   </aside>
-  <main id="app"></main>
+  <main id="app">
+    <div class="card loading"><div class="spin"></div><div><b>Starting Game 27…</b><div class="muted tiny" style="margin-top:4px">If this message does not change, the page script did not run. Make sure you started the server with <code>python3 -m Game web --port 8127</code> and hard-refresh the page.</div></div></div>
+  </main>
 </div>
 <div class="toast" id="toast"></div>
 
