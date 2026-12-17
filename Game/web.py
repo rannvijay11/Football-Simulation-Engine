@@ -254,7 +254,7 @@ label{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--m
   <div class="brand">GAME<span>27</span></div>
   <div class="crumbs" id="crumbs"><b>Deep career mode</b><span class="muted">· loading…</span></div>
   <span class="season" id="season">—</span>
-  <span id="status" class="status">Starting…</span>
+  <span id="status" class="status">Starting… (v2)</span>
   <button class="btn small primary" id="continueBtn">Continue</button>
 </div>
 <div class="layout">
