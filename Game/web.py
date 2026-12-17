@@ -273,6 +273,35 @@ label{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--m
 <div class="toast" id="toast"></div>
 
 <script>
+(function(){
+  var el=document.getElementById('status');
+  if(el){el.textContent='Loading script…'; el.className='status busy';}
+  window.__g27boot = function(msg,err){
+    var el=document.getElementById('status');
+    if(el){el.textContent=msg; el.className='status ' + (err?'err':'busy');}
+    if(err){
+      var app=document.getElementById('app');
+      if(app && !app.dataset.err){app.dataset.err='1'; app.innerHTML='<div class="card"><h2>Page script error</h2><div class="empty" style="text-align:left"><p><b>'+msg+'</b></p><p class="muted">The UI script crashed before it could load data. Restart the Game server and hard-refresh this page.</p></div></div>';}
+    }
+  };
+  window.addEventListener('error', function(e){ window.__g27boot('JS error: ' + (e && e.message ? e.message : String(e)) + ((e&&e.lineno)?' (line '+e.lineno+')':''), true); });
+  window.addEventListener('unhandledrejection', function(e){ var msg = e && e.reason ? (e.reason.message || String(e.reason)) : String(e); window.__g27boot('Error: '+msg, true); });
+})();
+</script>
+<script>
+const $ = (sel) => document.querySelector(sel);
+  const msg = (e && e.message) ? e.message : String(e);
+  const where = (e && e.filename) ? ` (${e.filename}:${e.lineno||0})` : '';
+  const el = document.getElementById('status');
+  if (el) { el.textContent = 'JS error: ' + msg; el.className = 'status err'; }
+  const app = document.getElementById('app');
+  if (app && !app.dataset.err) { app.dataset.err='1'; app.innerHTML = '<div class="card"><h2>Page script error</h2><div class="empty" style="text-align:left"><p><b>' + msg + '</b>' + where + '</p><p class="muted">This means the UI script crashed before it could load data. Restart the Game server after updates and hard-refresh this page.</p></div></div>'; }
+});
+window.addEventListener('unhandledrejection', (e) => {
+  const msg = e && e.reason ? (e.reason.message || String(e.reason)) : String(e);
+  const el = document.getElementById('status');
+  if (el) { el.textContent = 'Error: ' + msg; el.className = 'status err'; }
+});
 const $ = (sel) => document.querySelector(sel);
 const el = (tag, attrs={}, html="") => {
   const n = document.createElement(tag);
@@ -690,7 +719,12 @@ function showNewCareer() {
       const clubs = await api("/api/clubs?query=" + encodeURIComponent(q), {}, "Fetching /api/clubs…");
       // only render if query is still current
       if (($("#clubSearch")?.value || "").trim() !== q) return;
-      results.innerHTML = clubs.slice(0,40).map(cl => `<div class="row" style="padding:8px 10px;border-bottom:1px solid var(--line);cursor:pointer" onmouseenter="this.style.background='#16243d'" onmouseleave="this.style.background='transparent'" onclick="selectClub('${esc(cl.name).replace(/'/g,"\\'")}','${esc(cl.league_name).replace(/'/g,"\\'")}')">${crest(cl.logo)}<div style="flex:1"><b>${esc(cl.name)}</b><div class="tiny muted">${esc(cl.league_name)} · ${esc(cl.country)}</div></div><span class="pill">${cl.elo}</span></div>`).join("") || '<div class="empty">No clubs found.</div>';
+      results.innerHTML = clubs.slice(0,40).map(cl => `<div class="row clubpick" data-name="${esc(cl.name)}" data-league="${esc(cl.league_name)}" style="padding:8px 10px;border-bottom:1px solid var(--line);cursor:pointer"><span class="crest sm" style="display:inline-block">${crest(cl.logo)}</span><div style="flex:1"><b>${esc(cl.name)}</b><div class="tiny muted">${esc(cl.league_name)} · ${esc(cl.country)}</div></div><span class="pill">${cl.elo}</span></div>`).join("") || '<div class="empty">No clubs found.</div>';
+      results.querySelectorAll('.clubpick').forEach(row => {
+        row.addEventListener('mouseenter', () => row.style.background='#16243d');
+        row.addEventListener('mouseleave', () => row.style.background='transparent');
+        row.addEventListener('click', () => selectClub(row.dataset.name || '', row.dataset.league || ''));
+      });
     } catch(err) {
       results.innerHTML = `<div class="empty">Could not load clubs: ${esc(err.message)}</div>`;
       toast(err.message, true);
@@ -792,36 +826,36 @@ class Handler(BaseHTTPRequestHandler):
                     )
                     _json(self, 200, rows)
             elif path == "/api/clubs":
+                needle = query.get("query", "").strip().lower()
                 with LOCK:
-                    needle = query.get("query", "").strip().lower()
                     career = STATE.get("career")
-                    if career is None:
-                        rows = _club_catalog()
-                        if needle:
-                            rows = [
-                                r for r in rows
-                                if needle in str(r["name"]).lower()
-                                or needle in str(r.get("country", "")).lower()
-                                or needle in str(r.get("league_name", "")).lower()
-                            ]
-                    else:
-                        rows = []
-                        for league in career.world._sorted_leagues():
-                            for name in league.teams:
-                                if needle and needle not in name.lower():
-                                    continue
-                                rows.append(
-                                    {
-                                        "name": name,
-                                        "country": league.country,
-                                        "league_id": league.id,
-                                        "league_name": career.league_names.get(league.id, league.name),
-                                        "elo": round(career.world.teams[name].elo),
-                                        "logo": career.club_logos.get(name),
-                                    }
-                                )
-                        rows.sort(key=lambda r: (-int(r["elo"]), str(r["name"])))
-                    _json(self, 200, rows[:200])
+                if career is None:
+                    rows = _club_catalog()
+                    if needle:
+                        rows = [
+                            r for r in rows
+                            if needle in str(r["name"]).lower()
+                            or needle in str(r.get("country", "")).lower()
+                            or needle in str(r.get("league_name", "")).lower()
+                        ]
+                else:
+                    rows = []
+                    for league in career.world._sorted_leagues():
+                        for name in league.teams:
+                            if needle and needle not in name.lower():
+                                continue
+                            rows.append(
+                                {
+                                    "name": name,
+                                    "country": league.country,
+                                    "league_id": league.id,
+                                    "league_name": career.league_names.get(league.id, league.name),
+                                    "elo": round(career.world.teams[name].elo),
+                                    "logo": career.club_logos.get(name),
+                                }
+                            )
+                    rows.sort(key=lambda r: (-int(r["elo"]), str(r["name"])))
+                _json(self, 200, rows[:200])
             else:
                 _json(self, 404, {"error": "not found"})
         except Exception as exc:  # pragma: no cover - defensive
