@@ -75,13 +75,28 @@ class PlayByPlaySimulator:
         self.teams = teams
         self.rng = rng or make_rng()
 
-    def simulate(self, home: str, away: str) -> MatchResult:
+    def simulate(
+        self,
+        home: str,
+        away: str,
+        *,
+        preferred_lineups: dict[str, list[str]] | None = None,
+    ) -> MatchResult:
+        """Simulate one match.
+
+        ``preferred_lineups`` optionally maps a team name to the manager's
+        chosen starting XI.  It is additive to the normal selection logic, so
+        existing callers keep the automatic best-available lineup.  Manager
+        selections change the player-level factors (and can therefore change
+        the scoreline) without changing the team-strength model.
+        """
         home_team = self._team(home)
         away_team = self._team(away)
         lam_home, lam_away = self.model.expected_goals(home, away)
 
-        home_state = self._prepare_team_state(home_team)
-        away_state = self._prepare_team_state(away_team)
+        lineups = preferred_lineups or {}
+        home_state = self._prepare_team_state(home_team, lineups.get(home))
+        away_state = self._prepare_team_state(away_team, lineups.get(away))
 
         home_chance_rate = max(lam_home, 0.01) / AVG_XG / 90.0 * PLAYBYPLAY_GOAL_CALIBRATION
         away_chance_rate = max(lam_away, 0.01) / AVG_XG / 90.0 * PLAYBYPLAY_GOAL_CALIBRATION
@@ -258,13 +273,27 @@ class PlayByPlaySimulator:
         except KeyError as exc:
             raise KeyError(f"unknown team {name!r}") from exc
 
-    def _prepare_team_state(self, team: Team) -> dict[str, Any]:
+    def _prepare_team_state(self, team: Team, preferred: list[str] | None = None) -> dict[str, Any]:
         roster = [ActivePlayer(player=p) for p in team.players] if team.players else []
         available = [p for p in roster if p.player.available]
         unavailable = [p for p in roster if not p.player.available]
         lineup: list[ActivePlayer] = []
         used_names: set[str] = set()
+        if preferred:
+            by_name = {p.name: p for p in available}
+            for name in preferred:
+                chosen = by_name.get(str(name))
+                if chosen is not None and chosen.name not in used_names and len(lineup) < 11:
+                    chosen.on_pitch = True
+                    chosen.minute_on = 0
+                    used_names.add(chosen.name)
+                    lineup.append(chosen)
         for pos, count in DEFAULT_LINEUP.items():
+            # A preferred XI replaces the automatic picks for each position;
+            # fill only the slots the manager left open.
+            count -= sum(1 for p in lineup if p.position == pos)
+            if count <= 0:
+                continue
             candidates = [p for p in available if p.position == pos and p.name not in used_names]
             candidates.sort(key=lambda p: p.availability_score(), reverse=True)
             take = candidates[:count]

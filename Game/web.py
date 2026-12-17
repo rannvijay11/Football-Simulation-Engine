@@ -247,6 +247,17 @@ label{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--m
 .loading{display:flex;align-items:center;gap:12px;padding:22px;color:var(--muted);font-size:13px}
 .spin{width:18px;height:18px;border-radius:50%;border:2px solid #2a3b5f;border-top-color:var(--accent2);animation:spin .8s linear infinite;flex:none}
 @keyframes spin{to{transform:rotate(360deg)}}
+.event{display:grid;grid-template-columns:44px 22px 1fr;gap:8px;align-items:start;padding:5px 6px;border-bottom:1px solid rgba(35,55,88,.45);font-size:12.5px}
+.event .min{color:var(--muted);font-variant-numeric:tabular-nums;font-weight:700}
+.event .ico{width:20px;height:20px;border-radius:6px;display:inline-flex;align-items:center;justify-content:center;background:var(--panel2);font-size:11px}
+.event.goal .ico{background:rgba(56,224,123,.22);color:var(--accent)}
+.event.card .ico{background:rgba(255,179,71,.2);color:var(--warn)}
+.event.sub .ico{background:rgba(74,168,255,.2);color:var(--accent2)}
+.event .detail{color:var(--muted);font-size:11px;margin-top:1px}
+.scoreline{font-size:30px;font-weight:800;letter-spacing:.06em}
+.pillrow{display:flex;gap:6px;flex-wrap:wrap}
+.pillrow .pill{cursor:pointer}
+.pillrow .pill.on{color:var(--accent);border-color:rgba(56,224,123,.5);background:rgba(56,224,123,.12)}
 </style>
 </head>
 <body>
@@ -254,14 +265,16 @@ label{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--m
   <div class="brand">GAME<span>27</span></div>
   <div class="crumbs" id="crumbs"><b>Deep career mode</b><span class="muted">· loading…</span></div>
   <span class="season" id="season">—</span>
-  <span id="status" class="status">Starting… (v4)</span>
-  <button class="btn small primary" id="continueBtn">Continue</button>
+  <span id="status" class="status">Starting… (v5)</span>
+  <button class="btn small primary" id="nextDayBtn">Next day</button>
 </div>
 <div class="layout">
   <aside class="side">
     <div class="nav active" data-tab="dashboard">▦ Dashboard</div>
+    <div class="nav" data-tab="day">▶ Day</div>
     <div class="nav" data-tab="squad">👥 Squad</div>
     <div class="nav" data-tab="transfers">⇄ Transfers</div>
+    <div class="nav" data-tab="tactics">⚽ Tactics</div>
     <div class="nav" data-tab="fixtures">📅 Fixtures</div>
     <div class="nav" data-tab="league">🏆 League</div>
     <div class="nav" data-tab="inbox">✉ Inbox</div>
@@ -318,6 +331,7 @@ const esc = (s) => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&
 let STATE = null;
 let TAB = "dashboard";
 let BUSY = null;
+let RENDER_SEQ = 0;  // cancels stale async renders when the user changes tabs
 
 function toast(msg, err=false) {
   const t = $("#toast");
@@ -447,7 +461,7 @@ function renderDashboard() {
         <span class="pill ${h.promoted?"good":h.relegated?"bad":""}">${h.promoted?"Promoted":h.relegated?"Relegated":"P"+(h.position ?? "—")}</span>
         <span class="muted small">${h.points ?? 0} pts</span>
       </div>
-    </div>`).join("") : '<div class="empty">No completed seasons yet. Hit Continue to simulate the first season.</div>');
+    </div>`).join("") : '<div class="empty">No completed seasons yet. Use the Day tab to progress, or Simulate full season.</div>');
   left.appendChild(histCard);
 
   // Inbox
@@ -473,7 +487,7 @@ function renderDashboard() {
   logCard.innerHTML = `<h2>Recent transfers</h2>` + ((c.transfer_log||[]).length ? c.transfer_log.slice(0,8).map(t => `
     <div class="row" style="justify-content:space-between;padding:6px 0;border-bottom:1px solid rgba(35,55,88,.4);font-size:13px">
       <div><b>${esc(t.player)}</b> <span class="pill" style="padding:1px 6px">${esc(t.position)}</span></div>
-      <div class="muted small">${t.to === c.manager.club ? "IN from " + esc(t.from) : "OUT"} · ${money(t.fee)}</div>
+      <div class="muted small">${esc(t.from)} → ${esc(t.to || "released")} · ${money(t.fee)}</div>
     </div>`).join("") : '<div class="empty">No transfer business yet.</div>');
   right.appendChild(logCard);
 
@@ -481,9 +495,11 @@ function renderDashboard() {
   app.appendChild(grid);
 }
 
-function renderSquad() {
+function renderSquad(seq) {
   const app = $("#app");
+  app.innerHTML = '<div class="card"><div class="empty">Loading squad…</div></div>';
   api("/api/squad").then(s => {
+    if (seq !== RENDER_SEQ) return;
     app.innerHTML = "";
     const card = el("div","card");
     const counts = {GK:0,DF:0,MF:0,FW:0};
@@ -496,7 +512,9 @@ function renderSquad() {
       <table><thead><tr><th>Player</th><th>Pos</th><th class="num">Age</th><th class="num">OVR</th><th class="num">Value</th><th class="num">Wage</th><th class="num">Fin</th><th class="num">Cre</th><th class="num">Def</th><th class="num">Pac</th><th class="num">Sta</th><th class="num">Form</th><th></th></tr></thead>
       <tbody>${s.players.map(p => `
         <tr>
-          <td><b>${esc(p.name)}</b> ${p.injured ? '<span class="pill bad" style="margin-left:6px">INJ</span>' : ""}</td>
+          <td><b>${esc(p.name)}</b> ${p.injured ? '<span class="pill bad" style="margin-left:6px">INJ</span>' : ""}
+            ${p.on_loan ? '<span class="pill warn" style="margin-left:6px">LOAN OUT</span>' : ""}
+            ${p.loan_from ? `<span class="pill" style="margin-left:6px">LOAN IN · ${esc(p.loan_from)}</span>` : ""}</td>
           <td><span class="pill">${esc(p.position)}</span></td>
           <td class="num">${p.age}</td>
           <td class="num"><b>${p.overall.toFixed(2)}</b></td>
@@ -508,16 +526,64 @@ function renderSquad() {
           <td class="num">${p.pace.toFixed(2)}</td>
           <td class="num">${p.stamina.toFixed(2)}</td>
           <td class="num">${p.form.toFixed(2)}</td>
-          <td class="num"><button class="btn small danger" onclick="sellPlayer('${esc(p.name).replace(/'/g,"\\'")}')">Sell</button></td>
+          <td class="num"><div class="row" style="gap:4px;justify-content:flex-end">
+            <button class="btn small danger" onclick="sellPlayer('${jsq(p.name)}')">Sell</button>
+            <button class="btn small" onclick="listPlayer('${jsq(p.name)}','transfer')">List</button>
+            <button class="btn small" onclick="listPlayer('${jsq(p.name)}','loan')">Loan list</button>
+          </div></td>
         </tr>`).join("")}</tbody></table>
     `;
-    app.appendChild(card);
-  }).catch(e => toast(e.message,true));
+    if (seq === RENDER_SEQ) app.appendChild(card);
+  }).catch(e => { if (seq === RENDER_SEQ) toast(e.message,true); });
+}
+
+async function listPlayer(name, type) {
+  const price = Number(prompt(`${type === "loan" ? "Weekly loan value" : "Asking price"} for ${name}?`, String(Math.round(STATE?.finances?.squad_value / Math.max(1,STATE?.finances?.squad_size) || 1000000))));
+  if (!price || price < 0) return;
+  try {
+    await api("/api/list", {method:"POST", body:JSON.stringify({player:name, listing_type:type, asking_price:price})});
+    toast(`${name} listed for ${type}`);
+    await reload();
+  } catch(e) { toast(e.message, true); }
+}
+
+function sellPlayer(name) {
+  const wrap = el("div","overlay");
+  const modal = el("div","card modal");
+  modal.style.maxWidth = "520px";
+  modal.innerHTML = `<h2>Sell ${esc(name)}</h2>
+    <p class="muted small">Choose the destination club. The fee and buying club are recorded in your transfer history.</p>
+    <div><label>Destination club</label><select id="sellDest">${clubOptions()}</select></div>
+    <div class="row" style="margin-top:14px;justify-content:flex-end">
+      <button class="btn ghost" id="cancelSell">Cancel</button>
+      <button class="btn primary" id="confirmSell">Confirm sale</button>
+    </div>`;
+  wrap.appendChild(modal);
+  document.body.appendChild(wrap);
+  $("#cancelSell").onclick = () => wrap.remove();
+  $("#confirmSell").onclick = async () => {
+    const dest = $("#sellDest").value;
+    try {
+      const rec = await api("/api/sell", {method:"POST", body:JSON.stringify({player:name, to_club:dest})});
+      wrap.remove();
+      toast(`Sold ${rec.player} to ${rec.to} for ${money(rec.fee)}`);
+      await reload();
+    } catch(e) { toast(e.message, true); }
+  };
 }
 
 let SEARCH = {q:"", position:"", max:""};
+const jsq = (s) => String(s ?? "").replace(/\\/g,"\\\\").replace(/'/g,"\\'");
+function clubOptions(selected) {
+  const names = Object.keys(STATE?.logos?.clubs || {}).sort();
+  return names.map(n => `<option ${n===selected?"selected":""}>${esc(n)}</option>`).join("");
+}
+
 function renderTransfers() {
+  const seq = RENDER_SEQ;
   const app = $("#app");
+  // The dashboard (and any other tab) must be removed before this tab renders.
+  app.innerHTML = "";
   const form = el("div","card");
   form.innerHTML = `
     <h2>Recruitment</h2>
@@ -527,20 +593,75 @@ function renderTransfers() {
       <div><label>Max value</label><input id="max" type="number" placeholder="Any" value="${esc(SEARCH.max)}"></div>
       <div><button class="btn primary" id="searchBtn">Search</button></div>
     </div>
-    <div class="tiny muted" style="margin-top:10px">Budget: <b>${money(STATE?.finances?.transfer_budget)}</b> · squad limit 30 players.</div>
+    <div class="tiny muted" style="margin-top:10px">Budget: <b>${money(STATE?.finances?.transfer_budget)}</b> · squad limit 30 players. Use <b>Request</b> to open a negotiation.</div>
   `;
   app.appendChild(form);
   const results = el("div","card");
   results.id = "results";
-  results.innerHTML = '<div class="empty">Search for a player to begin scouting.</div>';
+  results.innerHTML = '<div class="empty">Searching the market…</div>';
   app.appendChild(results);
-  $("#searchBtn").onclick = runSearch;
-  $("#q").addEventListener("keydown", e => { if (e.key === "Enter") runSearch(); });
-  runSearch();
+  const market = el("div","card");
+  market.id = "marketCard";
+  market.innerHTML = '<div class="empty">Loading negotiations…</div>';
+  app.appendChild(market);
+
+  $("#searchBtn").onclick = () => runSearch(seq);
+  $("#q").addEventListener("keydown", e => { if (e.key === "Enter") runSearch(seq); });
+  renderMarket(market);
+  runSearch(seq);
 }
 
-async function runSearch() {
-  SEARCH = {q: $("#q")?.value || "", position: $("#pos")?.value || "", max: $("#max")?.value || ""};
+function renderMarket(card) {
+  const m = STATE?.market || {};
+  const offers = (m.offers || []).map(o => {
+    const bid = o.counter_fee || o.fee;
+    const buttons = o.status === "accepted" || o.status === "withdrawn"
+      ? `<span class="pill ${o.status==="accepted"?"good":""}">${esc(o.status)}</span>`
+      : `<input id="bid-${esc(o.id)}" type="number" value="${bid}" style="width:110px">
+         <button class="btn small primary" onclick="negotiate('${jsq(o.id)}','increase')">Raise bid</button>
+         ${o.status==="countered"?`<button class="btn small" onclick="negotiate('${jsq(o.id)}','accept_counter')">Accept ${money(o.counter_fee)}</button>`:""}
+         <button class="btn small ghost" onclick="negotiate('${jsq(o.id)}','withdraw')">Withdraw</button>`;
+    return `<div style="padding:9px 0;border-bottom:1px solid rgba(35,55,88,.5)">
+      <div class="row" style="justify-content:space-between"><div><b>${esc(o.player)}</b> <span class="muted small">from ${esc(o.from_club)} · round ${o.round} · ${money(o.fee)}</span></div>
+      <span class="pill ${o.status==="countered"?"warn":o.status==="rejected"?"bad":""}">${esc(o.status)}</span></div>
+      <div class="row tiny muted" style="margin:3px 0 7px">${esc((o.history||[]).slice(-1)[0]?.text || "")}</div>
+      <div class="row">${buttons}</div>
+    </div>`;
+  }).join("");
+  const listings = (m.listings || []).map(row => `
+    <div class="row" style="justify-content:space-between;padding:9px 0;border-bottom:1px solid rgba(35,55,88,.5)">
+      <div><b>${esc(row.player)}</b> <span class="pill" style="margin-left:6px">${esc(row.type)}</span> <span class="muted small">${money(row.asking_price)}</span></div>
+      <div class="row">
+        <select id="dest-${jsq(row.player)}" style="max-width:190px">${clubOptions()}</select>
+        <button class="btn small primary" onclick="sellListed('${jsq(row.player)}')">Sell</button>
+        <button class="btn small" onclick="loanOut('${jsq(row.player)}')">Loan out</button>
+        <button class="btn small ghost" onclick="unlist('${jsq(row.player)}')">Unlist</button>
+      </div>
+    </div>`).join("");
+  const loans = (m.loans || []).map(row => `
+    <div class="row" style="justify-content:space-between;padding:7px 0;border-bottom:1px solid rgba(35,55,88,.45)">
+      <div><b>${esc(row.player)}</b> <span class="muted small">${esc(row.from_club)} → ${esc(row.to_club)}</span></div>
+      <span class="pill" style="${row.from_club===STATE.manager.club?"":"color:var(--accent)"}">${row.from_club===STATE.manager.club?"OUT":"IN"} · returns day ${row.until_day}</span>
+    </div>`).join("");
+  const log = (m.transfer_log || []).slice(0,8).map(t => `
+    <div class="row" style="justify-content:space-between;padding:6px 0;border-bottom:1px solid rgba(35,55,88,.4);font-size:12px">
+      <div><b>${esc(t.player)}</b> <span class="muted small">${esc(t.position)}</span></div>
+      <div class="muted small">${esc(t.from)} → ${esc(t.to)} · ${money(t.fee)}</div>
+    </div>`).join("");
+  card.innerHTML = `
+    <h2>Negotiations <span class="muted small">(${(m.offers||[]).length})</span></h2>
+    ${offers || '<div class="empty">No active bids. Search for a player and press Request.</div>'}
+    <h2 style="margin-top:18px">Your listed players</h2>
+    ${listings || '<div class="empty">Nobody is listed. Use the List button in the Squad tab.</div>'}
+    <h2 style="margin-top:18px">Loans</h2>
+    ${loans || '<div class="empty">No active loans.</div>'}
+    <h2 style="margin-top:18px">Transfer history</h2>
+    ${log || '<div class="empty">No deals yet.</div>'}`;
+}
+
+async function runSearch(seq) {
+  if (!$("#q")) return;
+  SEARCH = {q: $("#q").value || "", position: $("#pos")?.value || "", max: $("#max")?.value || ""};
   const box = $("#results");
   box.innerHTML = '<div class="empty">Scouting…</div>';
   try {
@@ -549,6 +670,7 @@ async function runSearch() {
     if (SEARCH.position) params.set("position", SEARCH.position);
     if (SEARCH.max) params.set("max_value", SEARCH.max);
     const rows = await api("/api/search?" + params.toString());
+    if (seq !== RENDER_SEQ || !box.isConnected) return;
     box.innerHTML = `<h2>Scouting results <span class="muted small" style="text-transform:none;letter-spacing:0">(${rows.length})</span></h2>` +
       (rows.length ? `<table><thead><tr><th>Player</th><th>Club</th><th>Pos</th><th class="num">Age</th><th class="num">OVR</th><th class="num">Value</th><th class="num">Wage</th><th></th></tr></thead><tbody>${
         rows.map(p => `<tr>
@@ -559,9 +681,11 @@ async function runSearch() {
           <td class="num"><b>${p.overall.toFixed(2)}</b></td>
           <td class="num">${money(p.value)}</td>
           <td class="num">${money(p.wage)}</td>
-          <td class="num"><button class="btn small primary" onclick="signPlayer('${esc(p.name).replace(/'/g,"\\'")}','${esc(p.club).replace(/'/g,"\\'")}',${p.value})">Sign</button></td>
+          <td class="num"><button class="btn small primary" onclick="requestTransfer('${jsq(p.name)}','${jsq(p.club)}',${p.value})">Request</button>
+            <button class="btn small" onclick="signPlayer('${jsq(p.name)}','${jsq(p.club)}',${p.value})">Sign</button>
+            <button class="btn small" onclick="loanIn('${jsq(p.name)}','${jsq(p.club)}')">Loan</button></td>
         </tr>`).join("")}</tbody></table>` : '<div class="empty">No players matched your filters.</div>');
-  } catch(e) { box.innerHTML = `<div class="empty">${esc(e.message)}</div>`; }
+  } catch(e) { if (seq === RENDER_SEQ && box.isConnected) box.innerHTML = `<div class="empty">${esc(e.message)}</div>`; }
 }
 
 async function signPlayer(name, club, value) {
@@ -572,11 +696,55 @@ async function signPlayer(name, club, value) {
     await reload();
   } catch(e) { toast(e.message, true); }
 }
-async function sellPlayer(name) {
-  if (!confirm(`Sell ${name}?`)) return;
+async function requestTransfer(name, club, value) {
+  const fee = Number(prompt(`Opening bid for ${name} (${club}). Market value ${money(value)}.`, String(value)));
+  if (!fee || fee < 0) return;
   try {
-    const rec = await api("/api/sell", {method:"POST", body:JSON.stringify({player:name})});
-    toast(`Sold ${rec.player} for ${money(rec.fee)} · Elo ${rec.elo_change}`);
+    const r = await api("/api/request", {method:"POST", body:JSON.stringify({player:name, from_club:club, fee})}, "Sending bid /api/request…");
+    toast(r.status === "accepted" ? `Deal agreed for ${name}` : `${club} reply: ${r.status} (round ${r.round})`);
+    await reload();
+  } catch(e) { toast(e.message, true); }
+}
+async function negotiate(id, action) {
+  const input = $("#bid-" + id);
+  const fee = input ? Number(input.value) : 0;
+  try {
+    const r = await api("/api/negotiate", {method:"POST", body:JSON.stringify({id, action, fee})}, "Negotiating /api/negotiate…");
+    toast(r.status === "accepted" ? "Transfer agreed" : `Counter: ${money(r.counter_fee || r.fee)}`);
+    await reload();
+  } catch(e) { toast(e.message, true); }
+}
+async function sellListed(name) {
+  const dest = $("#dest-" + name)?.value;
+  if (!dest) { toast("Choose a destination club", true); return; }
+  if (!confirm(`Sell ${name} to ${dest}?`)) return;
+  try {
+    const rec = await api("/api/sell", {method:"POST", body:JSON.stringify({player:name, to_club:dest})});
+    toast(`Sold ${rec.player} to ${rec.to} for ${money(rec.fee)}`);
+    await reload();
+  } catch(e) { toast(e.message, true); }
+}
+async function unlist(name) {
+  try { await api("/api/unlist", {method:"POST", body:JSON.stringify({player:name})}); toast(`${name} removed from the list`); await reload(); }
+  catch(e) { toast(e.message, true); }
+}
+async function loanOut(name) {
+  const dest = $("#dest-" + name)?.value;
+  if (!dest) { toast("Choose a destination club", true); return; }
+  const weeks = Number(prompt(`How many weeks should ${name} spend at ${dest}?`, "8"));
+  if (!weeks || weeks < 1) return;
+  try {
+    await api("/api/loan-out", {method:"POST", body:JSON.stringify({player:name, to_club:dest, weeks})});
+    toast(`${name} loaned to ${dest}`);
+    await reload();
+  } catch(e) { toast(e.message, true); }
+}
+async function loanIn(name, club) {
+  const weeks = Number(prompt(`Loan ${name} from ${club} for how many weeks?`, "8"));
+  if (!weeks || weeks < 1) return;
+  try {
+    await api("/api/loan-in", {method:"POST", body:JSON.stringify({player:name, from_club:club, weeks, fee:0})});
+    toast(`${name} joins on loan from ${club}`);
     await reload();
   } catch(e) { toast(e.message, true); }
 }
@@ -589,8 +757,238 @@ async function acceptJob(club) {
   } catch(e) { toast(e.message, true); }
 }
 
+const EVENT_ICON = {
+  kickoff:"▶", lineup:"XI", bench:"B", goal:"⚽", shot:"◎", yellow_card:"Y", red_card:"R",
+  substitution:"⇄", injury:"✚", corner:"C", half_time:"HT", stoppage_time:"+", full_time:"FT",
+};
+function eventClass(kind) {
+  if (kind === "goal") return "goal";
+  if (kind === "yellow_card" || kind === "red_card" || kind === "injury") return "card";
+  if (kind === "substitution") return "sub";
+  return "";
+}
+function daysUntil(iso) {
+  if (!iso) return "?";
+  const a = new Date((STATE?.date || "") + "T00:00:00");
+  const b = new Date(iso + "T00:00:00");
+  const n = Math.round((b - a) / 86400000);
+  return n <= 0 ? "today" : "in " + n + (n === 1 ? " day" : " days");
+}
+
+function renderDay() {
+  const app = $("#app");
+  app.innerHTML = "";
+  const d = STATE.day_view || {};
+  const dv = (STATE?.club || {});
+  const next = d.next_match;
+  const mine = (d.recent_matches || []).filter(m => m.home === STATE.manager.club || m.away === STATE.manager.club);
+  const used = new Set(d.actions_today || []);
+
+  const head = el("div","card");
+  head.innerHTML = `
+    <div class="row" style="justify-content:space-between">
+      <div><div class="tiny muted" style="text-transform:uppercase;letter-spacing:.1em">Career day ${STATE.day} · ${esc(STATE.weekday || d.weekday || "")}</div>
+        <h1 style="margin:4px 0">${esc(STATE.date || d.date || "")}</h1>
+        <div class="muted small">${esc(dv.name || STATE.manager.club)} · morale <b>${esc(d.morale ?? STATE.morale ?? 1)}</b></div></div>
+      <div class="row">
+        <button class="btn" onclick="simulateSeason()">Sim full season</button>
+        <button class="btn" onclick="skipToMatch()">Skip to matchday</button>
+        <button class="btn primary" onclick="nextDay()">Next day →</button>
+      </div>
+    </div>
+    ${next ? `<div class="row" style="margin-top:14px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:rgba(8,14,26,.4)">
+      ${crest((STATE.logos?.clubs||{})[next.home])}<b>${esc(next.home)}</b><span class="muted">v</span>${crest((STATE.logos?.clubs||{})[next.away])}<b>${esc(next.away)}</b>
+      <span class="pill warn">MD ${next.matchday} · ${daysUntil(next.date)}</span>
+    </div>` : '<div class="empty">No scheduled fixture — season complete.</div>'}
+  `;
+  app.appendChild(head);
+
+  const actions = el("div","card");
+  actions.innerHTML = `<h2>Daily actions <span class="muted small">${used.size}/1 used</span></h2>
+    <div class="row">
+      <select id="trainFocus" style="min-width:150px">${["fitness","attacking","defending","keeper"].map(f=>`<option>${f}</option>`).join("")}</select>
+      <button class="btn ${used.has("training")?"":"primary"}" ${used.has("training")?"disabled":""} onclick="doAction('training')">Training</button>
+      <button class="btn ${used.has("brief")?"":"primary"}" ${used.has("brief")?"disabled":""} onclick="doAction('brief')">Team brief</button>
+      <button class="btn ${used.has("rest")?"":"primary"}" ${used.has("rest")?"disabled":""} onclick="doAction('rest')">Rest / recovery</button>
+      <button class="btn ${used.has("scout")?"":"primary"}" ${used.has("scout")?"disabled":""} onclick="doAction('scout')">Scout next opponent</button>
+    </div>
+    <div class="tiny muted" style="margin-top:9px">One action per day. Training improves attributes, the brief lifts morale and rest rebuilds fitness before a match.</div>`;
+  app.appendChild(actions);
+
+  const matches = el("div","card");
+  matches.innerHTML = `<h2>${esc(STATE.manager.club)} match centre</h2>` + (mine.length ? mine.map(m => `
+    <div class="row" style="justify-content:space-between;padding:9px 0;border-bottom:1px solid rgba(35,55,88,.5)">
+      <div class="row"><span class="tiny muted" style="width:80px">${esc(m.date || "")}</span>
+        <b>${esc(m.home)} ${m.home_goals}</b><span class="muted">–</span><b>${m.away_goals} ${esc(m.away)}</b>
+        <span class="pill" style="padding:2px 7px">${esc(m.league || "")} MD${m.matchday}</span></div>
+      <button class="btn small primary" onclick="openMatch('${jsq(m.id)}')">Play-by-play</button>
+    </div>`).join("") : '<div class="empty">No matches yet. Advance a day to reach the next matchday.</div>');
+  app.appendChild(matches);
+
+  const fx = el("div","card");
+  fx.innerHTML = `<h2>Today around the leagues</h2>` + ((d.recent_matches || []).length ? d.recent_matches.slice(0,12).map(m => `
+    <div class="row" style="justify-content:space-between;padding:5px 0;border-bottom:1px solid rgba(35,55,88,.4);font-size:12px">
+      <span class="muted tiny" style="width:70px">${esc(m.league || "")}</span>
+      <span>${esc(m.home)} <b>${m.home_goals}-${m.away_goals}</b> ${esc(m.away)}</span>
+      ${m.mine?'<span class="pill good" style="padding:1px 6px">YOU</span>':""}
+    </div>`).join("") : '<div class="empty">No games today — training time.</div>');
+  app.appendChild(fx);
+}
+
+async function doAction(kind) {
+  const focus = $("#trainFocus")?.value || "fitness";
+  try {
+    const r = await api("/api/action", {method:"POST", body:JSON.stringify({kind, focus})}, "Daily action /api/action…");
+    toast(r.detail);
+    await reload();
+  } catch(e) { toast(e.message, true); }
+}
+async function nextDay() {
+  if (BUSY) { toast("Please wait — " + BUSY, true); return; }
+  try {
+    await busy("Advancing day", async () => {
+      const r = await api("/api/day", {method:"POST", body:JSON.stringify({})}, "Advancing to next day /api/day…");
+      toast(r.my_matches.length ? `${r.date}: ${r.my_matches.map(m => `${m.home} ${m.score} ${m.away}`).join(", ")}` : `${r.date}: no fixtures`);
+      await reload();
+    });
+  } catch(e) { toast(e.message, true); }
+}
+async function skipToMatch() {
+  if (BUSY) { toast("Please wait — " + BUSY, true); return; }
+  try {
+    await busy("Skipping to matchday", async () => {
+      let found = false;
+      for (let i = 0; i < 10 && !found; i++) {
+        const r = await api("/api/day", {method:"POST", body:JSON.stringify({})}, `Skipping day ${i+1} /api/day…`);
+        found = r.my_matches.length > 0;
+        if (found) toast(`${r.date}: ${r.my_matches.map(m => `${m.home} ${m.score} ${m.away}`).join(", ")}`);
+      }
+      if (!found) toast("No fixture in the next 10 days");
+      await reload();
+    });
+  } catch(e) { toast(e.message, true); }
+}
+async function simulateSeason() {
+  if (!confirm("Simulate the remaining season without day-by-day control?")) return;
+  try {
+    await busy("Simulating season", async () => {
+      const r = await api("/api/advance", {method:"POST", body:JSON.stringify({seasons:1, transfers:true})}, "Simulating season /api/advance…");
+      toast(`Season complete: ${r.season}`);
+      await reload();
+    });
+  } catch(e) { toast(e.message, true); }
+}
+
+let MATCH_TIMER = null;
+async function openMatch(id) {
+  try {
+    const m = await api("/api/match?id=" + encodeURIComponent(id), {}, "Loading match /api/match…");
+    const wrap = el("div","overlay");
+    wrap.id = "matchOverlay";
+    const modal = el("div","card modal");
+    const mine = m.home === STATE.manager.club ? m.home : m.away;
+    const stat = m.stats || {};
+    modal.innerHTML = `
+      <div class="row" style="justify-content:space-between">
+        <div><div class="tiny muted">${esc(m.league)} · MD${m.matchday} · ${esc(m.date)}</div>
+        <div class="scoreline">${esc(m.home)} <span style="color:var(--accent)">${m.home_goals}-${m.away_goals}</span> ${esc(m.away)}</div></div>
+        <div class="row"><select id="eventFilter"><option value="all">All events</option><option value="mine">${esc(mine)} only</option></select>
+        <button class="btn small primary" id="playEvents">▶ Play</button>
+        <button class="btn small ghost" id="closeMatch">Close</button></div>
+      </div>
+      <div class="row tiny muted" style="margin:8px 0">Shots ${(stat.shots||{})[m.home]??0}-${(stat.shots||{})[m.away]??0} ·
+        On target ${(stat.shots_on_target||{})[m.home]??0}-${(stat.shots_on_target||{})[m.away]??0} ·
+        Possession ${(stat.possession||{})[m.home]??0}%/${(stat.possession||{})[m.away]??0}% ·
+        xG ${(stat.xg||{})[m.home]??0}-${(stat.xg||{})[m.away]??0}</div>
+      <div id="timeline" style="max-height:52vh;overflow:auto;border:1px solid var(--line);border-radius:10px"></div>`;
+    wrap.appendChild(modal);
+    document.body.appendChild(wrap);
+    const draw = (maxMinute) => {
+      const filter = $("#eventFilter")?.value || "all";
+      const events = (m.events || []).filter(e => e.minute <= maxMinute && (filter === "all" || e.team === mine));
+      const tl = $("#timeline");
+      if (!tl) return;
+      tl.innerHTML = events.length ? events.map(e => `
+        <div class="event ${eventClass(e.kind)}">
+          <span class="min">${e.minute}'</span>
+          <span class="ico">${EVENT_ICON[e.kind] || "•"}</span>
+          <div><b>${esc(e.player || e.team || "")}</b> <span class="muted small">${esc(e.kind.replace(/_/g," "))}</span>
+            ${e.detail?`<div class="detail">${esc(e.detail)}</div>`:""}
+          </div>
+        </div>`).join("") : '<div class="empty">No events yet.</div>';
+      tl.scrollTop = tl.scrollHeight;
+    };
+    draw(9999);
+    $("#eventFilter").onchange = () => draw(9999);
+    $("#closeMatch").onclick = () => { if (MATCH_TIMER) clearInterval(MATCH_TIMER); MATCH_TIMER = null; wrap.remove(); };
+    $("#playEvents").onclick = () => {
+      if (MATCH_TIMER) clearInterval(MATCH_TIMER);
+      const minutes = [...new Set((m.events || []).map(e => e.minute))].sort((a,b)=>a-b);
+      let i = 0;
+      draw(0);
+      MATCH_TIMER = setInterval(() => {
+        if (i >= minutes.length) { clearInterval(MATCH_TIMER); MATCH_TIMER = null; return; }
+        draw(minutes[i++]);
+      }, 260);
+    };
+  } catch(e) { toast(e.message, true); }
+}
+
+function renderTactics() {
+  const app = $("#app");
+  app.innerHTML = "";
+  const t = STATE.tactics || {};
+  const f = STATE.day_view?.forecast || {};
+  const squad = STATE.club?.top_players || [];
+  const card = el("div","card");
+  card.innerHTML = `
+    <h2>Match plan</h2>
+    <div class="formgrid">
+      <div><label>Formation</label><select id="formation">${["4-3-3","4-2-3-1","3-5-2","4-4-2","5-3-2"].map(x=>`<option ${x===t.formation?"selected":""}>${x}</option>`).join("")}</select></div>
+      <div><label>Mentality</label><select id="mentality">${["Attacking","Positive","Balanced","Cautious","Defensive"].map(x=>`<option ${x===t.mentality?"selected":""}>${x}</option>`).join("")}</select></div>
+      <div><button class="btn primary" id="saveTactics">Save plan</button></div>
+    </div>
+    <h2 style="margin-top:18px">Starting XI <span class="muted small">${STATE.lineup?.length || 0}/11 selected · empty = automatic best XI</span></h2>
+    <div class="pillrow" id="lineupPills">${squad.map(p => `<span class="pill ${(STATE.lineup||[]).includes(p.name)?"on":""}" data-name="${jsq(p.name)}">${esc(p.name)} <span class="tiny muted">${esc(p.position)}</span></span>`).join("") || '<span class="muted small">Open the Squad tab to see the full squad.</span>'}</div>
+    <div class="tiny muted" style="margin-top:8px">Your XI and tactics change expected goals and the player-level play-by-play, so results really do move.</div>
+  `;
+  app.appendChild(card);
+  const fc = el("div","card");
+  fc.innerHTML = `<h2>Next match forecast</h2>` + (f.home ? `
+    <div class="row" style="justify-content:space-between"><div class="scoreline" style="font-size:20px">${esc(f.home)} v ${esc(f.away)}</div>
+      <span class="pill">${esc(f.date || "")} · MD${f.matchday}</span></div>
+    <div class="stats" style="margin-top:14px">
+      <div class="stat"><div class="k">Expected goals</div><div class="v">${(f.expected_home_goals||0).toFixed(2)} – ${(f.expected_away_goals||0).toFixed(2)}</div></div>
+      <div class="stat"><div class="k">Home win</div><div class="v">${Math.round((f.home_win||0)*100)}%</div></div>
+      <div class="stat"><div class="k">Draw</div><div class="v">${Math.round((f.draw||0)*100)}%</div></div>
+      <div class="stat"><div class="k">Away win</div><div class="v">${Math.round((f.away_win||0)*100)}%</div></div>
+    </div>
+    <div class="tiny muted" style="margin-top:12px">Attack ×${f.attack_multiplier} · defence weakness ×${f.defence_weakness_multiplier} · morale ${f.morale}</div>`
+    : '<div class="empty">No upcoming fixture.</div>');
+  app.appendChild(fc);
+  const chosen = new Set(STATE.lineup || []);
+  $("#lineupPills").querySelectorAll(".pill[data-name]").forEach(p => p.onclick = () => {
+    const name = p.dataset.name;
+    if (chosen.has(name)) chosen.delete(name);
+    else if (chosen.size >= 11) { toast("A starting XI has 11 players", true); return; }
+    else chosen.add(name);
+    p.classList.toggle("on", chosen.has(name));
+  });
+  $("#saveTactics").onclick = async () => {
+    try {
+      await busy("Saving tactics", async () => {
+        await api("/api/tactics", {method:"POST", body:JSON.stringify({formation:$("#formation").value, mentality:$("#mentality").value})}, "Saving tactics /api/tactics…");
+        await api("/api/lineup", {method:"POST", body:JSON.stringify({players:[...chosen]})}, "Saving XI /api/lineup…");
+        await reload();
+      });
+      toast("Match plan saved");
+    } catch(e) { toast(e.message, true); }
+  };
+}
+
 async function renderFixtures() {
   const app = $("#app");
+  const seq = RENDER_SEQ;
   app.innerHTML = '<div class="card"><div class="empty">Loading fixtures…</div></div>';
   try {
     const fx = await api("/api/fixtures");
@@ -610,9 +1008,10 @@ async function renderFixtures() {
             <div class="teamcell">${crest((STATE.logos.clubs||{})[f.away])} ${esc(f.away)}</div>
           </div>`;
         }).join("")}</div>`).join("");
+    if (seq !== RENDER_SEQ) return;
     app.innerHTML = "";
     app.appendChild(card);
-  } catch(e) { app.innerHTML = `<div class="card"><div class="empty">${esc(e.message)}</div></div>`; }
+  } catch(e) { if (seq === RENDER_SEQ) app.innerHTML = `<div class="card"><div class="empty">${esc(e.message)}</div></div>`; }
 }
 
 function renderLeague() {
@@ -646,12 +1045,15 @@ function renderInbox() {
 
 function render() {
   if (!STATE) return;
+  const seq = ++RENDER_SEQ;  // invalidate any in-flight async render
   $("#season").textContent = STATE.season || "—";
-  $("#crumbs").innerHTML = `<b>${esc(STATE.manager.club)}</b><span class="muted">· ${esc(STATE.manager.name)}</span>`;
+  $("#crumbs").innerHTML = `<b>${esc(STATE.manager.club)}</b><span class="muted">· ${esc(STATE.manager.name)}</span> · ${esc(STATE.date || "")}`;
   document.querySelectorAll(".nav").forEach(n => n.classList.toggle("active", n.dataset.tab === TAB));
   if (TAB === "dashboard") renderDashboard();
-  else if (TAB === "squad") renderSquad();
+  else if (TAB === "day") renderDay();
+  else if (TAB === "squad") renderSquad(seq);
   else if (TAB === "transfers") renderTransfers();
+  else if (TAB === "tactics") renderTactics();
   else if (TAB === "fixtures") renderFixtures();
   else if (TAB === "league") renderLeague();
   else if (TAB === "inbox") renderInbox();
@@ -751,18 +1153,22 @@ function showNewCareer() {
 }
 
 document.querySelectorAll(".nav").forEach(n => n.onclick = () => { TAB = n.dataset.tab; render(); });
-$("#continueBtn").onclick = async () => {
-  if (!STATE) return showNewCareer();
-  const btn = $("#continueBtn");
-  btn.disabled = true; btn.textContent = "Simulating…";
-  setLoading("Simulating season…");
-  try {
-    const r = await api("/api/advance", {method:"POST", body:JSON.stringify({seasons:1, transfers:true})}, "Simulating season /api/advance…");
-    toast(`Season complete: ${r.season}`);
-    await reload();
-  } catch(e) { toast(e.message, true); setStatus("Simulation failed: " + e.message, "err"); }
-  finally { btn.disabled = false; btn.textContent = "Continue"; }
-};
+$("#nextDayBtn").onclick = () => STATE ? nextDay() : showNewCareer();
+window.nextDay = nextDay;
+window.skipToMatch = skipToMatch;
+window.simulateSeason = simulateSeason;
+window.doAction = doAction;
+window.openMatch = openMatch;
+window.negotiate = negotiate;
+window.requestTransfer = requestTransfer;
+window.signPlayer = signPlayer;
+window.sellListed = sellListed;
+window.unlist = unlist;
+window.loanOut = loanOut;
+window.loanIn = loanIn;
+window.listPlayer = listPlayer;
+window.sellPlayer = sellPlayer;
+window.acceptJob = acceptJob;
 
 reload();
 </script>
@@ -810,6 +1216,23 @@ class Handler(BaseHTTPRequestHandler):
             elif path == "/api/fixtures":
                 with LOCK:
                     _json(self, 200, _career().fixtures())
+            elif path == "/api/day":
+                with LOCK:
+                    _json(self, 200, _career().day_view())
+            elif path == "/api/market":
+                with LOCK:
+                    _json(self, 200, _career().market_view())
+            elif path == "/api/forecast":
+                with LOCK:
+                    _json(self, 200, _career().forecast())
+            elif path == "/api/match":
+                with LOCK:
+                    match_id = query.get("id", "")
+                    match = next((row for row in _career().matches if row.get("id") == match_id), None)
+                    if match is None:
+                        _json(self, 404, {"error": "match not found"})
+                    else:
+                        _json(self, 200, match)
             elif path == "/api/search":
                 with LOCK:
                     rows = _career().search_players(
@@ -878,6 +1301,81 @@ class Handler(BaseHTTPRequestHandler):
                     )
                     _autosave(career)
                     _json(self, 200, {"season": career.season, "reports": reports})
+            elif path == "/api/day":
+                with LOCK:
+                    career = _career()
+                    result = career.advance_day()
+                    _autosave(career)
+                    _json(self, 200, result)
+            elif path == "/api/action":
+                with LOCK:
+                    career = _career()
+                    result = career.daily_action(str(payload.get("kind", "")), str(payload.get("focus", "")))
+                    _autosave(career)
+                    _json(self, 200, result)
+            elif path == "/api/request":
+                with LOCK:
+                    career = _career()
+                    result = career.request_transfer(
+                        str(payload["player"]),
+                        str(payload["from_club"]),
+                        int(payload.get("fee", 0)),
+                    )
+                    _autosave(career)
+                    _json(self, 200, result)
+            elif path == "/api/negotiate":
+                with LOCK:
+                    career = _career()
+                    result = career.respond_offer(
+                        str(payload.get("id", "")),
+                        str(payload.get("action", "")),
+                        payload.get("fee"),
+                    )
+                    _autosave(career)
+                    _json(self, 200, result)
+            elif path == "/api/list":
+                with LOCK:
+                    career = _career()
+                    result = career.list_player(
+                        str(payload["player"]),
+                        str(payload.get("listing_type", "transfer")),
+                        payload.get("asking_price"),
+                    )
+                    _autosave(career)
+                    _json(self, 200, result)
+            elif path == "/api/unlist":
+                with LOCK:
+                    career = _career()
+                    result = career.unlist_player(str(payload["player"]))
+                    _autosave(career)
+                    _json(self, 200, result)
+            elif path == "/api/loan-in":
+                with LOCK:
+                    career = _career()
+                    result = career.loan_in(
+                        str(payload["player"]),
+                        str(payload["from_club"]),
+                        int(payload.get("weeks", 8)),
+                        int(payload.get("fee", 0)),
+                    )
+                    _autosave(career)
+                    _json(self, 200, result)
+            elif path == "/api/loan-out":
+                with LOCK:
+                    career = _career()
+                    result = career.loan_out(
+                        str(payload["player"]),
+                        str(payload["to_club"]),
+                        int(payload.get("weeks", 8)),
+                    )
+                    _autosave(career)
+                    _json(self, 200, result)
+            elif path == "/api/lineup":
+                with LOCK:
+                    career = _career()
+                    result = career.set_lineup(list(payload.get("players", [])))
+                    _autosave(career)
+                    _json(self, 200, result)
             elif path == "/api/sign":
                 with LOCK:
                     career = _career()
@@ -887,13 +1385,15 @@ class Handler(BaseHTTPRequestHandler):
             elif path == "/api/sell":
                 with LOCK:
                     career = _career()
-                    record = career.sell_player(str(payload["player"]))
+                    record = career.sell_player(str(payload["player"]), payload.get("to_club"))
                     _autosave(career)
                     _json(self, 200, record)
             elif path == "/api/tactics":
                 with LOCK:
                     career = _career()
-                    _json(self, 200, career.set_tactics(str(payload.get("formation", "4-3-3")), str(payload.get("mentality", "Balanced"))))
+                    result = career.set_tactics(str(payload.get("formation", "4-3-3")), str(payload.get("mentality", "Balanced")))
+                    _autosave(career)
+                    _json(self, 200, result)
             elif path == "/api/job":
                 with LOCK:
                     career = _career()
