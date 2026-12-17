@@ -254,7 +254,7 @@ label{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--m
   <div class="brand">GAME<span>27</span></div>
   <div class="crumbs" id="crumbs"><b>Deep career mode</b><span class="muted">· loading…</span></div>
   <span class="season" id="season">—</span>
-  <span id="status" class="status">Starting… (v2)</span>
+  <span id="status" class="status">Starting… (v3)</span>
   <button class="btn small primary" id="continueBtn">Continue</button>
 </div>
 <div class="layout">
@@ -291,19 +291,6 @@ label{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--m
 })();
 </script>
 <script>
-const $ = (sel) => document.querySelector(sel);
-  const msg = (e && e.message) ? e.message : String(e);
-  const where = (e && e.filename) ? ` (${e.filename}:${e.lineno||0})` : '';
-  const el = document.getElementById('status');
-  if (el) { el.textContent = 'JS error: ' + msg; el.className = 'status err'; }
-  const app = document.getElementById('app');
-  if (app && !app.dataset.err) { app.dataset.err='1'; app.innerHTML = '<div class="card"><h2>Page script error</h2><div class="empty" style="text-align:left"><p><b>' + msg + '</b>' + where + '</p><p class="muted">This means the UI script crashed before it could load data. Restart the Game server after updates and hard-refresh this page.</p></div></div>'; }
-});
-window.addEventListener('unhandledrejection', (e) => {
-  const msg = e && e.reason ? (e.reason.message || String(e.reason)) : String(e);
-  const el = document.getElementById('status');
-  if (el) { el.textContent = 'Error: ' + msg; el.className = 'status err'; }
-});
 const $ = (sel) => document.querySelector(sel);
 const el = (tag, attrs={}, html="") => {
   const n = document.createElement(tag);
@@ -505,7 +492,7 @@ function renderSquad() {
       <table><thead><tr><th>Player</th><th>Pos</th><th class="num">Age</th><th class="num">OVR</th><th class="num">Value</th><th class="num">Wage</th><th class="num">Fin</th><th class="num">Cre</th><th class="num">Def</th><th class="num">Pac</th><th class="num">Sta</th><th class="num">Form</th><th></th></tr></thead>
       <tbody>${s.players.map(p => `
         <tr>
-          <td><b>${esc(p.name)}</b> ${p.injured ? '<span class="pill bad" style="margin-left:6px">INJ</span> : ""}</td>
+          <td><b>${esc(p.name)}</b> ${p.injured ? '<span class="pill bad" style="margin-left:6px">INJ</span>' : ""}</td>
           <td><span class="pill">${esc(p.position)}</span></td>
           <td class="num">${p.age}</td>
           <td class="num"><b>${p.overall.toFixed(2)}</b></td>
