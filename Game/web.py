@@ -258,6 +258,12 @@ label{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--m
 .pillrow{display:flex;gap:6px;flex-wrap:wrap}
 .pillrow .pill{cursor:pointer}
 .pillrow .pill.on{color:var(--accent);border-color:rgba(56,224,123,.5);background:rgba(56,224,123,.12)}
+.pitch-wrap{background:#135239;border:1px solid rgba(255,255,255,.25);border-radius:12px;padding:8px;margin:12px 0}
+.pitch{width:100%;height:auto;display:block;max-height:42vh}
+.pitch-line{fill:none;stroke:rgba(230,255,240,.72);stroke-width:2}
+.pitch-arrow{fill:#ffe082;stroke:#493900;stroke-width:1}
+.pitch-dot{fill:#fff;stroke:#15583a;stroke-width:2}
+.pitch-ball{fill:#ffdc4a;stroke:#111;stroke-width:3}
 </style>
 </head>
 <body>
@@ -273,8 +279,11 @@ label{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--m
     <div class="nav active" data-tab="dashboard">▦ Dashboard</div>
     <div class="nav" data-tab="day">▶ Day</div>
     <div class="nav" data-tab="squad">👥 Squad</div>
+    <div class="nav" data-tab="clubs">🏟 Clubs</div>
     <div class="nav" data-tab="transfers">⇄ Transfers</div>
     <div class="nav" data-tab="tactics">⚽ Tactics</div>
+    <div class="nav" data-tab="academy">🎓 Academy</div>
+    <div class="nav" data-tab="scouting">🔭 Scouting</div>
     <div class="nav" data-tab="fixtures">📅 Fixtures</div>
     <div class="nav" data-tab="league">🏆 League</div>
     <div class="nav" data-tab="inbox">✉ Inbox</div>
@@ -493,6 +502,13 @@ function renderDashboard() {
 
   grid.append(left,right);
   app.appendChild(grid);
+  const quality = c.data_quality || {};
+  const qualityCard = el("div","card");
+  qualityCard.style.marginTop = "16px";
+  qualityCard.innerHTML = `<h2>Bundled data coverage</h2>
+    <div class="row small muted">${fmt(quality.players)} player records across ${fmt(quality.clubs)} clubs · ${fmt(quality.known_ages)} have a source age · ${fmt(quality.clubs_without_players)} clubs have no player rows.</div>
+    <div class="tiny muted" style="margin-top:5px">A ~ beside an age means it was estimated because the bundled data has no age for that player. Missing real roster details need a source dataset; academy intakes are clearly marked fictional.</div>`;
+  app.appendChild(qualityCard);
 }
 
 function renderSquad(seq) {
@@ -506,17 +522,17 @@ function renderSquad(seq) {
     s.players.forEach(p => counts[p.position] = (counts[p.position]||0)+1);
     card.innerHTML = `
       <div class="row" style="justify-content:space-between;margin-bottom:12px">
-        <div class="row">${crest(s.logo,"crest lg")}<div><h2 style="margin:0">${esc(s.club)} squad</h2><div class="muted small">${esc(s.league?.name || "")} · ${s.players.length} players · avg age ${s.average_age}</div></div></div>
+        <div class="row">${crest(s.logo,"crest lg")}<div><h2 style="margin:0">${esc(s.club)} squad</h2><div class="muted small">${esc(s.league?.name || "")} · ${s.players.length} players · avg age ${s.average_age} · ${esc(s.personality || "")}</div></div></div>
         <div class="row">${Object.entries(counts).map(([k,v]) => `<span class="pill">${k} ${v}</span>`).join("")}</div>
       </div>
       <table><thead><tr><th>Player</th><th>Pos</th><th class="num">Age</th><th class="num">OVR</th><th class="num">Value</th><th class="num">Wage</th><th class="num">Fin</th><th class="num">Cre</th><th class="num">Def</th><th class="num">Pac</th><th class="num">Sta</th><th class="num">Form</th><th></th></tr></thead>
       <tbody>${s.players.map(p => `
         <tr>
-          <td><b>${esc(p.name)}</b> ${p.injured ? '<span class="pill bad" style="margin-left:6px">INJ</span>' : ""}
+          <td><b>${esc(p.name)}</b> <span class="tiny muted">${esc(p.personality || "")}</span> ${p.injured ? '<span class="pill bad" style="margin-left:6px">INJ</span>' : ""}
             ${p.on_loan ? '<span class="pill warn" style="margin-left:6px">LOAN OUT</span>' : ""}
             ${p.loan_from ? `<span class="pill" style="margin-left:6px">LOAN IN · ${esc(p.loan_from)}</span>` : ""}</td>
           <td><span class="pill">${esc(p.position)}</span></td>
-          <td class="num">${p.age}</td>
+          <td class="num">${p.age}${p.age_estimated ? '<span class="muted" title="Age estimated; not provided in the bundled data">~</span>' : ""}</td>
           <td class="num"><b>${p.overall.toFixed(2)}</b></td>
           <td class="num">${money(p.value)}</td>
           <td class="num">${money(p.wage)}</td>
@@ -677,7 +693,7 @@ async function runSearch(seq) {
           <td><b>${esc(p.name)}</b></td>
           <td><div class="teamcell">${crest(p.club_logo)}<span class="small">${esc(p.club)}</span></div></td>
           <td><span class="pill">${esc(p.position)}</span></td>
-          <td class="num">${p.age}</td>
+          <td class="num">${p.age}${p.age_estimated ? '<span class="muted" title="Estimated; no source age supplied">~</span>' : ""}</td>
           <td class="num"><b>${p.overall.toFixed(2)}</b></td>
           <td class="num">${money(p.value)}</td>
           <td class="num">${money(p.wage)}</td>
@@ -896,6 +912,15 @@ async function openMatch(id) {
         <button class="btn small primary" id="playEvents">▶ Play</button>
         <button class="btn small ghost" id="closeMatch">Close</button></div>
       </div>
+      <div class="pitch-wrap">
+        <svg class="pitch" id="matchPitch" viewBox="0 0 1000 600" role="img" aria-label="Top-down match pitch and ball trail">
+          <rect x="2" y="2" width="996" height="596" rx="8" fill="#176b46" stroke="rgba(255,255,255,.72)" stroke-width="3"/>
+          <path class="pitch-line" d="M500 2V598 M2 300H998 M2 160H150V440H2 M998 160H850V440H998 M2 235H60V365H2 M998 235H940V365H998"/>
+          <circle class="pitch-line" cx="500" cy="300" r="90"/><circle cx="500" cy="300" r="4" fill="rgba(255,255,255,.8)"/>
+          <g id="pitchPlayers"></g><g id="pitchTrail"></g><circle id="pitchBall" class="pitch-ball" r="10" cx="500" cy="300"/>
+        </svg>
+        <div class="tiny muted" style="color:#dcf8e7">Top-down match view · wider arrow gaps indicate slower ball movement between events.</div>
+      </div>
       <div class="row tiny muted" style="margin:8px 0">Shots ${(stat.shots||{})[m.home]??0}-${(stat.shots||{})[m.away]??0} ·
         On target ${(stat.shots_on_target||{})[m.home]??0}-${(stat.shots_on_target||{})[m.away]??0} ·
         Possession ${(stat.possession||{})[m.home]??0}%/${(stat.possession||{})[m.away]??0}% ·
@@ -917,6 +942,53 @@ async function openMatch(id) {
           </div>
         </div>`).join("") : '<div class="empty">No events yet.</div>';
       tl.scrollTop = tl.scrollHeight;
+      const ballEvents = (m.events || []).filter(e => e.minute <= maxMinute && ["shot","goal","corner"].includes(e.kind));
+      const trail = $("#pitchTrail");
+      const ball = $("#pitchBall");
+      const playerLayer = $("#pitchPlayers");
+      if (playerLayer) {
+        const all = m.stats?.lineups || {};
+        const homePlayers = (all[m.home] || []).filter(p => p.started);
+        const awayPlayers = (all[m.away] || []).filter(p => p.started);
+        const positions = {GK:75,DF:225,MF:380,FW:455};
+        const place = (rows,home) => rows.map((p,i) => {
+          const group = rows.filter(q=>q.position===p.position);
+          const index = group.findIndex(q=>q.name===p.name);
+          const x0 = positions[p.position] || 300;
+          const x = home ? x0 : 1000-x0;
+          const y = 300 + (index-(group.length-1)/2) * Math.min(86, 220/Math.max(1,group.length-1));
+          return `<g><circle cx="${x}" cy="${Math.max(45,Math.min(555,y))}" r="15" fill="${home?"#d9f4ff":"#ffd7d7"}" stroke="${home?"#155a8a":"#912e39"}" stroke-width="3"/><text x="${x}" y="${Math.max(49,Math.min(559,y))+4}" text-anchor="middle" font-size="9" font-weight="bold" fill="#122">${esc(p.position)}</text><title>${esc(p.name)}</title></g>`;
+        }).join("");
+        playerLayer.innerHTML = place(homePlayers,true) + place(awayPlayers,false);
+      }
+      if (trail && ball) {
+        const points = ballEvents.map((e,i) => {
+          const seed = (Number(e.minute)||0) * 31 + i * 71 + (e.team === m.away ? 137 : 0);
+          const attack = e.team === m.home ? 1 : -1;
+          const phase = ((seed % 83) + 83) / 83;
+          const x = Math.round(70 + phase * 860);
+          const y = Math.round(65 + ((seed * 17) % 470));
+          return {x:attack === 1 ? x : 1000-x, y, minute:e.minute, kind:e.kind};
+        });
+        const pieces = [];
+        if (points.length > 1) {
+          pieces.push(`<polyline points="${points.map(p=>`${p.x},${p.y}`).join(" ")}" fill="none" stroke="#ffe082" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity=".8"/>`);
+          for (let i=1;i<points.length;i++) {
+            const a=points[i-1], b=points[i], dx=b.x-a.x, dy=b.y-a.y;
+            const len=Math.hypot(dx,dy), gap=Math.max(26,Math.min(120,18+(b.minute-a.minute)*2));
+            for(let d=gap;d<len;d+=gap) {
+              const x=a.x+dx*d/len, y=a.y+dy*d/len, angle=Math.atan2(dy,dx)*180/Math.PI;
+              pieces.push(`<path class="pitch-arrow" d="M-9,-7 L9,0 L-9,7 Z" transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${angle.toFixed(1)})"/>`);
+            }
+          }
+          pieces.push(points.map(p=>`<circle class="pitch-dot" cx="${p.x}" cy="${p.y}" r="${p.kind==="goal"?10:6}"/>`).join(""));
+          const last=points[points.length-1];
+          ball.setAttribute("cx",String(last.x)); ball.setAttribute("cy",String(last.y));
+        } else {
+          ball.setAttribute("cx","500"); ball.setAttribute("cy","300");
+        }
+        trail.innerHTML = pieces.join("");
+      }
     };
     draw(9999);
     $("#eventFilter").onchange = () => draw(9999);
@@ -986,6 +1058,86 @@ function renderTactics() {
   };
 }
 
+async function renderClubs() {
+  const seq = RENDER_SEQ;
+  const app = $("#app");
+  app.innerHTML = `<div class="card"><h2>Club directory</h2><div class="formgrid"><div><label>Find a club</label><input id="clubQuery" placeholder="Club, league or country"></div><div><button class="btn primary" id="clubSearchBtn">Search</button></div></div><div id="clubRows" class="empty">Loading clubs…</div></div><div id="clubDetail"></div>`;
+  const search = async () => {
+    const q = $("#clubQuery")?.value || "";
+    const rowsBox = $("#clubRows");
+    if (!rowsBox) return;
+    rowsBox.innerHTML = '<div class="empty">Loading clubs…</div>';
+    try {
+      const rows = await api("/api/clubs?query=" + encodeURIComponent(q));
+      if (seq !== RENDER_SEQ || !rowsBox.isConnected) return;
+      rowsBox.innerHTML = `<div class="grid g3" style="margin-top:12px">${rows.slice(0,90).map(c => `
+        <button class="btn" style="text-align:left;display:flex;align-items:center;gap:9px" onclick="viewClub('${jsq(c.name)}')">
+          ${crest(c.logo)}<span><b>${esc(c.name)}</b><span class="tiny muted" style="display:block">${esc(c.league_name)} · ${esc(c.country)}</span></span></button>`).join("") || '<div class="empty">No clubs found.</div>'}</div>`;
+    } catch(e) { rowsBox.innerHTML = `<div class="empty">${esc(e.message)}</div>`; }
+  };
+  $("#clubSearchBtn").onclick = search;
+  $("#clubQuery").onkeydown = e => { if (e.key === "Enter") search(); };
+  await search();
+}
+async function viewClub(name) {
+  try {
+    if (TAB !== "clubs") {
+      TAB = "clubs";
+      render();
+    }
+    const c = await api("/api/club?name=" + encodeURIComponent(name));
+    if (TAB !== "clubs") return;
+    const detail = $("#clubDetail");
+    if (!detail) return;
+    detail.innerHTML = `<div class="card">
+      <div class="row">${crest(c.logo,"crest lg")}<div><h2 style="margin:0">${esc(c.name)}</h2><div class="muted small">${esc(c.league?.name || "No league")} · ${esc(c.personality)} · Elo ${c.elo}</div></div>
+      <span class="pill ${c.squad_coverage==="limited"?"warn":"good"}">${c.squad_size} players · ${esc(c.squad_coverage)} data</span></div>
+      <div class="stats"><div class="stat"><div class="k">Average overall</div><div class="v">${Number(c.avg_overall||0).toFixed(2)}</div></div><div class="stat"><div class="k">Squad size</div><div class="v">${c.squad_size}</div></div><div class="stat"><div class="k">League</div><div class="v">${esc(c.league?.name || "—")}</div></div><div class="stat"><div class="k">Team personality</div><div class="v" style="font-size:14px">${esc(c.personality)}</div></div></div>
+      <h2 style="margin-top:18px">Squad</h2><table><thead><tr><th>Player</th><th>Pos</th><th>Age</th><th class="num">OVR</th><th>Personality</th></tr></thead><tbody>${(c.players||[]).map(p=>`<tr><td>${esc(p.name)}</td><td>${esc(p.position)}</td><td>${p.age}${p.age_estimated?"~":""}</td><td class="num">${Number(p.overall).toFixed(2)}</td><td>${esc(p.personality)}</td></tr>`).join("")}</tbody></table>
+    </div>`;
+    detail.scrollIntoView({behavior:"smooth",block:"start"});
+  } catch(e) { toast(e.message,true); }
+}
+
+function renderAcademy() {
+  const a = STATE.academy || {};
+  const app = $("#app");
+  app.innerHTML = `<div class="card">
+    <div class="row" style="justify-content:space-between"><div><h2>Youth academy</h2><div class="muted small">Academy intake is fictional and locally generated because the bundled dataset has no youth-team records.</div></div><span class="pill">Next intake ${a.intake_in_days ?? 28} days</span></div>
+    <div class="formgrid" style="margin:12px 0"><div><label>Academy manager</label><input id="academyManager" value="${esc(a.manager || "Unassigned")}"></div><div><button class="btn primary" id="appointAcademy">Appoint manager</button></div></div>
+    <h2>Prospects</h2>${(a.prospects||[]).length ? `<table><thead><tr><th>Player</th><th>Pos</th><th>Age</th><th>Potential</th><th>Personality</th><th></th></tr></thead><tbody>${a.prospects.map(p=>`<tr><td><b>${esc(p.name)}</b></td><td>${esc(p.position)}</td><td>${p.age}</td><td>${p.potential}</td><td>${esc(p.personality)}</td><td><button class="btn small primary" onclick="promoteProspect('${jsq(p.name)}')">Promote</button></td></tr>`).join("")}</tbody></table>` : '<div class="empty">No youth prospects yet. Intake happens every 28 career days.</div>'}
+  </div>`;
+  $("#appointAcademy").onclick = async () => {
+    try { await api("/api/academy/manager",{method:"POST",body:JSON.stringify({name:$("#academyManager").value})}); await reload(); toast("Academy manager appointed"); }
+    catch(e) { toast(e.message,true); }
+  };
+}
+async function promoteProspect(name) {
+  try { await api("/api/academy/promote",{method:"POST",body:JSON.stringify({name})}); await reload(); toast(`${name} promoted to the first team`); }
+  catch(e) { toast(e.message,true); }
+}
+
+function renderScouting() {
+  const regions = Object.keys(STATE.logos?.leagues || {});
+  const reports = STATE.scout_reports || [];
+  $("#app").innerHTML = `<div class="card"><h2>Scouting network</h2>
+    <div class="formgrid"><div><label>Region</label><select id="scoutRegion">${(STATE.countries||["England"]).map(c=>`<option ${c===STATE.scouting_region?"selected":""}>${esc(c)}</option>`).join("")}</select></div>
+      <div><button class="btn primary" id="runScout">Send scouts</button></div></div>
+    <div class="tiny muted" style="margin-top:8px">Scout reports show player age-data quality and estimated market value where source data is incomplete.</div>
+    <div id="scoutOutput" style="margin-top:14px">${reports.length ? scoutReportHtml(reports[0]) : '<div class="empty">Choose a country and send the network out.</div>'}</div></div>`;
+  $("#runScout").onclick = async () => {
+    try {
+      const region = $("#scoutRegion").value;
+      const report = await api("/api/scout",{method:"POST",body:JSON.stringify({region})});
+      $("#scoutOutput").innerHTML = scoutReportHtml(report);
+      toast(`Scouted ${report.players_scanned} players in ${region}`);
+    } catch(e) { toast(e.message,true); }
+  };
+}
+function scoutReportHtml(report) {
+  return `<h2>${esc(report.region)} · ${report.players_scanned} players</h2><table><thead><tr><th>Player</th><th>Club</th><th>Pos</th><th>Age</th><th class="num">OVR</th><th class="num">Value</th><th>Personality</th><th></th></tr></thead><tbody>${(report.shortlist||[]).map(p=>`<tr><td><b>${esc(p.name)}</b></td><td>${esc(p.club)}</td><td>${esc(p.position)}</td><td>${p.age}${p.age_estimated?"~":""}</td><td class="num">${p.overall}</td><td class="num">${money(p.value)}</td><td>${esc(p.personality)}</td><td><button class="btn small" onclick="viewClub('${jsq(p.club)}')">View club</button></td></tr>`).join("")}</tbody></table>`;
+}
+
 async function renderFixtures() {
   const app = $("#app");
   const seq = RENDER_SEQ;
@@ -1052,8 +1204,11 @@ function render() {
   if (TAB === "dashboard") renderDashboard();
   else if (TAB === "day") renderDay();
   else if (TAB === "squad") renderSquad(seq);
+  else if (TAB === "clubs") renderClubs();
   else if (TAB === "transfers") renderTransfers();
   else if (TAB === "tactics") renderTactics();
+  else if (TAB === "academy") renderAcademy();
+  else if (TAB === "scouting") renderScouting();
   else if (TAB === "fixtures") renderFixtures();
   else if (TAB === "league") renderLeague();
   else if (TAB === "inbox") renderInbox();
@@ -1222,6 +1377,19 @@ class Handler(BaseHTTPRequestHandler):
             elif path == "/api/market":
                 with LOCK:
                     _json(self, 200, _career().market_view())
+            elif path == "/api/club":
+                with LOCK:
+                    _json(self, 200, _career().club_view(query.get("name", "")))
+            elif path == "/api/academy":
+                with LOCK:
+                    _json(self, 200, _career().academy_view())
+            elif path == "/api/scouting":
+                with LOCK:
+                    career = _career()
+                    _json(self, 200, {
+                        "region": career.scouting_region,
+                        "reports": career.scout_reports[:10],
+                    })
             elif path == "/api/forecast":
                 with LOCK:
                     _json(self, 200, _career().forecast())
@@ -1258,7 +1426,7 @@ class Handler(BaseHTTPRequestHandler):
                     rows = []
                     for league in career.world._sorted_leagues():
                         for name in league.teams:
-                            if needle and needle not in name.lower():
+                            if needle and needle not in name.lower() and needle not in league.country.lower() and needle not in career.league_names.get(league.id, league.name).lower():
                                 continue
                             rows.append(
                                 {
@@ -1311,6 +1479,25 @@ class Handler(BaseHTTPRequestHandler):
                 with LOCK:
                     career = _career()
                     result = career.daily_action(str(payload.get("kind", "")), str(payload.get("focus", "")))
+                    _autosave(career)
+                    _json(self, 200, result)
+            elif path == "/api/academy/manager":
+                with LOCK:
+                    career = _career()
+                    result = career.appoint_academy_manager(str(payload.get("name", "")))
+                    _autosave(career)
+                    _json(self, 200, result)
+            elif path == "/api/academy/promote":
+                with LOCK:
+                    career = _career()
+                    result = career.promote_prospect(str(payload.get("name", "")))
+                    _autosave(career)
+                    _json(self, 200, result)
+            elif path == "/api/scout":
+                with LOCK:
+                    career = _career()
+                    career.set_scouting_region(str(payload.get("region", career.scouting_region)))
+                    result = career.scouting_view(str(payload.get("region", career.scouting_region)))
                     _autosave(career)
                     _json(self, 200, result)
             elif path == "/api/request":

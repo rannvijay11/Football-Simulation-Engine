@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import json
 import random
+import hashlib
 from dataclasses import dataclass, field
 from datetime import date as _date, timedelta as _timedelta
 from pathlib import Path
@@ -156,6 +157,11 @@ class ManagerCareer:
     lineup: list[str] = field(default_factory=list)
     morale: float = 1.0
     actions_today: list[str] = field(default_factory=list)
+    academy_manager: str = "Unassigned"
+    academy: list[dict[str, Any]] = field(default_factory=list)
+    academy_last_intake_day: int = 0
+    scouting_region: str = "England"
+    scout_reports: list[dict[str, Any]] = field(default_factory=list)
     # Ephemeral caches; rebuilt after load and never written to disk.
     _simulators: dict[str, tuple[Any, Any]] = field(default_factory=dict, repr=False)
 
@@ -221,9 +227,11 @@ class ManagerCareer:
         return {
             "name": team.name,
             "elo": round(team.elo, 1),
+            "personality": self.team_personality(team.name),
             "logo": self.club_logos.get(team.name),
             "league": league,
             "squad_size": len(team.players),
+            "squad_coverage": "limited" if len(team.players) < 16 else "complete",
             "avg_overall": round(sum(p.overall for p in team.players) / len(team.players), 3) if team.players else 0.0,
             "top_players": [
                 {
@@ -232,18 +240,44 @@ class ManagerCareer:
                     "overall": round(p.overall, 2),
                     "fitness": round(p.fitness, 2),
                     "form": round(p.form, 2),
+                    "age": p.age if p.age is not None else self.player_age(p.name),
+                    "age_estimated": p.age is None,
+                    "personality": self.player_personality(p),
                 }
                 for p in players[:12]
             ],
         }
 
     def player_age(self, name: str) -> int:
-        import hashlib
+        player = next(
+            (p for team in self.world.teams.values() for p in team.players if p.name == name),
+            None,
+        )
+        if player is not None and player.age is not None:
+            return player.age
         digest = hashlib.blake2b(name.encode("utf-8"), digest_size=2).digest()
         return 18 + int.from_bytes(digest, "big") % 19
 
+    def player_personality(self, player: Any) -> str:
+        if getattr(player, "personality", ""):
+            return player.personality
+        profiles = ("Leader", "Professional", "Creative", "Competitive", "Calm", "Unpredictable")
+        digest = hashlib.blake2b(player.name.encode("utf-8"), digest_size=2).digest()
+        return profiles[int.from_bytes(digest, "big") % len(profiles)]
+
+    def team_personality(self, club_name: str | None = None) -> str:
+        name = club_name or self.manager.club
+        profiles = ("Front-foot", "Possession-minded", "Counter-attacking", "Organised", "High-pressing")
+        digest = hashlib.blake2b(name.encode("utf-8"), digest_size=2).digest()
+        return profiles[int.from_bytes(digest, "big") % len(profiles)]
+
     def player_value(self, player: Any) -> int:
         age = self.player_age(player.name)
+        known_value = getattr(player, "market_value", None)
+        if known_value is not None and known_value > 0:
+            # Player packs quote Transfermarkt values in EUR while the
+            # manager UI/finances are displayed in GBP.
+            return int(known_value * 0.85)
         base = max(500_000, int((player.overall ** 6) * 12_000_000))
         age_factor = 1.0 if 21 <= age <= 27 else 0.75 if age <= 30 else 0.45 if age <= 33 else 0.2
         return int(base * age_factor)
@@ -292,6 +326,8 @@ class ManagerCareer:
                         "position": player.position,
                         "overall": round(player.overall, 2),
                         "age": self.player_age(player.name),
+                        "age_estimated": player.age is None,
+                        "personality": self.player_personality(player),
                         "value": value,
                         "wage": self.player_wage(player),
                         "club": club_name,
@@ -412,6 +448,8 @@ class ManagerCareer:
                     "on_loan": player.name in loaned_out,
                     "loan_from": loaned_in.get(player.name),
                     "age": self.player_age(player.name),
+                    "age_estimated": player.age is None,
+                    "personality": self.player_personality(player),
                     "overall": round(player.overall, 2),
                     "value": self.player_value(player),
                     "wage": self.player_wage(player),
@@ -431,6 +469,8 @@ class ManagerCareer:
             "club": club_name,
             "league": self.club_league(club_name),
             "logo": self.club_logos.get(club_name),
+            "personality": self.team_personality(club_name),
+            "squad_coverage": "limited" if len(team.players) < 16 else "complete",
             "players": players,
             "average_overall": round(sum(p.overall for p in team.players) / len(team.players), 2) if team.players else 0.0,
             "average_age": round(sum(self.player_age(p.name) for p in team.players) / len(team.players), 1) if team.players else 0.0,
@@ -581,8 +621,7 @@ class ManagerCareer:
         cached = self._simulators.get(league_id)
         if cached is not None:
             return cached
-        league = self.world.leagues[league_id]
-        model, _ = self.world._league_model(league)
+        model, _ = self._manager_model(league_id)
         sim = MatchSimulator(model, rng=self.world.rng)
         self._simulators[league_id] = (model, sim)
         return model, sim
@@ -621,19 +660,29 @@ class ManagerCareer:
                     weakness /= quality
         return atk, max(0.55, weakness)
 
+    def _team_style_modifiers(self, club_name: str) -> tuple[float, float]:
+        return {
+            "Front-foot": (1.035, 1.025),
+            "Possession-minded": (1.02, 0.98),
+            "Counter-attacking": (1.025, 1.015),
+            "Organised": (0.985, 0.94),
+            "High-pressing": (1.03, 1.05),
+        }[self.team_personality(club_name)]
+
     def _manager_model(self, league_id: str) -> tuple[PoissonModel, dict[str, Team]]:
         """Build model teams for one league, with manager tactics applied."""
         league = self.world.leagues[league_id]
         derived = {team.name: team for team in self.world._league_teams(league)}
-        atk_mult, def_mult = self._match_modifiers()
         teams: dict[str, Team] = {}
         for name in league.teams:
             source = self.world.teams.get(name)
             base = derived.get(name)
             if source is None or base is None:
                 continue
-            attack, defense = base.attack, base.defense
+            style_attack, style_defense = self._team_style_modifiers(name)
+            attack, defense = base.attack * style_attack, base.defense * style_defense
             if name == self.manager.club:
+                atk_mult, def_mult = self._match_modifiers()
                 attack *= atk_mult
                 defense *= def_mult
             teams[name] = Team(
@@ -769,6 +818,147 @@ class ManagerCareer:
             self._message("Loan Desk", f"{name} back from loan", f"{name} has returned to {loan.get('from_club')} after {loan.get('weeks', 0)} weeks.")
         self.loans = remaining
 
+    def _academy_intake(self) -> dict[str, Any] | None:
+        """Create two fictional youth prospects every 28 career days."""
+        if self.day - self.academy_last_intake_day < 28:
+            return None
+        self.academy_last_intake_day = self.day
+        first_names = ("Alex", "Sam", "Jordan", "Charlie", "Riley", "Casey", "Jamie", "Taylor")
+        surnames = ("Morgan", "Bennett", "Okafor", "Petrov", "Silva", "Khan", "Reed", "Novak")
+        positions = ("GK", "DF", "MF", "FW")
+        existing = {row["name"] for row in self.academy}
+        prospects = []
+        for _ in range(2):
+            for attempt in range(50):
+                name = f"{self.world.rng.choice(first_names)} {self.world.rng.choice(surnames)}"
+                if name not in existing:
+                    existing.add(name)
+                    break
+            position = self.world.rng.choice(positions)
+            base = self.world.rng.uniform(0.78, 1.08)
+            player = {
+                "name": name,
+                "position": position,
+                "age": self.world.rng.randint(15, 18),
+                "potential": round(self.world.rng.uniform(1.05, 1.35), 2),
+                "overall": round(base, 2),
+                "personality": self.world.rng.choice(
+                    ("Leader", "Professional", "Creative", "Competitive", "Calm", "Unpredictable")
+                ),
+                "created_day": self.day,
+            }
+            self.academy.append(player)
+            prospects.append(player)
+        self._message("Academy Manager", "Youth intake", f"{len(prospects)} prospects joined the academy: " + ", ".join(p["name"] for p in prospects))
+        return {"day": self.day, "prospects": prospects}
+
+    def academy_view(self) -> dict[str, Any]:
+        return {
+            "manager": self.academy_manager,
+            "intake_in_days": max(0, 28 - (self.day - self.academy_last_intake_day)),
+            "prospects": list(self.academy),
+        }
+
+    def appoint_academy_manager(self, name: str) -> dict[str, Any]:
+        name = str(name).strip()
+        if not name:
+            raise ValueError("academy manager name cannot be empty")
+        self.academy_manager = name[:80]
+        self._message("Board", "Academy manager appointed", f"{self.academy_manager} is now responsible for youth development.")
+        return {"manager": self.academy_manager}
+
+    def promote_prospect(self, name: str) -> dict[str, Any]:
+        prospect = next((row for row in self.academy if row["name"] == name), None)
+        if prospect is None:
+            raise ValueError("academy prospect not found")
+        club = self.world.teams[self.manager.club]
+        if len(club.players) >= 30:
+            raise ValueError("squad is full (30 players)")
+        from football_sim.data.models import Player
+
+        overall = float(prospect["overall"])
+        player = Player(
+            name=prospect["name"],
+            position=prospect["position"],
+            finishing=overall * self.world.rng.uniform(0.88, 1.14),
+            creativity=overall * self.world.rng.uniform(0.88, 1.14),
+            defense=overall * self.world.rng.uniform(0.88, 1.14),
+            pace=overall * self.world.rng.uniform(0.88, 1.14),
+            stamina=overall * self.world.rng.uniform(0.88, 1.14),
+            discipline=overall * self.world.rng.uniform(0.88, 1.14),
+            goalkeeping=overall * self.world.rng.uniform(0.88, 1.14),
+            age=int(prospect["age"]),
+            personality=str(prospect["personality"]),
+        )
+        club.players.append(player)
+        self.academy.remove(prospect)
+        self._message("Academy Manager", f"{player.name} promoted", f"{player.name} has been added to the first-team squad.")
+        return {"name": player.name, "position": player.position, "age": player.age}
+
+    def set_scouting_region(self, region: str) -> dict[str, Any]:
+        region = str(region).strip()
+        countries = {league.country for league in self.world.leagues.values()}
+        if region not in countries:
+            raise ValueError("unknown scouting region")
+        self.scouting_region = region
+        self._message("Chief Scout", "Scouting network reassigned", f"The network is now focused on {region}.")
+        return {"region": region}
+
+    def scouting_view(self, region: str | None = None, limit: int = 20) -> dict[str, Any]:
+        country = str(region or self.scouting_region)
+        league_ids = {league.id for league in self.world.leagues.values() if league.country == country}
+        clubs = {name for lid in league_ids for name in self.world.leagues[lid].teams}
+        rows = []
+        for club_name in clubs:
+            if club_name == self.manager.club:
+                continue
+            for player in self.world.teams[club_name].players:
+                rows.append({
+                    "name": player.name,
+                    "club": club_name,
+                    "club_logo": self.club_logos.get(club_name),
+                    "position": player.position,
+                    "age": self.player_age(player.name),
+                    "age_estimated": player.age is None,
+                    "overall": round(player.overall, 2),
+                    "value": self.player_value(player),
+                    "personality": self.player_personality(player),
+                })
+        rows.sort(key=lambda row: (-row["overall"], row["value"], row["name"]))
+        report = {
+            "region": country,
+            "day": self.day,
+            "players_scanned": len(rows),
+            "shortlist": rows[:max(1, min(100, int(limit)))],
+        }
+        self.scout_reports.insert(0, report)
+        del self.scout_reports[10:]
+        return report
+
+    def club_view(self, club_name: str) -> dict[str, Any]:
+        lookup = {name.lower(): name for name in self.world.teams}
+        resolved = lookup.get(str(club_name).lower())
+        if not resolved:
+            raise ValueError(f"unknown club: {club_name!r}")
+        record = self.club_record(resolved)
+        league = self.club_league(resolved)
+        table = []
+        if league and league["id"] in self.calendar:
+            table = sorted(
+                self.calendar[league["id"]]["table"].values(),
+                key=lambda row: (-row["points"], -row["goal_difference"], -row["goals_for"], row["team"]),
+            )
+        return {
+            **(record or {}),
+            "personality": self.team_personality(resolved),
+            "players": self.squad(resolved)["players"],
+            "table": table,
+            "fixtures": [
+                row for row in self.calendar.get(league["id"], {}).get("fixtures", [])
+                if resolved in (row["home"], row["away"])
+            ][:12] if league else [],
+        }
+
     def advance_day(self) -> dict[str, Any]:
         """Progress the world by one calendar day and play that day's games."""
         self._ensure_calendar()
@@ -777,6 +967,7 @@ class ManagerCareer:
         self.date_label = (_season_start(self.world.season) + _timedelta(days=self.season_day - 1)).isoformat()
         self.actions_today = []
         self._process_loan_returns()
+        academy_intake = self._academy_intake()
         played: list[dict[str, Any]] = []
         mine: list[dict[str, Any]] = []
 
@@ -846,10 +1037,17 @@ class ManagerCareer:
             "season_complete": season_summary is not None,
             "summary": season_summary,
             "season": self.season,
+            "academy_intake": academy_intake,
         }
 
     def _finish_day_season(self) -> dict[str, Any]:
         """Close a day-by-day season using the live tables and results."""
+        for team in self.world.teams.values():
+            for player in team.players:
+                if player.age is not None:
+                    player.age = min(55, player.age + 1)
+        for prospect in self.academy:
+            prospect["age"] = min(21, int(prospect.get("age", 16)) + 1)
         results: dict[str, SeasonResult] = {}
         summaries: list[dict[str, Any]] = []
         for league_id, state in self.calendar.items():
@@ -1366,8 +1564,17 @@ class ManagerCareer:
                         break
                 if league_table:
                     break
+        players = [player for team in self.world.teams.values() for player in team.players]
+        data_quality = {
+            "clubs": len(self.world.teams),
+            "players": len(players),
+            "known_ages": sum(player.age is not None for player in players),
+            "clubs_without_players": sum(not team.players for team in self.world.teams.values()),
+            "clubs_under_16_players": sum(len(team.players) < 16 for team in self.world.teams.values()),
+        }
         return {
             "season": self.season,
+            "countries": self.world.countries,
             "manager": self.manager.as_dict(),
             "club": club,
             "league": league,
@@ -1388,6 +1595,10 @@ class ManagerCareer:
             "lineup": list(self.lineup),
             "day_view": self.day_view(),
             "market": self.market_view(),
+            "academy": self.academy_view(),
+            "scouting_region": self.scouting_region,
+            "scout_reports": self.scout_reports[:3],
+            "data_quality": data_quality,
         }
 
     def save(self, path: str | Path) -> None:
@@ -1421,6 +1632,11 @@ class ManagerCareer:
             "lineup": self.lineup,
             "morale": self.morale,
             "actions_today": self.actions_today,
+            "academy_manager": self.academy_manager,
+            "academy": self.academy,
+            "academy_last_intake_day": self.academy_last_intake_day,
+            "scouting_region": self.scouting_region,
+            "scout_reports": self.scout_reports,
         }
         path.write_text(json.dumps(payload, indent=2), encoding="utf-8")
 
@@ -1462,4 +1678,9 @@ class ManagerCareer:
             lineup=list(payload.get("lineup", [])),
             morale=float(payload.get("morale", 1.0)),
             actions_today=list(payload.get("actions_today", [])),
+            academy_manager=str(payload.get("academy_manager", "Unassigned")),
+            academy=list(payload.get("academy", [])),
+            academy_last_intake_day=int(payload.get("academy_last_intake_day", 0)),
+            scouting_region=str(payload.get("scouting_region", "England")),
+            scout_reports=list(payload.get("scout_reports", [])),
         )

@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import math
 import random
+import hashlib
 from dataclasses import dataclass, field
 from typing import Any
 
@@ -349,6 +350,15 @@ class PlayByPlaySimulator:
         if not players:
             return 1.0
         values = []
+        personalities = [self._personality(p.player) for p in players]
+        leaders = personalities.count("Leader")
+        professionals = personalities.count("Professional")
+        unpredictable = personalities.count("Unpredictable")
+        # A little unit cohesion matters: leaders/professionals help organise
+        # combinations, while a concentration of unpredictable players costs
+        # reliability.  This affects the whole on-pitch unit, not just labels.
+        cohesion = 1.0 + min(0.04, (leaders + professionals) * 0.004)
+        cohesion -= max(0, unpredictable - 2) * 0.006
         for p in players:
             fatigue = max(0.72, p.fatigue)
             if attack:
@@ -358,11 +368,44 @@ class PlayByPlaySimulator:
                     v = (0.7 * p.player.goalkeeping + 0.3 * p.player.defense)
                 else:
                     v = (0.55 * p.player.defense + 0.25 * p.player.pace + 0.20 * p.player.stamina)
+            personality = self._personality(p.player)
+            # Small, consistent personality effects: personality is not a
+            # hidden rating replacement, but it changes how players perform
+            # within a unit and how reliable their contribution is.
+            if attack:
+                v *= {
+                    "Leader": 1.025,
+                    "Professional": 1.02,
+                    "Creative": 1.035,
+                    "Competitive": 1.025,
+                    "Calm": 1.01,
+                    "Unpredictable": 0.985,
+                }[personality]
+            else:
+                v *= {
+                    "Leader": 1.025,
+                    "Professional": 1.035,
+                    "Creative": 0.985,
+                    "Competitive": 1.025,
+                    "Calm": 1.02,
+                    "Unpredictable": 0.975,
+                }[personality]
             values.append(v * fatigue)
         avg = sum(values) / len(values)
         # fewer players hurts
         player_count_factor = min(1.0, 0.85 + 0.015 * len(players))
-        return max(0.55, min(1.45, avg * player_count_factor))
+        return max(0.55, min(1.45, avg * player_count_factor * cohesion))
+
+    @staticmethod
+    def _personality(player: Player) -> str:
+        if player.personality in {
+            "Leader", "Professional", "Creative",
+            "Competitive", "Calm", "Unpredictable",
+        }:
+            return player.personality
+        profiles = ("Leader", "Professional", "Creative", "Competitive", "Calm", "Unpredictable")
+        digest = hashlib.blake2b(player.name.encode("utf-8"), digest_size=2).digest()
+        return profiles[int.from_bytes(digest, "big") % len(profiles)]
 
     def _defensive_pressure(self, state: dict[str, Any]) -> float:
         players = [p for p in self._on_pitch(state) if p.position != "GK"]

@@ -30,6 +30,9 @@ class Player:
     fitness: float = 1.0
     injured: bool = False
     minutes: int = 0
+    age: int | None = None
+    market_value: int | None = None
+    personality: str = ""
 
     def __post_init__(self) -> None:
         if self.position not in POSITIONS:
@@ -55,6 +58,10 @@ class Player:
             raise ValueError("form must be between 0.5 and 1.5")
         if self.minutes < 0:
             raise ValueError("minutes cannot be negative")
+        if self.age is not None and not 15 <= self.age <= 55:
+            raise ValueError("age must be between 15 and 55")
+        if self.market_value is not None and self.market_value < 0:
+            raise ValueError("market value cannot be negative")
 
     @property
     def available(self) -> bool:
@@ -92,6 +99,7 @@ class Team:
     # "Manchester City" for "Man City").  They are only used to resolve
     # references; the canonical ``name`` is what gets displayed everywhere.
     aliases: list[str] = field(default_factory=list)
+    personality: str = ""
 
     def __post_init__(self) -> None:
         if not self.name.strip():

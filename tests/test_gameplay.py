@@ -143,6 +143,48 @@ class GameplayTests(unittest.TestCase):
         self.assertNotEqual(weak_forecast["expected_home_goals"], strong_forecast["expected_home_goals"])
         self.assertNotEqual(weak_forecast["expected_away_goals"], strong_forecast["expected_away_goals"])
 
+    def test_real_age_and_market_value_are_kept_from_player_packs(self) -> None:
+        player = next(
+            p for p in self.career.world.teams["Arsenal"].players
+            if p.age is not None and p.market_value
+        )
+        self.assertEqual(self.career.player_age(player.name), player.age)
+        self.assertEqual(self.career.player_value(player), int(player.market_value * 0.85))
+        own_row = next(row for row in self.career.squad()["players"] if row["name"] == player.name)
+        self.assertEqual(own_row["age"], player.age)
+        self.assertFalse(own_row["age_estimated"])
+
+    def test_academy_scouting_and_other_club_views(self) -> None:
+        result = self.career.advance_day()
+        self.assertEqual(result["academy_intake"], None)
+        for _ in range(27):
+            result = self.career.advance_day()
+        self.assertEqual(len(result["academy_intake"]["prospects"]), 2)
+        academy = self.career.academy_view()
+        first = academy["prospects"][0]
+        promoted = self.career.promote_prospect(first["name"])
+        self.assertEqual(promoted["age"], first["age"])
+        self.assertIn(first["name"], [p.name for p in self.career.world.teams["Arsenal"].players])
+
+        league = self.career.club_league("Arsenal")
+        other = next(name for name in self.career.world.leagues[league["id"]].teams if name != "Arsenal")
+        view = self.career.club_view(other)
+        self.assertEqual(view["name"], other)
+        self.assertTrue(view["players"])
+        self.assertTrue(view["personality"])
+
+        report = self.career.scouting_view("England", limit=5)
+        self.assertEqual(report["region"], "England")
+        self.assertEqual(len(report["shortlist"]), 5)
+        self.assertTrue(all("personality" in p and "age_estimated" in p for p in report["shortlist"]))
+
+    def test_dashboard_reports_roster_and_age_data_coverage(self) -> None:
+        coverage = self.career.dashboard()["data_quality"]
+        self.assertGreater(coverage["clubs"], 0)
+        self.assertGreater(coverage["players"], 0)
+        self.assertGreater(coverage["known_ages"], 0)
+        self.assertLessEqual(coverage["known_ages"], coverage["players"])
+
 
 if __name__ == "__main__":
     unittest.main()

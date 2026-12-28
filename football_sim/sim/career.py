@@ -405,6 +405,7 @@ class Career:
                 defense=float(row.get("defense", 1.0)),
                 elo=float(row.get("elo", 1500.0)),
                 players=players,
+                personality=str(row.get("personality", "")),
             )
             teams[team.name] = team
         return cls(
@@ -538,6 +539,7 @@ class Career:
                     defense=math.exp(-ELO_GOALS_SCALE * delta),
                     elo=source.elo,
                     players=[],
+                    personality=source.personality,
                 )
             )
         return derived
@@ -869,6 +871,9 @@ def _player_to_dict(player: Player) -> dict[str, Any]:
         "fitness": player.fitness,
         "injured": player.injured,
         "minutes": player.minutes,
+        "age": player.age,
+        "market_value": player.market_value,
+        "personality": player.personality,
     }
 
 
@@ -887,6 +892,9 @@ def _player_from_dict(payload: dict[str, Any]) -> Player:
         fitness=max(0.5, min(1.2, float(payload.get("fitness", 1.0)))),
         injured=bool(payload.get("injured", False)),
         minutes=int(payload.get("minutes", 0)),
+        age=int(payload["age"]) if payload.get("age") is not None else None,
+        market_value=int(payload["market_value"]) if payload.get("market_value") is not None else None,
+        personality=str(payload.get("personality", "")),
     )
 
 
@@ -897,4 +905,5 @@ def _team_to_dict(team: Team) -> dict[str, Any]:
         "defense": team.defense,
         "elo": team.elo,
         "players": [_player_to_dict(player) for player in team.players],
+        "personality": team.personality,
     }

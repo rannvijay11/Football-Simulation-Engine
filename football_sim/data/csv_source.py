@@ -130,6 +130,17 @@ def load_players_csv(path: str | Path) -> dict[str, list[Player]]:
                     fitness=_float(row, ("fitness", "fit"), default=1.0),
                     injured=_bool(row, ("injured", "injury")),
                     minutes=int(_float(row, ("minutes", "mins"), default=0.0)),
+                    age=(
+                        int(_float(row, ("age", "player_age"), default=0.0))
+                        if _value(row, ("age", "player_age")) is not None
+                        else None
+                    ),
+                    market_value=(
+                        int(_float(row, ("market_value_eur", "market_value", "value"), default=0.0))
+                        if _value(row, ("market_value_eur", "market_value", "value")) is not None
+                        else None
+                    ),
+                    personality=_value(row, ("personality", "temperament")) or "",
                 )
             except ValueError as exc:
                 raise ValueError(f"{path}:{row_number}: {exc}") from exc
