@@ -113,6 +113,7 @@ class PlayByPlaySimulator:
         subs_used = {home: 0, away: 0}
         sub_windows_used = {home: 0, away: 0}
         injuries = {home: 0, away: 0}
+        plays: list[dict[str, Any]] = []
 
         events: list[Event] = [Event(minute=0, team=home, kind="kickoff", detail="Kick-off")]
         events.extend(self._lineup_events(home, home_state))
@@ -179,6 +180,19 @@ class PlayByPlaySimulator:
                         shooter.shots += 1
 
                     is_goal = self.rng.random() < goal_prob
+                    play_id = f"play-{minute}-{team_name}-{len(plays) + 1}"
+                    plays.append(
+                        self._build_play_trace(
+                            play_id,
+                            minute,
+                            team_name,
+                            team_state,
+                            shooter.name if shooter else None,
+                            assister.name if assister else None,
+                            xg_value,
+                            is_goal,
+                        )
+                    )
                     on_target_probability = min(0.97, 0.18 + 1.15 * xg_value)
                     on_target = is_goal or self.rng.random() < on_target_probability
                     if on_target:
@@ -187,7 +201,7 @@ class PlayByPlaySimulator:
                             shooter.shots_on_target += 1
 
                     detail = "Big chance" if chance_quality >= 0.22 else None
-                    events.append(Event(minute=minute, team=team_name, kind="shot", player=shooter.name if shooter else None, detail=detail, xg=xg_value))
+                    events.append(Event(minute=minute, team=team_name, kind="shot", player=shooter.name if shooter else None, detail=detail, xg=xg_value, play_id=play_id))
 
                     if is_goal:
                         score[team_name] += 1
@@ -206,6 +220,7 @@ class PlayByPlaySimulator:
                                 player=shooter.name if shooter else None,
                                 detail=f"Assist: {assist_name}" if assist_name else None,
                                 xg=xg_value,
+                                play_id=play_id,
                             )
                         )
 
@@ -263,9 +278,64 @@ class PlayByPlaySimulator:
                 away: self._player_stats(away_state),
             },
             "man_of_the_match": self._man_of_the_match(home, away, home_state, away_state),
+            "plays": plays,
         }
 
         return MatchResult(home=home, away=away, home_goals=score[home], away_goals=score[away], events=events, stats=stats)
+
+    @staticmethod
+    def _build_play_trace(
+        play_id: str,
+        minute: int,
+        team_name: str,
+        state: dict[str, Any],
+        shooter: str | None,
+        assister: str | None,
+        xg: float,
+        goal: bool,
+    ) -> dict[str, Any]:
+        """Return an original, deterministic ball path for one chance.
+
+        The path is attached to a shot/chance, not fabricated as a full
+        passing log for minutes the engine does not model. Coordinates use a
+        1000x600 top-down pitch. Trace generation does not consume RNG, so it
+        cannot alter the match result stream.
+        """
+        attack_home = team_name == state["team"].name
+        start_x, end_x = (115, 855) if attack_home else (885, 145)
+        seed = sum((index + 1) * ord(char) for index, char in enumerate(play_id))
+        roster = [p.name for p in state["lineup"] if p.on_pitch and p.name]
+        if not roster:
+            roster = [shooter or team_name]
+        count = 3 + seed % 4
+        movements: list[dict[str, Any]] = []
+        for index in range(count):
+            t = index / max(1, count - 1)
+            lateral = ((seed >> (index % 8)) + index * 53) % 190 - 95
+            x = round(start_x + (end_x - start_x) * t)
+            y = round(max(45, min(555, 300 + lateral * (0.45 + 0.55 * t))))
+            if index == count - 1:
+                player = shooter or roster[-1]
+                action = "Shot" if goal else "Attempt"
+            else:
+                player = assister if index == count - 2 and assister else roster[(seed + index * 3) % len(roster)]
+                action = "Carry" if index == 0 else "Pass"
+            movements.append({
+                "minute": minute,
+                "x": x,
+                "y": y,
+                "player": player,
+                "action": action,
+            })
+        return {
+            "id": play_id,
+            "minute": minute,
+            "team": team_name,
+            "shooter": shooter,
+            "xg": round(xg, 3),
+            "outcome": "goal" if goal else "chance",
+            "movements": movements,
+        }
 
     # ---------------- team/state helpers ----------------
     def _team(self, name: str) -> Team:

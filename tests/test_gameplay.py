@@ -34,6 +34,10 @@ class GameplayTests(unittest.TestCase):
         kinds = {event["kind"] for event in match["events"]}
         self.assertIn("kickoff", kinds)
         self.assertIn("full_time", kinds)
+        shot = next(event for event in match["events"] if event["kind"] == "shot")
+        play = next(play for play in match["stats"]["plays"] if play["id"] == shot["play_id"])
+        self.assertGreaterEqual(len(play["movements"]), 3)
+        self.assertIn(play["movements"][-1]["action"], {"Shot", "Attempt"})
         self.assertTrue(any(row["played"] for row in self.career.current_table()))
 
     def test_day_progression_survives_save_load(self) -> None:

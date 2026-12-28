@@ -139,6 +139,7 @@ class Event:
     player: str | None = None
     detail: str | None = None
     xg: float | None = None
+    play_id: str | None = None
 
 
 @dataclass

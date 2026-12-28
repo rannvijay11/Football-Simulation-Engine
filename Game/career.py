@@ -776,6 +776,7 @@ class ManagerCareer:
                     "player": event.player,
                     "detail": event.detail,
                     "xg": event.xg,
+                    "play_id": event.play_id,
                 }
                 for event in result.events
             ],

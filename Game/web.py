@@ -896,6 +896,7 @@ async function simulateSeason() {
 }
 
 let MATCH_TIMER = null;
+let AUTO_EXPAND_IMPORTANT = false;
 async function openMatch(id) {
   try {
     const m = await api("/api/match?id=" + encodeURIComponent(id), {}, "Loading match /api/match…");
@@ -912,6 +913,9 @@ async function openMatch(id) {
         <button class="btn small primary" id="playEvents">▶ Play</button>
         <button class="btn small ghost" id="closeMatch">Close</button></div>
       </div>
+      <label class="row small muted" style="margin-top:9px;text-transform:none;letter-spacing:0">
+        <input id="autoImportant" type="checkbox" style="width:auto" ${AUTO_EXPAND_IMPORTANT?"checked":""}> Automatically expand goals and big chances
+      </label>
       <div class="pitch-wrap">
         <svg class="pitch" id="matchPitch" viewBox="0 0 1000 600" role="img" aria-label="Top-down match pitch and ball trail">
           <rect x="2" y="2" width="996" height="596" rx="8" fill="#176b46" stroke="rgba(255,255,255,.72)" stroke-width="3"/>
@@ -928,20 +932,49 @@ async function openMatch(id) {
       <div id="timeline" style="max-height:52vh;overflow:auto;border:1px solid var(--line);border-radius:10px"></div>`;
     wrap.appendChild(modal);
     document.body.appendChild(wrap);
+    const expandedPlays = new Set();
+    const playsById = new Map((stat.plays || []).map(play => [play.id, play]));
+    let autoImportant = AUTO_EXPAND_IMPORTANT;
+    const traceHtml = (play) => {
+      if (!play || !(play.movements || []).length) return '<div class="detail">No ball path was recorded for this event.</div>';
+      const points = play.movements;
+      return `<div style="margin-top:8px;padding:8px;border:1px solid var(--line);border-radius:9px;background:rgba(8,14,26,.55)">
+        <div class="tiny muted" style="margin-bottom:5px">${esc(play.team)} attack · ${points.length} ball actions · xG ${Number(play.xg||0).toFixed(2)}</div>
+        <svg viewBox="0 0 1000 600" style="display:block;width:100%;max-height:190px;background:#176b46;border:1px solid rgba(255,255,255,.3);border-radius:7px">
+          <rect x="2" y="2" width="996" height="596" fill="none" stroke="rgba(255,255,255,.65)" stroke-width="3"/>
+          <path d="M500 2V598 M2 300H998 M2 160H150V440H2 M998 160H850V440H998" fill="none" stroke="rgba(255,255,255,.55)" stroke-width="2"/>
+          <polyline points="${points.map(p=>`${p.x},${p.y}`).join(" ")}" fill="none" stroke="#ffe082" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          ${points.map((p,i)=>`<g><circle cx="${p.x}" cy="${p.y}" r="${i===points.length-1?13:9}" fill="${i===points.length-1?"#ffe082":"#fff"}" stroke="#174c36" stroke-width="3"/><text x="${p.x}" y="${p.y+4}" text-anchor="middle" font-size="10" font-weight="bold" fill="#123">${i+1}</text><title>${esc(p.player)} · ${esc(p.action)}</title></g>`).join("")}
+        </svg>
+        <div class="tiny" style="display:flex;gap:6px;flex-wrap:wrap;margin-top:7px">${points.map((p,i)=>`<span class="pill" style="text-transform:none;letter-spacing:0">${i+1}. ${esc(p.action)} · ${esc(p.player)}</span>`).join("")}</div>
+      </div>`;
+    };
     const draw = (maxMinute) => {
       const filter = $("#eventFilter")?.value || "all";
       const events = (m.events || []).filter(e => e.minute <= maxMinute && (filter === "all" || e.team === mine));
       const tl = $("#timeline");
       if (!tl) return;
-      tl.innerHTML = events.length ? events.map(e => `
+      tl.innerHTML = events.length ? events.map(e => {
+        const play = e.play_id ? playsById.get(e.play_id) : null;
+        const important = e.kind === "shot" && (Number(e.xg||0) >= 0.30 || (m.events||[]).some(other=>other.kind==="goal" && other.play_id===e.play_id));
+        const expanded = !!play && (expandedPlays.has(e.play_id) || (autoImportant && important));
+        return `
         <div class="event ${eventClass(e.kind)}">
           <span class="min">${e.minute}'</span>
           <span class="ico">${EVENT_ICON[e.kind] || "•"}</span>
           <div><b>${esc(e.player || e.team || "")}</b> <span class="muted small">${esc(e.kind.replace(/_/g," "))}</span>
             ${e.detail?`<div class="detail">${esc(e.detail)}</div>`:""}
+            ${play ? `<div class="row" style="margin-top:5px"><button class="btn small play-toggle" data-play="${esc(e.play_id)}">${expanded?"▾ Hide":"▸ Expand"} play · ${play.movements.length} ball actions</button></div>${expanded?traceHtml(play):""}` : ""}
           </div>
-        </div>`).join("") : '<div class="empty">No events yet.</div>';
+        </div>`;
+      }).join("") : '<div class="empty">No events yet.</div>';
       tl.scrollTop = tl.scrollHeight;
+      tl.querySelectorAll(".play-toggle").forEach(button => button.onclick = () => {
+        const key = button.dataset.play;
+        if (expandedPlays.has(key)) expandedPlays.delete(key);
+        else expandedPlays.add(key);
+        draw(maxMinute);
+      });
       const ballEvents = (m.events || []).filter(e => e.minute <= maxMinute && ["shot","goal","corner"].includes(e.kind));
       const trail = $("#pitchTrail");
       const ball = $("#pitchBall");
@@ -992,6 +1025,11 @@ async function openMatch(id) {
     };
     draw(9999);
     $("#eventFilter").onchange = () => draw(9999);
+    $("#autoImportant").onchange = (event) => {
+      autoImportant = !!event.target.checked;
+      AUTO_EXPAND_IMPORTANT = autoImportant;
+      draw(9999);
+    };
     $("#closeMatch").onclick = () => { if (MATCH_TIMER) clearInterval(MATCH_TIMER); MATCH_TIMER = null; wrap.remove(); };
     $("#playEvents").onclick = () => {
       if (MATCH_TIMER) clearInterval(MATCH_TIMER);
