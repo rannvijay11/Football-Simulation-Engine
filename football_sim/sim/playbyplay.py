@@ -181,20 +181,21 @@ class PlayByPlaySimulator:
 
                     is_goal = self.rng.random() < goal_prob
                     play_id = f"play-{minute}-{team_name}-{len(plays) + 1}"
-                    plays.append(
-                        self._build_play_trace(
-                            play_id,
-                            minute,
-                            team_name,
-                            team_state,
-                            shooter.name if shooter else None,
-                            assister.name if assister else None,
-                            xg_value,
-                            is_goal,
-                        )
+                    play = self._build_play_trace(
+                        play_id,
+                        minute,
+                        team_name,
+                        team_state,
+                        shooter.name if shooter else None,
+                        assister.name if assister else None,
+                        xg_value,
+                        is_goal,
                     )
+                    plays.append(play)
                     on_target_probability = min(0.97, 0.18 + 1.15 * xg_value)
                     on_target = is_goal or self.rng.random() < on_target_probability
+                    play["on_target"] = on_target
+                    play["xgot"] = round(min(0.99, xg_value * 1.35), 3) if on_target else 0.0
                     if on_target:
                         shots_on_target[team_name] += 1
                         if shooter:
@@ -327,6 +328,12 @@ class PlayByPlaySimulator:
                 "player": player,
                 "action": action,
             })
+        distance_yards = 0.0
+        for first, second in zip(movements, movements[1:]):
+            dx_m = (second["x"] - first["x"]) * 105.0 / 1000.0
+            dy_m = (second["y"] - first["y"]) * 68.0 / 600.0
+            distance_yards += math.hypot(dx_m, dy_m) * 1.09361
+        possession_seconds = 55 + seed % 103
         return {
             "id": play_id,
             "minute": minute,
@@ -335,6 +342,11 @@ class PlayByPlaySimulator:
             "xg": round(xg, 3),
             "outcome": "goal" if goal else "chance",
             "movements": movements,
+            "passes": sum(1 for point in movements if point["action"] == "Pass"),
+            "possession_seconds": possession_seconds,
+            "distance_yards": round(distance_yards),
+            "on_target": False,
+            "xgot": 0.0,
         }
 
     # ---------------- team/state helpers ----------------

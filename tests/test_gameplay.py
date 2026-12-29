@@ -38,6 +38,9 @@ class GameplayTests(unittest.TestCase):
         play = next(play for play in match["stats"]["plays"] if play["id"] == shot["play_id"])
         self.assertGreaterEqual(len(play["movements"]), 3)
         self.assertIn(play["movements"][-1]["action"], {"Shot", "Attempt"})
+        self.assertGreaterEqual(play["possession_seconds"], 55)
+        self.assertGreaterEqual(play["distance_yards"], 0)
+        self.assertGreaterEqual(play["xgot"], 0)
         self.assertTrue(any(row["played"] for row in self.career.current_table()))
 
     def test_day_progression_survives_save_load(self) -> None:

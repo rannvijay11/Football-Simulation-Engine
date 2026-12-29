@@ -938,15 +938,64 @@ async function openMatch(id) {
     const traceHtml = (play) => {
       if (!play || !(play.movements || []).length) return '<div class="detail">No ball path was recorded for this event.</div>';
       const points = play.movements;
-      return `<div style="margin-top:8px;padding:8px;border:1px solid var(--line);border-radius:9px;background:rgba(8,14,26,.55)">
-        <div class="tiny muted" style="margin-bottom:5px">${esc(play.team)} attack · ${points.length} ball actions · xG ${Number(play.xg||0).toFixed(2)}</div>
-        <svg viewBox="0 0 1000 600" style="display:block;width:100%;max-height:190px;background:#176b46;border:1px solid rgba(255,255,255,.3);border-radius:7px">
-          <rect x="2" y="2" width="996" height="596" fill="none" stroke="rgba(255,255,255,.65)" stroke-width="3"/>
-          <path d="M500 2V598 M2 300H998 M2 160H150V440H2 M998 160H850V440H998" fill="none" stroke="rgba(255,255,255,.55)" stroke-width="2"/>
-          <polyline points="${points.map(p=>`${p.x},${p.y}`).join(" ")}" fill="none" stroke="#ffe082" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
-          ${points.map((p,i)=>`<g><circle cx="${p.x}" cy="${p.y}" r="${i===points.length-1?13:9}" fill="${i===points.length-1?"#ffe082":"#fff"}" stroke="#174c36" stroke-width="3"/><text x="${p.x}" y="${p.y+4}" text-anchor="middle" font-size="10" font-weight="bold" fill="#123">${i+1}</text><title>${esc(p.player)} · ${esc(p.action)}</title></g>`).join("")}
+      const seconds = Number(play.possession_seconds || 0);
+      const time = `${Math.floor(seconds/60)}:${String(seconds%60).padStart(2,"0")}`;
+      const contributors = [...new Set(points.map(p=>p.player))].map(name => {
+        const row = ((stat.players || {})[play.team] || []).find(p => p.name === name) || {};
+        const initials = String(name||"?").split(/\s+/).map(part=>part[0]||"").join("").slice(0,2).toUpperCase();
+        return `<div style="display:flex;align-items:center;gap:6px;min-width:100px">
+          <span style="width:34px;height:34px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;background:#243c55;color:#dceaff;border:1px solid #6884a2;font-size:11px;font-weight:800">${esc(initials)}</span>
+          <span><b class="small">${esc(name)}</b><span class="tiny muted" style="display:block">${row.goals||0} G · ${row.assists||0} A · ${Number(row.rating||6).toFixed(1)} rating</span></span>
+        </div>`;
+      }).join("");
+      const xg = Number(play.xg || 0);
+      const xgot = Number(play.xgot || 0);
+      const pathLines = points.slice(1).map((point,i) => {
+        const previous = points[i];
+        const dashed = point.action === "Pass" ? 'stroke-dasharray="10 8"' : "";
+        return `<line x1="${previous.x}" y1="${previous.y}" x2="${point.x}" y2="${point.y}" stroke="#e8f3e9" stroke-width="4" opacity=".78" ${dashed}/>`;
+      }).join("");
+      const tags = [
+        Number(play.minute)>=46 ? "#second half" : "#first half",
+        `#${play.outcome}`,
+        play.on_target ? "#on target" : "#off target",
+        play.movements.some(p=>p.action==="Pass") ? "#assisted build-up" : "#carry",
+      ];
+      return `<div style="margin-top:9px;padding:12px;border:1px solid var(--line);border-radius:12px;background:linear-gradient(160deg,rgba(18,32,53,.96),rgba(8,14,26,.96))">
+        <div style="display:grid;grid-template-columns:1fr minmax(190px,.7fr);gap:14px;align-items:start">
+          <div>
+            <div class="tiny muted" style="text-transform:uppercase;letter-spacing:.09em">${esc(play.team)} possession · simulated attack trace</div>
+            <div class="row" style="gap:18px;margin:7px 0 11px">
+              <div><b style="font-size:23px">${time}</b><div class="tiny muted">TIME</div></div>
+              <div><b style="font-size:23px">${play.passes||0}</b><div class="tiny muted">PASSES</div></div>
+              <div><b style="font-size:23px">${play.distance_yards||0}</b><div class="tiny muted">YDS</div></div>
+            </div>
+            <div class="row" style="gap:12px">${contributors}</div>
+          </div>
+          <div style="display:grid;grid-template-columns:92px 1fr;gap:12px;align-items:center">
+            <svg viewBox="0 0 160 100" style="width:92px;height:60px">
+              <path d="M10 10H150V90H10 M22 20H138V80H22 M35 30H125V70H35 M50 40H110V60H50" fill="none" stroke="#a8b9c6" stroke-width="3"/>
+              <circle cx="${xgot>0?118:play.movements[play.movements.length-1].x>500?132:28}" cy="${xgot>0?38:55}" r="8" fill="#fff" stroke="#142235" stroke-width="2"/>
+            </svg>
+            <div>
+              <div style="font-size:25px;font-weight:800">${xg.toFixed(2)} <span class="tiny muted">xG</span></div>
+              <div class="bar" style="margin:4px 0 8px"><i style="width:${Math.max(4,Math.min(100,xg*100))}%;background:#e2b51a"></i></div>
+              <div style="font-size:25px;font-weight:800">${xgot.toFixed(2)} <span class="tiny muted">xGOT*</span></div>
+              <div class="bar" style="margin-top:4px"><i style="width:${Math.max(4,Math.min(100,xgot*100))}%;background:#13b883"></i></div>
+            </div>
+          </div>
+        </div>
+        <svg viewBox="0 0 1000 600" style="display:block;width:100%;max-height:340px;margin-top:12px;background:#105538;border:2px solid #397f60;border-radius:9px">
+          <rect x="3" y="3" width="994" height="594" fill="none" stroke="rgba(235,255,242,.55)" stroke-width="4"/>
+          <path d="M500 3V597 M3 300H997 M3 160H150V440H3 M997 160H850V440H997 M3 235H62V365H3 M997 235H938V365H997" fill="none" stroke="rgba(235,255,242,.48)" stroke-width="5"/>
+          ${pathLines}
+          ${points.map((p,i)=>`<g><circle cx="${p.x}" cy="${p.y}" r="${i===points.length-1?12:8}" fill="${i===points.length-1?"#f7f7f1":"#fff"}" stroke="#c9e7d2" stroke-width="2"/><text x="${p.x}" y="${p.y+4}" text-anchor="middle" font-size="9" font-weight="bold" fill="#183b2e">${i+1}</text><title>${esc(p.player)} · ${esc(p.action)}</title></g>`).join("")}
+          <circle cx="${points[points.length-1].x}" cy="${points[points.length-1].y}" r="19" fill="none" stroke="#ffd64e" stroke-width="3" opacity=".8"/>
         </svg>
-        <div class="tiny" style="display:flex;gap:6px;flex-wrap:wrap;margin-top:7px">${points.map((p,i)=>`<span class="pill" style="text-transform:none;letter-spacing:0">${i+1}. ${esc(p.action)} · ${esc(p.player)}</span>`).join("")}</div>
+        <div class="row" style="gap:8px;margin-top:9px">${tags.map(tag=>`<span style="color:#54b9ff;font-weight:700">${esc(tag)}</span>`).join("")}</div>
+        <div class="tiny muted" style="margin-top:10px">Ball movement</div>
+        <div class="tiny" style="display:flex;gap:6px;flex-wrap:wrap;margin-top:5px">${points.map((p,i)=>`<span class="pill" style="text-transform:none;letter-spacing:0">${i+1}. ${esc(p.action)} · ${esc(p.player)}</span>`).join("")}</div>
+        <div class="tiny muted" style="margin-top:9px">* xGOT is an in-game estimate for on-target attempts, not a sourced tracking metric.</div>
       </div>`;
     };
     const draw = (maxMinute) => {
